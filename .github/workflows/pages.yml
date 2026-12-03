@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
@@ -22,8 +22,9 @@ jobs:
         run: python3 prepare.py --strict
       - name: Instalar navegador de homologação
         run: |
-          python3 -m pip install playwright==1.52.0
-          python3 -m playwright install --with-deps chromium
+          python3 -m venv .venv
+          .venv/bin/python -m pip install playwright==1.52.0
+          .venv/bin/python -m playwright install --with-deps chromium
       - name: Testar navegação e reprodução de áudio por HTTP
         run: |
           python3 -m http.server 8000 --bind 127.0.0.1 --directory dist &
@@ -33,7 +34,7 @@ jobs:
             if curl -fsS http://127.0.0.1:8000/ -o /dev/null; then break; fi
             sleep 1
           done
-          python3 tests/browser_smoke.py
+          .venv/bin/python tests/browser_smoke.py
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
