@@ -101,6 +101,28 @@ with sync_playwright() as p:
     page.locator("#calendarPanel .occasion").filter(has_text="2º dia de Natal").click()
     expect(page.locator("#calendarPanel a[href^='#bwv/40']").first).to_be_visible()
     print("Percurso Advento/Natal e BWV 40: links, abas, oito movimentos e calendário verificados.", flush=True)
+    # Homologação de todas as fichas editoriais, sem confundir presença de campos com revisão acadêmica.
+    catalog_text = (ROOT / "dist/index.html").read_text(encoding="utf-8")
+    catalog = json.JSONDecoder().raw_decode(catalog_text.split("const W=", 1)[1])[0]
+    assert len({w["id"] for w in catalog}) == len(catalog), "BWV duplicado"
+    studies = [w for w in catalog if w.get("study")]
+    assert len(studies) >= 13, "Regressão no acervo editorial"
+    for w in studies:
+        study = w["study"]
+        assert all(study.get(key) for key in ["subtitle", "facts", "overview_title", "overview", "highlight", "sections", "movements", "recordings", "sources"]), w["id"]
+        for m in study["movements"]:
+            assert all(isinstance(m.get(key), str) and m[key].strip() for key in ["title", "form", "voices", "analysis", "listen", "de", "pt", "en"]), (w["id"], m.get("title"))
+        page.goto(BASE + f"#bwv/{w['id']}", wait_until="domcontentloaded")
+        expect(page.locator("#detail")).to_be_visible()
+        page.get_by_role("tab", name="Texto & tradução", exact=True).click()
+        expect(page.locator(".anatomy button")).to_have_count(len(study["movements"]))
+        for n in range(len(study["movements"])):
+            page.locator(".anatomy button").nth(n).click()
+            assert page.locator(".poem-box .poem").first.inner_text().strip()
+            assert page.locator(".poem-box .poem").nth(1).inner_text().strip()
+        print(f"BWV {w['id']}: ficha e {len(study['movements'])} movimentos navegáveis", flush=True)
+    assert {64:8,121:6,133:6,151:5} == {w["id"]:len(w["study"]["movements"]) for w in studies if w["id"] in [64,121,133,151]}
+    print(f"Acervo: {len(studies)}/{len(catalog)} registros com fichas preliminares; integridade estrutural aprovada.", flush=True)
     screenshots = ROOT / "test-screenshots"
     screenshots.mkdir(exist_ok=True)
     # Layout: validar diferentes dimensões e rotas, sem ocultar overflow artificialmente.
