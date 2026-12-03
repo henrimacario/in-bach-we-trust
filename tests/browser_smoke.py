@@ -74,6 +74,33 @@ with sync_playwright() as p:
     expect(page.get_by_role("link", name="abra a fonte original", exact=False)).to_be_visible()
     page.locator("header nav a[href='#home']").click()
     expect(page.locator("iframe[data-bach-video]")).to_have_count(0)
+    # Percurso editorial Advento/Natal e nova ficha de estudo.
+    page.goto(BASE + "#home", wait_until="domcontentloaded")
+    expect(page.locator("#seasonalWorks .work")).to_have_count(8)
+    for bwv in [61, 62, 36, 132, 63, 91, 110, 40]:
+        expect(page.locator(f"#seasonalWorks a[href='#bwv/{bwv}']")).to_be_visible()
+    page.locator("#seasonalWorks a[href='#bwv/40']").click()
+    expect(page.locator("#detailBody h1")).to_contain_text("Darzu ist erschienen")
+    for title in ["Visão geral", "Estudo", "Movimentos", "Texto & tradução", "Gravações", "Fontes & partituras"]:
+        page.get_by_role("tab", name=title, exact=True).click()
+        expect(page.locator("#tabContent")).to_be_visible()
+    page.get_by_role("tab", name="Texto & tradução", exact=True).click()
+    expect(page.locator(".anatomy button")).to_have_count(8)
+    for i in range(8):
+        page.locator(".anatomy button").nth(i).click()
+        assert page.locator(".poem-box .poem").first.inner_text().strip()
+        assert page.locator(".poem-box .poem").nth(1).inner_text().strip()
+    page.get_by_label("Idioma da tradução").select_option("en")
+    expect(page.locator(".poem-box .poem").nth(1)).to_contain_text("Jesus")
+    page.get_by_label("Idioma da tradução").select_option("pt")
+    page.goto(BASE + "#listen/40", wait_until="domcontentloaded")
+    expect(page.locator("#listenBody h2").first).to_contain_text("Darzu ist erschienen")
+    expect(page.locator("#listenBody a[href='https://www.youtube.com/watch?v=vLDTvI1RrgI']").first).to_be_visible()
+    page.goto(BASE + "#calendar", wait_until="domcontentloaded")
+    page.locator("#seasonButtons button").filter(has_text="Natal").first.click()
+    page.locator("#calendarPanel .occasion").filter(has_text="2º dia de Natal").click()
+    expect(page.locator("#calendarPanel a[href^='#bwv/40']").first).to_be_visible()
+    print("Percurso Advento/Natal e BWV 40: links, abas, oito movimentos e calendário verificados.", flush=True)
     screenshots = ROOT / "test-screenshots"
     screenshots.mkdir(exist_ok=True)
     # Layout: validar diferentes dimensões e rotas, sem ocultar overflow artificialmente.
