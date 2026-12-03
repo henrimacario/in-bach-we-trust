@@ -35,6 +35,12 @@ jobs:
             sleep 1
           done
           .venv/bin/python tests/browser_smoke.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: layout-desktop-mobile
+          path: test-screenshots/
+          if-no-files-found: ignore
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
