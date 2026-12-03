@@ -113,7 +113,7 @@ with sync_playwright() as p:
     catalog = json.JSONDecoder().raw_decode(catalog_text.split("const W=", 1)[1])[0]
     assert len({w["id"] for w in catalog}) == len(catalog), "BWV duplicado"
     studies = [w for w in catalog if w.get("study")]
-    assert len(studies) >= 16, "Regressão no acervo editorial"
+    assert len(studies) >= 18, "Regressão no acervo editorial"
     for w in studies:
         study = w["study"]
         assert all(study.get(key) for key in ["subtitle", "facts", "overview_title", "overview", "highlight", "sections", "movements", "recordings", "sources"]), w["id"]
@@ -143,6 +143,18 @@ with sync_playwright() as p:
         page.locator("#seasonButtons button").filter(has_text="Natal").first.click()
         page.locator("#calendarPanel .occasion").filter(has_text="Ano-Novo").first.click()
     print("Ano-Novo: BWV 16, 41 e 171 com fichas, fontes e calendário integrados.", flush=True)
+    # Obras de transmissão especial: avisos documentais e ausência de atribuição categórica.
+    for bwv, note in [(143, "discutidas"), (190, "parcialmente")]:
+        page.goto(BASE + f"#bwv/{bwv}", wait_until="domcontentloaded")
+        expect(page.locator("#detailBody > .note").first).to_contain_text(note)
+        page.get_by_role("tab", name="Texto & tradução", exact=True).click()
+        expect(page.locator(".anatomy button")).to_have_count(7)
+    page.goto(BASE + "#calendar", wait_until="domcontentloaded")
+    page.locator("#seasonButtons button").filter(has_text="Natal").first.click()
+    page.locator("#calendarPanel .occasion").filter(has_text="Ano-Novo").first.click()
+    expect(page.locator("#calendarPanel a[href^='#bwv/190']").first).to_be_visible()
+    expect(page.locator("#calendarPanel a[href^='#bwv/143']")).to_have_count(0)
+    print("BWV 143/190: avisos de autenticidade e transmissão, sete movimentos e calendário verificados.", flush=True)
     screenshots = ROOT / "test-screenshots"
     screenshots.mkdir(exist_ok=True)
     # Layout: validar diferentes dimensões e rotas, sem ocultar overflow artificialmente.
