@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT=Path(__file__).resolve().parent
 p=argparse.ArgumentParser()
 p.add_argument('--offline',action='store_true')
+p.add_argument('--strict',action='store_true',help='falhar se qualquer mídia obrigatória não for verificada')
 args=p.parse_args()
 html=(ROOT/'index.html').read_text(encoding='utf-8')
 def read_const(name):
@@ -52,3 +53,6 @@ report=[{'arquivo':k,'verificado':ok,'detalhe':msg,'fonte':manifest[k]['source']
 (out/'midias-status.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
 for r in report: print(r['arquivo'],r['verificado'],r['detalhe'])
 print(f'{len(local)}/{len(manifest)} mídias verificadas; reprodução ainda precisa ser testada.')
+
+if args.strict and len(local)!=len(manifest):
+    raise SystemExit('Publicação bloqueada: mídias obrigatórias ausentes ou inválidas.')
