@@ -132,6 +132,41 @@ with sync_playwright() as p:
     print(f"Acervo: {len(studies)}/{len(catalog)} registros com fichas preliminares; integridade estrutural aprovada.", flush=True)
     screenshots = ROOT / "test-screenshots"
     screenshots.mkdir(exist_ok=True)
+    # Dois áudios MIDI preparados, independentes do player do YouTube.
+    for bwv in (1, 4):
+        page.goto(BASE + f"#listen/{bwv}", wait_until="domcontentloaded")
+        room = page.locator("#listenBody")
+        study = room.locator("[data-study-audio]")
+        expect(study).to_contain_text("Versão sintetizada")
+        expect(study).to_contain_text("Michel Rondeau")
+        expect(study.get_by_role("link", name="CC BY-SA 4.0")).to_have_attribute(
+            "href", "https://creativecommons.org/licenses/by-sa/4.0/"
+        )
+        expect(study.get_by_role("link", name="Ouvir no Wikimedia Commons", exact=False)).to_be_visible()
+        expect(room.locator("a[href^='https://www.youtube.com/watch?v=']").first).to_be_visible()
+        study.get_by_role("button", name="Tocar versão MIDI", exact=False).click()
+        expect(study.locator("audio")).to_be_visible()
+        page.wait_for_function("""bwv => {
+            const audio = document.querySelector('#listenBody [data-study-audio] audio');
+            return audio.currentSrc.endsWith('/media/bwv' + bwv + '-estudo.ogg')
+                && Number.isFinite(audio.duration) && audio.currentTime > .3 && !audio.paused;
+        }""", arg=bwv)
+        page.screenshot(path=screenshots / f"audio-estudo-bwv-{bwv}.png", animations="disabled")
+        room.locator("[data-video-choice]").first.click()
+        assert study.locator("audio").evaluate("(audio) => audio.paused")
+        expect(room.locator("iframe[data-bach-video]")).to_be_visible()
+        page.goto(BASE + f"#bwv/{bwv}", wait_until="domcontentloaded")
+        expect(page.locator("#detailBody [data-study-audio]")).to_be_visible()
+        print(f"BWV {bwv}: versão MIDI reproduzida por HTTP; concerto e crédito preservados.", flush=True)
+    page.route("**/media/bwv4-estudo.ogg", lambda route: route.abort())
+    page.goto(BASE + "#listen/4", wait_until="domcontentloaded")
+    study = page.locator("#listenBody [data-study-audio]")
+    study.get_by_role("button", name="Tocar versão MIDI", exact=False).click()
+    expect(study.get_by_role("status")).to_contain_text("O áudio de estudo está indisponível")
+    expect(study.get_by_role("link", name="Ouvir no Wikimedia Commons", exact=False)).to_be_visible()
+    page.unroute("**/media/bwv4-estudo.ogg")
+    study.get_by_role("button", name="Tocar versão MIDI", exact=False).click()
+    page.wait_for_function("document.querySelector('#listenBody [data-study-audio] audio').currentTime > .3")
     # Layout: validar diferentes dimensões e rotas, sem ocultar overflow artificialmente.
     for width, height in [(320, 740), (390, 844), (768, 1024), (1024, 768), (1440, 900), (1920, 1080)]:
         page.set_viewport_size({"width": width, "height": height})
@@ -164,6 +199,12 @@ with sync_playwright() as p:
     assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 2")
     mobile.wait_for_function("parseFloat(getComputedStyle(document.body).paddingBottom) >= document.querySelector('#player').offsetHeight - 1")
     mobile.locator("#closePlayer").click()
+    mobile.goto(BASE + "#listen/1", wait_until="domcontentloaded")
+    study = mobile.locator("#listenBody [data-study-audio]")
+    study.get_by_role("button", name="Tocar versão MIDI", exact=False).click()
+    expect(study.locator("audio")).to_be_visible()
+    assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 2")
+    mobile.screenshot(path=screenshots / "390-audio-estudo-bwv-1.png", animations="disabled")
     assert not errors, errors
     browser.close()
 print("Homologação Chromium concluída: navegação, 7 áudios reais, player e estrutura do vídeo.")
