@@ -35,6 +35,25 @@ jobs:
             sleep 1
           done
           .venv/bin/python tests/browser_smoke.py
+      - name: Conferir a versão pública existente
+        if: github.event_name == 'pull_request'
+        continue-on-error: true
+        run: |
+          .venv/bin/python - <<'PY'
+          from playwright.sync_api import expect, sync_playwright
+
+          url = 'https://henrimacario.github.io/in-bach-we-trust/'
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page()
+              response = page.goto(url + '#listen/140', wait_until='domcontentloaded', timeout=20000)
+              assert response and response.ok
+              expect(page.locator('header .brand')).to_be_visible()
+              page.get_by_role('button', name='Reproduzir movimento 1', exact=True).first.click()
+              page.wait_for_function("nativeAudio.currentSrc.endsWith('/media/bwv140-1.ogg') && nativeAudio.currentTime > .3 && !nativeAudio.paused", timeout=15000)
+              print('::notice title=GitHub Pages::URL pública, cabeçalho e reprodução real do movimento 1 confirmados.')
+              browser.close()
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
