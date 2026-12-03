@@ -12,6 +12,7 @@ parser.add_argument('--url', default='http://127.0.0.1:3000/')
 parser.add_argument('--offline', action='store_true')
 parser.add_argument('--browser', choices=('chromium', 'firefox', 'webkit'), default='chromium')
 parser.add_argument('--executable')
+parser.add_argument('--probe-video', action='store_true', help='Registrar tentativa real de vídeo')
 args = parser.parse_args()
 artifacts = Path('test-results') / args.browser
 artifacts.mkdir(parents=True, exist_ok=True)
@@ -20,6 +21,7 @@ manifest, _ = json.JSONDecoder().raw_decode(html.split('const MEDIA_MANIFEST=', 
 origin = urlsplit(args.url).netloc
 errors, requests, bad_responses, console_errors = [], [], [], []
 played = []
+video_probe = None
 
 with sync_playwright() as playwright:
     browser = getattr(playwright, args.browser).launch(executable_path=args.executable)
@@ -141,7 +143,22 @@ with sync_playwright() as playwright:
         page.wait_for_function('nativeAudio.currentTime > .2 && !nativeAudio.paused')
         page.locator('#closePlayer').click()
 
+        if args.probe_video:
+            page.locator('[data-video-choice]').first.click()
+            status = page.locator('#roomVideo [role=status]')
+            expect(status).not_to_have_text('Carregando vídeo…', timeout=20000)
+            video_probe = {
+                'estado': status.inner_text(),
+                'embed': page.locator('#roomVideo iframe').get_attribute('src'),
+                'fonte': page.locator('#roomVideo a').get_attribute('href'),
+            }
+            print('YouTube BWV 140:', video_probe['estado'], flush=True)
+            page.screenshot(path=artifacts / 'video-provedor.png')
+            go('#catalog', 'catalog')
+            go('#listen/140', 'listen')
+
         # Falha de provedor induzida separadamente da reprodução real do OGG.
+        page.reload()
         page.route('https://www.youtube.com/iframe_api', lambda route: route.abort())
         page.route('https://www.youtube-nocookie.com/**', lambda route: route.abort())
         choices = page.locator('[data-video-choice]')
@@ -174,7 +191,7 @@ with sync_playwright() as playwright:
         (artifacts / 'diagnostico.json').write_text(json.dumps({
             'movimentos_reproduzidos': played, 'erros_js': errors,
             'requests_falhas': requests, 'respostas_http_falhas': bad_responses,
-            'console_erros': console_errors,
+            'console_erros': console_errors, 'tentativa_video': video_probe,
         }, ensure_ascii=False, indent=2), encoding='utf-8')
         browser.close()
 

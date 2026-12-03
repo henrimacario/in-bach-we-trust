@@ -26,13 +26,23 @@ jobs:
           node-version: '24'
       - name: Instalar servidor HTTP com suporte a Range
         run: npm install --prefix "$RUNNER_TEMP/ibwt-http" --no-save serve@14.2.4
-      - name: Homologar o site por HTTP
+      - name: Iniciar servidor HTTP
         run: |
-          "$RUNNER_TEMP/ibwt-http/node_modules/.bin/serve" --no-clipboard --no-port-switching --listen tcp://127.0.0.1:3000 dist &
-          server_pid=$!
-          trap 'kill "$server_pid"' EXIT
+          mkdir -p test-results
+          "$RUNNER_TEMP/ibwt-http/node_modules/.bin/serve" --no-clipboard --no-port-switching --listen tcp://127.0.0.1:3000 dist > test-results/http.log 2>&1 &
           curl --fail --silent --retry 5 --retry-connrefused http://127.0.0.1:3000/midias-status.json > /dev/null
-          python3 tests/browser.py
+      - name: Homologar o site por HTTP no Chromium
+        run: python3 tests/browser.py --probe-video
+      - name: Verificar no Firefox
+        continue-on-error: true
+        run: |
+          python3 -m playwright install --with-deps firefox
+          python3 tests/browser.py --browser firefox
+      - name: Verificar no WebKit
+        continue-on-error: true
+        run: |
+          python3 -m playwright install --with-deps webkit
+          python3 tests/browser.py --browser webkit
       - name: Guardar evidências
         if: always()
         uses: actions/upload-artifact@v4
