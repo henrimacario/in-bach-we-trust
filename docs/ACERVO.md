@@ -27,3 +27,9 @@ Fontes orientadoras: https://www.bach-digital.de/ ; https://sites.ualberta.ca/~w
 ## Evidências da etapa
 - Lote natalino PR #4: execução 47172911441 aprovada; publicação 47173234207 aprovada (13 estudos).
 - Lote Ano-Novo: libretos e formações consultados em https://sites.ualberta.ca/~wfb/cantatas/16.html , /41.html e /171.html; análise e gravações oficiais em Bachipedia e All of Bach. Datação BWV 171 explicitamente incerta. Traduções próprias de trabalho. Vídeos vinculados, reprodução não comprovada. Nenhum novo áudio hospedado.
+
+## Lote documental de Ano-Novo
+- BWV 16, 41 e 171: homologação 47174016116 aprovada; PR #5 integrado em 288a45a.
+- BWV 143: sete movimentos transcritos e traduzidos; autoria e finalidade original discutidas, associação ao Ano-Novo apenas textual. Sem áudio ou vídeo gratuito validado; discografia referenciada. Mantida exclusão das atribuições litúrgicas seguras do calendário.
+- BWV 190: sete movimentos, dois parcialmente preservados. Vídeo de Herreweghe/Collegium Vocale Gent vinculado; edição da reconstrução ainda não identificada, playback não confirmado. Fontes de texto histórico: Bischof, Universidade de Alberta; contexto: Schulze (Illinois), Emmanuel Music, Carus e IMSLP.
+- Total na branch: 18 estudos e 118 movimentos; testes estruturais e browser pendentes. Traduções próprias preliminares.
