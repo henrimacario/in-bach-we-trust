@@ -40,6 +40,10 @@ jobs:
             echo '::warning title=Firefox::Falha ao instalar o navegador ou dependências.'
             exit 1
           fi
+          sudo apt-get install -y --no-install-recommends pulseaudio pulseaudio-utils
+          pulseaudio --start --exit-idle-time=-1
+          pactl load-module module-null-sink sink_name=ibwt_test
+          pactl set-default-sink ibwt_test
           python3 tests/browser.py --browser firefox
       - name: Verificar no WebKit
         continue-on-error: true

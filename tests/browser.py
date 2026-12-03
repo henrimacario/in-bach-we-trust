@@ -195,6 +195,17 @@ with sync_playwright() as playwright:
         location = next(frame for frame in reversed(traceback.extract_tb(error.__traceback__))
                         if frame.filename == __file__)
         result = f'falhou na linha {location.lineno} ({type(error).__name__})'
+        if not page.is_closed():
+            state = page.evaluate("""() => {
+                const audio = document.querySelector('#nativeAudio');
+                return audio && {
+                    error: audio.error?.code, time: audio.currentTime, duration: audio.duration,
+                    paused: audio.paused, ready: audio.readyState, network: audio.networkState,
+                    vorbis: audio.canPlayType('audio/ogg; codecs="vorbis"')
+                };
+            }""")
+            if state:
+                result += ' · estado do áudio ' + json.dumps(state, ensure_ascii=False)
         raise
     finally:
         if os.environ.get('GITHUB_ACTIONS') == 'true':
