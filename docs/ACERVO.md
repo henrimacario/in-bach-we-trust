@@ -43,3 +43,8 @@ Fontes orientadoras: https://www.bach-digital.de/ ; https://sites.ualberta.ca/~w
 - PR #8: homologação 47179835569 aprovada e integrado em efe3765.
 - BWV 32, 124 e 154: 20 movimentos novos; texto histórico e formação instrumental conferidos nas fichas de Bischof (https://sites.ualberta.ca/~wfb/cantatas/32.html, /124.html e /154.html); contextualização e referências de gravações consultadas nas páginas oficiais All of Bach e Bachipedia, e análises Mincham/BCW. Traduções próprias preliminares PT/EN. Concertos externos referenciados, sem novos arquivos de áudio nem playback testado.
 - Total: 23 estudos preliminares e 151 movimentos na branch. Testes estruturais/browser pendentes. Próximo lote: segundo domingo após Epifania.
+
+## Segundo domingo após a Epifania
+- PR #9: homologação 47184217478 aprovada, integrado em 8892b62.
+- BWV 3, 13 e 155: 17 movimentos, libretos históricos e instrumentação conferidos nas páginas de Bischof (https://sites.ualberta.ca/~wfb/cantatas/3.html, /13.html e /155.html). Traduções próprias preliminares PT/EN. Concertos oficiais referenciados em Bachipedia e All of Bach; vídeo BWV 155 identificado no canal oficial. Sem áudio nativo novo; reprodução externa e revisão especializada pendentes.
+- Total: 26 estudos preliminares e 168 movimentos na branch. Testes estruturais/browser pendentes; próximo lote: terceiro domingo após Epifania.
