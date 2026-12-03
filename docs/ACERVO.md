@@ -38,3 +38,8 @@ Fontes orientadoras: https://www.bach-digital.de/ ; https://sites.ualberta.ca/~w
 - PR #7 (BWV 143/190) aprovado na execução 47179075911 e integrado em f03440f.
 - BWV 65 e 123: 13 movimentos novos, transcrições históricas consultadas em https://sites.ualberta.ca/~wfb/cantatas/65.html e https://sites.ualberta.ca/~wfb/cantatas/123.html. Traduções próprias PT/EN; fontes oficiais https://www.bachvereniging.nl/en/bwv/bwv-65 e https://bachipedia.org/en/werke/bwv-123-liebster-immanuel-herzog-der-frommen-2/. A instrumentação adicional do último coral BWV 65 não está transmitida.
 - Total na branch: 20 estudos preliminares e 131 movimentos. Vídeos vinculados; playback e revisão especializada pendentes. Sem novos áudios nativos. Próximas: domingos após Epifania.
+
+## Primeiro domingo após a Epifania
+- PR #8: homologação 47179835569 aprovada e integrado em efe3765.
+- BWV 32, 124 e 154: 20 movimentos novos; texto histórico e formação instrumental conferidos nas fichas de Bischof (https://sites.ualberta.ca/~wfb/cantatas/32.html, /124.html e /154.html); contextualização e referências de gravações consultadas nas páginas oficiais All of Bach e Bachipedia, e análises Mincham/BCW. Traduções próprias preliminares PT/EN. Concertos externos referenciados, sem novos arquivos de áudio nem playback testado.
+- Total: 23 estudos preliminares e 151 movimentos na branch. Testes estruturais/browser pendentes. Próximo lote: segundo domingo após Epifania.
