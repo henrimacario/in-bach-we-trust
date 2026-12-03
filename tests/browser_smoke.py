@@ -113,7 +113,7 @@ with sync_playwright() as p:
     catalog = json.JSONDecoder().raw_decode(catalog_text.split("const W=", 1)[1])[0]
     assert len({w["id"] for w in catalog}) == len(catalog), "BWV duplicado"
     studies = [w for w in catalog if w.get("study")]
-    assert len(studies) >= 23, "Regressão no acervo editorial"
+    assert len(studies) >= 26, "Regressão no acervo editorial"
     for w in studies:
         study = w["study"]
         assert all(study.get(key) for key in ["subtitle", "facts", "overview_title", "overview", "highlight", "sections", "movements", "recordings", "sources"]), w["id"]
@@ -185,6 +185,21 @@ with sync_playwright() as p:
         page.get_by_role("tab", name="Gravações", exact=True).click()
         expect(page.locator(f"#tabContent a[href*='{host}']").first).to_be_visible()
     print("Primeiro domingo após Epifania: BWV 32, 124, 154, 20 movimentos e fontes verificadas.", flush=True)
+    # Segundo domingo após a Epifania.
+    page.goto(BASE + "#calendar", wait_until="domcontentloaded")
+    page.locator("#seasonButtons button").filter(has_text="Epifania").first.click()
+    page.locator("#calendarPanel .occasion").filter(has_text="2º domingo após a Epifania").first.click()
+    for bwv in [3, 13, 155]:
+        expect(page.locator(f"#calendarPanel a[href^='#bwv/{bwv}']").first).to_be_visible()
+    for bwv, count, host in [(3, 6, "bachipedia.org"), (13, 6, "bachipedia.org"), (155, 5, "bachvereniging.nl")]:
+        page.goto(BASE + f"#bwv/{bwv}", wait_until="domcontentloaded")
+        page.get_by_role("tab", name="Texto & tradução", exact=True).click()
+        expect(page.locator(".anatomy button")).to_have_count(count)
+        page.get_by_role("tab", name="Fontes & partituras", exact=True).click()
+        expect(page.locator("#tabContent a[href*='ualberta.ca']").first).to_be_visible()
+        page.get_by_role("tab", name="Gravações", exact=True).click()
+        expect(page.locator(f"#tabContent a[href*='{host}']").first).to_be_visible()
+    print("Segundo domingo após Epifania: BWV 3, 13 e 155, 17 movimentos e fontes verificadas.", flush=True)
     screenshots = ROOT / "test-screenshots"
     screenshots.mkdir(exist_ok=True)
     # Layout: validar diferentes dimensões e rotas, sem ocultar overflow artificialmente.
