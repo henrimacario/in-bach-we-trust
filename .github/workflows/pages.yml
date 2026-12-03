@@ -33,10 +33,20 @@ jobs:
           curl --fail --silent --retry 5 --retry-connrefused http://127.0.0.1:3000/midias-status.json > /dev/null
       - name: Homologar o site por HTTP no Chromium
         run: python3 tests/browser.py --probe-video
+      - name: Guardar site de homologação validado
+        if: github.ref != 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-homologacao
+          path: dist/
+      - if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
       - name: Verificar no Firefox
         continue-on-error: true
         run: |
-          if ! python3 -m playwright install --with-deps firefox; then
+          if ! timeout 120s python3 -m playwright install --with-deps firefox; then
             echo '::warning title=Firefox::Falha ao instalar o navegador ou dependências.'
             exit 1
           fi
@@ -48,7 +58,7 @@ jobs:
       - name: Verificar no WebKit
         continue-on-error: true
         run: |
-          if ! python3 -m playwright install --with-deps webkit; then
+          if ! timeout 120s python3 -m playwright install --with-deps webkit; then
             echo '::warning title=WebKit::Falha ao instalar o navegador ou dependências.'
             exit 1
           fi
@@ -62,16 +72,6 @@ jobs:
             dist/midias-status.json
             test-results/
           if-no-files-found: ignore
-      - name: Guardar site de homologação validado
-        if: github.ref != 'refs/heads/main'
-        uses: actions/upload-artifact@v4
-        with:
-          name: site-homologacao
-          path: dist/
-      - if: github.ref == 'refs/heads/main'
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
   deploy:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: build
