@@ -7,7 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT=Path(__file__).resolve().parent
 p=argparse.ArgumentParser()
 p.add_argument('--offline',action='store_true')
-p.add_argument('--require-audio',action='store_true',help='Falhar se algum movimento estiver indisponível')
+p.add_argument('--strict',action='store_true',help='falhar se qualquer mídia obrigatória não for verificada')
 args=p.parse_args()
 html=(ROOT/'index.html').read_text(encoding='utf-8')
 def read_const(name):
@@ -27,13 +27,6 @@ def obtain(pair):
     if local.is_file() and valid(local.read_bytes(),m):
         shutil.copyfile(local,out/'media'/key)
         return key,True,'original fornecido e verificado'
-    if key == 'bwv140-1.ogg':
-        parts = [ROOT / 'media' / f'original-part-{i:02}' for i in range(12)]
-        if all(part.is_file() for part in parts):
-            original = b''.join(part.read_bytes() for part in parts)
-            if valid(original,m):
-                (out/'media'/key).write_bytes(original)
-                return key,True,'original remontado e verificado'
     if args.offline:return key,False,'modo offline'
     for attempt in range(3):
         try:
@@ -61,5 +54,5 @@ report=[{'arquivo':k,'verificado':ok,'detalhe':msg,'fonte':manifest[k]['source']
 for r in report: print(r['arquivo'],r['verificado'],r['detalhe'])
 print(f'{len(local)}/{len(manifest)} mídias verificadas; reprodução ainda precisa ser testada.')
 
-if args.require_audio and any(not ok and manifest[key]['type'].startswith('audio/') for key,ok,_ in results):
-    p.exit(1, 'Build incompleto: falta áudio obrigatório da BWV 140.\n')
+if args.strict and len(local)!=len(manifest):
+    raise SystemExit('Publicação bloqueada: mídias obrigatórias ausentes ou inválidas.')

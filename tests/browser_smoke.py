@@ -1,0 +1,120 @@
+"""Homologação em Chromium com mídias reais produzidas pelo prepare.py.
+Não afirma reprodução de vídeo de terceiros: verifica apenas incorporação e fallback.
+"""
+import json
+import os
+from pathlib import Path
+from playwright.sync_api import sync_playwright, expect
+
+ROOT = Path(__file__).resolve().parents[1]
+BASE = os.environ.get("IBWT_BASE_URL", "http://127.0.0.1:8000/")
+report = json.loads((ROOT / "dist/midias-status.json").read_text(encoding="utf-8"))
+assert len(report) >= 7 and all(x["verificado"] for x in report), report
+assert {x["arquivo"] for x in report if x["arquivo"].endswith(".ogg")} >= {f"bwv140-{i}.ogg" for i in range(1, 8)}
+with sync_playwright() as p:
+    browser = p.chromium.launch(executable_path=os.environ.get("IBWT_CHROMIUM_EXECUTABLE"))
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.goto(BASE, wait_until="domcontentloaded")
+    expect(page.locator("header .brand")).to_be_visible()
+    expect(page.locator("#home")).to_be_visible()
+    page.locator("header a[href='#catalog']").click()
+    expect(page.locator("#catalog")).to_be_visible()
+    page.locator("#catalogSearch").fill("Wachet auf")
+    expect(page.locator("#catalogWorks a[href^='#bwv/140']").first).to_be_visible()
+    page.locator("#catalogSearch").fill("zzzzsemresultadoszzzz")
+    expect(page.locator("#catalogWorks")).to_contain_text("Nenhuma cantata encontrada")
+    page.goto(BASE + "#detail", wait_until="domcontentloaded")
+    expect(page.locator("#detailBody")).to_contain_text("Obra não encontrada")
+    page.goto(BASE + "#bwv/140", wait_until="domcontentloaded")
+    expect(page.locator("#detail")).to_be_visible()
+    for title in ["Visão geral", "Estudo", "Movimentos", "Texto & tradução", "Gravações", "Fontes & partituras"]:
+        tab = page.get_by_role("tab", name=title, exact=True)
+        tab.click()
+        expect(page.get_by_role("tab", name=title, exact=True)).to_have_attribute("aria-selected", "true")
+        expect(page.locator("#tabContent")).to_be_visible()
+    page.goto(BASE + "#calendar", wait_until="domcontentloaded")
+    expect(page.locator("#calendarWheel svg")).to_be_visible()
+    page.goto(BASE + "#listen/140", wait_until="domcontentloaded")
+    expect(page.locator("#listen")).to_be_visible()
+    diagnostic = page.locator("#listenBody a[href='midias-status.json']")
+    expect(diagnostic).to_be_visible()
+    diagnostic_response = page.request.get(BASE + "midias-status.json")
+    assert diagnostic_response.ok and all(x["verificado"] for x in diagnostic_response.json())
+    audio = page.locator("#nativeAudio")
+    for i in range(1, 8):
+        page.get_by_role("button", name=f"Reproduzir movimento {i}", exact=True).first.click()
+        expect(page.locator("#player")).to_have_class("player open")
+        page.wait_for_function("""i => {
+            const a = document.querySelector('#nativeAudio');
+            return a.currentSrc.endsWith('/media/bwv140-'+i+'.ogg')
+                && a.readyState >= 2 && Number.isFinite(a.duration) && a.duration > 0
+                && !a.paused && a.currentTime > 0.3 && !a.error;
+        }""", arg=i, timeout=30000)
+        print(f"BWV 140/{i}: áudio local avançou; duração {audio.evaluate('(a) => a.duration'):.2f}s", flush=True)
+        response = page.request.get(BASE + f"media/bwv140-{i}.ogg", headers={"Range": "bytes=0-31"})
+        assert response.status in (200, 206), response.status
+        assert "audio/ogg" in response.headers.get("content-type", ""), response.headers
+    audio.evaluate("(a) => a.pause()")
+    assert audio.evaluate("(a) => a.paused")
+    audio.evaluate("(a) => a.play()")
+    page.wait_for_function("!document.querySelector('#nativeAudio').paused")
+    page.locator("#prevTrack").click()
+    page.wait_for_function("document.querySelector('#nativeAudio').currentSrc.endsWith('/media/bwv140-6.ogg') && document.querySelector('#nativeAudio').currentTime > 0.3")
+    page.locator("#nextTrack").click()
+    page.wait_for_function("document.querySelector('#nativeAudio').currentSrc.endsWith('/media/bwv140-7.ogg') && document.querySelector('#nativeAudio').currentTime > 0.3")
+    page.locator("header a[href='#catalog']").click()
+    expect(page.locator("#catalog")).to_be_visible()
+    assert audio.evaluate("(a) => !a.paused"), "Player deve continuar durante navegação"
+    page.locator("#closePlayer").click()
+    assert audio.evaluate("(a) => a.paused")
+    page.goto(BASE + "#listen/140", wait_until="domcontentloaded")
+    # Induzir indisponibilidade do provedor para verificar a alternativa.
+    page.route("https://www.youtube.com/iframe_api", lambda route: route.abort())
+    page.route("https://www.youtube-nocookie.com/**", lambda route: route.abort())
+    page.get_by_role("button", name="Concerto oficial", exact=False).first.click()
+    expect(page.locator("iframe[data-bach-video]")).to_have_attribute("src", __import__("re").compile(r"^https://www\.youtube-nocookie\.com/embed/"))
+    expect(page.get_by_role("link", name="abra a fonte original", exact=False)).to_be_visible()
+    expect(page.locator("#roomVideo [role=status]")).to_contain_text("Não foi possível verificar")
+    expect(page.get_by_role("button", name="Ouvir áudio aberto", exact=True)).to_be_visible()
+    expect(page.locator("iframe[data-bach-video]")).to_have_attribute("referrerpolicy", "strict-origin-when-cross-origin")
+    page.locator("header nav a[href='#home']").click()
+    expect(page.locator("iframe[data-bach-video]")).to_have_count(0)
+    screenshots = ROOT / "test-screenshots"
+    screenshots.mkdir(exist_ok=True)
+    # Layout: validar diferentes dimensões e rotas, sem ocultar overflow artificialmente.
+    for width, height in [(320, 740), (390, 844), (768, 1024), (1024, 768), (1440, 900), (1920, 1080)]:
+        page.set_viewport_size({"width": width, "height": height})
+        for path, selector in [("home","#home"),("catalog","#catalog"),("bwv/140/text","#detail"),("calendar","#calendar"),("listen/140","#listen"),("intro","#intro")]:
+            page.goto(BASE + "#" + path, wait_until="domcontentloaded")
+            expect(page.locator(selector)).to_be_visible()
+            expect(page.locator("header .brand")).to_be_visible()
+            if width in (390, 1440) and path in ("home", "calendar", "listen/140", "bwv/140/text"):
+                page.screenshot(path=str(screenshots / f"{width}-{path.replace(chr(47), chr(45))}.png"), animations="disabled")
+            page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
+        page.goto(BASE + "#calendar", wait_until="domcontentloaded")
+        columns = page.locator("#calendar .liturgical-layout").evaluate("(el) => getComputedStyle(el).gridTemplateColumns.split(' ').length")
+        assert columns == (2 if width > 1050 else 1), (width, columns)
+        page.goto(BASE + "#catalog", wait_until="domcontentloaded")
+        columns = page.locator("#catalogWorks").evaluate("(el) => getComputedStyle(el).gridTemplateColumns.split(' ').length")
+        if width >= 1100:
+            assert columns >= 4, (width, columns)
+        print(f"Layout {width}x{height}: seis rotas sem overflow; cabeçalho visível", flush=True)
+    mobile = browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+    mobile.on("pageerror", lambda error: errors.append(str(error)))
+    mobile.goto(BASE, wait_until="domcontentloaded")
+    expect(mobile.locator("header .brand")).to_be_visible()
+    expect(mobile.locator("#home")).to_be_visible()
+    assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Overflow horizontal na home mobile"
+    mobile.goto(BASE + "#listen/140", wait_until="domcontentloaded")
+    expect(mobile.get_by_role("button", name="Reproduzir movimento 1", exact=True).first).to_be_visible()
+    mobile.get_by_role("button", name="Reproduzir movimento 1", exact=True).first.click()
+    mobile.wait_for_function("document.querySelector('#nativeAudio').currentTime > 0.3")
+    expect(mobile.locator("#closePlayer")).to_be_visible()
+    assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 2")
+    mobile.wait_for_function("parseFloat(getComputedStyle(document.body).paddingBottom) >= document.querySelector('#player').offsetHeight - 1")
+    mobile.locator("#closePlayer").click()
+    assert not errors, errors
+    browser.close()
+print("Homologação Chromium concluída: navegação, 7 áudios reais, player e estrutura do vídeo.")
