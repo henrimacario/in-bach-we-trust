@@ -3,7 +3,7 @@
 Objetivo: estudar todas as cantatas sacras e profanas, variantes, fragmentos e obras perdidas, sem apresentar reconstruções ou atribuições discutidas como originais.
 
 ## Estado desta etapa
-- 207 registros no catálogo numérico existente; 13 fichas com conteúdo preliminar, incluindo BWV 64, 121, 133 e 151 (25 movimentos neste lote).
+- 207 registros no catálogo numérico existente; 16 fichas com conteúdo preliminar (13 já homologadas e publicadas; BWV 16, 41 e 171 em homologação). 104 movimentos ao todo, incluindo 18 novos.
 - A série atual não representa todos os identificadores históricos ou alfanuméricos: reconciliar o inventário com Bach Digital e catálogo BWV antes de declarar cobertura integral.
 - Separar cobertura estrutural de revisão histórico-musical e filológica, disponibilidade de fontes e efetiva reprodução. Não confundir vídeo vinculado com audição testada.
 - Publicar lotes pequenos após testes. Manter identidade visual aprovada, sem alterações estéticas incidentais.
@@ -17,9 +17,13 @@ Objetivo: estudar todas as cantatas sacras e profanas, variantes, fragmentos e o
 6. Obras perdidas: ficha documental, não inventar texto ou música; obras profanas: contexto literário e circunstancial em vez de impor leitura litúrgica.
 
 ## Próximos conjuntos
-- Completar o Natal e o Ano-Novo, depois Epifania, Quaresma, Páscoa, Pentecostes, Trindade e festas.
+- Ano-Novo: BWV 16, 41 e 171 em homologação; BWV 190 (transmissão incompleta) e BWV 143 (autenticidade discutida) exigem tratamento documental. Depois, Epifania, Quaresma, Páscoa, Pentecostes, Trindade e festas.
 - Cantatas profanas, variantes e registros documentais.
 - Ampliar gravações de licença aberta por lote, com créditos e checagem de arquivos.
 - Consolidar acompanhamento de cobertura por status e revisão editorial.
 
 Fontes orientadoras: https://www.bach-digital.de/ ; https://sites.ualberta.ca/~wfb/cantatas/ ; https://www.bach-cantatas.com/ ; https://imslp.org/ ; https://www.bachvereniging.nl/en/allofbach ; https://bachipedia.org/ . Traduções de trabalho, não revisadas por especialista.
+
+## Evidências da etapa
+- Lote natalino PR #4: execução 47172911441 aprovada; publicação 47173234207 aprovada (13 estudos).
+- Lote Ano-Novo: libretos e formações consultados em https://sites.ualberta.ca/~wfb/cantatas/16.html , /41.html e /171.html; análise e gravações oficiais em Bachipedia e All of Bach. Datação BWV 171 explicitamente incerta. Traduções próprias de trabalho. Vídeos vinculados, reprodução não comprovada. Nenhum novo áudio hospedado.
