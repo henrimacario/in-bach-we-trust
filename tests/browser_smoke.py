@@ -74,6 +74,22 @@ with sync_playwright() as p:
     expect(page.get_by_role("link", name="abra a fonte original", exact=False)).to_be_visible()
     page.locator("header nav a[href='#home']").click()
     expect(page.locator("iframe[data-bach-video]")).to_have_count(0)
+    # Layout: validar diferentes dimensões e rotas, sem ocultar overflow artificialmente.
+    for width, height in [(320, 740), (390, 844), (768, 1024), (1024, 768), (1440, 900), (1920, 1080)]:
+        page.set_viewport_size({"width": width, "height": height})
+        for path, selector in [("home","#home"),("catalog","#catalog"),("bwv/140/text","#detail"),("calendar","#calendar"),("listen/140","#listen"),("intro","#intro")]:
+            page.goto(BASE + "#" + path, wait_until="domcontentloaded")
+            expect(page.locator(selector)).to_be_visible()
+            expect(page.locator("header .brand")).to_be_visible()
+            page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
+        page.goto(BASE + "#calendar", wait_until="domcontentloaded")
+        columns = page.locator("#calendar .liturgical-layout").evaluate("(el) => getComputedStyle(el).gridTemplateColumns.split(' ').length")
+        assert columns == (2 if width > 1050 else 1), (width, columns)
+        page.goto(BASE + "#catalog", wait_until="domcontentloaded")
+        columns = page.locator("#catalogWorks").evaluate("(el) => getComputedStyle(el).gridTemplateColumns.split(' ').length")
+        if width >= 1100:
+            assert columns >= 4, (width, columns)
+        print(f"Layout {width}x{height}: seis rotas sem overflow; cabeçalho visível", flush=True)
     mobile = browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
     mobile.on("pageerror", lambda error: errors.append(str(error)))
     mobile.goto(BASE, wait_until="domcontentloaded")
@@ -82,6 +98,12 @@ with sync_playwright() as p:
     assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Overflow horizontal na home mobile"
     mobile.goto(BASE + "#listen/140", wait_until="domcontentloaded")
     expect(mobile.get_by_role("button", name="Reproduzir movimento 1", exact=True).first).to_be_visible()
+    mobile.get_by_role("button", name="Reproduzir movimento 1", exact=True).first.click()
+    mobile.wait_for_function("document.querySelector('#nativeAudio').currentTime > 0.3")
+    expect(mobile.locator("#closePlayer")).to_be_visible()
+    assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 2")
+    mobile.wait_for_function("parseFloat(getComputedStyle(document.body).paddingBottom) >= document.querySelector('#player').offsetHeight - 1")
+    mobile.locator("#closePlayer").click()
     assert not errors, errors
     browser.close()
 print("Homologação Chromium concluída: navegação, 7 áudios reais, player e estrutura do vídeo.")
