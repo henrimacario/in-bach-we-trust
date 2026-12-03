@@ -98,7 +98,8 @@ body:has(.player.open) main{padding-bottom:0}
 body:has(.player.open) .page{scroll-margin-bottom:var(--player-space,150px)}
 @media(min-width:1100px){
   .home-paths{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .catalog-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  #catalogWorks{grid-template-columns:repeat(4,minmax(0,1fr))}
+  #homeWorks{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(min-width:1500px){#catalogWorks{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:1050px){
@@ -180,6 +181,7 @@ body:has(.player.open) .page{scroll-margin-bottom:var(--player-space,150px)}
   .player-inner{grid-template-columns:40px minmax(0,1fr) minmax(0,1fr) 40px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));gap:6px}
   .player-inner #nativeAudio{height:36px}
   .player-inner #prevTrack,.player-inner #nextTrack,.player-inner #closePlayer{min-height:36px;width:40px}
+  #calendar .occasion{grid-template-columns:58px minmax(0,1fr) auto;overflow-wrap:anywhere}
   #calendar .advent-list{grid-template-columns:1fr}
   #calendar .advent-list .occasion{grid-template-columns:40px minmax(0,1fr) auto}
   #calendar .advent-list .occasion-count{grid-column:auto}
