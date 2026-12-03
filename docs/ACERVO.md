@@ -33,3 +33,8 @@ Fontes orientadoras: https://www.bach-digital.de/ ; https://sites.ualberta.ca/~w
 - BWV 143: sete movimentos transcritos e traduzidos; autoria e finalidade original discutidas, associação ao Ano-Novo apenas textual. Sem áudio ou vídeo gratuito validado; discografia referenciada. Mantida exclusão das atribuições litúrgicas seguras do calendário.
 - BWV 190: sete movimentos, dois parcialmente preservados. Vídeo de Herreweghe/Collegium Vocale Gent vinculado; edição da reconstrução ainda não identificada, playback não confirmado. Fontes de texto histórico: Bischof, Universidade de Alberta; contexto: Schulze (Illinois), Emmanuel Music, Carus e IMSLP.
 - Total na branch: 18 estudos e 118 movimentos; testes estruturais e browser pendentes. Traduções próprias preliminares.
+
+## Epifania
+- PR #7 (BWV 143/190) aprovado na execução 47179075911 e integrado em f03440f.
+- BWV 65 e 123: 13 movimentos novos, transcrições históricas consultadas em https://sites.ualberta.ca/~wfb/cantatas/65.html e https://sites.ualberta.ca/~wfb/cantatas/123.html. Traduções próprias PT/EN; fontes oficiais https://www.bachvereniging.nl/en/bwv/bwv-65 e https://bachipedia.org/en/werke/bwv-123-liebster-immanuel-herzog-der-frommen-2/. A instrumentação adicional do último coral BWV 65 não está transmitida.
+- Total na branch: 20 estudos preliminares e 131 movimentos. Vídeos vinculados; playback e revisão especializada pendentes. Sem novos áudios nativos. Próximas: domingos após Epifania.
