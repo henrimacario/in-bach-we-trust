@@ -1,0 +1,6 @@
+/dist/
+/media/bwv140-1.ogg
+/test-results/
+__pycache__/
+/test-screenshots/
+/.venv/

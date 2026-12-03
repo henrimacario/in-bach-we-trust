@@ -12,7 +12,7 @@ report = json.loads((ROOT / "dist/midias-status.json").read_text(encoding="utf-8
 assert len(report) >= 7 and all(x["verificado"] for x in report), report
 assert {x["arquivo"] for x in report if x["arquivo"].endswith(".ogg")} >= {f"bwv140-{i}.ogg" for i in range(1, 8)}
 with sync_playwright() as p:
-    browser = p.chromium.launch()
+    browser = p.chromium.launch(executable_path=os.environ.get("IBWT_CHROMIUM_EXECUTABLE"))
     page = browser.new_page(viewport={"width": 1440, "height": 900})
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
@@ -25,6 +25,8 @@ with sync_playwright() as p:
     expect(page.locator("#catalogWorks a[href^='#bwv/140']").first).to_be_visible()
     page.locator("#catalogSearch").fill("zzzzsemresultadoszzzz")
     expect(page.locator("#catalogWorks")).to_contain_text("Nenhuma cantata encontrada")
+    page.goto(BASE + "#detail", wait_until="domcontentloaded")
+    expect(page.locator("#detailBody")).to_contain_text("Obra não encontrada")
     page.goto(BASE + "#bwv/140", wait_until="domcontentloaded")
     expect(page.locator("#detail")).to_be_visible()
     for title in ["Visão geral", "Estudo", "Movimentos", "Texto & tradução", "Gravações", "Fontes & partituras"]:
@@ -68,10 +70,15 @@ with sync_playwright() as p:
     page.locator("#closePlayer").click()
     assert audio.evaluate("(a) => a.paused")
     page.goto(BASE + "#listen/140", wait_until="domcontentloaded")
-    # Verificar marcação do vídeo, sem afirmar que o provedor permite reprodução.
+    # Induzir indisponibilidade do provedor para verificar a alternativa.
+    page.route("https://www.youtube.com/iframe_api", lambda route: route.abort())
+    page.route("https://www.youtube-nocookie.com/**", lambda route: route.abort())
     page.get_by_role("button", name="Concerto oficial", exact=False).first.click()
     expect(page.locator("iframe[data-bach-video]")).to_have_attribute("src", __import__("re").compile(r"^https://www\.youtube-nocookie\.com/embed/"))
     expect(page.get_by_role("link", name="abra a fonte original", exact=False)).to_be_visible()
+    expect(page.locator("#roomVideo [role=status]")).to_contain_text("Não foi possível verificar")
+    expect(page.get_by_role("button", name="Ouvir áudio aberto", exact=True)).to_be_visible()
+    expect(page.locator("iframe[data-bach-video]")).to_have_attribute("referrerpolicy", "strict-origin-when-cross-origin")
     page.locator("header nav a[href='#home']").click()
     expect(page.locator("iframe[data-bach-video]")).to_have_count(0)
     # Percurso editorial Advento/Natal e nova ficha de estudo.
