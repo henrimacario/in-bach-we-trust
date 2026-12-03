@@ -19,3 +19,7 @@ O PR #2 foi integrado pelo proprietário durante a estabilização e o [workflow
 O PR #1 incorporou essa main e conservou seu layout e pipeline. Restaram duas correções localizadas: mostrar o estado de detalhe sem obra em `#detail` e indicar falhas reais ou timeout na incorporação do vídeo, oferecendo a fonte original e o áudio aberto já creditado. O smoke test verifica o caminho alternativo após bloquear o provedor de modo controlado.
 
 No protótipo anterior do PR #1, a [execução 47165775994](https://github.com/henrimacario/in-bach-we-trust/actions/runs/47165775994) comprovou sete áudios via HTTP no Chromium e WebKit, incluindo pausa, retomada, troca e encerramento. A tentativa real do vídeo da BWV 140 recebeu erro do YouTube. O Firefox headless não avançou o relógio na primeira execução. Esses resultados se referem àquela revisão, que tem [pacote](https://github.com/henrimacario/in-bach-we-trust/actions/runs/47165775994/artifacts/15753479849) e [evidências](https://github.com/henrimacario/in-bach-we-trust/actions/runs/47165775994/artifacts/15756995078) próprios.
+
+## Integração com o percurso de Advento e Natal
+
+O PR #1 foi atualizado sobre a main em `e81199d`, preservando as mudanças editoriais do PR #3, incluindo a nova ficha da BWV 40 e seus oito movimentos. O build estrito local verificou as 11 mídias. A suíte Chromium passou com a reprodução dos sete movimentos da BWV 140, o fallback de vídeo, a navegação pelo percurso e as seis larguras testadas.
