@@ -74,6 +74,8 @@ with sync_playwright() as p:
     expect(page.get_by_role("link", name="abra a fonte original", exact=False)).to_be_visible()
     page.locator("header nav a[href='#home']").click()
     expect(page.locator("iframe[data-bach-video]")).to_have_count(0)
+    screenshots = ROOT / "test-screenshots"
+    screenshots.mkdir(exist_ok=True)
     # Layout: validar diferentes dimensões e rotas, sem ocultar overflow artificialmente.
     for width, height in [(320, 740), (390, 844), (768, 1024), (1024, 768), (1440, 900), (1920, 1080)]:
         page.set_viewport_size({"width": width, "height": height})
@@ -81,6 +83,8 @@ with sync_playwright() as p:
             page.goto(BASE + "#" + path, wait_until="domcontentloaded")
             expect(page.locator(selector)).to_be_visible()
             expect(page.locator("header .brand")).to_be_visible()
+            if width in (390, 1440) and path in ("home", "calendar", "listen/140", "bwv/140/text"):
+                page.screenshot(path=str(screenshots / f"{width}-{path.replace(chr(47), chr(45))}.png"), animations="disabled")
             page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
         page.goto(BASE + "#calendar", wait_until="domcontentloaded")
         columns = page.locator("#calendar .liturgical-layout").evaluate("(el) => getComputedStyle(el).gridTemplateColumns.split(' ').length")
