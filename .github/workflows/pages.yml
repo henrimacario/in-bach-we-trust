@@ -1,36 +1,71 @@
-name: Publicar homologação
+name: Validar e publicar homologação
 on:
+  pull_request:
   push:
-    branches: [main]
+    branches: [main, 'estabilizacao/**']
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
-concurrency:
-  group: pages
-  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Restaurar gravação original
-        run: cat media/original-part-* > media/bwv140-1.ogg
-      - name: Preparar site e verificar mídias
-        run: python3 prepare.py
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preparar site e exigir os sete movimentos
+        run: python3 prepare.py --require-audio
+      - name: Instalar Chromium para homologação
+        run: |
+          python3 -m pip install playwright==1.62.0
+          python3 -m playwright install --with-deps chromium
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Instalar servidor HTTP com suporte a Range
+        run: npm install --prefix "$RUNNER_TEMP/ibwt-http" --no-save serve@14.2.4
+      - name: Homologar o site por HTTP
+        run: |
+          "$RUNNER_TEMP/ibwt-http/node_modules/.bin/serve" --no-clipboard --no-port-switching --listen tcp://127.0.0.1:3000 dist &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          curl --fail --silent --retry 5 --retry-connrefused http://127.0.0.1:3000/midias-status.json > /dev/null
+          python3 tests/browser.py
+      - name: Guardar evidências
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencias-homologacao
+          path: |
+            dist/midias-status.json
+            test-results/
+          if-no-files-found: ignore
+      - name: Guardar site de homologação validado
+        if: github.ref != 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-homologacao
+          path: dist/
+      - if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: dist
   deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/configure-pages@v5
       - name: Publicar
         id: deployment
         uses: actions/deploy-pages@v4
