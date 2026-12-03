@@ -2,7 +2,7 @@ name: Validar e publicar homologação
 on:
   pull_request:
   push:
-    branches: [main, 'estabilizacao/**']
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -36,12 +36,18 @@ jobs:
       - name: Verificar no Firefox
         continue-on-error: true
         run: |
-          python3 -m playwright install --with-deps firefox
+          if ! python3 -m playwright install --with-deps firefox; then
+            echo '::warning title=Firefox::Falha ao instalar o navegador ou dependências.'
+            exit 1
+          fi
           python3 tests/browser.py --browser firefox
       - name: Verificar no WebKit
         continue-on-error: true
         run: |
-          python3 -m playwright install --with-deps webkit
+          if ! python3 -m playwright install --with-deps webkit; then
+            echo '::warning title=WebKit::Falha ao instalar o navegador ou dependências.'
+            exit 1
+          fi
           python3 tests/browser.py --browser webkit
       - name: Guardar evidências
         if: always()

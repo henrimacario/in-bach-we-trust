@@ -11,7 +11,7 @@ No build inicial servido via HTTP, o cabeçalho apareceu a 1280 e 390 px. A rota
 - Montagem automática do OGG original em `dist`, a partir das 12 partes numeradas, com tamanho e SHA-1 conferidos. O modo `--require-audio` exige os sete movimentos e sempre deixa o relatório de integridade. As quatro partituras têm fallback para a fonte original.
 - Navegação inválida exibe estado vazio. O player indica pausa e conserva o acesso aos créditos e à fonte. A sala aponta para o relatório existente e identifica a gravação como OGG original.
 - O vídeo usa o embed oficial de privacidade aprimorada, com referrer e sinais do YouTube IFrame API. A tela oferece fonte original e, na BWV 140, áudio aberto quando houver erro ou timeout.
-- O workflow roda na branch de estabilização, em PRs e na `main`. A publicação usa o artefato validado e a ação oficial de deploy apenas na `main`. O servidor de testes tem suporte a solicitações parciais HTTP.
+- O workflow roda em PRs e na `main`. A publicação usa o artefato validado e a ação oficial de deploy apenas na `main`. O servidor de testes tem suporte a solicitações parciais HTTP.
 
 ## Validação nesta instância
 

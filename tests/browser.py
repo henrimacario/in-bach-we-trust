@@ -2,6 +2,8 @@
 import argparse
 import hashlib
 import json
+import os
+import traceback
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -22,6 +24,7 @@ origin = urlsplit(args.url).netloc
 errors, requests, bad_responses, console_errors = [], [], [], []
 played = []
 video_probe = None
+result = "incompleto"
 
 with sync_playwright() as playwright:
     browser = getattr(playwright, args.browser).launch(executable_path=args.executable)
@@ -187,9 +190,19 @@ with sync_playwright() as playwright:
             page.screenshot(path=artifacts / f'{section}-mobile.png')
         assert not errors, errors
         assert not bad_responses, bad_responses
+        result = 'aprovado'
+    except Exception as error:
+        location = next(frame for frame in reversed(traceback.extract_tb(error.__traceback__))
+                        if frame.filename == __file__)
+        result = f'falhou na linha {location.lineno} ({type(error).__name__})'
+        raise
     finally:
+        if os.environ.get('GITHUB_ACTIONS') == 'true':
+            print(f'::notice title=Homologação {args.browser}::{result}. Movimentos reproduzidos: {played}.')
+            if video_probe:
+                print('::notice title=YouTube BWV 140::' + video_probe['estado'])
         (artifacts / 'diagnostico.json').write_text(json.dumps({
-            'movimentos_reproduzidos': played, 'erros_js': errors,
+            'resultado': result, 'movimentos_reproduzidos': played, 'erros_js': errors,
             'requests_falhas': requests, 'respostas_http_falhas': bad_responses,
             'console_erros': console_errors, 'tentativa_video': video_probe,
         }, ensure_ascii=False, indent=2), encoding='utf-8')
