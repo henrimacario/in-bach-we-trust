@@ -1,0 +1,44 @@
+name: Preparar lote editorial
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Quantidade de registros (1 a 40)"
+        default: "30"
+        required: true
+      ids:
+        description: "BWVs numéricas separadas por espaço (opcional)"
+        required: false
+  pull_request:
+    branches: [main]
+    paths:
+      - 'stage_libretti.py'
+      - '.github/workflows/editorial-staging.yml'
+permissions:
+  contents: read
+jobs:
+  stage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Consultar fontes documentais (não publicar)
+        env:
+          LIMIT: ${{ inputs.limit || '30' }}
+          IDS: ${{ inputs.ids || '' }}
+        run: |
+          python3 - <<'PY'
+          import os, subprocess, sys
+          args = [sys.executable, "stage_libretti.py", "--limit", str(int(os.environ["LIMIT"]))]
+          ids = os.environ["IDS"].split()
+          if ids:
+              args += ["--ids"] + [str(int(i)) for i in ids]
+          subprocess.run(args, check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: candidatos-editoriais
+          path: editorial-staging/
+          if-no-files-found: warn
+          retention-days: 7
