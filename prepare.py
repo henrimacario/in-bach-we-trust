@@ -1,5 +1,6 @@
 """Prepare somente mídias autorizadas, verificando tamanho e SHA-1."""
 import hashlib, json, shutil, time, argparse
+from editorial import compile_catalog
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlparse
@@ -10,6 +11,7 @@ p.add_argument('--offline',action='store_true')
 p.add_argument('--strict',action='store_true',help='falhar se qualquer mídia obrigatória não for verificada')
 args=p.parse_args()
 html=(ROOT/'index.html').read_text(encoding='utf-8')
+html,editorial_report=compile_catalog(html,ROOT/'data/studies')
 def read_const(name):
     start=html.index('const '+name+'=')+len('const '+name+'=')
     value,n=json.JSONDecoder().raw_decode(html[start:])
@@ -48,6 +50,8 @@ local={k:'media/'+k for k,ok,msg in results if ok}
 a,b,_=read_const('LOCAL_MEDIA')
 html=html[:a]+json.dumps(local)+html[b:]
 (out/'index.html').write_text(html,encoding='utf-8')
+(out/'acervo-status.json').write_text(json.dumps(editorial_report,ensure_ascii=False,indent=2),encoding='utf-8')
+print(f"Acervo: {editorial_report['studies_preliminary']}/{editorial_report['catalogued']} estudos preliminares; {editorial_report['movements']} movimentos.")
 (out/'.nojekyll').touch()
 report=[{'arquivo':k,'verificado':ok,'detalhe':msg,'fonte':manifest[k]['source'],'licenca':manifest[k]['license']} for k,ok,msg in results]
 (out/'midias-status.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
