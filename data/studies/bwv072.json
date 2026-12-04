@@ -1,0 +1,144 @@
+[
+  {
+    "id": 72,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/72.html"
+      },
+      {
+        "title": "Bach Cantatas Website — discografia",
+        "url": "https://www.bach-cantatas.com/BWV72.htm"
+      }
+    ],
+    "study": {
+      "subtitle": "Tudo segundo a vontade de Deus · Leipzig, 1726",
+      "facts": [
+        [
+          "Primeira execução",
+          "27/01/1726"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Salomo Franck; Albrecht da Prússia"
+        ],
+        [
+          "Ocasião",
+          "3º domingo após a Epifania"
+        ]
+      ],
+      "overview_title": "A vontade divina como lema de vida.",
+      "overview": [
+        "A BWV 72 interpreta a súplica do leproso em Mateus 8:1–13 como convite a confiar na vontade de Deus.",
+        "O texto de Salomo Franck conduz do enunciado coletivo à oração individual e ao coral final."
+      ],
+      "highlight": "Compare o arioso do contralto com a resposta do baixo e a ária de soprano.",
+      "sections": [
+        [
+          "1. História",
+          "Executada em Leipzig em 27 de janeiro de 1726; libreto de Franck publicado em 1715."
+        ],
+        [
+          "2. Bíblia",
+          "Mateus 8:2 fornece a fórmula da súplica: se quiseres, podes purificar-me. A confiança na resposta de Cristo permeia os recitativos."
+        ],
+        [
+          "3. Forma",
+          "Coro, recitativo com arioso, duas árias, recitativo e coral. A primeira parte do discurso enfatiza a entrega; a segunda, a promessa."
+        ],
+        [
+          "4. Instrumentação",
+          "Dois oboés, cordas e contínuo; solistas soprano, contralto e baixo."
+        ],
+        [
+          "5. Relações",
+          "O coral conclusivo é o mesmo hino que fundamenta a BWV 111. Compare os diferentes tratamentos."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Alles nur nach Gottes Willen",
+          "form": "Coro",
+          "voices": "SATB, dois oboés, cordas e contínuo",
+          "analysis": "A insistência da frase-título organiza a textura coletiva; o contraste entre prazer e tristeza sublinha a abrangência do consentimento.",
+          "listen": "Reconheça a repetição de Alles e a alternância entre as vozes.",
+          "de": "Alles nur nach Gottes Willen,\nSo bei Lust als Traurigkeit,\nSo bei gut als böser Zeit.\nGottes Wille soll mich stillen\nBei Gewölk und Sonnenschein.\nAlles nur nach Gottes Willen!\nDies soll meine Losung sein.",
+          "pt": "Tudo somente segundo a vontade de Deus,\ntanto na alegria como na tristeza,\ntanto no tempo bom como no mau.\nA vontade de Deus há de aquietar-me\nsob nuvens e sob o sol.\nTudo somente segundo a vontade de Deus!\nEste há de ser meu lema.",
+          "en": "Everything only according to God's will,\nin delight as in sadness,\nin good times as in bad.\nGod's will shall quiet me\nunder clouds and sunshine.\nEverything only according to God's will!\nThis shall be my watchword."
+        },
+        {
+          "title": "O selger Christ",
+          "form": "Recitativo e arioso",
+          "voices": "Contralto, dois violinos e contínuo",
+          "analysis": "A repetição de Herr, so du willt converte a reflexão em oração insistente; a escrita instrumental amplia o arioso.",
+          "listen": "Siga as sucessivas afirmações introduzidas pela mesma fórmula.",
+          "de": "O selger Christ, der allzeit seinen Willen\nIn Gottes Willen senkt, es gehe wie es gehe,\nBei Wohl und Wehe.\nHerr, so du willt, so muss sich alles fügen!\nHerr, so du willt, so kannst du mich vergnügen!\nHerr, so du willt, verschwindet meine Pein!\nHerr, so du willt, werd ich gesund und rein!\nHerr, so du willt, wird Traurigkeit zur Freude!\nHerr, so du willt, und ich auf Dornen Weide!\nHerr, so du willt, werd ich einst selig sein!\nHerr, so du willt, - lass mich dies Wort im Glauben fassen\nUnd meine Seele stillen! -\nHerr, so du willt, so sterb ich nicht,\nOb Leib und Leben mich verlassen,\nWenn mir dein Geist dies Wort ins Herze spricht!",
+          "pt": "Ó feliz cristão, que sempre deposita sua vontade\nna vontade de Deus, aconteça o que acontecer,\nna ventura e na dor.\nSenhor, se quiseres, tudo há de ajustar-se!\nSenhor, se quiseres, podes alegrar-me!\nSenhor, se quiseres, desaparece minha dor!\nSenhor, se quiseres, fico são e puro!\nSenhor, se quiseres, tristeza torna-se alegria!\nSenhor, se quiseres, mesmo que eu paste entre espinhos!\nSenhor, se quiseres, um dia serei bem-aventurado!\nSenhor, se quiseres — deixa-me apreender esta palavra pela fé\ne aquietar minha alma! —\nSenhor, se quiseres, não morrerei,\nainda que corpo e vida me abandonem,\nquando teu Espírito pronunciar esta palavra em meu coração!",
+          "en": "O blessed Christian who always sinks his will\ninto God's will, whatever may happen,\nin well-being and in woe.\nLord, if you will, everything must fall into place!\nLord, if you will, you can delight me!\nLord, if you will, my pain vanishes!\nLord, if you will, I become healthy and pure!\nLord, if you will, sadness becomes joy!\nLord, if you will, even if I graze among thorns!\nLord, if you will, I shall one day be blessed!\nLord, if you will — let me grasp this word in faith\nand quiet my soul! —\nLord, if you will, I shall not die,\nthough body and life forsake me,\nwhen your Spirit speaks this word into my heart!"
+        },
+        {
+          "title": "Mit allem, was ich hab und bin",
+          "form": "Ária",
+          "voices": "Contralto, dois violinos e contínuo",
+          "analysis": "A mesma voz passa à declaração de entrega, acompanhada pela atividade dos violinos.",
+          "listen": "Compare as imagens dos caminhos de espinhos e rosas.",
+          "de": "Mit allem, was ich hab und bin,\nWill ich mich Jesu lassen,\nKann gleich mein schwacher Geist und Sinn\nDes Höchsten Rat nicht fassen;\nEr führe mich nur immer hin\nAuf Dorn- und Rosenstraßen!",
+          "pt": "Com tudo o que tenho e sou,\nquero entregar-me a Jesus,\nainda que meu espírito e entendimento fracos\nnão compreendam o conselho do Altíssimo;\nque ele me conduza sempre\npor caminhos de espinhos e rosas!",
+          "en": "With all I have and am,\nI will surrender myself to Jesus,\nalthough my weak spirit and mind\ncannot grasp the counsel of the Most High;\nmay he lead me ever onward\non paths of thorns and roses!"
+        },
+        {
+          "title": "So glaube nun!",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A voz de baixo dirige-se ao fiel e apresenta a resposta de Cristo; a imagem do teto humilde traduz o acolhimento.",
+          "listen": "Escute a mudança de interlocutor após a ária.",
+          "de": "So glaube nun!\nDein Heiland saget: Ich wills tun!\nEr pflegt die Gnadenhand\nNoch willigst auszustrecken,\nWenn Kreuz und Leiden dich erschrecken,\nEr kennet deine Not und löst dein Kreuzesband.\nEr stärkt, was schwach,\nUnd will das niedre Dach\nDer armen Herzen nicht verschmähen,\nDarunter gnädig einzugehen.",
+          "pt": "Crê, pois, agora!\nTeu Salvador diz: Eu o farei!\nEle ainda costuma estender\nde bom grado a mão da graça,\nquando cruz e sofrimento te assustam,\nconhece tua aflição e desfaz os laços de tua cruz.\nFortalece o que é fraco\ne não despreza o teto humilde\ndos corações pobres,\npara sob ele entrar benignamente.",
+          "en": "Believe, then, now!\nYour Saviour says: I will do it!\nHe still readily extends\nthe hand of grace\nwhen cross and suffering frighten you,\nhe knows your distress and loosens the bonds of your cross.\nHe strengthens what is weak\nand will not disdain the lowly roof\nof poor hearts,\nto enter there graciously."
+        },
+        {
+          "title": "Mein Jesus will es tun",
+          "form": "Ária",
+          "voices": "Soprano, oboé, cordas e contínuo",
+          "analysis": "A promessa do recitativo é retomada pela voz de soprano; o oboé dialoga com a linha vocal.",
+          "listen": "Perceba a resposta musical à imagem do repouso nos braços de Jesus.",
+          "de": "Mein Jesus will es tun, er will dein Kreuz versüßen.\nObgleich dein Herze liegt in viel Bekümmernissen,\nSoll es doch sanft und still in seinen Armen ruhn,\nWenn ihn der Glaube fasst; mein Jesus will es tun!",
+          "pt": "Meu Jesus o fará, adoçará tua cruz.\nEmbora teu coração esteja imerso em muitas preocupações,\nhá de repousar suave e tranquilo em seus braços,\nquando a fé o apreender; meu Jesus o fará!",
+          "en": "My Jesus will do it, he will sweeten your cross.\nThough your heart lies in many troubles,\nit shall rest gently and quietly in his arms\nwhen faith grasps him; my Jesus will do it!"
+        },
+        {
+          "title": "Was mein Gott will, das g'scheh allzeit",
+          "form": "Coral",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A estrofe do duque Albrecht da Prússia retoma o princípio da cantata.",
+          "listen": "Compare o texto com a abertura da BWV 111.",
+          "de": "Was mein Gott will, das g'scheh allzeit,\nSein Will, der ist der beste,\nZu helfen den'n er ist bereit,\nDie an ihn glauben feste.\nEr hilft aus Not, der fromme Gott,\nUnd züchtiget mit Maßen.\nWer Gott vertraut, fest auf ihn baut,\nDen will er nicht verlassen.",
+          "pt": "O que meu Deus quer aconteça sempre,\nsua vontade é a melhor;\nestá pronto a socorrer aqueles\nque nele creem firmemente.\nO bom Deus socorre na aflição\ne disciplina com medida.\nQuem confia em Deus e nele edifica firmemente,\nele não abandonará.",
+          "en": "May what my God wills always happen,\nhis will is the best;\nhe is ready to help those\nwho believe firmly in him.\nThe gracious God helps in distress\nand disciplines with measure.\nWhoever trusts God and builds firmly upon him,\nhe will not forsake."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Discografia BWV 72",
+          "description": "Referência discográfica; gravação para o player ainda em curadoria.",
+          "url": "https://www.bach-cantatas.com/BWV72.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/72.html"
+        },
+        {
+          "title": "Bach Cantatas Website — discografia",
+          "url": "https://www.bach-cantatas.com/BWV72.htm"
+        }
+      ]
+    }
+  }
+]

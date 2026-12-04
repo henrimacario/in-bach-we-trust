@@ -3,7 +3,7 @@
 Objetivo: estudar todas as cantatas sacras e profanas, variantes, fragmentos e obras perdidas, sem apresentar reconstruções ou atribuições discutidas como originais.
 
 ## Estado desta etapa
-- 207 registros no catálogo numérico existente; 16 fichas com conteúdo preliminar (13 já homologadas e publicadas; BWV 16, 41 e 171 em homologação). 104 movimentos ao todo, incluindo 18 novos.
+- 207 registros no catálogo numérico existente; 26 estudos publicados e 168 movimentos. A branch de pipeline acrescenta a BWV 72 (27 estudos preliminares, 174 movimentos no build), aguardando CI e publicação.
 - A série atual não representa todos os identificadores históricos ou alfanuméricos: reconciliar o inventário com Bach Digital e catálogo BWV antes de declarar cobertura integral.
 - Separar cobertura estrutural de revisão histórico-musical e filológica, disponibilidade de fontes e efetiva reprodução. Não confundir vídeo vinculado com audição testada.
 - Publicar lotes pequenos após testes. Manter identidade visual aprovada, sem alterações estéticas incidentais.
@@ -48,3 +48,12 @@ Fontes orientadoras: https://www.bach-digital.de/ ; https://sites.ualberta.ca/~w
 - PR #9: homologação 47184217478 aprovada, integrado em 8892b62.
 - BWV 3, 13 e 155: 17 movimentos, libretos históricos e instrumentação conferidos nas páginas de Bischof (https://sites.ualberta.ca/~wfb/cantatas/3.html, /13.html e /155.html). Traduções próprias preliminares PT/EN. Concertos oficiais referenciados em Bachipedia e All of Bach; vídeo BWV 155 identificado no canal oficial. Sem áudio nativo novo; reprodução externa e revisão especializada pendentes.
 - Total: 26 estudos preliminares e 168 movimentos na branch. Testes estruturais/browser pendentes; próximo lote: terceiro domingo após Epifania.
+
+## Pipeline editorial — 04/12/2026
+
+- A automação noturna não acrescentou commits; o deploy de 26 fichas (47186479531) foi aprovado. Acelerar a preparação sem mascarar lacunas.
+- Manter as 26 fichas legadas em index.html; novos estudos em data/studies/*.json, cada arquivo um array de patches por BWV. O pipeline editorial.py valida campos e mescla os dados no build, sem reescrever a interface nem substituir estudos existentes. Fontes existentes são preservadas.
+- Rodar `python3 -m unittest discover -s tests -p test_editorial.py -v` e `python3 prepare.py --strict`. O build gera dist/acervo-status.json com contagens e fila de obras restantes; não confundir integridade estrutural com revisão acadêmica.
+- Preparar fontes em lotes de até 40 obras via workflow "Preparar lote editorial" ou `python3 stage_libretti.py --limit 30`. Também aceita `--ids 73 111 156`. A API documentada https://bachcantatatexts.org/Pages/using.htm fornece JSON por obra. A rotina preserva o texto original consultado, registra URL, créditos e hash, e descarta traduções/anotações modernas. Não publica os candidatos; variantes divergentes e falhas de rede exigem pesquisa. Importação não equivale a estudo concluído.
+- O workflow editorial separado produz o artefato candidatos-editoriais (relatório e fontes em preparação). Nenhuma chave paga, backend ou modificação de layout necessária. Nesta sessão o acesso externo ao JSON não funcionou; validar a obtenção no CI. Não declarar candidatos obtidos antes da execução real.
+- Piloto modular BWV 72: 6 movimentos, texto original conferido em https://sites.ualberta.ca/~wfb/cantatas/72.html, traduções próprias de trabalho, análise, fontes e referência discográfica; áudio ainda em curadoria. BWV 73, 111 e 156 permanecem pendentes.
