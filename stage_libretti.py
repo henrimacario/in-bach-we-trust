@@ -54,6 +54,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int, default=12)
     parser.add_argument("--ids", nargs="+", type=int)
+    parser.add_argument("--offset", type=int, default=0, help="Início do lote na fila de obras pendentes")
     parser.add_argument("--output", type=Path, default=ROOT / "editorial-staging")
     args = parser.parse_args()
     if not 1 <= args.limit <= 40:
@@ -64,7 +65,9 @@ def main():
     ids = list(dict.fromkeys(args.ids)) if args.ids else list(pending)
     if any(i not in pending for i in ids):
         parser.error("Seleção inclui obra já estudada ou fora do catálogo.")
-    ids = ids[:args.limit]
+    if args.offset < 0:
+        parser.error("Offset não pode ser negativo.")
+    ids = ids[args.offset:args.offset + args.limit]
     args.output.mkdir(parents=True, exist_ok=True)
     report = []
     for bwv in ids:
