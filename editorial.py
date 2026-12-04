@@ -65,6 +65,13 @@ def load_batches(catalog, directory):
             if patch["status"] != "draft":
                 raise ValueError(f"{path}: apenas estudo preliminar permitido")
             candidate = {**by_id[bwv], **copy.deepcopy(patch)}
+            # Preservar referências bibliográficas existentes e acrescentar as novas.
+            merged_sources = {}
+            for source in [*by_id[bwv].get("sources", []), *candidate.get("sources", []), *candidate["study"]["sources"]]:
+                validate_source(source, bwv)
+                merged_sources.setdefault(source["url"], source)
+            candidate["sources"] = list(merged_sources.values())
+            candidate["study"]["sources"] = candidate["sources"]
             validate_study(candidate)
             by_id[bwv].update(candidate)
             imported.add(bwv)
