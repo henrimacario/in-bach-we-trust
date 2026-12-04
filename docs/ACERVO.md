@@ -3,7 +3,7 @@
 Objetivo: estudar todas as cantatas sacras e profanas, variantes, fragmentos e obras perdidas, sem apresentar reconstruções ou atribuições discutidas como originais.
 
 ## Estado desta etapa
-- 207 registros no catálogo numérico existente; 26 estudos publicados e 168 movimentos. A branch de pipeline acrescenta a BWV 72 (27 estudos preliminares, 174 movimentos no build), aguardando CI e publicação.
+- 207 registros no catálogo numérico existente; 27 estudos preliminares publicados e 174 movimentos. O PR #11 foi integrado em 03dc5b7; deploy 47324037275 aprovado.
 - A série atual não representa todos os identificadores históricos ou alfanuméricos: reconciliar o inventário com Bach Digital e catálogo BWV antes de declarar cobertura integral.
 - Separar cobertura estrutural de revisão histórico-musical e filológica, disponibilidade de fontes e efetiva reprodução. Não confundir vídeo vinculado com audição testada.
 - Publicar lotes pequenos após testes. Manter identidade visual aprovada, sem alterações estéticas incidentais.
@@ -57,3 +57,8 @@ Fontes orientadoras: https://www.bach-digital.de/ ; https://sites.ualberta.ca/~w
 - Preparar fontes em lotes de até 40 obras via workflow "Preparar lote editorial" ou `python3 stage_libretti.py --limit 30`. Também aceita `--ids 73 111 156`. A API documentada https://bachcantatatexts.org/Pages/using.htm fornece JSON por obra. A rotina preserva o texto original consultado, registra URL, créditos e hash, e descarta traduções/anotações modernas. Não publica os candidatos; variantes divergentes e falhas de rede exigem pesquisa. Importação não equivale a estudo concluído.
 - O workflow editorial separado produz o artefato candidatos-editoriais (relatório e fontes em preparação). Nenhuma chave paga, backend ou modificação de layout necessária. Nesta sessão o acesso externo ao JSON não funcionou; validar a obtenção no CI. Não declarar candidatos obtidos antes da execução real.
 - Piloto modular BWV 72: 6 movimentos, texto original conferido em https://sites.ualberta.ca/~wfb/cantatas/72.html, traduções próprias de trabalho, análise, fontes e referência discográfica; áudio ainda em curadoria. BWV 73, 111 e 156 permanecem pendentes.
+
+## Preparação integral das fontes
+- Primeiro lote: execução 47323538921 confirmada; 26 candidatos de 30, quatro pendências. Artefato 15837005485. Homologação estrutural de 27 estudos e reprodução BWV 140: execução 47323538603 aprovada.
+- Novo workflow Preparar acervo restante: stage_all_libretti.py percorre todos os registros ainda sem estudo em grupos sequenciais de 30, produzindo relatórios e artefatos de pesquisa com origem e hash. Falhas e versões divergentes ficam na fila manual; nenhuma ficha é publicada automaticamente.
+- A execução integral ainda não foi confirmada. BWV 73, 111 e 156: fontes de libreto e instrumentação consultadas em https://sites.ualberta.ca/~wfb/cantatas/73.html, /111.html e /156.html. Estudos completos ainda pendentes. Gravação BWV 156 localizada em https://www.bachvereniging.nl/en/bwv/bwv-156.
