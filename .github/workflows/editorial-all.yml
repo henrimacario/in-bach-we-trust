@@ -1,0 +1,25 @@
+name: Preparar acervo restante
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'stage_all_libretti.py'
+      - '.github/workflows/editorial-all.yml'
+permissions:
+  contents: read
+jobs:
+  stage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar fontes históricas (não publicar)
+        run: python3 stage_all_libretti.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: acervo-pendente-fontes
+          path: editorial-staging-all/
+          retention-days: 7
+          if-no-files-found: warn
