@@ -31,3 +31,5 @@ O PR #1 foi atualizado sobre a main em `e81199d`, preservando as mudanças edito
 - PRs #14–29 reunidos em 44 arquivos JSON novos, sem alteração do código ou layout. BWV 72 preexistente preservada. Contagem registrada nos lotes: 73 estudos preliminares e 487 movimentos.
 - Verificação de caminhos únicos e preservação dos blobs originais realizada; CI integrado e verificação completa de IDs ainda pendentes. Os PRs individuais permanecem abertos.
 - PR #13 separado por conter alterações de pipeline e testes. Revisão especializada, confirmação de direitos e testes reais de reprodução permanecem necessários. BWV 69a e BWV 11 requerem inclusão específica no catálogo.
+
+- Lote 17: BWV 33, 77 e 164 acrescentadas (18 movimentos), com releitura dos campos estruturais concluída. Total acumulado registrado: 76 estudos e 505 movimentos; 45 novos arquivos JSON. Os 16 lotes anteriores passaram no CI individual. CI do conjunto ainda pendente. Próximo lote: BWV 25, 78 e 17.
