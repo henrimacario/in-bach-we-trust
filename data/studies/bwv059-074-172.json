@@ -1,0 +1,438 @@
+[
+  {
+    "id": 59,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/59.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/wer-mich-liebet-der-wird-mein-wort-halten-2/"
+      }
+    ],
+    "study": {
+      "subtitle": "Quem me ama guardará minha palavra I",
+      "facts": [
+        [
+          "Primeira execução",
+          "1723/1724 — data de estreia discutida"
+        ],
+        [
+          "Movimentos",
+          "4"
+        ],
+        [
+          "Libreto",
+          "Erdmann Neumeister; João 14:23; Martin Luther"
+        ],
+        [
+          "Ocasião",
+          "Pentecostes — primeiro dia"
+        ]
+      ],
+      "overview_title": "A habitação de Deus no coração.",
+      "overview": [
+        "A cantata breve apresenta a promessa evangélica num dueto festivo e desenvolve a imagem da habitação divina.",
+        "A oração coral ao Espírito precede a ária final de baixo; a obra preservada termina sem um segundo coral."
+      ],
+      "highlight": "Compare a formação festiva do dueto inicial com a textura de violino solo da ária final; confronte com a BWV 74.",
+      "sections": [
+        [
+          "1. História",
+          "A data de estreia é discutida (1723 ou 1724). Bach musicou quatro das sete peças do libreto de Erdmann Neumeister; parte do material foi adaptada na BWV 74."
+        ],
+        [
+          "2. Bíblia",
+          "João 14:23; Atos 2:1–11; a imagem do homem como pó evoca Gênesis 3:19."
+        ],
+        [
+          "3. Forma",
+          "Dueto, Recitativo acompanhado, Coral, Ária. Traduções editoriais próprias do texto alemão histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "Soprano e baixo solistas, SATB, dois trompetes, tímpanos, cordas e contínuo."
+        ],
+        [
+          "5. Escuta",
+          "Compare a formação festiva do dueto inicial com a textura de violino solo da ária final; confronte com a BWV 74."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Wer mich liebet, der wird mein Wort halten",
+          "form": "Dueto",
+          "voices": "Soprano, baixo, dois trompetes, tímpanos, cordas e contínuo",
+          "analysis": "As duas vozes partilham a promessa bíblica em diálogo imitativo.",
+          "listen": "Acompanhe as sucessivas entradas de Wer mich liebet.",
+          "de": "Wer mich liebet, der wird mein Wort halten, und mein Vater wird ihn lieben, und wir werden zu ihm kommen und Wohnung bei ihm machen.",
+          "pt": "Quem me ama guardará minha palavra, e meu Pai o amará, e viremos a ele e nele faremos morada.",
+          "en": "Whoever loves me will keep my word, and my Father will love him, and we will come to him and make our dwelling with him."
+        },
+        {
+          "title": "O, was sind das vor Ehren",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano, cordas e contínuo",
+          "analysis": "A exclamação inicial e a oposição entre a fragilidade humana e a honra divina dão forma à declamação.",
+          "listen": "Ouça a mudança de expressão na pergunta sobre o amor de Deus.",
+          "de": "O, was sind das vor Ehren,\nWorzu uns Jesus setzt?\nDer uns so würdig schätzt,\nDass er verheißt,\nSamt Vater und dem heilgen Geist\nIn unsern Herzen einzukehren.\nO, was sind das vor Ehren?\nDer Mensch ist Staub,\nDer Eitelkeit ihr Raub,\nDer Müh und Arbeit Trauerspiel\nUnd alles Elends Zweck und Ziel.\nWie nun? Der Allerhöchste spricht,\nEr will in unsern Seelen\nDie Wohnung sich erwählen.\nAch, was tut Gottes Liebe nicht?\nAch, dass doch, wie er wollte,\nIhn auch ein jeder lieben sollte.",
+          "pt": "Oh, que honras são estas\nàs quais Jesus nos eleva?\nEle nos considera tão dignos\nque promete,\njuntamente com o Pai e o Espírito Santo,\nentrar em nossos corações.\nOh, que honras são estas?\nO homem é pó,\npresa da vaidade,\ntragédia de labuta e trabalho\ne alvo de toda miséria.\nComo, então? O Altíssimo diz\nque deseja escolher em nossas almas\nsua morada.\nAh, o que não faz o amor de Deus?\nAh, que, conforme ele deseja,\ntodos também o amassem.",
+          "en": "Oh, what honours are these\nto which Jesus raises us?\nHe considers us so worthy\nthat he promises,\ntogether with the Father and the Holy Spirit,\nto enter our hearts.\nOh, what honours are these?\nHumankind is dust,\nprey to vanity,\na tragedy of toil and labour\nand the target of all misery.\nHow then? The Most High says\nthat he wishes to choose in our souls\nhis dwelling.\nAh, what does God's love not do?\nAh, if only, as he desires,\neveryone would love him too."
+        },
+        {
+          "title": "Komm, Heiliger Geist, Herre Gott",
+          "form": "Coral",
+          "voices": "SATB, cordas e contínuo",
+          "analysis": "A estrofe de Luther insere a voz comunitária e a memória de Pentecostes.",
+          "listen": "Perceba o fechamento com os aleluias.",
+          "de": "Komm, Heiliger Geist, Herre Gott,\nErfüll mit deiner Gnaden Gut\nDeiner Gläubigen Herz, Mut und Sinn.\nDein brünstig Lieb entzünd in ihn'n.\nO Herr, durch deines Lichtes Glanz\nZu dem Glauben versammlet hast\nDas Volk aus aller Welt Zungen;\nDas sei dir, Herr, zu Lob gesungen.\nAlleluja, alleluja.",
+          "pt": "Vem, Espírito Santo, Senhor Deus,\nenche com o bem de tua graça\no coração, o ânimo e a mente de teus fiéis.\nAcende neles teu amor ardente.\nÓ Senhor, pelo esplendor de tua luz\nreuniste na fé\no povo de todas as línguas do mundo;\nisso te seja cantado em louvor, Senhor.\nAleluia, aleluia.",
+          "en": "Come, Holy Spirit, Lord God,\nfill with the goodness of your grace\nthe heart, courage and mind of your faithful.\nKindle your ardent love in them.\nO Lord, through the splendour of your light\nyou have gathered into faith\nthe people of every tongue in the world;\nlet this be sung in praise of you, Lord.\nHallelujah, hallelujah."
+        },
+        {
+          "title": "Die Welt mit allen Königreichen",
+          "form": "Ária",
+          "voices": "Baixo, violino solo e contínuo",
+          "analysis": "A textura de câmara acompanha o contraste entre a glória terrena e a presença divina.",
+          "listen": "Observe o diálogo do baixo com o violino.",
+          "de": "Die Welt mit allen Königreichen,\nDie Welt mit aller Herrlichkeit\nKann dieser Herrlichkeit nicht gleichen,\nWomit uns unser Gott erfreut:\nDass er in unsern Herzen thronet\nUnd wie in einem Himmel wohnet.\nAch Gott, wie selig sind wir doch,\nWie selig werden wir erst noch,\nWenn wir nach dieser Zeit der Erden\nBei dir im Himmel wohnen werden.",
+          "pt": "O mundo com todos os seus reinos,\no mundo com toda sua glória,\nnão pode igualar esta glória\ncom que nosso Deus nos alegra:\nque ele reine em nossos corações\ne habite neles como num céu.\nAh, Deus, quão felizes somos,\ne quão felizes ainda seremos,\nquando, depois deste tempo na terra,\nhabitarmos contigo no céu.",
+          "en": "The world with all its kingdoms,\nthe world with all its glory,\ncannot equal this glory\nwith which our God delights us:\nthat he is enthroned in our hearts\nand dwells there as in a heaven.\nAh God, how blessed we are,\nand how blessed we shall yet become,\nwhen after this time on earth\nwe shall dwell with you in heaven."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de concerto e contextualização; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/wer-mich-liebet-der-wird-mein-wort-halten-2/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/59.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/wer-mich-liebet-der-wird-mein-wort-halten-2/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/74.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/wer-mich-liebet-der-wird-mein-wort-halten/"
+      }
+    ],
+    "study": {
+      "subtitle": "Quem me ama guardará minha palavra II · Leipzig, 1725",
+      "facts": [
+        [
+          "Primeira execução",
+          "20/05/1725"
+        ],
+        [
+          "Movimentos",
+          "8"
+        ],
+        [
+          "Libreto",
+          "Christiane Mariane von Ziegler; João 14:23,28; Romanos 8:1; Paul Gerhardt"
+        ],
+        [
+          "Ocasião",
+          "Pentecostes — primeiro dia"
+        ]
+      ],
+      "overview_title": "A promessa da presença divina e a alegria da fé.",
+      "overview": [
+        "A promessa inicial é ampliada para um coro festivo que reelabora o dueto da BWV 59. A obra associa a habitação de Deus à volta de Cristo e à confiança na graça.",
+        "A segunda peça também adapta música da cantata anterior, substituindo a voz grave e o violino pela soprano e pelo oboé da caccia."
+      ],
+      "highlight": "Compare os dois primeiros movimentos com as peças correspondentes da BWV 59; observe o contraste entre o recitativo de baixo e a ária de contralto.",
+      "sections": [
+        [
+          "1. História",
+          "Executada em 20 de maio de 1725, em Leipzig. Os dois primeiros movimentos reaproveitam música da BWV 59."
+        ],
+        [
+          "2. Bíblia",
+          "João 14:23,28; Romanos 8:1. O coral conclui que a graça, e não o mérito humano, fundamenta a salvação."
+        ],
+        [
+          "3. Forma",
+          "Coro, Ária, Recitativo, Ária, Ária, Recitativo, Ária, Coral. Traduções editoriais próprias do texto alemão histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "SATB, quatro solistas, três trompetes, tímpanos, dois oboés, oboé da caccia, violino solo, cordas e contínuo."
+        ],
+        [
+          "5. Escuta",
+          "Compare os dois primeiros movimentos com as peças correspondentes da BWV 59; observe o contraste entre o recitativo de baixo e a ária de contralto."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Wer mich liebet, der wird mein Wort halten",
+          "form": "Coro",
+          "voices": "SATB, trompetes, tímpanos, oboés, oboé da caccia, cordas e contínuo",
+          "analysis": "A promessa do dueto da BWV 59 é expandida para coro e maior conjunto instrumental.",
+          "listen": "Compare a distribuição vocal com a cantata anterior.",
+          "de": "Wer mich liebet, der wird mein Wort halten, und mein Vater wird ihn lieben, und wir werden zu ihm kommen und Wohnung bei ihm machen.",
+          "pt": "Quem me ama guardará minha palavra, e meu Pai o amará, e viremos a ele e nele faremos morada.",
+          "en": "Whoever loves me will keep my word, and my Father will love him, and we will come to him and make our dwelling with him."
+        },
+        {
+          "title": "Komm, komm, mein Herze steht dir offen",
+          "form": "Ária",
+          "voices": "Soprano, oboé da caccia e contínuo",
+          "analysis": "A música da ária de baixo da BWV 59 recebe nova voz, instrumento e texto de acolhimento.",
+          "listen": "Ouça o diálogo do oboé da caccia com a soprano.",
+          "de": "Komm, komm, mein Herze steht dir offen,\nAch, lass es deine Wohnung sein!\nIch liebe dich, so muss ich hoffen:\nDein Wort trat itzo bei mir ein;\nDenn wer dich sucht, fürcht', liebt und ehret,\nDem ist der Vater zugetan.\nIch zweifle nicht, ich bin erhöret,\nDass ich mich dein getrösten kann.",
+          "pt": "Vem, vem, meu coração está aberto para ti,\nah, faze dele tua morada!\nEu te amo, por isso devo esperar:\ntua palavra agora entrou em mim;\npois quem te busca, teme, ama e honra\nrecebe o favor do Pai.\nNão duvido, fui ouvido,\ne posso encontrar consolo em ti.",
+          "en": "Come, come, my heart is open to you,\nah, let it be your dwelling!\nI love you, therefore I must hope:\nyour word has now entered me;\nfor whoever seeks, fears, loves and honours you\nhas the Father's favour.\nI do not doubt, I have been heard,\nso that I may find comfort in you."
+        },
+        {
+          "title": "Die Wohnung ist bereit",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A declaração de disponibilidade dá lugar à súplica pela permanência divina.",
+          "listen": "Observe a repetição de nimmermehr.",
+          "de": "Die Wohnung ist bereit.\nDu findst ein Herz, das dir allein ergeben,\nDrum lass mich nicht erleben,\nDass du gedenkst, von mir zu gehn.\nDas lass ich nimmermehr, ach, nimmermehr geschehen!",
+          "pt": "A morada está preparada.\nEncontras um coração entregue somente a ti;\npor isso não me deixes experimentar\nque penses em afastar-te de mim.\nNão permitirei jamais, ah, jamais, que isso aconteça!",
+          "en": "The dwelling is ready.\nYou find a heart devoted to you alone;\ntherefore do not let me experience\nyour thinking of departing from me.\nNever, ah, never will I let that happen!"
+        },
+        {
+          "title": "Ich gehe hin und komme wieder zu euch",
+          "form": "Ária",
+          "voices": "Baixo e contínuo",
+          "analysis": "A voz grave pronuncia a palavra de Jesus em textura concentrada.",
+          "listen": "Siga a relação entre partida e retorno.",
+          "de": "Ich gehe hin und komme wieder zu euch. Hättet ihr mich lieb, so würdet ihr euch freuen.",
+          "pt": "Eu vou e volto para vós. Se me amásseis, vos alegraríeis.",
+          "en": "I go away and come again to you. If you loved me, you would rejoice."
+        },
+        {
+          "title": "Kommt, eilet, stimmet Sait und Lieder",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A figuração das cordas dá impulso ao convite jubiloso, contrastado com a referência à oposição de Satanás.",
+          "listen": "Ouça a diferença de caráter entre as duas partes.",
+          "de": "Kommt, eilet, stimmet Sait und Lieder\nIn muntern und erfreuten Ton.\nGeht er gleich weg, so kömmt er wieder,\nDer hochgelobte Gottessohn.\nDer Satan wird indes versuchen,\nDen Deinigen gar sehr zu fluchen.\nEr ist mir hinderlich,\nSo glaub ich, Herr, an dich.",
+          "pt": "Vinde, apressai-vos, afinai cordas e cânticos\nem tom animado e alegre.\nAinda que parta, ele volta,\no altamente louvado Filho de Deus.\nSatanás tentará, entretanto,\namaldiçoar severamente os teus.\nEle me causa impedimento;\nassim creio, Senhor, em ti.",
+          "en": "Come, hasten, tune strings and songs\nin a lively and joyful tone.\nThough he goes away, he comes again,\nthe highly praised Son of God.\nMeanwhile Satan will attempt\nto curse your own most bitterly.\nHe hinders me;\nthus I believe in you, Lord."
+        },
+        {
+          "title": "Es ist nichts Verdammliches",
+          "form": "Recitativo",
+          "voices": "Baixo, dois oboés, oboé da caccia e contínuo",
+          "analysis": "A citação paulina estabelece a resposta à ameaça anterior.",
+          "listen": "Observe a concisão da declaração.",
+          "de": "Es ist nichts Verdammliches an denen, die in Christo Jesu sind.",
+          "pt": "Nada há de condenável naqueles que estão em Cristo Jesus.",
+          "en": "There is nothing condemnable in those who are in Christ Jesus."
+        },
+        {
+          "title": "Nichts kann mich erretten",
+          "form": "Ária",
+          "voices": "Contralto, oboés, oboé da caccia, violino solo, cordas e contínuo",
+          "analysis": "O conjunto vigoroso acompanha a confiança na redenção; a afirmação final confronta a ameaça descrita pelo texto.",
+          "listen": "Siga as linhas do violino solo em relação à voz.",
+          "de": "Nichts kann mich erretten\nVon höllischen Ketten\nAls, Jesu, dein Blut.\nDein Leiden, dein Sterben\nMacht mich ja zum Erben:\nIch lache der Wut.",
+          "pt": "Nada pode libertar-me\ndas cadeias infernais\nsenão, Jesus, teu sangue.\nTeu sofrimento, tua morte,\nfazem-me herdeiro:\nrio diante da fúria.",
+          "en": "Nothing can rescue me\nfrom hellish chains\nexcept, Jesus, your blood.\nYour suffering, your death,\nmake me an heir:\nI laugh at the fury."
+        },
+        {
+          "title": "Kein Menschenkind hier auf der Erd",
+          "form": "Coral",
+          "voices": "SATB, trompete, oboés, oboé da caccia, cordas e contínuo",
+          "analysis": "O coral de Gerhardt sintetiza a primazia da graça.",
+          "listen": "Compare a simplicidade da conclusão com a abertura festiva.",
+          "de": "Kein Menschenkind hier auf der Erd\nIst dieser edlen Gabe wert,\nBei uns ist kein Verdienen;\nHier gilt gar nichts als Lieb und Gnad,\nDie Christus uns verdienet hat\nMit Büßen und Versühnen.",
+          "pt": "Nenhum ser humano aqui na terra\né digno deste nobre dom;\nnão há mérito em nós.\nAqui nada vale senão amor e graça,\nque Cristo nos conquistou\ncom expiação e reconciliação.",
+          "en": "No human child here on earth\nis worthy of this noble gift;\nthere is no merit in us.\nHere nothing counts but love and grace,\nwhich Christ has won for us\nthrough atonement and reconciliation."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de concerto e contextualização; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/wer-mich-liebet-der-wird-mein-wort-halten/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/74.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/wer-mich-liebet-der-wird-mein-wort-halten/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 172,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/172.html"
+      },
+      {
+        "title": "Netherlands Bach Society — René Jacobs — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-172"
+      }
+    ],
+    "study": {
+      "subtitle": "Ressoai, cânticos, soai, cordas! · Weimar, 1714",
+      "facts": [
+        [
+          "Primeira execução",
+          "20/05/1714"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Provavelmente Salomo Franck; João 14:23; Philipp Nicolai"
+        ],
+        [
+          "Ocasião",
+          "Pentecostes — primeiro dia"
+        ]
+      ],
+      "overview_title": "A alma como templo e o diálogo com o Espírito.",
+      "overview": [
+        "O coro de abertura combina trompetes, tímpanos e cordas numa celebração de Pentecostes; o recitativo anuncia a presença divina.",
+        "O dueto entre alma e Espírito Santo aproxima a linguagem de amor e a tradição coral. A repetição conclusiva do primeiro coro consta de certas versões, mas não é realizada na gravação All of Bach aqui indicada."
+      ],
+      "highlight": "Compare a formação brilhante da abertura e da ária de baixo com a textura contemplativa da ária de tenor e do dueto.",
+      "sections": [
+        [
+          "1. História",
+          "Executada em Weimar em 20 de maio de 1714 e retomada em diferentes ocasiões. A repetição do coro após o coral depende da versão; aqui se adota a sequência de Bischof, com sete itens."
+        ],
+        [
+          "2. Bíblia",
+          "João 14:23; Gênesis 1:2 e 2:7; Atos 2. A imagem da alma como templo recorda 1 Coríntios 6:19."
+        ],
+        [
+          "3. Forma",
+          "Coro, Recitativo, Ária, Ária, Dueto, Coral, Coro — repetição conforme versão. Traduções editoriais próprias do texto alemão histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "SATB, quatro solistas, três trompetes, tímpanos, oboé, cordas, fagote, violoncelo e contínuo; versões posteriores apresentam alterações."
+        ],
+        [
+          "5. Escuta",
+          "Compare a formação brilhante da abertura e da ária de baixo com a textura contemplativa da ária de tenor e do dueto."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Erschallet, ihr Lieder",
+          "form": "Coro",
+          "voices": "SATB, três trompetes, tímpanos, cordas, fagote e contínuo",
+          "analysis": "A fanfarra e as entradas corais celebram a preparação das almas como templo.",
+          "listen": "Distinga o brilho dos trompetes e a atividade das cordas.",
+          "de": "Erschallet, ihr Lieder, erklinget, ihr Saiten!\nO seligste Zeiten!\nGott will sich die Seelen zu Tempeln bereiten.",
+          "pt": "Ressoai, cânticos, soai, cordas!\nÓ tempos bem-aventurados!\nDeus quer preparar para si as almas como templos.",
+          "en": "Ring out, songs, sound forth, strings!\nO most blessed times!\nGod wishes to prepare souls as temples for himself."
+        },
+        {
+          "title": "Wer mich liebet, der wird mein Wort halten",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A voz grave apresenta a palavra de Cristo, que fundamenta as orações seguintes.",
+          "listen": "Escute a mudança da grande formação para a declamação bíblica.",
+          "de": "Wer mich liebet, der wird mein Wort halten, und mein Vater wird ihn lieben, und wir werden zu ihm kommen und Wohnung bei ihm machen.",
+          "pt": "Quem me ama guardará minha palavra, e meu Pai o amará, e viremos a ele e nele faremos morada.",
+          "en": "Whoever loves me will keep my word, and my Father will love him, and we will come to him and make our dwelling with him."
+        },
+        {
+          "title": "Heiligste Dreieinigkeit",
+          "form": "Ária",
+          "voices": "Baixo, três trompetes, tímpanos, fagote e contínuo",
+          "analysis": "A combinação incomum de voz grave e metais dá solenidade à invocação trinitária.",
+          "listen": "Perceba a alternância entre os sinais instrumentais e a voz.",
+          "de": "Heiligste Dreieinigkeit,\nGroßer Gott der Ehren,\nKomm doch, in der Gnadenzeit\nBei uns einzukehren,\nKomm doch in die Herzenshütten,\nSind sie gleich gering und klein,\nKomm und lass dich doch erbitten,\nKomm und ziehe bei uns ein!",
+          "pt": "Santíssima Trindade,\ngrande Deus de glória,\nvem, neste tempo de graça,\nhabitar entre nós;\nvem às moradas dos corações,\nainda que sejam humildes e pequenas;\nvem e atende nossas súplicas,\nvem e faze morada em nós!",
+          "en": "Most holy Trinity,\ngreat God of glory,\ncome in this time of grace\nto dwell among us;\ncome into the dwellings of our hearts,\nthough they be lowly and small;\ncome and let yourself be entreated,\ncome and make your dwelling in us!"
+        },
+        {
+          "title": "O Seelenparadies",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A linha unificada das cordas envolve a voz num caráter meditativo, em contraste com a peça anterior.",
+          "listen": "Ouça a continuidade melódica associada ao sopro do Espírito.",
+          "de": "O Seelenparadies,\nDas Gottes Geist durchwehet,\nDer bei der Schöpfung blies,\nDer Geist, der nie vergehet;\nAuf, auf, bereite dich,\nDer Tröster nahet sich.",
+          "pt": "Ó paraíso da alma,\nque o Espírito de Deus perpassa,\nele que soprou na criação,\no Espírito que jamais perece;\nlevanta-te, prepara-te,\no Consolador se aproxima.",
+          "en": "O paradise of the soul,\nthrough which God's Spirit breathes,\nwho breathed at creation,\nthe Spirit who never perishes;\nrise, rise, prepare yourself,\nthe Comforter draws near."
+        },
+        {
+          "title": "Komm, lass mich nicht länger warten",
+          "form": "Dueto",
+          "voices": "Soprano (alma), contralto (Espírito Santo), oboé e violoncelo obbligato, conforme versão",
+          "analysis": "O diálogo entre as duas vozes é acompanhado pela melodia instrumental do hino Komm, Heiliger Geist, Herre Gott, criando uma terceira dimensão textual implícita.",
+          "listen": "Identifique as alternâncias de interlocutor e a melodia coral no instrumento.",
+          "de": "[Sopran] Komm, lass mich nicht länger warten,\nKomm, du sanfter Himmelswind,\nWehe durch den Herzensgarten!\n[Alt] Ich erquicke dich, mein Kind.\n[Sopran] Liebste Liebe, die so süße,\nAller Wollust Überfluss,\nIch vergeh, wenn ich dich misse.\n[Alt] Nimm von mir den Gnadenkuss.\n[Sopran] Sei im Glauben mir willkommen,\nHöchste Liebe, komm herein!\nDu hast mir das Herz genommen.\n[Alt] Ich bin dein, und du bist mein!",
+          "pt": "[Soprano] Vem, não me deixes esperar mais,\nvem, suave vento celestial,\nsopra pelo jardim do coração!\n[Contralto] Eu te revigoro, meu filho.\n[Soprano] Amor queridíssimo, tão doce,\nabundância de toda delícia,\ndesfaleço quando me faltas.\n[Contralto] Recebe de mim o beijo da graça.\n[Soprano] Sê bem-vindo a mim na fé,\namor supremo, entra!\nConquistaste meu coração.\n[Contralto] Eu sou teu, e tu és meu!",
+          "en": "[Soprano] Come, let me wait no longer,\ncome, gentle heavenly wind,\nbreathe through the garden of the heart!\n[Alto] I refresh you, my child.\n[Soprano] Dearest love, so sweet,\nfullness of every delight,\nI perish when I lack you.\n[Alto] Receive from me the kiss of grace.\n[Soprano] Be welcome to me in faith,\nhighest love, enter in!\nYou have won my heart.\n[Alto] I am yours, and you are mine!"
+        },
+        {
+          "title": "Von Gott kömmt mir ein Freudenschein",
+          "form": "Coral",
+          "voices": "SATB, cordas, fagote e contínuo",
+          "analysis": "A estrofe de Nicolai associa a graça à imagem do olhar amoroso de Cristo.",
+          "listen": "Siga a melodia do hino e a atividade das cordas.",
+          "de": "Von Gott kömmt mir ein Freudenschein,\nWenn du mit deinen Äugelein\nMich freundlich tust anblicken.\nO Herr Jesu, mein trautes Gut,\nDein Wort, dein Geist, dein Leib und Blut\nMich innerlich erquicken.\nNimm mich\nFreundlich\nIn dein Arme, dass ich warme werd von Gnaden:\nAuf dein Wort komm ich geladen.",
+          "pt": "De Deus me vem um raio de alegria,\nquando com teus olhos\nme contemplas bondosamente.\nÓ Senhor Jesus, meu bem querido,\ntua Palavra, teu Espírito, teu corpo e sangue\nme revigoram interiormente.\nRecebe-me\nbondosamente\nem teus braços, para que eu me aqueça pela graça;\nà tua palavra venho convidado.",
+          "en": "From God a ray of joy comes to me,\nwhen with your eyes\nyou look kindly upon me.\nO Lord Jesus, my beloved treasure,\nyour word, your Spirit, your body and blood\nrefresh me within.\nReceive me\nkindly\nin your arms, that I may be warmed by grace;\nat your word I come invited."
+        },
+        {
+          "title": "Erschallet, ihr Lieder",
+          "form": "Coro — repetição conforme versão",
+          "voices": "SATB, trompetes, tímpanos, cordas, fagote e contínuo",
+          "analysis": "O retorno do coro inicial, quando adotado, encerra a obra em celebração coletiva.",
+          "listen": "Compare o efeito de concluir com o coral ou com a retomada festiva.",
+          "de": "Erschallet, ihr Lieder, erklinget, ihr Saiten!\nO seligste Zeiten!\nGott will sich die Seelen zu Tempeln bereiten.",
+          "pt": "Ressoai, cânticos, soai, cordas!\nÓ tempos bem-aventurados!\nDeus quer preparar para si as almas como templos.",
+          "en": "Ring out, songs, sound forth, strings!\nO most blessed times!\nGod wishes to prepare souls as temples for himself."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — René Jacobs",
+          "description": "Concerto oficial com seis movimentos, sem repetição conclusiva do coro; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-172"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/172.html"
+        },
+        {
+          "title": "Netherlands Bach Society — René Jacobs — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-172"
+        }
+      ]
+    }
+  }
+]
