@@ -1,0 +1,286 @@
+[
+  {
+    "id": 108,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/108.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/werke/bwv-108-es-ist-euch-gut-dass-ich-hingehe/"
+      }
+    ],
+    "study": {
+      "subtitle": "Convém-vos que eu vá · Leipzig, 1725",
+      "facts": [
+        [
+          "Primeira execução",
+          "29/04/1725"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Christiana Mariana von Ziegler; João 16:7,13; Paul Gerhardt"
+        ],
+        [
+          "Ocasião",
+          "Cantate — quarto domingo após a Páscoa"
+        ]
+      ],
+      "overview_title": "A partida de Cristo e a promessa do Consolador.",
+      "overview": [
+        "A despedida de Jesus é interpretada como condição para a vinda do Espírito. O texto atravessa a inquietação do discípulo e a confiança na direção divina.",
+        "A abertura apresenta a palavra de Cristo na voz do baixo; o coro central amplia a promessa sobre o Espírito da verdade."
+      ],
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 29 de abril de 1725. O texto de Ziegler precede sua publicação em 1728; Bach o adaptou para a composição."
+        ],
+        [
+          "Bíblia",
+          "João 16:7 e 13 são citados diretamente. A oração do terceiro movimento evoca Salmo 143:10. O coral final aplica a direção do Espírito à caminhada do fiel."
+        ],
+        [
+          "Forma",
+          "Ária de baixo, ária de tenor, recitativo, coro, ária de contralto e coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "Dois oboés d’amore, violino solo, cordas e contínuo; contralto, tenor, baixo e coro SATB."
+        ],
+        [
+          "Escuta",
+          "Compare a autoridade da voz grave inicial com a escrita contrapontística do coro; a figuração do violino na segunda peça dialoga com a afirmação de confiança."
+        ]
+      ],
+      "highlight": "Observe o contraste entre a palavra de Cristo no baixo e sua expansão coral no quarto movimento.",
+      "movements": [
+        {
+          "title": "Es ist euch gut, dass ich hingehe",
+          "form": "Ária",
+          "voices": "Baixo, oboé d’amore, cordas e contínuo",
+          "analysis": "O baixo representa Cristo; a linha do oboé d’amore acompanha o anúncio da partida e do envio do Consolador.",
+          "listen": "Escute o diálogo instrumental ao redor da declamação bíblica.",
+          "de": "Es ist euch gut, dass ich hingehe; denn so ich nicht hingehe, kömmt der Tröster nicht zu euch. So ich aber gehe, will ich ihn zu euch senden.",
+          "pt": "Convém-vos que eu vá; pois, se eu não for, o Consolador não virá a vós. Mas, se eu for, eu vo-lo enviarei.",
+          "en": "It is good for you that I go away; for if I do not go away, the Comforter will not come to you. But if I go, I will send him to you."
+        },
+        {
+          "title": "Mich kann kein Zweifel stören",
+          "form": "Ária",
+          "voices": "Tenor, violino solo e contínuo",
+          "analysis": "O movimento do violino acompanha uma afirmação de fé que enfrenta a dúvida e se dirige à imagem do porto desejado.",
+          "listen": "Siga a figuração do violino e as frases de confiança do tenor.",
+          "de": "Mich kann kein Zweifel stören,\nAuf dein Wort, Herr, zu hören.\nIch glaube, gehst du fort,\nSo kann ich mich getrösten,\nDass ich zu den Erlösten\nKomm an gewünschten Port.",
+          "pt": "Nenhuma dúvida pode impedir-me\nde ouvir tua palavra, Senhor.\nCreio que, se partes,\nposso consolar-me\ncom a esperança de chegar, junto aos redimidos,\nao porto desejado.",
+          "en": "No doubt can hinder me\nfrom listening to your word, Lord.\nI believe that, if you depart,\nI may take comfort\nthat I shall come, among the redeemed,\nto the desired harbour."
+        },
+        {
+          "title": "Dein Geist wird mich also regieren",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A confiança expressa na ária se transforma em oração e pergunta pela presença do Espírito.",
+          "listen": "Observe a inflexão interrogativa da última frase.",
+          "de": "Dein Geist wird mich also regieren,\nDass ich auf rechter Bahne geh;\nDurch deinen Hingang kommt er ja zu mir,\nIch frage sorgensvoll: Ach, ist er nicht schon hier?",
+          "pt": "Teu Espírito me governará de tal maneira\nque andarei no caminho reto;\npor tua partida ele vem a mim;\npergunto, cheio de inquietação: ah, não está ele já aqui?",
+          "en": "Your Spirit will govern me in such a way\nthat I walk upon the right path;\nthrough your departure he comes to me;\nI ask anxiously: Ah, is he not already here?"
+        },
+        {
+          "title": "Wenn aber jener, der Geist der Wahrheit",
+          "form": "Coro",
+          "voices": "SATB, dois oboés d’amore, cordas e contínuo",
+          "analysis": "A promessa de João é desenvolvida em três seções contrapontísticas relacionadas, dando relevo às diferentes cláusulas do versículo.",
+          "listen": "Acompanhe as entradas imitativas e as mudanças de texto.",
+          "de": "Wenn aber jener, der Geist der Wahrheit, kommen wird, der wird euch in alle Wahrheit leiten. Denn er wird nicht von ihm selber reden, sondern was er hören wird, das wird er reden; und was zukünftig ist, wird er verkündigen.",
+          "pt": "Mas, quando vier aquele, o Espírito da verdade, ele vos guiará em toda a verdade. Pois não falará de si mesmo, mas falará aquilo que ouvir; e vos anunciará o que há de vir.",
+          "en": "But when he, the Spirit of truth, comes, he will guide you into all truth. For he will not speak of himself, but whatever he hears, that he will speak; and he will proclaim what is to come."
+        },
+        {
+          "title": "Was mein Herz von dir begehrt",
+          "form": "Ária",
+          "voices": "Contralto, cordas e contínuo",
+          "analysis": "O texto passa da promessa coletiva à oração pessoal por bênção e direção.",
+          "listen": "Perceba a relação das frases da voz com a linha das cordas.",
+          "de": "Was mein Herz von dir begehrt,\nAch, das wird mir wohl gewährt.\nÜberschütte mich mit Segen,\nFühre mich auf deinen Wegen,\nDass ich in der Ewigkeit\nSchaue deine Herrlichkeit!",
+          "pt": "Aquilo que meu coração deseja de ti,\nah, certamente me será concedido.\nCobre-me de bênçãos,\nguia-me por teus caminhos,\npara que na eternidade\neu contemple tua glória!",
+          "en": "What my heart desires of you,\nah, shall surely be granted me.\nShower me with blessing,\nlead me on your paths,\nthat in eternity\nI may behold your glory!"
+        },
+        {
+          "title": "Dein Geist, den Gott vom Himmel gibt",
+          "form": "Coral",
+          "voices": "SATB, oboés d’amore, cordas e contínuo",
+          "analysis": "A estrofe de Gerhardt encerra a obra com a imagem da caminhada orientada pelo Espírito.",
+          "listen": "Compare a simplicidade do coral com o contraponto do quarto movimento.",
+          "de": "Dein Geist, den Gott vom Himmel gibt,\nDer leitet alles, was ihn liebt,\nAuf wohl gebähntem Wege.\nEr setzt und richtet unsren Fuß,\nDass er nicht anders treten muss,\nAls wo man findt den Segen.",
+          "pt": "Teu Espírito, que Deus concede do céu,\nguia todos os que o amam\npor caminho bem preparado.\nEle firma e dirige nosso pé,\npara que não tenha de pisar\nsenão onde se encontra a bênção.",
+          "en": "Your Spirit, whom God gives from heaven,\nguides all who love him\nalong a well-prepared path.\nHe sets and directs our foot,\nso that it need not tread\nexcept where blessing is found."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Concerto integral na página oficial Bachipedia; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/werke/bwv-108-es-ist-euch-gut-dass-ich-hingehe/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/108.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/werke/bwv-108-es-ist-euch-gut-dass-ich-hingehe/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 166,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/166.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-166-wo-gehest-du-hin-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Para onde vais? · Leipzig, 1724",
+      "facts": [
+        [
+          "Primeira execução",
+          "07/05/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Anônimo; João 16:5; Bartholomäus Ringwaldt; Ämilie Juliane de Schwarzburg-Rudolstadt"
+        ],
+        [
+          "Ocasião",
+          "Cantate — quarto domingo após a Páscoa"
+        ]
+      ],
+      "overview_title": "Uma pergunta sobre o destino da vida.",
+      "overview": [
+        "A pergunta de João 16:5 torna-se exame pessoal da direção da vida, diante da transitoriedade das alegrias terrenas.",
+        "A cantata não começa com coro: uma breve ária de baixo coloca a pergunta no centro. A obra passa por uma oração coral solista antes de terminar com um pedido de boa morte."
+      ],
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 7 de maio de 1724. A parte de violino da segunda ária não foi integralmente transmitida; o trio para órgão BWV 584 auxilia sua reconstrução."
+        ],
+        [
+          "Bíblia",
+          "João 16:5 abre a obra; o contraste entre o céu e a transitoriedade do mundo evoca Colossenses 3:1–2 e Tiago 4:14. O final é uma súplica por perseverança até a morte."
+        ],
+        [
+          "Forma",
+          "Duas árias, coral solista, recitativo, ária e coral final. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Oboé, cordas e contínuo; contralto, tenor, baixo, soprano no coral e coro SATB. A segunda ária envolve reconstrução da parte instrumental perdida."
+        ],
+        [
+          "Escuta",
+          "Compare a pergunta inicial com a evocação musical do riso da fortuna na quinta peça. Observe o coral de soprano entre as árias."
+        ]
+      ],
+      "highlight": "Acompanhe a passagem da pergunta de Cristo à oração final pela direção da própria vida.",
+      "movements": [
+        {
+          "title": "Wo gehest du hin?",
+          "form": "Ária",
+          "voices": "Baixo, oboé, cordas e contínuo",
+          "analysis": "A breve pergunta evangélica é reiterada e recebe diferentes inflexões no diálogo com o conjunto.",
+          "listen": "Observe as pausas e a repetição da pergunta.",
+          "de": "Wo gehest du hin?",
+          "pt": "Para onde vais?",
+          "en": "Where are you going?"
+        },
+        {
+          "title": "Ich will an den Himmel denken",
+          "form": "Ária",
+          "voices": "Tenor, oboé, violino solo (parte reconstruída) e contínuo",
+          "analysis": "O diálogo instrumental acompanha a reflexão sobre o destino humano. O texto retoma a pergunta inicial, agora dirigida ao próprio homem.",
+          "listen": "Escute as linhas do oboé e do violino, conforme a reconstrução adotada.",
+          "de": "Ich will an den Himmel denken\nUnd der Welt mein Herz nicht schenken.\nDenn ich gehe oder stehe,\nSo liegt mir die Frag im Sinn:\nMensch, ach Mensch, wo gehst du hin?",
+          "pt": "Quero pensar no céu\ne não entregar meu coração ao mundo.\nPois, quer eu caminhe, quer esteja parado,\nesta pergunta ocupa meu pensamento:\nhomem, ah, homem, para onde vais?",
+          "en": "I wish to think of heaven\nand not give my heart to the world.\nFor whether I go or stand still,\nthis question lies upon my mind:\nhuman being, ah, human being, where are you going?"
+        },
+        {
+          "title": "Ich bitte dich, Herr Jesu Christ",
+          "form": "Coral solista",
+          "voices": "Soprano, cordas e contínuo",
+          "analysis": "O coral de Ringwaldt apresenta a oração por firmeza enquanto as cordas sustentam uma linha móvel.",
+          "listen": "Siga as notas da melodia coral e a figuração das cordas.",
+          "de": "Ich bitte dich, Herr Jesu Christ,\nHalt mich bei den Gedanken\nUnd lass mich ja zu keiner Frist\nVon dieser Meinung wanken,\nSondern dabei verharren fest,\nBis dass die Seel aus ihrem Nest\nWird in den Himmel kommen.",
+          "pt": "Rogo-te, Senhor Jesus Cristo,\nconserva-me nestes pensamentos\ne não permitas em tempo algum\nque eu vacile nesta resolução,\nmas que nela permaneça firme,\naté que a alma, saindo de seu ninho,\nchegue ao céu.",
+          "en": "I beg you, Lord Jesus Christ,\nkeep me in these thoughts\nand never at any time allow me\nto waver in this resolve,\nbut let me persevere firmly in it,\nuntil the soul, leaving its nest,\ncomes into heaven."
+        },
+        {
+          "title": "Gleichwie die Regenwasser bald verfließen",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "As imagens da água que escoa e das cores que desbotam introduzem a instabilidade da felicidade terrena.",
+          "listen": "Observe a passagem das metáforas à menção da última hora.",
+          "de": "Gleichwie die Regenwasser bald verfließen\nUnd manche Farben leicht verschießen,\nSo geht es auch der Freude in der Welt,\nAuf welche mancher Mensch so viele Stücken hält;\nDenn ob man gleich zuweilen sieht,\nDass sein gewünschtes Glücke blüht,\nSo kann doch wohl in besten Tagen\nGanz unvermut' die letzte Stunde schlagen.",
+          "pt": "Assim como as águas da chuva logo escoam\ne muitas cores facilmente desbotam,\nassim também acontece com a alegria do mundo,\nà qual tantas pessoas dão tanto valor;\npois, ainda que às vezes se veja\nflorescer a felicidade desejada,\nmesmo nos melhores dias pode soar,\ninteiramente inesperada, a última hora.",
+          "en": "Just as rainwater soon flows away\nand many colours easily fade,\nso it is with joy in the world,\nwhich many a person values so highly;\nfor even if one sometimes sees\none's desired fortune blossom,\neven in the best of days\none's final hour may strike quite unexpectedly."
+        },
+        {
+          "title": "Man nehme sich in acht",
+          "form": "Ária",
+          "voices": "Contralto, oboé, cordas e contínuo",
+          "analysis": "As figuras animadas associadas ao riso da fortuna contrastam com a advertência contra sua inconstância.",
+          "listen": "Escute a figuração vinculada à palavra lacht.",
+          "de": "Man nehme sich in acht,\nWenn das Gelücke lacht.\nDenn es kann leicht auf Erden\nVor abends anders werden,\nAls man am Morgen nicht gedacht.",
+          "pt": "Tenha-se cuidado\nquando a fortuna sorri.\nPois facilmente, na terra,\nantes da noite tudo pode mudar\nde maneira que pela manhã não se imaginava.",
+          "en": "One should take heed\nwhen fortune smiles.\nFor easily upon earth\nthings may change before evening\nin a way one had not imagined in the morning."
+        },
+        {
+          "title": "Wer weiß, wie nahe mir mein Ende!",
+          "form": "Coral",
+          "voices": "SATB, oboé, cordas e contínuo",
+          "analysis": "O coral final transforma a reflexão sobre a brevidade da vida em oração comunitária.",
+          "listen": "Perceba o fechamento harmônico associado ao pedido final.",
+          "de": "Wer weiß, wie nahe mir mein Ende!\nHin geht die Zeit, her kommt der Tod;\nAch wie geschwinde und behände\nKann kommen meine Todesnot.\nMein Gott, ich bitt durch Christi Blut:\nMach's nur mit meinem Ende gut!",
+          "pt": "Quem sabe quão próximo está meu fim!\nO tempo passa, a morte se aproxima;\nah, quão rápida e subitamente\npode chegar minha angústia mortal.\nMeu Deus, rogo-te pelo sangue de Cristo:\nfaze que meu fim seja bom!",
+          "en": "Who knows how near my end may be!\nTime passes, death approaches;\nah, how swiftly and suddenly\nmy mortal distress may come.\nMy God, I pray through Christ's blood:\nlet my end be good!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Concerto integral na página oficial Bachipedia; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-166-wo-gehest-du-hin-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/166.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-166-wo-gehest-du-hin-3/"
+        }
+      ]
+    }
+  }
+]
