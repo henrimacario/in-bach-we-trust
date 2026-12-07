@@ -10,6 +10,10 @@
       {
         "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
         "url": "https://www.bachvereniging.nl/en/bwv/bwv-104"
+      },
+      {
+        "title": "Netherlands Bach Society — vídeo integral oficial",
+        "url": "https://www.youtube.com/watch?v=eZaL8XakQLo"
       }
     ],
     "study": {
@@ -137,9 +141,18 @@
         {
           "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
           "url": "https://www.bachvereniging.nl/en/bwv/bwv-104"
+        },
+        {
+          "title": "Netherlands Bach Society — vídeo integral oficial",
+          "url": "https://www.youtube.com/watch?v=eZaL8XakQLo"
         }
       ]
-    }
+    },
+    "video": [
+      "eZaL8XakQLo",
+      "Netherlands Bach Society — Jos van Veldhoven"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=eZaL8XakQLo"
   },
   {
     "id": 112,
