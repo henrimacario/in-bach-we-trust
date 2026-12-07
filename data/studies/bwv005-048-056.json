@@ -1,0 +1,438 @@
+[
+  {
+    "id": 5,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/5.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — Bachipedia",
+        "url": "https://bachipedia.org/werke/bwv-5-wo-soll-ich-fliehen-hin/"
+      }
+    ],
+    "study": {
+      "subtitle": "Para onde hei de fugir?",
+      "facts": [
+        [
+          "Primeira execução",
+          "15/10/1724"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Johann Heermann (1630); paráfrases anônimas"
+        ],
+        [
+          "Ocasião",
+          "19º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Para onde hei de fugir?",
+      "overview": [
+        "O hino de Heermann formula uma pergunta sobre a possibilidade de libertação da culpa. Os movimentos seguintes desenvolvem o tema da redenção.",
+        "A cantata integra o ciclo coral de 1724. O quarto movimento combina a declamação do contralto com a melodia instrumental do hino."
+      ],
+      "highlight": "Compare a viola da terceira peça, a melodia do oboé no recitativo central e a participação do trompete na ária de baixo.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 15/10/1724. A cantata integra o ciclo coral de 1724. O quarto movimento combina a declamação do contralto com a melodia instrumental do hino."
+        ],
+        [
+          "Bíblia",
+          "Mateus 9:1–8; 1 João 1:7; Hebreus 9:14."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Recitativo, Ária, Recitativo com coral instrumental, Ária, Recitativo, Coral. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, tromba da tirarsi, dois oboés, cordas, viola solo e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a viola da terceira peça, a melodia do oboé no recitativo central e a participação do trompete na ária de baixo."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Wo soll ich fliehen hin",
+          "form": "Fantasia coral",
+          "voices": "SATB, tromba da tirarsi, oboés, cordas e contínuo",
+          "analysis": "A pergunta do hino é envolvida pelo movimento instrumental e pelo contraponto coral.",
+          "listen": "Siga a melodia coral no soprano.",
+          "de": "Wo soll ich fliehen hin,\nWeil ich beschweret bin\nMit viel und großen Sünden?\nWo soll ich Rettung finden?\nWenn alle Welt herkäme,\nMein Angst sie nicht wegnähme.",
+          "pt": "Para onde hei de fugir,\npois estou sobrecarregado\ncom muitos e grandes pecados?\nOnde encontrarei salvação?\nAinda que todo o mundo viesse,\nnão removeria minha angústia.",
+          "en": "Where shall I flee,\nsince I am burdened\nwith many and great sins?\nWhere shall I find deliverance?\nWere all the world to come,\nit would not take away my anguish."
+        },
+        {
+          "title": "Der Sünden Wust hat mich nicht nur befleckt",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O texto introduz a imagem das feridas de Cristo como fonte de purificação.",
+          "listen": "Observe a passagem da culpa à esperança.",
+          "de": "Der Sünden Wust hat mich nicht nur befleckt,\nEr hat vielmehr den ganzen Geist bedeckt,\nGott müßte mich als unrein von sich treiben;\nDoch weil ein Tropfen heilges Blut\nSo große Wunder tut,\nKann ich noch unverstoßen bleiben.\nDie Wunden sind ein offnes Meer,\nDahin ich meine Sünden senke,\nUnd wenn ich mich zu diesem Strome lenke,\nSo macht er mich von meinen Flecken leer.",
+          "pt": "A imundície dos pecados não apenas me manchou,\nmas cobriu todo o espírito;\nDeus teria de afastar-me de si como impuro.\nContudo, porque uma gota de sangue santo\nfaz maravilhas tão grandes,\nainda posso permanecer sem ser rejeitado.\nAs feridas são um mar aberto,\nno qual submerjo meus pecados;\ne quando me dirijo a essa corrente,\nela me limpa de minhas manchas.",
+          "en": "The filth of sins has not merely stained me,\nit has covered my whole spirit;\nGod would have to drive me away as unclean.\nYet because one drop of holy blood\nworks such great wonders,\nI may still remain uncast out.\nThe wounds are an open sea,\ninto which I sink my sins;\nand when I turn towards this stream,\nit cleanses me of my stains."
+        },
+        {
+          "title": "Ergieße dich reichlich, du göttliche Quelle",
+          "form": "Ária",
+          "voices": "Tenor, viola solo e contínuo",
+          "analysis": "A figuração fluente da viola corresponde à metáfora da fonte.",
+          "listen": "Escute a continuidade da linha da viola.",
+          "de": "Ergieße dich reichlich, du göttliche Quelle,\nAch, walle mit blutigen Strömen auf mich!\nEs fühlet mein Herze die tröstliche Stunde,\nNun sinken die drückenden Lasten zu Grunde,\nEs wäschet die sündlichen Flecken von sich.",
+          "pt": "Derrama-te abundantemente, fonte divina,\nah, jorra sobre mim com torrentes de sangue!\nMeu coração sente a hora consoladora,\nagora os fardos opressivos afundam,\ne ele lava de si as manchas do pecado.",
+          "en": "Pour yourself out abundantly, divine fountain,\nah, surge upon me with streams of blood!\nMy heart feels the comforting hour,\nnow the oppressive burdens sink to the depths,\nit washes the sinful stains from itself."
+        },
+        {
+          "title": "Mein treuer Heiland tröstet mich",
+          "form": "Recitativo com coral instrumental",
+          "voices": "Contralto, oboé e contínuo",
+          "analysis": "A melodia do hino no oboé cria uma segunda camada sobre o recitativo.",
+          "listen": "Reconheça o coral no oboé.",
+          "de": "Mein treuer Heiland tröstet mich,\nEs sei verscharrt in seinem Grabe,\nWas ich gesündigt habe;\nIst mein Verbrechen noch so groß,\nEr macht mich frei und los.\nWenn Gläubige die Zuflucht bei ihm finden,\nMuss Angst und Pein\nNicht mehr gefährlich sein\nUnd alsobald verschwinden;\nIhr Seelenschatz, ihr höchstes Gut\nIst Jesu unschätzbares Blut;\nEs ist ihr Schutz vor Teufel, Tod und Sünden,\nIn dem sie überwinden.",
+          "pt": "Meu fiel Salvador me consola,\nque esteja sepultado em seu túmulo\no que pequei;\npor maior que seja minha transgressão,\nele me torna livre e desatado.\nQuando os fiéis nele encontram refúgio,\nangústia e tormento\njá não podem ser perigosos\ne logo desaparecem;\no tesouro de suas almas, seu bem supremo,\né o sangue inestimável de Jesus;\né sua proteção contra diabo, morte e pecados,\npor meio da qual vencem.",
+          "en": "My faithful Saviour comforts me,\nthat what I have sinned\nmay be buried in his grave;\nhowever great my transgression,\nhe makes me free and released.\nWhen believers find refuge in him,\nanxiety and pain\ncan no longer be dangerous\nand vanish at once;\nthe treasure of their souls, their highest good,\nis Jesus' priceless blood;\nit is their protection against devil, death and sins,\nthrough which they overcome."
+        },
+        {
+          "title": "Verstumme, Höllenheer",
+          "form": "Ária",
+          "voices": "Baixo, trompete, oboés, cordas e contínuo",
+          "analysis": "A escrita enérgica contrapõe a confiança à ameaça do texto.",
+          "listen": "Ouça o diálogo entre a voz grave e a linha aguda do trompete.",
+          "de": "Verstumme, Höllenheer,\nDu machst mich nicht verzagt!\nIch darf dies Blut dir zeigen,\nSo musst du plötzlich schweigen,\nEs ist in Gott gewagt.",
+          "pt": "Emudece, exército infernal,\nnão me fazes desanimar!\nPosso mostrar-te esse sangue,\nentão de súbito deves calar-te;\nousei confiar em Deus.",
+          "en": "Fall silent, host of hell,\nyou do not dishearten me!\nI may show you this blood,\nthen you must suddenly be silent;\nthis is ventured in God."
+        },
+        {
+          "title": "Ich bin ja nur das kleinste Teil der Welt",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A reflexão sobre a redenção universal culmina em pedido pessoal.",
+          "listen": "Observe a passagem da imagem da gota à súplica final.",
+          "de": "Ich bin ja nur das kleinste Teil der Welt,\nUnd da des Blutes edler Saft\nUnendlich große Kraft\nBewährt erhält,\nDass jeder Tropfen, so auch noch so klein,\nDie ganze Welt kann rein\nVon Sünden machen,\nSo lass dein Blut\nJa nicht an mir verderben,\nEs komme mir zugut,\nDass ich den Himmel kann ererben.",
+          "pt": "Sou apenas a menor parte do mundo,\ne como o nobre fluido do sangue\nconserva comprovadamente\numa força infinitamente grande,\nde modo que cada gota, por pequena que seja,\npode purificar de pecados\no mundo inteiro,\nnão permitas que teu sangue\nse perca em mim;\nque me aproveite,\npara que possa herdar o céu.",
+          "en": "I am only the smallest part of the world,\nand since the noble fluid of blood\npossesses proven,\ninfinitely great power,\nso that every drop, however small,\ncan cleanse the whole world\nof sins,\ndo not let your blood\nbe wasted on me;\nmay it benefit me,\nthat I may inherit heaven."
+        },
+        {
+          "title": "Führ auch mein Herz und Sinn",
+          "form": "Coral",
+          "voices": "SATB, tromba da tirarsi, oboés, cordas e contínuo",
+          "analysis": "A conclusão converte a confiança em oração por direção e união com Cristo.",
+          "listen": "Compare o hino da conclusão com o primeiro movimento.",
+          "de": "Führ auch mein Herz und Sinn\nDurch deinen Geist dahin,\nDass ich mög alles meiden,\nWas mich und dich kann scheiden,\nUnd ich an deinem Leibe\nEin Gliedmaß ewig bleibe.",
+          "pt": "Guia também meu coração e mente\npor teu Espírito,\npara que eu possa evitar tudo\no que pode separar-me de ti,\ne permaneça eternamente\num membro de teu corpo.",
+          "en": "Guide also my heart and mind\nthrough your Spirit,\nthat I may avoid everything\nthat can separate me from you,\nand remain forever\na member of your body."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de referência; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-5-wo-soll-ich-fliehen-hin/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/5.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — Bachipedia",
+          "url": "https://bachipedia.org/werke/bwv-5-wo-soll-ich-fliehen-hin/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/48.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — Bachipedia",
+        "url": "https://bachipedia.org/werke/bwv-48-ich-elender-mensch-wer-wird-mich-erloesen/"
+      }
+    ],
+    "study": {
+      "subtitle": "Miserável homem que sou, quem me libertará?",
+      "facts": [
+        [
+          "Primeira execução",
+          "03/10/1723"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Romanos 7:24; Martin Rutilius; coral de autor desconhecido"
+        ],
+        [
+          "Ocasião",
+          "19º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Miserável homem que sou, quem me libertará?",
+      "overview": [
+        "A pergunta de Paulo abre a cantata. A leitura evangélica sobre a cura do paralítico é interpretada à luz da esperança no perdão.",
+        "Do primeiro ciclo de Leipzig, a obra contrapõe o lamento inicial às afirmações de confiança dos últimos movimentos. O texto emprega imagens históricas de enfermidade como metáforas espirituais, sem implicar culpa individual por doenças."
+      ],
+      "highlight": "Escute o coral instrumental em cânone no primeiro coro e compare as duas árias e os dois corais.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 03/10/1723. Do primeiro ciclo de Leipzig, a obra contrapõe o lamento inicial às afirmações de confiança dos últimos movimentos. O texto emprega imagens históricas de enfermidade como metáforas espirituais, sem implicar culpa individual por doenças."
+        ],
+        [
+          "Bíblia",
+          "Romanos 7:24; Mateus 9:1–8; 2 Coríntios 12:9."
+        ],
+        [
+          "Forma",
+          "Coro, Recitativo acompanhado, Coral, Ária, Recitativo, Ária, Coral. Traduções próprias do libreto histórico. No movimento 6, Bischof imprime «Hilfe enden»; a tradução segue o sentido de «Hilfe finden», variante a conferir na edição utilizada."
+        ],
+        [
+          "Instrumentação",
+          "SATB, contralto e tenor solistas, trompete, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Escute o coral instrumental em cânone no primeiro coro e compare as duas árias e os dois corais."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ich elender Mensch, wer wird mich erlösen",
+          "form": "Coro",
+          "voices": "SATB, trompete, oboés, cordas e contínuo",
+          "analysis": "O lamento vocal é acompanhado por uma melodia coral instrumental em cânone.",
+          "listen": "Siga separadamente o coral instrumental e o contraponto vocal.",
+          "de": "Ich elender Mensch, wer wird mich erlösen vom Leibe dieses Todes?",
+          "pt": "Miserável homem que sou, quem me libertará do corpo desta morte?",
+          "en": "Wretched man that I am, who will deliver me from the body of this death?"
+        },
+        {
+          "title": "O Schmerz, o Elend, so mich trifft",
+          "form": "Recitativo acompanhado",
+          "voices": "Contralto, cordas e contínuo",
+          "analysis": "A declamação acompanhada desenvolve a metáfora da enfermidade espiritual.",
+          "listen": "Observe a intensificação das palavras sobre a angústia.",
+          "de": "O Schmerz, o Elend, so mich trifft,\nIndem der Sünden Gift\nBei mir in Brust und Adern wütet:\nDie Welt wird mir ein Siech- und Sterbehaus,\nDer Leib muss seine Plagen\nBis zu dem Grabe mit sich tragen.\nAllein die Seele fühlet den stärksten Gift,\nDamit sie angestecket;\nDrum, wenn der Schmerz den Leib des Todes trifft,\nWenn ihr der Kreuzkelch bitter schmecket,\nSo treibt er ihr ein brünstig Seufzen aus.",
+          "pt": "Ó dor, ó miséria que me atingem,\nenquanto o veneno dos pecados\nse enfurece em meu peito e em minhas veias:\no mundo torna-se para mim casa de doença e morte,\no corpo deve levar suas aflições\nconsigo até o túmulo.\nMas a alma sente o mais forte veneno\ncom que foi contaminada;\npor isso, quando a dor atinge o corpo mortal,\nquando o cálice da cruz lhe sabe amargo,\narranca-lhe um suspiro ardente.",
+          "en": "O pain, O misery that strike me,\nwhile the poison of sins\nrages in my breast and veins:\nthe world becomes for me a house of sickness and death,\nthe body must bear its afflictions\nwith it to the grave.\nYet the soul feels the strongest poison\nwith which it is infected;\ntherefore, when pain strikes the mortal body,\nwhen the cup of the cross tastes bitter to it,\nit wrings from it an ardent sigh."
+        },
+        {
+          "title": "Solls ja so sein",
+          "form": "Coral",
+          "voices": "SATB, trompete, oboés, cordas e contínuo",
+          "analysis": "O coral penitencial introduz uma resposta comunitária ao lamento.",
+          "listen": "Ouça a harmonia da conclusão.",
+          "de": "Solls ja so sein,\nDass Straf und Pein\nAuf Sünde folgen müssen,\nSo fahr hie fort\nUnd schone dort\nUnd lass mich hie wohl büßen.",
+          "pt": "Se assim deve ser,\nque castigo e tormento\nse sigam ao pecado,\nprossegue aqui\ne poupa-me lá,\ne permite-me aqui arrepender-me verdadeiramente.",
+          "en": "If it must indeed be so,\nthat punishment and pain\nmust follow sin,\nthen continue here\nand spare me there,\nand let me truly repent here."
+        },
+        {
+          "title": "Ach, lege das Sodom der sündlichen Glieder",
+          "form": "Ária",
+          "voices": "Contralto, oboé solo e contínuo",
+          "analysis": "A oração apresenta a transformação espiritual com a oposição metafórica entre Sodoma e Sião.",
+          "listen": "Escute o diálogo da voz com o oboé.",
+          "de": "Ach, lege das Sodom der sündlichen Glieder,\nWofern es dein Wille, zerstöret darnieder!\nNur schone der Seele und mache sie rein,\nUm vor dir ein heiliges Zion zu sein.",
+          "pt": "Ah, derruba a Sodoma dos membros pecaminosos,\nse for tua vontade, destruindo-a!\nSomente poupa a alma e torna-a pura,\npara que diante de ti seja uma santa Sião.",
+          "en": "Ah, lay low the Sodom of sinful limbs,\nif it is your will, destroy it!\nOnly spare the soul and make it pure,\nthat it may be a holy Zion before you."
+        },
+        {
+          "title": "Hier aber tut des Heilands Hand",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "O texto muda de perspectiva para a força vivificadora de Cristo.",
+          "listen": "Observe a afirmação final.",
+          "de": "Hier aber tut des Heilands Hand\nAuch unter denen Toten Wunder.\nScheint deine Seele gleich erstorben,\nDer Leib geschwächt und ganz verdorben,\nDoch wird uns Jesu Kraft bekannt:\nEr weiß im geistlich Schwachen\nDen Leib gesund, die Seele stark zu machen.",
+          "pt": "Aqui, porém, a mão do Salvador\nfaz maravilhas até entre os mortos.\nAinda que tua alma pareça morta,\no corpo enfraquecido e inteiramente corrompido,\ncontudo conhecemos o poder de Jesus:\nele sabe, no espiritualmente fraco,\ntornar são o corpo e forte a alma.",
+          "en": "Here, however, the Saviour's hand\nworks wonders even among the dead.\nThough your soul seems dead,\nthe body weakened and utterly ruined,\nyet Jesus' power becomes known to us:\nhe knows how, in the spiritually weak,\nto make the body well and the soul strong."
+        },
+        {
+          "title": "Vergibt mir Jesus meine Sünden",
+          "form": "Ária",
+          "voices": "Tenor, oboé, cordas e contínuo",
+          "analysis": "A textura instrumental sustenta a afirmação de confiança no perdão.",
+          "listen": "Compare a expressão com a ária de contralto.",
+          "de": "Vergibt mir Jesus meine Sünden,\nSo wird mir Leib und Seele gesund.\nEr kann die Toten lebend machen\nUnd zeigt sich kräftig in den Schwachen,\nEr hält den längst geschlossnen Bund,\nDass wir im Glauben Hilfe enden.",
+          "pt": "Se Jesus perdoa meus pecados,\ncorpo e alma tornam-se sãos.\nEle pode vivificar os mortos\ne mostra-se poderoso nos fracos,\nguarda a aliança firmada há muito,\npara que na fé encontremos auxílio.",
+          "en": "If Jesus forgives my sins,\nbody and soul become well.\nHe can make the dead alive\nand shows himself mighty in the weak;\nhe keeps the covenant made long ago,\nthat in faith we may find help."
+        },
+        {
+          "title": "Herr Jesu Christ, einiger Trost",
+          "form": "Coral",
+          "voices": "SATB, trompete, oboés, cordas e contínuo",
+          "analysis": "A conclusão é uma oração de entrega e perseverança.",
+          "listen": "Compare o caráter conclusivo com o primeiro coral.",
+          "de": "Herr Jesu Christ, einiger Trost,\nZu dir will ich mich wenden;\nMein Herzleid ist dir wohl bewusst,\nDu kannst und wirst es enden.\nIn deinen Willen seis gestellt,\nMach's, lieber Gott, wie dir's gefällt:\nDein bleib und will ich bleiben.",
+          "pt": "Senhor Jesus Cristo, único consolo,\na ti quero recorrer;\nbem conheces a dor de meu coração,\npodes e hás de pôr-lhe fim.\nSeja tudo entregue à tua vontade,\nfaze, amado Deus, como te apraz:\nsou teu e teu quero permanecer.",
+          "en": "Lord Jesus Christ, only comfort,\nto you I will turn;\nyou know well my heart's grief,\nyou can and will end it.\nLet it be entrusted to your will,\ndo, dear God, as it pleases you:\nI remain yours and wish to remain so."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de referência; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-48-ich-elender-mensch-wer-wird-mich-erloesen/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/48.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — Bachipedia",
+          "url": "https://bachipedia.org/werke/bwv-48-ich-elender-mensch-wer-wird-mich-erloesen/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/56.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — Bachipedia",
+        "url": "https://bachipedia.org/werke/bwv-56-ich-will-den-kreuzstab-gerne-tragen/"
+      }
+    ],
+    "study": {
+      "subtitle": "De bom grado carregarei a cruz",
+      "facts": [
+        [
+          "Primeira execução",
+          "27/10/1726"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Christoph Birkmann; Johann Franck (1653)"
+        ],
+        [
+          "Ocasião",
+          "19º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "De bom grado carregarei a cruz",
+      "overview": [
+        "A cantata para baixo solo apresenta a vida como viagem marítima, a misericórdia como âncora e a chegada ao porto como imagem da esperança cristã.",
+        "O termo Kreuzstab comporta a referência à cruz e ao instrumento de navegação. O coral final reúne a comunidade em torno da metáfora da viagem; a linguagem sobre a morte pertence à devoção histórica."
+      ],
+      "highlight": "Observe as figuras ascendentes da primeira ária, a ondulação do violoncelo no recitativo e o diálogo entre baixo e oboé na segunda ária.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 27/10/1726. O termo Kreuzstab comporta a referência à cruz e ao instrumento de navegação. O coral final reúne a comunidade em torno da metáfora da viagem; a linguagem sobre a morte pertence à devoção histórica."
+        ],
+        [
+          "Bíblia",
+          "Mateus 9:1–8; Isaías 40:31; Hebreus 13:5; Apocalipse 21:4."
+        ],
+        [
+          "Forma",
+          "Ária, Recitativo acompanhado, Ária, Recitativo e arioso, Coral. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Baixo solo, SATB no coral final, dois oboés, taille, cordas, violoncelo e contínuo."
+        ],
+        [
+          "Escuta",
+          "Observe as figuras ascendentes da primeira ária, a ondulação do violoncelo no recitativo e o diálogo entre baixo e oboé na segunda ária."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ich will den Kreuzstab gerne tragen",
+          "form": "Ária",
+          "voices": "Baixo, oboés, taille, cordas e contínuo",
+          "analysis": "A linha vocal expressa o peso da cruz e a perspectiva da consolação.",
+          "listen": "Compare os motivos iniciais com as frases sobre as lágrimas enxugadas.",
+          "de": "Ich will den Kreuzstab gerne tragen,\nEr kömmt von Gottes lieber Hand,\nDer führet mich nach meinen Plagen\nZu Gott, in das gelobte Land.\nDa leg ich den Kummer auf einmal ins Grab,\nDa wischt mir die Tränen mein Heiland selbst ab.",
+          "pt": "De bom grado carregarei a cruz,\nela vem da amorosa mão de Deus,\nque após minhas aflições me conduz\na Deus, à terra prometida.\nAli depositarei de uma vez a tristeza no túmulo,\nali meu próprio Salvador enxugará minhas lágrimas.",
+          "en": "I will gladly carry the cross-staff,\nit comes from God's loving hand,\nwhich after my afflictions leads me\nto God, into the promised land.\nThere I shall lay grief in the grave once and for all,\nthere my Saviour himself will wipe away my tears."
+        },
+        {
+          "title": "Mein Wandel auf der Welt",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, violoncelo e contínuo",
+          "analysis": "A figuração do violoncelo evoca as ondas da viagem e cessa quando se alcança a cidade.",
+          "listen": "Ouça o movimento ondulante e a mudança em «So tret ich aus dem Schiff».",
+          "de": "Mein Wandel auf der Welt\nIst einer Schiffahrt gleich:\nBetrübnis, Kreuz und Not\nSind Wellen, welche mich bedecken\nUnd auf den Tod\nMich täglich schrecken;\nMein Anker aber, der mich hält,\nIst die Barmherzigkeit,\nWomit mein Gott mich oft erfreut.\nDer rufet so zu mir:\nIch bin bei dir,\nIch will dich nicht verlassen noch versäumen!\nUnd wenn das wütenvolle Schäumen\nSein Ende hat,\nSo tret ich aus dem Schiff in meine Stadt,\nDie ist das Himmelreich,\nWohin ich mit den Frommen\nAus vielem Trübsal werde kommen.",
+          "pt": "Minha caminhada pelo mundo\né semelhante a uma viagem marítima:\ntristeza, cruz e aflição\nsão ondas que me cobrem\ne diariamente\nme assustam até a morte;\nmas minha âncora, que me sustenta,\né a misericórdia\ncom que meu Deus tantas vezes me alegra.\nEle assim me chama:\nestou contigo,\nnão te abandonarei nem te negligenciarei!\nE quando a espuma enfurecida\nchegar ao fim,\nsairei do navio para minha cidade,\nque é o reino dos céus,\naonde com os piedosos\nchegarei após muita tribulação.",
+          "en": "My journey through the world\nis like a voyage by sea:\nsorrow, cross and distress\nare waves that cover me\nand daily\nfrighten me to death;\nbut my anchor, which holds me,\nis the mercy\nwith which my God often gladdens me.\nHe calls to me thus:\nI am with you,\nI will not forsake or neglect you!\nAnd when the raging foam\nhas come to an end,\nI shall step from the ship into my city,\nwhich is the kingdom of heaven,\nwhere with the devout\nI shall arrive out of much tribulation."
+        },
+        {
+          "title": "Endlich, endlich wird mein Joch",
+          "form": "Ária",
+          "voices": "Baixo, oboé solo e contínuo",
+          "analysis": "O caráter mais leve e a figuração do oboé correspondem à imagem de renovação das forças.",
+          "listen": "Compare a energia desta ária à primeira.",
+          "de": "Endlich, endlich wird mein Joch\nWieder von mir weichen müssen.\nDa krieg ich in dem Herren Kraft,\nDa hab ich Adlers Eigenschaft,\nDa fahr ich auf von dieser Erden\nUnd laufe sonder matt zu werden.\nO gescheh es heute noch!",
+          "pt": "Enfim, enfim meu jugo\nterá de afastar-se de mim.\nEntão recebo força no Senhor,\nentão tenho as qualidades da águia,\nentão elevo-me desta terra\ne corro sem me cansar.\nOh, que isso aconteça ainda hoje!",
+          "en": "At last, at last my yoke\nwill have to depart from me.\nThen I gain strength in the Lord,\nthen I have the nature of an eagle,\nthen I rise up from this earth\nand run without growing weary.\nO, may it happen this very day!"
+        },
+        {
+          "title": "Ich stehe fertig und bereit",
+          "form": "Recitativo e arioso",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A segunda metade retoma o texto e material musical da abertura, ligando a expectativa do porto ao consolo.",
+          "listen": "Reconheça o retorno das palavras «Da leg ich den Kummer».",
+          "de": "Ich stehe fertig und bereit,\nDas Erbe meiner Seligkeit\nMit Sehnen und Verlangen\nVon Jesus Händen zu empfangen.\nWie wohl wird mir geschehn,\nWenn ich den Port der Ruhe werde sehn.\nDa leg ich den Kummer auf einmal ins Grab,\nDa wischt mir die Tränen mein Heiland selbst ab.",
+          "pt": "Estou preparado e disposto\na receber a herança de minha bem-aventurança,\ncom saudade e desejo,\ndas mãos de Jesus.\nQuanto bem me acontecerá\nquando contemplar o porto do repouso.\nAli depositarei de uma vez a tristeza no túmulo,\nali meu próprio Salvador enxugará minhas lágrimas.",
+          "en": "I stand prepared and ready\nto receive the inheritance of my blessedness,\nwith yearning and longing,\nfrom Jesus' hands.\nHow well it will be with me\nwhen I behold the haven of rest.\nThere I shall lay grief in the grave once and for all,\nthere my Saviour himself will wipe away my tears."
+        },
+        {
+          "title": "Komm, o Tod, du Schlafes Bruder",
+          "form": "Coral",
+          "voices": "SATB, oboé, taille, cordas e contínuo",
+          "analysis": "O hino de Franck conclui a metáfora marítima com a imagem do porto seguro.",
+          "listen": "Compare a conclusão coral com a voz solista da primeira ária.",
+          "de": "Komm, o Tod, du Schlafes Bruder,\nKomm und führe mich nur fort;\nLöse meines Schiffleins Ruder,\nBringe mich an sichern Port!\nEs mag, wer da will, dich scheuen,\nDu kannst mich vielmehr erfreuen;\nDenn durch dich komm ich herein\nZu dem schönsten Jesulein.",
+          "pt": "Vem, ó morte, irmã do sono,\nvem e conduz-me adiante;\nsolta o leme de minha pequena embarcação,\nleva-me a porto seguro!\nTema-te quem quiser,\ntu antes podes alegrar-me;\npois por ti chego\njunto do formosíssimo Jesus.",
+          "en": "Come, O death, brother of sleep,\ncome and lead me onward;\nrelease the rudder of my little ship,\nbring me to a safe harbour!\nWhoever wishes may fear you,\nyou can rather gladden me;\nfor through you I enter\ninto the presence of dearest Jesus."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de referência; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-56-ich-will-den-kreuzstab-gerne-tragen/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/56.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — Bachipedia",
+          "url": "https://bachipedia.org/werke/bwv-56-ich-will-den-kreuzstab-gerne-tragen/"
+        }
+      ]
+    }
+  }
+]
