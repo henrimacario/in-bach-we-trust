@@ -114,6 +114,17 @@ with sync_playwright() as p:
     assert len({w["id"] for w in catalog}) == len(catalog), "BWV duplicado"
     studies = [w for w in catalog if w.get("study")]
     assert len(studies) >= 26, "Regressão no acervo editorial"
+    coverage_response = page.request.get(BASE + "acervo-status.json")
+    assert coverage_response.ok
+    coverage = coverage_response.json()
+    assert coverage["catalogued"] == len(catalog)
+    assert coverage["studies_preliminary"] == len(studies)
+    assert coverage["movements"] == sum(len(work["study"]["movements"]) for work in studies)
+    assert {work["id"] for work in coverage["pending"]} == {
+        work["id"] for work in catalog if not work.get("study")
+    }
+    batch_ids = set(coverage["batch_ids"])
+    assert batch_ids <= {work["id"] for work in studies if work["status"] == "draft"}
     for w in studies:
         study = w["study"]
         assert all(study.get(key) for key in ["subtitle", "facts", "overview_title", "overview", "highlight", "sections", "movements", "recordings", "sources"]), w["id"]
@@ -123,10 +134,20 @@ with sync_playwright() as p:
         expect(page.locator("#detail")).to_be_visible()
         page.get_by_role("tab", name="Texto & tradução", exact=True).click()
         expect(page.locator(".anatomy button")).to_have_count(len(study["movements"]))
-        for n in range(len(study["movements"])):
+        poems = page.locator(".poem-box .poem")
+        for n, movement in enumerate(study["movements"]):
             page.locator(".anatomy button").nth(n).click()
-            assert page.locator(".poem-box .poem").first.inner_text().strip()
-            assert page.locator(".poem-box .poem").nth(1).inner_text().strip()
+            if w["id"] in batch_ids:
+                expect(poems.first).to_have_text(movement["de"])
+                expect(poems.nth(1)).to_have_text(movement["pt"])
+            else:
+                assert poems.first.inner_text().strip()
+                assert poems.nth(1).inner_text().strip()
+        if w["id"] in batch_ids:
+            language = page.get_by_label("Idioma da tradução")
+            language.select_option("en")
+            expect(poems.nth(1)).to_have_text(study["movements"][-1]["en"])
+            language.select_option("pt")
         print(f"BWV {w['id']}: ficha e {len(study['movements'])} movimentos navegáveis", flush=True)
     assert {16:6,41:6,64:8,121:6,133:6,151:5,171:6} == {w["id"]:len(w["study"]["movements"]) for w in studies if w["id"] in [16,41,64,121,133,151,171]}
     print(f"Acervo: {len(studies)}/{len(catalog)} registros com fichas preliminares; integridade estrutural aprovada.", flush=True)

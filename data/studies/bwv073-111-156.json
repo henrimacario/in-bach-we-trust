@@ -1,0 +1,465 @@
+[
+  {
+    "id": 73,
+    "status": "draft",
+    "study": {
+      "subtitle": "«Senhor, como quiseres» no coro e na oração individual · Leipzig, 1724",
+      "facts": [
+        [
+          "Execução",
+          "23/01/1724, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Poeta anônimo; Kaspar Bienemann e Ludwig Helmbold"
+        ],
+        [
+          "Ocasião",
+          "3º domingo após a Epifania"
+        ]
+      ],
+      "overview_title": "Uma oração que atravessa a queixa.",
+      "overview": [
+        "A BWV 73 abre com a primeira estrofe do hino de Kaspar Bienemann. Três intervenções solistas, de tenor, baixo e soprano, põem em palavras o sofrimento e a dificuldade de compreender a vontade divina.",
+        "As duas árias respondem em registros distintos: o tenor pede alegria e ânimo; o baixo encara a morte sob a condição «Senhor, se quiseres». O coral final reúne as vozes em louvor ao Pai, ao Filho e ao Espírito."
+      ],
+      "highlight": "No primeiro movimento, reconheça o retorno do coral sempre que uma voz solista termina de falar.",
+      "sections": [
+        [
+          "1. História",
+          "Bach apresentou a cantata no terceiro domingo após a Epifania, em 23 de janeiro de 1724, no seu primeiro ciclo de Leipzig. O poeta das passagens livres não é identificado. O coral inicial é de Kaspar Bienemann e o final retoma uma estrofe de Von Gott will ich nicht lassen, de Ludwig Helmbold."
+        ],
+        [
+          "2. Bíblia",
+          "Em Mateus 8:1–13, os pedidos de cura do leproso e do centurião ligam confiança e ação divina. A condição «se quiseres» reaparece literalmente na ária de baixo. A imagem da cana frágil no primeiro movimento evoca Isaías 42:3, retomado em Mateus 12:20."
+        ],
+        [
+          "3. Forma",
+          "O coral intercalado com falas solistas dá lugar a uma ária de tenor, um recitativo e uma ária de baixo. A fórmula repetida da primeira e da quarta peças transforma-se progressivamente de pedido em consentimento. A harmonização coral a quatro vozes conclui a obra."
+        ],
+        [
+          "4. Instrumentação",
+          "Oboés e cordas dialogam com as vozes. A parte de trompa do coro de abertura tem alternativa de órgão obrigado em outra versão. A ária de tenor reduz a formação a oboé e contínuo; a de baixo emprega cordas e contínuo."
+        ],
+        [
+          "5. Relações",
+          "A primeira estrofe do hino inicial reaparece como coral de conclusão na BWV 156. O contraste entre a abertura ampla de 1724 e a harmonização final da outra cantata ilumina usos distintos do mesmo texto."
+        ],
+        [
+          "6. Nota editorial",
+          "O texto alemão segue a transcrição comunitária identificada em Fontes & partituras. A transcrição consultada reúne o coral de Bienemann, as inserções de poeta anônimo e o coral de Helmbold. As indicações de vozes entre colchetes são editoriais. As versões em português e inglês são traduções próprias de trabalho. O cotejo integral com uma edição crítica fica pendente."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Herr, wie du willt, so schicks mit mir",
+          "form": "Coral e recitativos",
+          "voices": "Coro SATB; tenor, baixo e soprano solistas; dois oboés, cordas, trompa ou órgão obrigado e contínuo",
+          "analysis": "O coral pauta o diálogo entre a oração coletiva e três falas de desenho livre. Tenor, baixo e soprano percorrem a queixa, o pedido de consolo e a dificuldade de interpretar a vontade divina. O último «Herr, wie du willt!» resume as respostas do coro.",
+          "listen": "Perceba como o retorno da melodia e os breves motivos instrumentais reúnem as intervenções das três vozes.",
+          "pt": "[Coro]\nSenhor, dispõe de mim como quiseres,\nna vida e na morte!\n[Tenor]\nAh, mas ah! Quanto\ntua vontade me faz sofrer!\nMinha vida é alvo da desgraça,\npois a aflição e o desgosto\nme atormentam enquanto vivo,\ne mal na morte minha angústia consente em deixar-me.\n[Coro]\nSó a ti se dirige o meu desejo,\nSenhor, não me deixes perecer!\n[Baixo]\nTu és meu auxílio, consolo e refúgio,\ntu que contas as lágrimas dos aflitos\ne não quebras de todo sua confiança,\nessa cana frágil;\ne, pois que me escolheste,\npronuncia uma palavra de consolo e alegria!\n[Coro]\nConserva-me apenas em teu favor;\nno mais, como quiseres, dá-me paciência,\npois tua vontade é a melhor.\n[Soprano]\nTua vontade, de fato, é um livro selado,\nem que a sabedoria humana nada percebe;\na bênção muitas vezes nos parece maldição,\na correção, um castigo irado,\ne o repouso que no sono da morte\num dia nos destinaste\nparece-nos uma entrada no inferno.\nMas teu Espírito nos liberta desse erro\ne mostra que tua vontade é salutar para nós.\n[Coro]\nSenhor, como quiseres!",
+          "en": "[Choir]\nLord, deal with me as you will,\nin life and in death!\n[Tenor]\nAh, but ah! How much\nyour will makes me suffer!\nMy life is the target of misfortune,\nfor grief and vexation\ntorment me while I live,\nand even in death my distress scarcely lets me go.\n[Choir]\nMy longing is for you alone;\nLord, do not let me perish!\n[Bass]\nYou are my helper, comfort and refuge,\nyou who count the tears of the afflicted\nand do not altogether break their trust,\nthat frail reed;\nand since you have chosen me,\nspeak a word of comfort and joy!\n[Choir]\nOnly keep me in your favour;\nas for the rest, as you will, give me patience,\nfor your will is best.\n[Soprano]\nYour will indeed is a sealed book\nin which human wisdom perceives nothing;\nblessing often seems a curse to us,\ncorrection a punishment dealt in anger,\nand the repose that in the sleep of death\nyou once appointed for us\nseems a doorway to hell.\nBut your Spirit frees us from this error\nand shows that your will is good for us.\n[Choir]\nLord, as you will!",
+          "de": "[Chor]\nHerr, wie du willt, so schick's mit mir\nIm Leben und im Sterben!\n[Tenor]\nAch! aber ach! wieviel\nLäßt mich dein Wille leiden!\nMein Leben ist des Unglücks Ziel,\nDa Jammer und Verdruss\nMich lebend foltern muss,\nUnd kaum will meine Not im Sterben von mir scheiden.\n[Chor]\nAllein zu dir steht mein Begier,\nHerr, lass mich nicht verderben!\n[Bass]\nDu bist mein Helfer, Trost und Hort,\nSo der Betrübten Tränen zählet\nUnd ihre Zuversicht,\nDas schwache Rohr, nicht gar zerbricht;\nUnd weil du mich erwählet,\nSo sprich ein Trost- und Freudenwort!\n[Chor]\nErhalt mich nur in deiner Huld,\nSonst wie du willt, gib mir Geduld,\nDenn dein Will ist der beste.\n[Sopran]\nDein Wille zwar ist ein versiegelt Buch,\nDa Menschenweisheit nichts vernimmt;\nDer Segen scheint uns oft ein Fluch,\nDie Züchtigung ergrimmte Strafe,\nDie Ruhe, so du in dem Todesschlafe\nUns einst bestimmt,\nEin Eingang zu der Hölle.\nDoch macht dein Geist uns dieses Irrtums frei\nund zeigt, dass uns dein Wille heilsam sei.\n[Chor]\nHerr, wie du willt!"
+        },
+        {
+          "title": "Ach senke doch den Geist der Freuden",
+          "form": "Ária",
+          "voices": "Tenor, oboé e contínuo",
+          "analysis": "A escrita a duas linhas melódicas individualiza a prece. A referência ao abatimento, no centro do texto, dá sentido ao pedido inicial de alegria sem apagar sua fragilidade.",
+          "listen": "Siga o oboé quando ele antecede a voz e quando o tenor retoma o pedido ao coração.",
+          "pt": "Ah, infunde no coração\no espírito de alegria!\nMuitas vezes, em mim, enfermo de espírito,\na alegria e a esperança vacilam\ne ficam tomadas de temor.",
+          "en": "Ah, sink the spirit of joy\ninto my heart!\nOften in me, who am sick in spirit,\ngladness and hope waver\nand grow fainthearted.",
+          "de": "Ach senke doch den Geist der Freuden\nDem Herzen ein!\nEs will oft bei mir geistlich Kranken\nDie Freudigkeit und Hoffnung wanken\nUnd zaghaft sein."
+        },
+        {
+          "title": "Ach, unser Wille bleibt verkehrt",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A declamação alterna teimosia e desânimo antes de apresentar a entrega como algo aprendido. A frase interrompida em «Und sagt» prepara a oração do mesmo baixo.",
+          "listen": "Ouça como o recitativo encaminha a frase seguinte em vez de encerrar o pensamento.",
+          "pt": "Ah, nossa vontade continua desviada,\nora teimosa, ora abatida,\ne nunca quer lembrar-se da morte;\nsó o cristão, instruído pelo Espírito de Deus,\naprende a entregar-se à vontade divina\ne diz:",
+          "en": "Ah, our will remains wayward,\nnow defiant, now fainthearted;\nit never wishes to think of dying.\nOnly a Christian, taught by the Spirit of God,\nlearns to sink into God's will\nand says:",
+          "de": "Ach, unser Wille bleibt verkehrt,\nBald trotzig, bald verzagt,\nDes Sterbens will er nie gedenken;\nAllein ein Christ, in Gottes Geist gelehrt,\nLernt sich in Gottes Willen senken\nUnd sagt:"
+        },
+        {
+          "title": "Herr, so du willt",
+          "form": "Ária",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "Três estrofes convertem a mesma condição em consentimento diante da dor, da sepultura e dos sinos fúnebres. O acompanhamento diferencia os quadros sem desfazer a unidade da fórmula que os abre.",
+          "listen": "Compare as três entradas de «Herr, so du willt» e escute a pontuação breve das cordas na imagem dos sinos fúnebres.",
+          "pt": "Senhor, se quiseres,\nespremam, dores da morte,\nos suspiros do coração,\ncontanto que minha prece valha diante de ti.\nSenhor, se quiseres,\ndeposita meus membros\nno pó e nas cinzas,\nesta imagem de pecado tão corrompida.\nSenhor, se quiseres,\ndobrem, sinos fúnebres;\neu sigo sem temor,\nminha aflição enfim se aquietou.",
+          "en": "Lord, if you will,\npress, you pains of death,\nthe sighs out of my heart,\nif only my prayer avails before you.\nLord, if you will,\nlay my limbs down\nin dust and ashes,\nthis most corrupted image of sin.\nLord, if you will,\ntoll, you funeral bells;\nI follow unafraid,\nmy sorrow is now stilled.",
+          "de": "Herr, so du willt,\nSo presst, ihr Todesschmerzen,\nDie Seufzer aus dem Herzen,\nWenn mein Gebet nur vor dir gilt.\nHerr, so du willt,\nSo lege meine Glieder\nIn Staub und Asche nieder,\nDies höchst verderbte Sündenbild,\nHerr, so du willt,\nSo schlagt, ihr Leichenglocken,\nIch folge unerschrocken,\nMein Jammer ist nunmehr gestillt."
+        },
+        {
+          "title": "Das ist des Vaters Wille",
+          "form": "Coral",
+          "voices": "Coro SATB, oboés, cordas, trompa e contínuo",
+          "analysis": "A estrofe passa da vontade do Pai à graça obtida pelo Filho e ao governo do Espírito. A textura compacta a quatro vozes substitui o diálogo fragmentado da abertura por uma confissão coletiva.",
+          "listen": "Escute a melodia no soprano e acompanhe a cadência de louvor que encerra a estrofe.",
+          "pt": "Esta é a vontade do Pai,\nque nos criou;\nseu Filho conquistou\na plenitude dos bens e da graça;\ne Deus, o Espírito Santo,\nrege-nos na fé\ne leva-nos ao reino dos céus.\nA ele sejam louvor, honra e glória!",
+          "en": "This is the will of the Father\nwho created us;\nhis Son has won\nthe fullness of good and grace;\nand God the Holy Spirit\ngoverns us in faith\nand leads us to the kingdom of heaven.\nTo him be praise, honour and glory!",
+          "de": "Das ist des Vaters Wille,\nDer uns erschaffen hat;\nSein Sohn hat Guts die Fülle\nErworben und Genad;\nAuch Gott der Heilge Geist\nIm Glauben uns regieret,\nZum Reich des Himmels führet.\nIhm sei Lob Ehr und Preis!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Monteverdi Choir e English Baroque Soloists · John Eliot Gardiner",
+          "description": "Registro da interpretação vocal nos cinco movimentos, em Bach 333 (disco 15). Referência discográfica.",
+          "url": "https://github.com/ICMD/tonal-disc-catalog-en/blob/75911b3e63c9c63842b49c0166f0fce45317cabb/discs/6f/22/4c60c7732589988ccb6cafbd2071.tmd"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Marek Jasiok – transcrição comunitária consultada do libreto histórico e da formação",
+          "url": "https://github.com/marekjasiok/bach-cantatas/blob/512512b3a3c3299946caa75c960a7054190cba4f/data/nodes/73.yaml"
+        },
+        {
+          "title": "Walter F. Bischof – referência para cotejo do libreto e da formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/73.html"
+        },
+        {
+          "title": "Music21 – parte musical consultada do coral BWV 73/5; o texto sob as notas corresponde a outra estrofe",
+          "url": "https://github.com/cuthbertLab/music21/blob/40e95ae567fe8b8e35317447dc74d5cdbb2fb83d/music21/corpus/bach/bwv73.5.mxl"
+        },
+        {
+          "title": "Tonal Disc Catalog – registro da interpretação de Gardiner, Bach 333, disco 15",
+          "url": "https://github.com/ICMD/tonal-disc-catalog-en/blob/75911b3e63c9c63842b49c0166f0fce45317cabb/discs/6f/22/4c60c7732589988ccb6cafbd2071.tmd"
+        },
+        {
+          "title": "IMSLP – referência ao índice de edições da partitura integral",
+          "url": "https://imslp.org/wiki/Herr,_wie_du_willt,_so_schick%27s_mit_mir,_BWV_73_(Bach,_Johann_Sebastian)"
+        }
+      ]
+    }
+  },
+  {
+    "id": 111,
+    "status": "draft",
+    "study": {
+      "subtitle": "A vontade de Deus como confiança em vida e na morte · Leipzig, 1725",
+      "facts": [
+        [
+          "Execução",
+          "21/01/1725, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Albrecht da Prússia (hino); adaptação interna anônima"
+        ],
+        [
+          "Ocasião",
+          "3º domingo após a Epifania"
+        ]
+      ],
+      "overview_title": "Os passos corajosos da confiança.",
+      "overview": [
+        "Bach põe o hino «Was mein Gott will» no início e no fim de uma cantata coral do segundo ciclo de Leipzig. O poeta anônimo transforma as estrofes internas em árias e recitativos.",
+        "O contraste musical mais nítido vai da voz de baixo com contínuo ao dueto de contralto e tenor com cordas. Entre esses momentos, a fuga de Jonas serve de contraponto à confiança enunciada no coral."
+      ],
+      "highlight": "Ouça como a confiança proclamada pelo coro no início reaparece no movimento resoluto do dueto.",
+      "sections": [
+        [
+          "1. História",
+          "A cantata foi executada em Leipzig em 21 de janeiro de 1725. As estrofes exteriores do hino atribuído a Albrecht da Prússia conservam sua forma, ao passo que o centro da obra reelabora o conteúdo do hino para as vozes solistas."
+        ],
+        [
+          "2. Bíblia",
+          "A leitura de Mateus 8:1–13 recorda a cura do leproso e a confiança do centurião. O recitativo de contralto acrescenta Jonas fugindo de Deus (Jonas 1:3) e a imagem dos cabelos contados (Mateus 10:30), testemunhos do Deus de quem não se pode esconder e em quem se pode confiar."
+        ],
+        [
+          "3. Forma",
+          "A fantasia coral introduz o hino em textura ampla. A sequência ária, recitativo, dueto e recitativo acompanhado muda a perspectiva para a oração individual. No fim, a mesma melodia é harmonizada a quatro vozes."
+        ],
+        [
+          "4. Instrumentação",
+          "Dois oboés, cordas e contínuo acompanham o coro. A ária de baixo é sustentada pelo contínuo. O dueto tem cordas e o último recitativo é acompanhado pelos dois oboés, que distinguem sua súplica do recitativo seco anterior."
+        ],
+        [
+          "5. Relações",
+          "O hino da BWV 111 volta no coral final da BWV 72, composta para a mesma ocasião litúrgica. Na BWV 111, ele cria a moldura entre a fantasia inicial e o coral simples; na BWV 72, concentra em uma estrofe a resposta à pregação musical precedente."
+        ],
+        [
+          "6. Nota editorial",
+          "O texto alemão segue a transcrição comunitária identificada em Fontes & partituras. A transcrição consultada reúne as estrofes do hino atribuído a Albrecht da Prússia e as passagens internas de adaptação anônima. As versões em português e inglês são traduções próprias de trabalho. O cotejo integral com uma edição crítica fica pendente."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Was mein Gott will, das g'scheh allzeit",
+          "form": "Fantasia coral",
+          "voices": "Coro SATB, dois oboés, cordas e contínuo",
+          "analysis": "O soprano expõe a melodia do hino em valores longos; as outras vozes articulam o texto em uma trama mais móvel. Os episódios instrumentais separam e ligam as frases, dando proporção à exposição do coral.",
+          "listen": "Localize as entradas pausadas da melodia no soprano entre a atividade dos outros naipes e do conjunto instrumental.",
+          "pt": "Que aconteça sempre o que meu Deus quer;\nsua vontade é a melhor.\nEstá pronto a socorrer aqueles\nque nele creem firmemente.\nO bom Deus socorre na aflição\ne disciplina com medida.\nQuem confia em Deus e nele edifica firmemente,\nele não abandonará.",
+          "en": "May what my God wills always come to pass;\nhis will is best.\nHe stands ready to help those\nwho firmly believe in him.\nThe gracious God helps in distress\nand disciplines with moderation.\nWhoever trusts God and builds firmly upon him,\nhe will not forsake.",
+          "de": "Was mein Gott will, das g'scheh allzeit,\nSein Will, der ist der beste;\nZu helfen den'n er ist bereit,\nDie an ihn gläuben feste.\nEr hilft aus Not, der fromme Gott,\nUnd züchtiget mit Maßen:\nWer Gott vertraut, fest auf ihn baut,\nDen will er nicht verlassen."
+        },
+        {
+          "title": "Entsetze dich, mein Herze, nicht",
+          "form": "Ária",
+          "voices": "Baixo e contínuo",
+          "analysis": "Depois da fantasia coral, a formação reduzida concentra a escuta na exortação do baixo. A linha vocal passa do apelo ao próprio coração à certeza de que a força humana não pode contrariar a decisão divina.",
+          "listen": "Ouça o diálogo rítmico entre a declamação do cantor e o baixo instrumental.",
+          "pt": "Não te espantes, meu coração;\nDeus é teu consolo e confiança\ne a vida de tua alma.\nSim, àquilo que sua sábia deliberação determinou,\no mundo e o poder humano\nde modo algum podem resistir.",
+          "en": "Do not be alarmed, my heart;\nGod is your comfort and confidence\nand the life of your soul.\nYes, what his wise counsel has determined\nthe world and human power\ncannot possibly withstand.",
+          "de": "Entsetze dich, mein Herze, nicht,\nGott ist dein Trost und Zuversicht\nUnd deiner Seele Leben.\nJa, was sein weiser Rat bedacht,\nDem kann die Welt und Menschenmacht\nUnmöglich widerstreben."
+        },
+        {
+          "title": "O Törichter!",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A fuga de Jonas é contraposta à confiança naquele que conhece os pensamentos humanos. A advertência inicial abre espaço à bem-aventurança de quem escolhe a proteção divina.",
+          "listen": "Observe a passagem da censura «O Törichter!» à esperança e à paciência das últimas palavras.",
+          "pt": "Ó insensato que se afasta de Deus\ne, como Jonas, foge de sua presença!\nTambém nossos pensamentos lhe são manifestos,\ne os cabelos de nossa cabeça\nele os contou.\nFeliz aquele que escolhe essa proteção\ncom a confiança da fé,\npara contemplar sua decisão e palavra\ncom esperança e paciência.",
+          "en": "O foolish one who withdraws from God\nand flees his presence like Jonah!\nOur thoughts too are manifest to him,\nand the hairs of our heads\nhe has counted.\nBlessed is the one who chooses this protection\nin faithful trust,\nto look upon his decree and word\nwith hope and patience.",
+          "de": "O Törichter! der sich von Gott entzieht\nUnd wie ein Jonas dort\nVor Gottes Angesichte flieht;\nAuch unser Denken ist ihm offenbar,\nUnd unsers Hauptes Haar\nHat er gezählet.\nWohl dem, der diesen Schutz erwählet\nIm gläubigen Vertrauen,\nAuf dessen Schluss und Wort\nMit Hoffnung und Geduld zu schauen."
+        },
+        {
+          "title": "So geh ich mit beherzten Schritten",
+          "form": "Dueto",
+          "voices": "Contralto, tenor, cordas e contínuo",
+          "analysis": "As duas vozes compartilham a confiança diante da morte. O movimento regular das cordas acompanha a imagem dos passos e mantém a determinação mesmo quando o texto menciona a sepultura.",
+          "listen": "Acompanhe a passagem da iniciativa de uma voz para a outra e os trechos em que ambas caminham juntas.",
+          "pt": "Assim caminho com passos corajosos,\nmesmo quando Deus me conduz à sepultura.\nDeus registrou os dias;\nassim, quando sua mão me tocar,\na amargura da morte será dissipada.",
+          "en": "Thus I go with courageous steps,\neven when God leads me to the grave.\nGod has written down the days;\nthus, when his hand touches me,\nthe bitterness of death will be driven away.",
+          "de": "So geh ich mit beherzten Schritten,\nAuch wenn mich Gott zum Grabe führt.\nGott hat die Tage aufgeschrieben,\nSo wird, wenn seine Hand mich rührt,\nDes Todes Bitterkeit vertrieben."
+        },
+        {
+          "title": "Drum wenn der Tod zuletzt den Geist",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano, dois oboés e contínuo",
+          "analysis": "A presença dos oboés distingue esta oração do recitativo seco anterior. À imagem do travesseiro de morte como campo de batalha segue-se o desejo de vencer pela fé e a exclamação final.",
+          "listen": "Escute como os oboés enquadram a súplica e como a última exclamação muda o sentido da imagem do combate.",
+          "pt": "Portanto, quando a morte enfim arrancar o espírito\ncom violência de seu corpo,\nrecebe-o, Deus, em tuas mãos fiéis de pai!\nQuando o diabo, a morte e o pecado me combaterem\ne o travesseiro do meu leito de morte\ntiver de se tornar campo de batalha,\nsocorre-me, para que em ti minha fé triunfe!\nÓ fim bem-aventurado e desejado!",
+          "en": "Therefore, when death at last tears the spirit\nby force from its body,\nreceive it, God, into your faithful fatherly hands!\nWhen devil, death and sin wage war against me\nand the pillow of my deathbed\nmust become a battlefield,\nhelp me, that in you my faith may triumph!\nO blessed, longed-for end!",
+          "de": "Drum wenn der Tod zuletzt den Geist\nNoch mit Gewalt aus seinem Körper reißt,\nSo nimm ihn, Gott, in treue Vaterhände!\nWenn Teufel, Tod und Sünde mich bekriegt\nUnd meine Sterbekissen\nEin Kampfplatz werden müssen,\nSo hilf, damit in dir mein Glaube siegt!\nO seliges, gewünschtes Ende!"
+        },
+        {
+          "title": "Noch eins, Herr, will ich bitten dich",
+          "form": "Coral",
+          "voices": "Coro SATB, oboés, cordas e contínuo",
+          "analysis": "A estrofe final põe na boca do coro um último pedido de perseverança. A melodia da fantasia inicial volta em frases compactas e o «Amen» encerra a oração com assentimento alegre.",
+          "listen": "Reconheça a melodia do primeiro movimento na harmonização a quatro vozes e escute a cadência do «Amen».",
+          "pt": "Mais uma coisa, Senhor, quero pedir-te;\nnão ma negarás:\nquando o espírito maligno me atacar,\nnão me deixes desanimar.\nSocorre, refreia e defende, ó Deus, meu Senhor,\npara honra de teu nome.\nA quem o deseja, será concedido;\npor isso digo alegremente: Amém.",
+          "en": "One more thing, Lord, I wish to ask you;\nyou will not deny it to me:\nwhen the evil spirit assails me,\ndo not let me lose courage.\nHelp, restrain and defend, O God, my Lord,\nto the honour of your name.\nWhoever desires this shall receive it;\ntherefore I say joyfully: Amen.",
+          "de": "Noch eins, Herr, will ich bitten dich,\nDu wirst mir's nicht versagen:\nWenn mich der böse Geist anficht,\nLass mich doch nicht verzagen.\nHilf, steur und wehr, ach Gott, mein Herr,\nZu Ehren deinem Namen.\nWer das begehrt, dem wird's gewährt;\nDrauf sprech ich fröhlich: Amen."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Monteverdi Choir e English Baroque Soloists · John Eliot Gardiner",
+          "description": "Registro da interpretação vocal dos seis movimentos, em Bach 333 (disco 27). Referência discográfica.",
+          "url": "https://github.com/ICMD/tonal-disc-catalog-en/blob/75911b3e63c9c63842b49c0166f0fce45317cabb/discs/49/f1/edda977ba0cdc0683522b86a3a63.tmd"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Marek Jasiok – transcrição comunitária consultada do libreto histórico e da formação",
+          "url": "https://github.com/marekjasiok/bach-cantatas/blob/512512b3a3c3299946caa75c960a7054190cba4f/data/nodes/111.yaml"
+        },
+        {
+          "title": "Walter F. Bischof – referência para cotejo do libreto e da formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/111.html"
+        },
+        {
+          "title": "Music21 – transcrição consultada da harmonização do coral BWV 111/6, sem letra",
+          "url": "https://github.com/cuthbertLab/music21/blob/40e95ae567fe8b8e35317447dc74d5cdbb2fb83d/music21/corpus/bach/bwv111.6.mxl"
+        },
+        {
+          "title": "Tonal Disc Catalog – registro da interpretação de Gardiner, Bach 333, disco 27",
+          "url": "https://github.com/ICMD/tonal-disc-catalog-en/blob/75911b3e63c9c63842b49c0166f0fce45317cabb/discs/49/f1/edda977ba0cdc0683522b86a3a63.tmd"
+        },
+        {
+          "title": "IMSLP – referência ao índice de edições da partitura integral",
+          "url": "https://imslp.org/wiki/Was_mein_Gott_will,_das_g%27scheh_allzeit,_BWV_111_(Bach,_Johann_Sebastian)"
+        }
+      ]
+    }
+  },
+  {
+    "id": 156,
+    "status": "draft",
+    "study": {
+      "subtitle": "Do oboé solista à oração pelo fim bem-aventurado · Leipzig, 1729?",
+      "facts": [
+        [
+          "Execução",
+          "Provavelmente 23/01/1729, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Picander; Johann Hermann Schein; Kaspar Bienemann"
+        ],
+        [
+          "Ocasião",
+          "3º domingo após a Epifania"
+        ]
+      ],
+      "overview_title": "A saúde do corpo e a saúde da alma.",
+      "overview": [
+        "Uma sinfonia de oboé abre a BWV 156 antes que o tenor anuncie estar com um pé na sepultura. O soprano interpõe uma oração em versos de coral, de modo que a preparação para morrer e o pedido de socorro são ouvidos simultaneamente.",
+        "As árias e os recitativos não reduzem a cura à recuperação física. O segundo recitativo de baixo pede que a alma permaneça sã ainda que o corpo recobre o vigor. O coral final põe esse desejo sob a fórmula «Senhor, como quiseres»."
+      ],
+      "highlight": "Compare o oboé solista da sinfonia com sua participação na ária de contralto. No segundo movimento, siga alternadamente o tenor e o coral do soprano.",
+      "sections": [
+        [
+          "1. História",
+          "A cantata pertence ao conjunto de textos publicados por Picander em 1728 para o ano litúrgico seguinte. A apresentação em Leipzig em 23 de janeiro de 1729 é uma hipótese de datação. A data da estreia permanece incerta."
+        ],
+        [
+          "2. Bíblia",
+          "Mateus 8:1–13 narra duas curas e apresenta o pedido «Senhor, se quiseres». A cantata transforma a súplica em oração que admite tanto a cura como a morte. A frase «já pus minha casa em ordem» remete à advertência a Ezequias em Isaías 38:1 e 2 Reis 20:1."
+        ],
+        [
+          "3. Forma",
+          "A sinfonia é o único movimento inteiramente instrumental. Seguem-se ária com coral, recitativo de baixo, ária de contralto, segundo recitativo de baixo e coral SATB. O tenor tem o texto livre de Picander no segundo movimento; o soprano canta a estrofe de Johann Hermann Schein. O coral final usa a primeira estrofe de Kaspar Bienemann."
+        ],
+        [
+          "4. Instrumentação",
+          "Oboé, dois violinos, viola e contínuo formam o conjunto. O oboé recebe uma parte solista na abertura e volta à frente da textura na quarta peça, ao lado do violino e da voz de contralto."
+        ],
+        [
+          "5. Relações",
+          "A melodia luminosa da sinfonia relaciona-se com o Largo do Concerto para cravo BWV 1056, em outro tom. A direção do reaproveitamento e a reconstrução de um eventual concerto anterior não precisam ser pressupostas para ouvir a relação. O coral final também abre a BWV 73."
+        ],
+        [
+          "6. Nota editorial",
+          "O texto alemão segue a transcrição comunitária identificada em Fontes & partituras. A transcrição consultada reúne o texto de Picander e os corais de Schein e Bienemann. As indicações entre colchetes distinguem as partes vocais simultâneas do segundo movimento. As versões em português e inglês são traduções próprias de trabalho. O cotejo integral com uma edição crítica fica pendente."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Sinfonia (Adagio)",
+          "voices": "Oboé solista, cordas e contínuo",
+          "analysis": "A linha ornamental do oboé tem tempo para respirar sobre o acompanhamento regular das cordas. A ausência de texto permite escutar a estabilidade do conjunto antes que o tenor nomeie a condição do corpo.",
+          "listen": "Ouça a diferença entre a pulsação do acompanhamento e as inflexões da linha do oboé.",
+          "pt": "[Música instrumental. Sem texto cantado.]",
+          "en": "[Instrumental music. No sung text.]",
+          "de": "[Instrumentalmusik. Kein gesungener Text.]"
+        },
+        {
+          "title": "Ich steh mit einem Fuß im Grabe",
+          "form": "Ária com coral",
+          "voices": "Tenor, soprano, cordas e contínuo",
+          "analysis": "A fala em primeira pessoa do tenor e a melodia mais estável do coral de soprano ocupam planos simultâneos. O coral responde ao temor de morrer com pedidos de consolo, de modo que nenhuma das duas linhas esgota sozinha o sentido do movimento.",
+          "listen": "Identifique primeiro «Ich steh» no tenor; depois procure o desenho do coral que o soprano sustenta sobre as outras linhas.",
+          "pt": "[Tenor] Estou com um pé na sepultura,\n[Soprano] Dispõe de mim, Deus, segundo tua bondade,\n[Tenor] logo o corpo enfermo cairá nela.\n[Soprano] Socorre-me em meus sofrimentos,\n[Tenor] vem, querido Deus, se for do teu agrado;\n[Soprano] o que te peço, não me negues.\n[Tenor] Já pus minha casa em ordem;\n[Soprano] quando minha alma tiver de partir,\n[Soprano] toma-a, Senhor, em tuas mãos.\n[Tenor] Só deixa que meu fim seja bem-aventurado!\n[Soprano] Tudo está bem, se bem acaba.",
+          "en": "[Tenor] I stand with one foot in the grave;\n[Soprano] Deal with me, God, according to your goodness,\n[Tenor] soon my sick body will fall into it.\n[Soprano] Help me in my sufferings,\n[Tenor] come, dear God, if it pleases you;\n[Soprano] do not deny me what I ask of you.\n[Tenor] I have already set my house in order;\n[Soprano] when my soul must depart,\n[Soprano] take it, Lord, into your hands.\n[Tenor] Only let my end be blessed!\n[Soprano] All is well if the end is well.",
+          "de": "[Tenor] Ich steh mit einem Fuß im Grabe,\n[Sopran] Machs mit mir, Gott, nach deiner Güt,\n[Tenor] Bald fällt der kranke Leib hinein,\n[Sopran] Hilf mir in meinen Leiden,\n[Tenor] Komm, lieber Gott, wenn dirs gefällt,\n[Sopran] Was ich dich bitt, versag mir nicht.\n[Tenor] Ich habe schon mein Haus bestellt,\n[Sopran] Wenn sich mein Seel soll scheiden,\n[Sopran] So nimm sie, Herr, in deine Händ.\n[Tenor] Nur lass mein Ende selig sein!\n[Sopran] Ist alles gut, wenn gut das End."
+        },
+        {
+          "title": "Mein Angst und Not",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O baixo reconhece que vida, morte e aflição estão nas mãos de Deus. A súplica para que a bondade supere a justiça passa à disposição de sofrer, mostrando tensão entre o pedido de alívio e a aceitação da decisão divina.",
+          "listen": "Repare no ponto em que o pedido «Lass deine Güte größer sein» cede à declaração «Ich bin bereit».",
+          "pt": "Minha angústia e aflição,\nminha vida e minha morte\nestão, Deus amado, em tuas mãos;\nassim também voltarás para mim\nteu olhar misericordioso.\nSe quiseres, por meus pecados,\npôr-me num leito de doença,\nmeu Deus, então te peço:\nque tua bondade seja maior do que a justiça.\nMas se determinaste para mim\nque meu sofrimento me consuma,\nestou pronto.\nFaça-se em mim tua vontade;\nnão me poupes e prossegue,\nmas não deixes durar muito minha aflição.\nQuanto mais tempo aqui, mais tarde lá.",
+          "en": "My anguish and distress,\nmy life and my death\nlie, dearest God, in your hands;\nso you will turn towards me\nyour gracious eye as well.\nIf, on account of my sins, you wish\nto lay me on a bed of sickness,\nmy God, then I ask you:\nlet your goodness be greater than justice.\nYet if you have appointed for me\nthat my suffering should consume me,\nI am ready.\nLet your will be done in me;\ndo not spare me, but go on,\nand do not let my distress last long.\nThe longer here, the later there.",
+          "de": "Mein Angst und Not,\nMein Leben und mein Tod\nSteht, liebster Gott, in deinen Händen;\nSo wirst du auch auf mich\nDein gnädig Auge wenden.\nWillst du mich meiner Sünden wegen\nIns Krankenbette legen,\nMein Gott, so bitt ich dich,\nLass deine Güte größer sein als die Gerechtigkeit;\nDoch hast du mich darzu versehn,\nDass mich mein Leiden soll verzehren,\nIch bin bereit,\nDein Wille soll an mir geschehn,\nVerschone nicht und fahre fort,\nLass meine Not nicht lange währen;\nJe länger hier, je später dort."
+        },
+        {
+          "title": "Herr, was du willt, soll mir gefallen",
+          "form": "Ária",
+          "voices": "Contralto, oboé, violino e contínuo",
+          "analysis": "A voz entrega a Deus casos contrastantes — alegria, sofrimento e morte — sobre uma textura em que oboé e violino também se alternam. A repetição da fórmula de assentimento enquadra essa enumeração.",
+          "listen": "Escute como oboé e violino passam os motivos de um ao outro, enquanto a voz articula as breves frases centrais.",
+          "pt": "Senhor, há de agradar-me o que quiseres,\npois tua decisão é a melhor.\nNa alegria,\nno sofrimento,\nna morte, no pedir e no suplicar,\ndeixa que sempre me aconteça,\nSenhor, como quiseres.",
+          "en": "Lord, whatever you will shall please me,\nfor your counsel is best.\nIn joy,\nin suffering,\nin dying, in asking and entreating,\nlet it always come to pass for me,\nLord, as you will.",
+          "de": "Herr, was du willt, soll mir gefallen,\nWeil doch dein Rat am besten gilt.\nIn der Freude,\nIn dem Leide,\nIm Sterben, in Bitten und Flehn\nLass mir allemal geschehn,\nHerr, wie du willt."
+        },
+        {
+          "title": "Und willst du, dass ich nicht soll kranken",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O texto contempla a recuperação física sem encerrar a narrativa nela. A saúde da alma torna-se objeto da oração, e «mein Trost und meines Herzens Teil» encontra seu sentido pleno ainda diante da possibilidade de definhamento.",
+          "listen": "Ouça a mudança de foco entre «Leibe» e «Seele» e o repouso na invocação final a Deus.",
+          "pt": "E se quiseres que eu não adoeça,\neu te agradecerei de coração;\nmas dá-me também, com isso,\nque, mesmo em meu corpo revigorado,\na alma esteja livre de doença\ne permaneça sempre sadia.\nGuarda-a por teu Espírito e tua palavra,\npois nisso está a minha salvação;\ne quando meu corpo e minha alma definharem,\ntu, Deus, és meu consolo e a porção do meu coração!",
+          "en": "And if you will that I should not be ill,\nI shall thank you from my heart;\nyet grant me with this as well\nthat, even in my restored body,\nmy soul may be free from sickness\nand remain sound at all times.\nWatch over it through your Spirit and word,\nfor this is my salvation;\nand when my body and soul grow faint,\nyou, God, are my comfort and my heart's portion!",
+          "de": "Und willst du, dass ich nicht soll kranken,\nSo werd ich dir von Herzen danken;\nDoch aber gib mir auch dabei,\nDass auch in meinem frischen Leibe\nDie Seele sonder Krankheit sei\nUnd allezeit gesund verbleibe.\nNimm sie durch Geist und Wort in acht,\nDenn dieses ist mein Heil,\nUnd wenn mir Leib und Seel verschmacht,\nSo bist du, Gott, mein Trost und meines Herzens Teil!"
+        },
+        {
+          "title": "Herr, wie du willt, so schicks mit mir",
+          "form": "Coral",
+          "voices": "Coro SATB, oboé, cordas e contínuo",
+          "analysis": "Cantada agora por todo o coro, a estrofe põe a vida e a morte sob a mesma vontade divina. O texto que a BWV 73 distribui entre falas solistas volta aqui como unidade nítida a quatro vozes.",
+          "listen": "Acompanhe as pausas entre as frases e a resolução em «Dein Will, der ist der beste».",
+          "pt": "Senhor, dispõe de mim como quiseres,\nna vida e na morte;\nsó a ti se dirige o meu desejo,\nSenhor, não me deixes perecer!\nConserva-me apenas em teu favor;\nno mais, como quiseres, dá-me paciência.\nTua vontade, ela é a melhor.",
+          "en": "Lord, deal with me as you will,\nin life and in death;\nmy longing is for you alone,\nLord, do not let me perish!\nOnly keep me in your favour;\nas for the rest, as you will, give me patience.\nYour will is best.",
+          "de": "Herr, wie du willt, so schicks mit mir\nIm Leben und im Sterben;\nAllein zu dir steht mein Begier,\nHerr, lass mich nicht verderben!\nErhalt mich nur in deiner Huld,\nSonst wie du willt, gib mir Geduld,\nDein Will, der ist der beste."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society · Lars Ulrik Mortensen",
+          "description": "Cantata integral, publicada pelo canal oficial da Netherlands Bach Society. Identificação do canal conferida, reprodução não verificada.",
+          "url": "https://www.youtube.com/watch?v=drFcH_WwK7Y"
+        },
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Cantata integral, publicada pelo canal oficial da fundação. Identificação do canal conferida, reprodução não verificada.",
+          "url": "https://www.youtube.com/watch?v=OkbJzO7tvNA"
+        },
+        {
+          "performer": "Monteverdi Choir e English Baroque Soloists · John Eliot Gardiner",
+          "description": "Registro da interpretação vocal dos seis movimentos em Bach 333 (disco 42). Referência discográfica.",
+          "url": "https://github.com/ICMD/tonal-disc-catalog-en/blob/75911b3e63c9c63842b49c0166f0fce45317cabb/discs/66/d9/f52a9020de8cda15df06c04d6766.tmd"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Marek Jasiok – transcrição comunitária consultada do libreto histórico e da formação",
+          "url": "https://github.com/marekjasiok/bach-cantatas/blob/512512b3a3c3299946caa75c960a7054190cba4f/data/nodes/156.yaml"
+        },
+        {
+          "title": "Walter F. Bischof – referência para cotejo do libreto e da formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/156.html"
+        },
+        {
+          "title": "Music21 – transcrição consultada do coral BWV 156/6, com grafia do texto distinta da transcrição do libreto",
+          "url": "https://github.com/cuthbertLab/music21/blob/40e95ae567fe8b8e35317447dc74d5cdbb2fb83d/music21/corpus/bach/bwv156.6.mxl"
+        },
+        {
+          "title": "Netherlands Bach Society – concerto integral (canal oficial)",
+          "url": "https://www.youtube.com/watch?v=drFcH_WwK7Y"
+        },
+        {
+          "title": "J. S. Bach-Stiftung – concerto integral (canal oficial)",
+          "url": "https://www.youtube.com/watch?v=OkbJzO7tvNA"
+        },
+        {
+          "title": "Tonal Disc Catalog – registro da interpretação de Gardiner, Bach 333, disco 42",
+          "url": "https://github.com/ICMD/tonal-disc-catalog-en/blob/75911b3e63c9c63842b49c0166f0fce45317cabb/discs/66/d9/f52a9020de8cda15df06c04d6766.tmd"
+        },
+        {
+          "title": "IMSLP – referência ao índice de edições da partitura integral",
+          "url": "https://imslp.org/wiki/Ich_steh_mit_einem_Fu%C3%9F_im_Grabe,_BWV_156_(Bach,_Johann_Sebastian)"
+        }
+      ]
+    },
+    "video": [
+      "drFcH_WwK7Y",
+      "Netherlands Bach Society · Lars Ulrik Mortensen"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=drFcH_WwK7Y",
+    "additional_videos": [
+      [
+        "OkbJzO7tvNA",
+        "J. S. Bach-Stiftung"
+      ]
+    ]
+  }
+]

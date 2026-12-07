@@ -24,6 +24,9 @@ No protótipo anterior do PR #1, a [execução 47165775994](https://github.com/h
 
 O PR #1 foi atualizado sobre a main em `e81199d`, preservando as mudanças editoriais do PR #3, incluindo a nova ficha da BWV 40 e seus oito movimentos. O build estrito local verificou as 11 mídias. A suíte Chromium passou com a reprodução dos sete movimentos da BWV 140, o fallback de vídeo, a navegação pelo percurso e as seis larguras testadas.
 
+## Retomada editorial de 07/12/2026
+
+Base `24b7a17`. O lote modular de dez fichas incorpora contextos, transcrições históricas, traduções PT/EN de trabalho e 58 análises por movimento sem modificar o protótipo visual. Reforçamos a validação dos campos e a correspondência entre o relatório compilado e a interface. O fluxo de pesquisa pode reaproveitar artefatos anteriores e mantém candidatos fora do site. Proveniência, escopo e pendências editoriais estão em [ACERVO.md](ACERVO.md).
 
 ## Consolidação editorial — 07/12/2026
 
@@ -49,3 +52,7 @@ O PR #1 foi atualizado sobre a main em `e81199d`, preservando as mudanças edito
 - Lote 24: BWV 18, 84 e 90 (15 movimentos). Total acumulado registrado: 114 novas fichas, 738 movimentos, 59 novos JSONs. CI do lote 23 aprovado. Catálogo base: 207 entradas, 26 estudos embutidos; 115 estudos modulares estimados por IDs dos nomes de arquivo após este lote, incluindo BWV 72 preexistente. Contagem por nomes de arquivo precisa ser confirmada pela compilação. PR #13 separado; não duplicar seus estudos. Fontes Bischof abertas e textos históricos confrontados, páginas oficiais de concerto verificadas. BWV 18: distinção Weimar/Leipzig e contextualização da ladainha; BWV 90: divergência de data no texto introdutório da Bachipedia; BWV 84: autoria do libreto discutida. CI atualizado e reprodução incorporada ainda não verificados. Sem publicação.
 
 - Lote 25: BWV 92, 126, 181, 7, 30 e 167 (44 movimentos). Total acumulado registrado: 120 novos estudos, 782 movimentos, 61 novos JSONs. CI integrado do lote 24 aprovado. Textos históricos diretamente consultados em Bischof; cinco páginas Bachipedia e gravação Emmanuel Music Boston para BWV 167 localizadas. BWV 126: contextualização da polêmica confessional; BWV 181: parte instrumental do terceiro movimento a conferir na edição; BWV 30: estreia e autoria não definitivas, relação com BWV 30a. CI atualizado, revisão especializada e reprodução incorporada pendentes. Sem alteração de layout ou publicação.
+
+## Integração técnica do lote consolidado
+
+O [PR #13](https://github.com/henrimacario/in-bach-we-trust/pull/13) foi publicado em `2ef8461`. O [deploy](https://github.com/henrimacario/in-bach-we-trust/actions/runs/47893375731) confirmou 37 estudos preliminares e 232 movimentos. O lote consolidado recompila sobre essa base com 157 estudos preliminares, 1.014 movimentos e 50 registros na fila. Esse resultado é de integração local. A publicação do lote depende da saída do rascunho e da validação do commit final.

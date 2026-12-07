@@ -1,0 +1,280 @@
+[
+  {
+    "id": 14,
+    "status": "draft",
+    "study": {
+      "subtitle": "O Salmo 124 em um coral de Lutero · Leipzig, 1735",
+      "facts": [
+        [
+          "Primeira execução",
+          "30/01/1735 · Leipzig"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Martinho Lutero (estrofes 1 e 3); poeta desconhecido (movimentos internos)"
+        ],
+        [
+          "Ocasião",
+          "4º domingo após a Epifania"
+        ]
+      ],
+      "overview_title": "Uma comunidade entre as águas e o livramento.",
+      "overview": [
+        "O hino de Martinho Lutero retoma o Salmo 124. A comunidade imagina o que teria acontecido se Deus não a tivesse socorrido. O último coral celebra o livramento com a figura de um pássaro que escapa do laço.",
+        "Em 30 de janeiro de 1735, Bach voltou à forma de cantata coral para um domingo que não ocorreu durante a temporada correspondente do seu ciclo de 1724–25. Entre o coro de abertura e o coral final, soprano, tenor e baixo dão perspectivas distintas à memória do perigo."
+      ],
+      "highlight": "Escute a melodia do coral nos sopros no primeiro movimento e reconheça-a na soprano do último.",
+      "sections": [
+        [
+          "História e arquitetura",
+          "Bach conservou as estrofes inicial e final do hino. Os três movimentos internos desenvolvem o tema da estrofe intermediária como ária de soprano, recitativo de tenor e ária de baixo. No terceiro movimento, a redução vocal consultada traz «nicht» onde a transcrição de consulta traz «nur». O texto e as traduções desta ficha seguem a leitura «nur»."
+        ],
+        [
+          "Bíblia e ocasião",
+          "O Salmo 124 fornece as imagens da corrente, da goela e da armadilha. A leitura de Mateus 8:23–27 para o domingo, com a tempestade no lago, torna especialmente audível o tema das águas, embora a cantata não dramatize diretamente a cena evangélica."
+        ],
+        [
+          "Timbres e contraponto",
+          "O conjunto inclui cordas, contínuo, dois oboés e corno da caccia. No coro, a melodia instrumental conserva a identidade do hino enquanto as vozes a cercam de imitações. Na primeira ária o corno tem parte própria; na segunda, o baixo canta com os dois oboés."
+        ]
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung · Rudolf Lutz",
+          "description": "Interpretação integral, publicada pelo canal oficial da fundação.",
+          "url": "https://www.youtube.com/watch?v=JILQsEl5Yz0"
+        },
+        {
+          "performer": "Kay Johannsen",
+          "description": "Interpretação integral publicada no canal do maestro.",
+          "url": "https://www.youtube.com/watch?v=PooWv2IYJ9E"
+        }
+      ],
+      "sources": [
+        {
+          "title": "IMSLP / Wikimedia Commons — redução para vozes e piano, testemunho do texto alemão",
+          "url": "https://commons.wikimedia.org/wiki/File:W%C3%A4r_Gott_nicht_mit_uns_diese_Zeit,_BWV_14_(IA_imslp-gott-nicht-mit-uns-diese-zeit-bwv-14-bach-johann-sebastian).pdf"
+        },
+        {
+          "title": "Marekjasiok — transcrição de consulta do libreto e instrumentação",
+          "url": "https://github.com/marekjasiok/bach-cantatas/blob/35e10dfffc6ea90a2e3c9008c5e86ec14a26bcbf/data/nodes/14.yaml"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — registro oficial",
+          "url": "https://www.youtube.com/watch?v=JILQsEl5Yz0"
+        }
+      ],
+      "movements": [
+        {
+          "title": "Wär Gott nicht mit uns diese Zeit",
+          "form": "Coro sobre coral",
+          "voices": "SATB, corno da caccia, dois oboés, cordas e contínuo",
+          "analysis": "A estrofe inicial do hino de Lutero ganha uma construção contrapontística. As vozes preparam os versos com entradas imitativas e motivos em movimento contrário, enquanto o corno e os oboés sustentam em uníssono a melodia do coral, em valores longos.",
+          "listen": "Procure a melodia lenta dos sopros por cima da trama vocal. A atividade das vozes torna mais perceptível a estabilidade do coral.",
+          "pt": "Se Deus não estivesse conosco neste tempo,\nassim diga Israel,\nse Deus não estivesse conosco neste tempo,\nteríamos sucumbido ao desespero,\nnós, que somos um punhado de pobres,\ndesprezados por tanta gente\nque toda se volta contra nós.",
+          "en": "Were God not with us in this time,\nlet Israel say,\nwere God not with us in this time,\nwe would have given way to despair,\nwe who are such a poor little band,\ndespised by so many\nwho all set upon us.",
+          "de": "Wär Gott nicht mit uns diese Zeit,\nSo soll Israel sagen,\nWär Gott nicht mit uns diese Zeit,\nWir hätten müssen verzagen,\nDie so ein armes Häuflein sind,\nVeracht' von so viel Menschenkind,\nDie an uns setzen alle."
+        },
+        {
+          "title": "Unsre Stärke heißt zu schwach",
+          "form": "Ária",
+          "voices": "Soprano, corno da caccia, cordas e contínuo",
+          "analysis": "O texto admite a fraqueza da comunidade diante de seu adversário. O relevo do corno solo junto às cordas cria tensão com essa confissão. A ameaça tem força, mesmo quando a voz canta sobre o limite dos próprios recursos.",
+          "listen": "Compare as intervenções do corno com a ênfase da soprano na expressão «zu schwach».",
+          "pt": "Nossa força é demasiado fraca\npara resistir ao inimigo.\nSe o Altíssimo não estivesse ao nosso lado,\nsua tirania logo\nnos ameaçaria a própria vida.",
+          "en": "Our strength is too weak\nto withstand our enemy.\nWere the Most High not at our side,\ntheir tyranny would soon\nthreaten our very lives.",
+          "de": "Unsre Stärke heißt zu schwach,\nUnserm Feind zu widerstehen.\nStünd uns nicht der Höchste bei,\nWürd uns ihre Tyrannei\nBald bis an das Leben gehen."
+        },
+        {
+          "title": "Ja, hätt es Gott nur zugegeben",
+          "form": "Recitativo secco",
+          "voices": "Tenor e contínuo",
+          "analysis": "O discurso passa da hipótese de morte à imagem da fúria inimiga como inundação. As corridas do contínuo acompanham a declamação do tenor. A figura remete ao Salmo 124, no qual as águas teriam passado por cima dos fiéis.",
+          "listen": "Escute como o contínuo põe o recitativo em movimento e como o tenor declama a imagem das águas espumantes.",
+          "pt": "Sim, se Deus o tivesse permitido,\nhá muito já não estaríamos vivos.\nPor sede de vingança, eles nos teriam arrebatado,\ntão irado é seu ânimo contra nós.\nSeu furor nos teria inundado\ncomo uma corrente bravia,\ncomo águas cobertas de espuma,\ne ninguém teria contido sua violência.",
+          "en": "Yes, had God but allowed it,\nwe would long since have been dead.\nIn their thirst for vengeance they would have swept us away,\nso fierce is their anger against us.\nTheir rage would have overwhelmed us\nlike a raging torrent,\nlike waters covered in foam,\nand no one would have checked their violence.",
+          "de": "Ja, hätt es Gott nur zugegeben,\nWir wären längst nicht mehr am Leben,\nSie rissen uns aus Rachgier hin,\nSo zornig ist auf uns ihr Sinn.\nEs hätt uns ihre Wut\nWie eine wilde Flut\nUnd als beschäumte Wasser überschwemmet,\nUnd niemand hätte die Gewalt gehemmet."
+        },
+        {
+          "title": "Gott, bei deinem starken Schützen",
+          "form": "Ária",
+          "voices": "Baixo, dois oboés e contínuo",
+          "analysis": "A voz do baixo transforma a ameaça anterior em oração confiante. As ondas continuam no texto, enquanto o desenho dos dois oboés e a volta ao amparo divino reorganizam a cena.",
+          "listen": "Compare o gesto feito sobre «wilde Wellen» com a chegada de «deine Hände».",
+          "pt": "Deus, sob tua forte proteção\nestamos a salvo dos inimigos.\nQuando, em seu furor, eles se levantam contra nós\ncomo ondas bravias,\ntuas mãos nos amparam.",
+          "en": "God, under your mighty protection\nwe are safe from our enemies.\nWhen they rise against us in fury\nlike wild waves,\nyour hands stand by us.",
+          "de": "Gott, bei deinem starken Schützen\nSind wir vor den Feinden frei.\nWenn sie sich als wilde Wellen\nUns aus Grimm entgegenstellen,\nStehn uns deine Hände bei."
+        },
+        {
+          "title": "Gott Lob und Dank, der nicht zugab",
+          "form": "Coral",
+          "voices": "SATB, corno da caccia, dois oboés, cordas e contínuo",
+          "analysis": "A terceira estrofe do hino retoma a ação de graças com a figura do pássaro que escapa da armadilha. O coral a quatro vozes reúne de novo a comunidade e traz de volta, em forma concentrada, a melodia apresentada no coro inicial.",
+          "listen": "Reconheça o contorno da melodia do coro de abertura e a cadência de «wir sind frei».",
+          "pt": "Louvor e graças a Deus, que não permitiu\nque sua goela nos apanhasse.\nComo um pássaro escapa do laço,\nnossa alma também escapou.\nO laço se rompeu, e estamos livres.\nO nome do Senhor nos ampara,\no Deus do céu e da terra.",
+          "en": "Praise and thanks to God, who did not let\ntheir jaws catch us.\nAs a bird escapes the snare,\nso our soul has escaped.\nThe snare is broken, and we are free.\nThe name of the Lord stands by us,\nthe God of heaven and earth.",
+          "de": "Gott Lob und Dank, der nicht zugab,\nDass ihr Schlund uns möcht fangen.\nWie ein Vogel des Stricks kömmt ab,\nIst unsre Seel entgangen:\nStrick ist entzwei, und wir sind frei;\nDes Herren Name steht uns bei,\nDes Gottes Himmels und Erden."
+        }
+      ]
+    },
+    "additional_videos": [
+      [
+        "PooWv2IYJ9E",
+        "Kay Johannsen"
+      ]
+    ]
+  },
+  {
+    "id": 144,
+    "status": "draft",
+    "study": {
+      "subtitle": "A parábola dos trabalhadores da vinha · Leipzig, 1724",
+      "facts": [
+        [
+          "Primeira execução",
+          "06/02/1724 · Leipzig"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Poeta desconhecido; Mateus 20:14; corais de Samuel Rodigast e Albrecht da Prússia"
+        ],
+        [
+          "Ocasião",
+          "Septuagesima"
+        ]
+      ],
+      "overview_title": "Do salário na vinha ao contentamento.",
+      "overview": [
+        "A palavra do proprietário da vinha, em Mateus 20:14, é cantada pelo coro de abertura. Na parábola, os trabalhadores contratados primeiro murmuram por receber o mesmo que os últimos. O libreto interpreta a resposta do dono como convite a acolher o que Deus dispõe.",
+        "Três movimentos coletivos articulam o percurso: o coro fugado de abertura, o coral de confiança no meio da obra e o coral conclusivo. Entre eles, contralto, tenor e soprano desenvolvem diferentes aspectos do contentamento."
+      ],
+      "highlight": "Acompanhe a transformação de uma ordem de sete palavras em fuga e de «Genügsamkeit» em lema da última ária.",
+      "sections": [
+        [
+          "Liturgia",
+          "A Septuagesima integra o período pré-quaresmal. No primeiro ciclo de Leipzig, a leitura da parábola forneceu à cantata um contraste entre a comparação ressentida e o assentimento."
+        ],
+        [
+          "A palavra e o contraponto",
+          "A preparação imitada das entradas do coro dá peso à expressão «was dein ist». O estudo histórico de Schellenberg chama a atenção para o relevo de «dein» no tema."
+        ],
+        [
+          "O trabalho dos corais",
+          "«Was Gott tut, das ist wohlgetan» interrompe o movimento de perguntas e admoestações com uma confissão comum. O texto volta no recitativo. «Was mein Gott will» encerra a obra com outra melodia e retoma a aceitação da vontade de Deus."
+        ],
+        [
+          "Instrumentação",
+          "Solistas soprano, contralto e tenor, coro SATB, oboés, cordas e contínuo. O oboé d’amore participa individualmente da ária de soprano; o acompanhamento dos trechos corais pode variar conforme a edição empregada."
+        ]
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society · Jos van Veldhoven",
+          "description": "Interpretação integral da série All of Bach publicada no canal oficial do conjunto.",
+          "url": "https://www.youtube.com/watch?v=-Z75EXCOt-U"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Marekjasiok — transcrição de consulta do libreto e instrumentação",
+          "url": "https://github.com/marekjasiok/bach-cantatas/blob/35e10dfffc6ea90a2e3c9008c5e86ec14a26bcbf/data/nodes/144.yaml"
+        },
+        {
+          "title": "A. Schellenberg, Bach’s Textbehandlung — análise histórica do coro inicial",
+          "url": "https://commons.wikimedia.org/wiki/File:Bach%27s_Textbehandlung;_ein_Beitrag_zum_Verständnis_Joh._Seb._Bach%27scher_Vocal-Schöpfungen_(IA_bachstextbehandl00sche).pdf"
+        },
+        {
+          "title": "IMSLP — referência da partitura integral",
+          "url": "https://imslp.org/wiki/Nimm,_was_dein_ist,_und_gehe_hin,_BWV_144_(Bach,_Johann_Sebastian)"
+        },
+        {
+          "title": "music21 — partitura MusicXML de «Was Gott tut»",
+          "url": "https://github.com/cuthbertLab/music21/blob/master/music21/corpus/bach/bwv144.3.mxl"
+        },
+        {
+          "title": "music21 — partitura MusicXML de «Was mein Gott will»",
+          "url": "https://github.com/cuthbertLab/music21/blob/master/music21/corpus/bach/bwv144.6.mxl"
+        },
+        {
+          "title": "Netherlands Bach Society — registro oficial",
+          "url": "https://www.youtube.com/watch?v=-Z75EXCOt-U"
+        }
+      ],
+      "movements": [
+        {
+          "title": "Nimm, was dein ist, und gehe hin",
+          "form": "Coro fugado",
+          "voices": "SATB e contínuo na escrita de base; o acompanhamento instrumental pode dobrar as vozes",
+          "analysis": "A ordem do dono da vinha basta para todo o coro. Bach desdobra a breve frase em entradas fugadas. A ênfase sobre «dein» e o movimento de «gehe hin» fazem a fala avançar sem precisar de novos versos.",
+          "listen": "Acompanhe a chegada do mesmo texto em vozes diferentes e perceba o impulso de «gehe hin».",
+          "pt": "Toma o que é teu e vai embora.",
+          "en": "Take what is yours and go your way.",
+          "de": "Nimm, was dein ist, und gehe hin."
+        },
+        {
+          "title": "Murre nicht",
+          "form": "Ária",
+          "voices": "Contralto, cordas e contínuo",
+          "analysis": "A voz passa da ordem da parábola à sua interpretação pastoral: evitar o murmúrio quando os acontecimentos contrariam nossas vontades. A reiteração de «Murre nicht» confere ao verbo um peso maior que o tamanho da frase.",
+          "listen": "Compare o motivo insistente de «Murre nicht» com a expansão a partir de «Sondern sei».",
+          "pt": "Não murmures,\ncaro cristão,\nquando algo não acontece como desejas.\nContenta-te, antes,\ncom o que teu Deus te destinou.\nEle sabe o que te faz bem.",
+          "en": "Do not grumble,\ndear Christian,\nwhen something does not happen as you wish.\nBe content instead\nwith what your God has allotted you.\nHe knows what is good for you.",
+          "de": "Murre nicht,\nLieber Christ,\nWenn was nicht nach Wunsch geschicht;\nSondern sei mit dem zufrieden,\nWas dir dein Gott hat beschieden,\nEr weiß, was dir nützlich ist."
+        },
+        {
+          "title": "Was Gott tut, das ist wohlgetan",
+          "form": "Coral",
+          "voices": "SATB e contínuo; dobramentos instrumentais conforme a edição",
+          "analysis": "A primeira estrofe do hino de Samuel Rodigast responde à admoestação do contralto com uma afirmação coletiva. O coral dentro da cantata cria uma pausa antes de o recitativo discutir o contentamento de forma mais explícita.",
+          "listen": "Reconheça a frase inicial do coral. Ela reaparece como conclusão verbal do recitativo seguinte.",
+          "pt": "O que Deus faz é bem-feito,\nsua vontade permanece justa.\nComo quer que encaminhe meus assuntos,\nquero aquietar-me diante dele.\nEle é meu Deus,\nque na aflição\nbem sabe me sustentar.\nPor isso, deixo que ele governe.",
+          "en": "What God does is well done;\nhis will remains just.\nHowever he sets my affairs in motion,\nI will remain still before him.\nHe is my God,\nwho knows well\nhow to sustain me in distress.\nAnd so I let him rule.",
+          "de": "Was Gott tut, das ist wohlgetan,\nEs bleibt gerecht sein Wille;\nWie er fängt meine Sachen an,\nWill ich ihm halten stille.\nEr ist mein Gott,\nDer in der Not\nMich wohl weiß zu erhalten:\nDrum lass ich ihn nur walten."
+        },
+        {
+          "title": "Wo die Genügsamkeit regiert",
+          "form": "Recitativo secco",
+          "voices": "Tenor e contínuo",
+          "analysis": "O tenor organiza a reflexão em dois quadros. Em um, o contentamento toma o leme; no outro, a insatisfação pronuncia o juízo e traz inquietação. A última frase volta ao coral precedente, aproximando oração coletiva e reflexão individual.",
+          "listen": "Siga como muda a declamação em «Dagegen» e reconheça a citação do coral no fim.",
+          "pt": "Onde o contentamento governa\ne por toda parte empunha o leme,\na pessoa se alegra\ncom o modo como Deus dispõe as coisas.\nAo contrário, onde a insatisfação dá a sentença,\ncomparecem pesar e aflição.\nO coração se recusa\na ficar contente,\ne deixa-se de lembrar:\no que Deus faz é bem-feito.",
+          "en": "Where contentment rules\nand everywhere holds the helm,\na person takes delight\nin the way God orders things.\nBy contrast, where discontent passes judgment,\ngrief and trouble make their entrance.\nThe heart refuses\nto be content,\nand one forgets:\nwhat God does is well done.",
+          "de": "Wo die Genügsamkeit regiert\nUnd überall das Ruder führt,\nDa ist der Mensch vergnügt\nMit dem, wie es Gott fügt.\nDagegen, wo die Ungenügsamkeit das Urteil spricht,\nDa stellt sich Gram und Kummer ein,\nDas Herz will nicht\nZufrieden sein,\nUnd man gedenket nicht daran:\nWas Gott tut, das ist wohlgetan."
+        },
+        {
+          "title": "Genügsamkeit",
+          "form": "Ária",
+          "voices": "Soprano, oboé d’amore e contínuo",
+          "analysis": "A ária apresenta como tesouro o que o recitativo tratava como leme. O oboé d’amore fornece uma linha independente à voz da soprano e «Genügsamkeit» retorna como palavra de repouso, mesmo depois de evocar a tristeza.",
+          "listen": "Escute como oboé e soprano se alternam, e siga os retornos da palavra «Genügsamkeit».",
+          "pt": "O contentamento\né um tesouro nesta vida,\ncapaz de trazer alegria\nem meio à maior tristeza:\no contentamento.\nPois em todas as coisas\npodemos aceitar de bom grado o que Deus dispõe\ncom contentamento.",
+          "en": "Contentment\nis a treasure in this life,\nable to bring delight\nin the deepest sorrow:\ncontentment.\nFor in all things\nwe can gladly accept what God ordains\nwith contentment.",
+          "de": "Genügsamkeit\nIst ein Schatz in diesem Leben,\nWelcher kann Vergnügung geben\nIn der größten Traurigkeit,\nGenügsamkeit.\nDenn es lässet sich in Allem\nGottes Fügung wohl gefallen\nGenügsamkeit."
+        },
+        {
+          "title": "Was mein Gott will, das gscheh allzeit",
+          "form": "Coral",
+          "voices": "SATB e contínuo; dobramentos instrumentais conforme a edição",
+          "analysis": "A estrofe de Albrecht da Prússia transforma em oração a disposição já cantada pela soprano. A conclusão aproxima a cantata da BWV 111 e da BWV 72, em que o mesmo hino reaparece com outra função formal.",
+          "listen": "Compare o assentamento da última cadência com o comando fugado da abertura: a coletividade volta a cantar, agora em forma de coral.",
+          "pt": "O que meu Deus quer aconteça sempre,\nsua vontade é a melhor.\nEle está pronto a socorrer\nos que nele creem firmemente.\nO bom Deus socorre na aflição\ne disciplina com medida.\nQuem confia em Deus e nele se firma,\nele não abandonará.",
+          "en": "May what my God wills always come to pass;\nhis will is the best.\nHe is ready to help\nthose who believe firmly in him.\nThe gracious God helps in distress\nand disciplines with measure.\nWhoever trusts God and builds firmly on him,\nhe will not forsake.",
+          "de": "Was mein Gott will, das gscheh allzeit,\nSein Will, der ist der beste.\nZu helfen den'n er ist bereit,\nDie an ihn glauben feste.\nEr hilft aus Not, der fromme Gott,\nUnd züchtiget mit Maßen.\nWer Gott vertraut, fest auf ihn baut,\nDen will er nicht verlassen."
+        }
+      ]
+    },
+    "video": [
+      "-Z75EXCOt-U",
+      "Netherlands Bach Society · Jos van Veldhoven"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=-Z75EXCOt-U"
+  }
+]

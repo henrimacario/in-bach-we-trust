@@ -1,6 +1,11 @@
 name: Preparar acervo restante
 on:
   workflow_dispatch:
+    inputs:
+      reuse_run_id:
+        description: "Execução anterior do mesmo repositório para reaproveitar o artefato de fontes"
+        type: string
+        required: false
   pull_request:
     branches: [main]
     paths:
@@ -8,16 +13,44 @@ on:
       - '.github/workflows/editorial-all.yml'
 permissions:
   contents: read
+  actions: read
 jobs:
   stage:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - name: Validar o reaproveitamento de fontes
+        run: python3 -m unittest discover -s tests -p test_stage_all_libretti.py -v
+      - name: Obter artefato de pesquisa anterior
+        if: inputs.reuse_run_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: acervo-pendente-fontes
+          path: ${{ runner.temp }}/fontes-historicas
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.reuse_run_id }}
       - name: Preparar fontes históricas (não publicar)
-        run: python3 stage_all_libretti.py
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          REUSE_RUN_ID: ${{ inputs.reuse_run_id }}
+        run: |
+          if [[ -n "$REUSE_RUN_ID" ]]; then
+            python3 stage_all_libretti.py --reuse "$RUNNER_TEMP/fontes-historicas"
+          else
+            python3 stage_all_libretti.py
+          fi
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          summary = json.loads(Path("editorial-staging-all/summary.json").read_text(encoding="utf-8"))
+          print(f"::notice title=Fontes históricas::{summary['candidates']} candidatos, "
+                f"{summary['candidates_reused']} reaproveitados, "
+                f"{len(summary['manual_research'])} pendências de pesquisa.")
+          PY
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && github.event_name == 'workflow_dispatch'
         with:
           name: acervo-pendente-fontes
           path: editorial-staging-all/
