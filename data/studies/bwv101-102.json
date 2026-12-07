@@ -53,7 +53,7 @@
         ],
         [
           "Instrumentação",
-          "SATB e quatro solistas, trompa e três instrumentos de metal para dobrar vozes (trombones em realizações históricas), flauta traversa ou violino solo conforme versão, dois oboés, taille, cordas e contínuo."
+          "SATB e quatro solistas, corneta e três trombones na realização da Bach-Stiftung (metais dobrando as vozes), flauta traversa ou violino solo conforme versão, dois oboés, taille, cordas e contínuo."
         ],
         [
           "Escuta",
@@ -162,6 +162,14 @@
       {
         "title": "Bachipedia — concerto e comentário",
         "url": "https://bachipedia.org/en/werke/herr-deine-augen-sehen-nach-dem-glauben-en/"
+      },
+      {
+        "title": "Netherlands Bach Society — Missa BWV 235",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-235"
+      },
+      {
+        "title": "Bach Cantatas Website — reaproveitamentos BWV 102",
+        "url": "https://www.bach-cantatas.com/BWV102-D4.htm"
       }
     ],
     "study": {
@@ -187,13 +195,13 @@
       "overview_title": "A paciência divina e o chamado à conversão.",
       "overview": [
         "A primeira parte contrapõe a obstinação humana à bondade divina; a segunda insiste na urgência da mudança de vida.",
-        "A estrutura de duas partes (4 + 3) coloca passagens de Jeremias e Romanos em pontos decisivos. A ária de contralto e o arioso de baixo foram reutilizados na Missa BWV 235; a ária de tenor, na BWV 233."
+        "A estrutura de duas partes (4 + 3) coloca passagens de Jeremias e Romanos em pontos decisivos. O coro foi reutilizado no Kyrie da Missa BWV 235; as árias dos movimentos 3 e 5 foram reelaboradas na Missa BWV 233."
       ],
       "highlight": "Compare os temas contrapontísticos do primeiro coro com o arioso bíblico e a flauta da quinta peça.",
       "sections": [
         [
           "História",
-          "Leipzig, 25/08/1726; 10º domingo após a Trindade. A estrutura de duas partes (4 + 3) coloca passagens de Jeremias e Romanos em pontos decisivos. A ária de contralto e o arioso de baixo foram reutilizados na Missa BWV 235; a ária de tenor, na BWV 233."
+          "Leipzig, 25/08/1726. O coro inicial foi reaproveitado na BWV 235 e as duas árias na BWV 233."
         ],
         [
           "Bíblia",
@@ -299,6 +307,14 @@
         {
           "title": "Bachipedia — concerto e comentário",
           "url": "https://bachipedia.org/en/werke/herr-deine-augen-sehen-nach-dem-glauben-en/"
+        },
+        {
+          "title": "Netherlands Bach Society — Missa BWV 235",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-235"
+        },
+        {
+          "title": "Bach Cantatas Website — reaproveitamentos BWV 102",
+          "url": "https://www.bach-cantatas.com/BWV102-D4.htm"
         }
       ]
     }
