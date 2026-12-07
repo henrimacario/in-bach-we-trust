@@ -1,0 +1,484 @@
+[
+  {
+    "id": 82,
+    "status": "draft",
+    "study": {
+      "subtitle": "Já tenho o bastante · versão para baixo, Leipzig, 1727",
+      "facts": [
+        [
+          "Primeira execução",
+          "2 de fevereiro de 1727, Leipzig"
+        ],
+        [
+          "Ocasião",
+          "Purificação de Maria e apresentação de Jesus no Templo"
+        ],
+        [
+          "Libreto",
+          "Autor não identificado, a partir de Lucas 2:22–32"
+        ],
+        [
+          "Versão estudada",
+          "Baixo e oboé, em dó menor"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ]
+      ],
+      "overview_title": "A confiança de Simeão passa para a voz de um só fiel.",
+      "overview": [
+        "Ao tomar o menino Jesus nos braços, Simeão reconhece o cumprimento da promessa e pede para partir em paz. A cantata transpõe o gesto narrado por Lucas para o presente de quem canta.",
+        "Três árias apresentam formas distintas de aceitar a despedida. A primeira reconhece a presença de Cristo, a central imagina o sono e a última exprime a expectativa de libertação."
+      ],
+      "highlight": "O verbo partir muda de sentido musical entre a primeira ária, o repouso da segunda e a vivacidade da última.",
+      "sections": [
+        [
+          "1. História e versões",
+          "A cantata foi apresentada em Leipzig em 2 de fevereiro de 1727. Esta ficha segue a primeira forma para baixo, oboé e cordas. Uma versão posterior transpõe a parte para soprano em mi menor e emprega flauta transversal. O recitativo “Ich habe genug” e “Schlummert ein” também foram copiados no caderno de Anna Magdalena Bach."
+        ],
+        [
+          "2. Lucas e a liturgia",
+          "Em Lucas 2:22–32, a apresentação do menino no Templo reúne a observância da Lei e o reconhecimento de Simeão. Seu cântico, o Nunc dimittis, pede uma partida em paz. O poema da cantata reencena a acolhida do Salvador e emprega a palavra “fé” para aplicá-la a quem canta."
+        ],
+        [
+          "3. Forma e instrumentação",
+          "Uma única voz alterna árias e recitativos, acompanhada por oboé, dois violinos, viola e baixo contínuo. Esta obra não termina com coral congregacional. O oboé tem papel solista sobretudo na primeira e na última ária."
+        ],
+        [
+          "4. Texto e variantes",
+          "Os cinco textos foram cotejados com os programas de La Petite Bande e Collegium Vocale Gent. A ficha segue a leitura “Leibes Ketten” de La Petite Bande no segundo movimento; o outro programa imprime “Lebens Ketten”. O retorno final do lema na primeira ária está explícito no programa de La Petite Bande. O título também aparece como “Ich habe genung”."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ich habe genug",
+          "form": "Ária",
+          "voices": "Baixo, oboé, cordas e contínuo",
+          "analysis": "O oboé inicia uma melodia expansiva que a voz retoma. A imagem do Salvador acolhido nos braços estabelece a confiança, antes que os versos considerem uma partida ainda no mesmo dia.",
+          "listen": "Escute o gesto em que a primeira frase do oboé é reimaginada pela voz em “Ich habe genug”.",
+          "pt": "Já tenho o bastante,\ntomei o Salvador, a esperança dos piedosos,\nem meus braços que tanto o desejavam.\nJá tenho o bastante!\nEu o vi,\nminha fé estreitou Jesus junto ao coração;\nagora desejo partir daqui, ainda hoje,\ncom alegria.\nJá tenho o bastante!",
+          "en": "I have enough,\nI have taken the Saviour, the hope of the faithful,\ninto my eager arms.\nI have enough!\nI have seen him;\nmy faith has pressed Jesus to my heart.\nNow I wish, this very day,\nto depart from here with joy.\nI have enough!",
+          "de": "Ich habe genug,\nIch habe den Heiland, das Hoffen der Frommen,\nAuf meine begierigen Arme genommen;\nIch habe genug!\nIch hab ihn erblickt,\nMein Glaube hat Jesum ans Herze gedrückt;\nNun wünsch ich, noch heute mit Freuden\nVon hinnen zu scheiden.\nIch habe genug!"
+        },
+        {
+          "title": "Ich habe genug",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O recitativo dá ao refrão a intimidade de uma declaração. O encontro de Simeão passa a ser um modelo para a própria despedida, que a voz ensaia ao se dirigir ao mundo.",
+          "listen": "Compare a primeira declaração e a última. A segunda acaba de ser preparada por uma despedida imaginada.",
+          "pt": "Já tenho o bastante.\nMeu único consolo é\nque Jesus seja meu e eu pertença a ele.\nSeguro-o pela fé.\nAssim, com Simeão, vejo já\na alegria daquela outra vida.\nPartamos com este homem!\nAh, que o Senhor me livre\ndas correntes do meu corpo!\nAh, se já tivesse chegado a minha partida,\ncom alegria eu te diria, mundo:\nJá tenho o bastante.",
+          "en": "I have enough.\nMy sole comfort is\nthat Jesus may be mine and I may be his.\nIn faith I hold him;\nso, with Simeon, I already see\nthe joy of that other life.\nLet us go with this man!\nAh, may the Lord release me\nfrom the chains of my body!\nAh, if only my departure were already here,\nI would say to you with joy, O world:\nI have enough.",
+          "de": "Ich habe genug.\nMein Trost ist nur allein,\nDass Jesus mein und ich sein eigen möchte sein.\nIm Glauben halt ich ihn,\nDa seh ich auch mit Simeon\nDie Freude jenes Lebens schon.\nLasst uns mit diesem Manne ziehn!\nAch! möchte mich von meines Leibes Ketten\nDer Herr erretten;\nAch! wäre doch mein Abschied hier,\nMit Freuden sagt ich, Welt, zu dir:\nIch habe genug."
+        },
+        {
+          "title": "Schlummert ein, ihr matten Augen",
+          "form": "Ária",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "As cordas sustentam a canção de ninar. O convite para fechar os olhos em paz volta depois de versos que contrapõem a aflição presente ao repouso esperado.",
+          "listen": "Acompanhe as interrupções e retomadas do movimento das cordas. O repouso aparece tanto no texto como na respiração das frases.",
+          "pt": "Adormeçam, olhos cansados,\nfechem-se mansamente, em paz!\nMundo, não fico mais aqui,\npois nada tenho em ti\nque possa servir à minha alma.\nAqui devo viver na aflição;\nmas lá, lá contemplarei\na doce paz, o repouso tranquilo.",
+          "en": "Drift to sleep, you weary eyes;\nclose gently and in blessed peace!\nO world, I stay here no longer,\nfor I have no share in you\nthat might avail my soul.\nHere I must dwell in hardship,\nbut there, there I shall behold\nsweet peace and tranquil rest.",
+          "de": "Schlummert ein, ihr matten Augen,\nFallet sanft und selig zu!\nWelt, ich bleibe nicht mehr hier,\nHab ich doch kein Teil an dir,\nDas der Seele könnte taugen.\nHier muss ich das Elend bauen,\nAber dort, dort werd ich schauen\nSüßen Friede, stille Ruh."
+        },
+        {
+          "title": "Mein Gott! wenn kömmt das schöne: Nun!",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A interrogação sobre o momento da morte se transforma em declaração. A imagem da terra fria é contraposta ao descanso no regaço de Deus.",
+          "listen": "Perceba a passagem da pergunta “quando?” à certeza de “Der Abschied ist gemacht”.",
+          "pt": "Meu Deus, quando virá o belo «agora»,\nem que partirei em paz\ne, na areia da terra fresca,\nlá, em teu regaço, descansarei?\nA despedida já foi feita.\nMundo, boa noite!",
+          "en": "My God, when will the lovely “now” arrive,\nwhen I shall depart in peace\nand in the sand of the cool earth,\nthere with you, rest in your embrace?\nThe farewell is spoken.\nGood night, O world!",
+          "de": "Mein Gott! wenn kömmt das schöne: Nun!\nDa ich im Friede fahren werde\nUnd in dem Sande kühler Erde\nUnd dort bei dir im Schoße ruhn?\nDer Abschied ist gemacht,\nWelt, gute Nacht!"
+        },
+        {
+          "title": "Ich freue mich auf meinen Tod",
+          "form": "Ária",
+          "voices": "Baixo, oboé, cordas e contínuo",
+          "analysis": "A pulsação viva dá energia à expectativa de libertação. A alegria é antevista, enquanto o sofrimento é apresentado como algo que a morte deixará para trás.",
+          "listen": "Compare a agilidade desta conclusão com o repouso embalado da terceira ária.",
+          "pt": "Alegro-me por antecipar minha morte.\nAh, se ela já tivesse chegado!\nEntão escaparei de toda aflição\nque ainda me prendia ao mundo.",
+          "en": "I look forward with joy to my death.\nAh, if only it had already come!\nThen I shall escape all the distress\nthat still bound me to the world.",
+          "de": "Ich freue mich auf meinen Tod,\nAch, hätt er sich schon eingefunden.\nDa entkomm ich aller Not,\nDie mich noch auf der Welt gebunden."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Concerto identificado no canal oficial da Fundação Bach. A versão do concerto não foi identificada pelo provedor nos metadados consultados. As faixas de Peter Harvey abaixo são identificadas como a versão para baixo.",
+          "url": "https://www.youtube.com/watch?v=77PM-wQ02Sg"
+        },
+        {
+          "performer": "Peter Harvey · movimento 1",
+          "description": "Versão para baixo. Faixa 1 de 5, Ich habe genug. Link do canal de artista Peter Harvey - Topic.",
+          "url": "https://www.youtube.com/watch?v=0xq-UuUdGjw"
+        },
+        {
+          "performer": "Peter Harvey · movimento 2",
+          "description": "Versão para baixo. Faixa 2 de 5, Ich habe genug. Link do canal de artista Peter Harvey - Topic.",
+          "url": "https://www.youtube.com/watch?v=i7JpCiXNYHM"
+        },
+        {
+          "performer": "Peter Harvey · movimento 3",
+          "description": "Versão para baixo. Faixa 3 de 5, Schlummert ein, ihr matten Augen. Link do canal de artista Peter Harvey - Topic.",
+          "url": "https://www.youtube.com/watch?v=b3y-7133tWk"
+        },
+        {
+          "performer": "Peter Harvey · movimento 4",
+          "description": "Versão para baixo. Faixa 4 de 5, Mein Gott! wenn kömmt das schöne: Nun!. Link do canal de artista Peter Harvey - Topic.",
+          "url": "https://www.youtube.com/watch?v=nvDiXQtqmww"
+        },
+        {
+          "performer": "Peter Harvey · movimento 5",
+          "description": "Versão para baixo. Faixa 5 de 5, Ich freue mich auf meinen Tod. Link do canal de artista Peter Harvey - Topic.",
+          "url": "https://www.youtube.com/watch?v=reWHVdEFDvE"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Das Kantatenwerk — transcrição alemã consultada (edição de trabalho)",
+          "url": "https://github.com/marekjasiok/bach-cantatas/blob/512512b3a3c3299946caa75c960a7054190cba4f/data/nodes/82.yaml"
+        },
+        {
+          "title": "Collegium Vocale Gent — programa, libreto alemão e contexto",
+          "url": "https://commons.wikimedia.org/wiki/File:Koor_en_Orkest_Collegium_Vocale_(programmaboekje)_800.pdf"
+        },
+        {
+          "title": "La Petite Bande — programa, contexto e libreto alemão",
+          "url": "https://commons.wikimedia.org/wiki/File:930623_la_petite_bande_web_(programmaboekje).pdf"
+        },
+        {
+          "title": "IMSLP — partituras e versões da BWV 82",
+          "url": "https://imslp.org/wiki/Ich_habe_genug,_BWV_82_(Bach,_Johann_Sebastian)"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto da BWV 82",
+          "url": "https://www.youtube.com/watch?v=77PM-wQ02Sg"
+        }
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "status": "draft",
+    "study": {
+      "subtitle": "O tempo alegre da nova aliança · Leipzig, 1724",
+      "facts": [
+        [
+          "Primeira execução",
+          "2 de fevereiro de 1724, Leipzig"
+        ],
+        [
+          "Ocasião",
+          "Purificação de Maria e apresentação de Jesus no Templo"
+        ],
+        [
+          "Libreto",
+          "Autor não identificado, com Lucas, Hebreus e Martinho Lutero"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ]
+      ],
+      "overview_title": "O cântico antigo de Simeão entre dois movimentos concertantes.",
+      "overview": [
+        "O poema abre celebrando a nova aliança, encara a morte à luz das palavras de Simeão e termina com a imagem de Cristo como luz para os povos.",
+        "Entre árias com violino solista, o segundo movimento muda o modo de escutar a Palavra. Um baixo canta a passagem bíblica sobre um tom salmódico, com episódios recitados que a comentam."
+      ],
+      "highlight": "Compare a mobilidade do violino nas árias com a estabilidade da salmodia no centro do discurso inicial.",
+      "sections": [
+        [
+          "1. História",
+          "A obra pertence ao primeiro ciclo de cantatas de Bach em Leipzig e foi executada em 2 de fevereiro de 1724. Nas BWV 125 e 82, escritas para a mesma festa em outros anos, Bach trata de maneira distinta o mesmo cântico evangélico."
+        ],
+        [
+          "2. Bíblia e coral",
+          "Lucas 2:29–32 fornece o cântico de Simeão. O terceiro movimento convida o coração a aproximar-se do trono da graça, como em Hebreus 4:16. O coral final usa a quarta estrofe do hino de Lutero “Mit Fried und Freud ich fahr dahin”, que parafraseia o final do cântico."
+        ],
+        [
+          "3. Dramaturgia e formação",
+          "Os solistas são contralto, tenor e baixo. Duas trompas, dois oboés, violino solista, cordas e contínuo dão variedade de cor à obra; o coro a quatro partes concentra-se no coral conclusivo. A ordem alterna uma ária de celebração, a leitura comentada de Simeão, uma ária de exortação e a resposta final."
+        ],
+        [
+          "4. Base textual",
+          "O alemão dos cinco movimentos segue a transcrição pública do Das Kantatenwerk. A quarta estrofe do hino foi cotejada com seu testemunho de 1524, com diferenças de grafia e de redação assinaladas pela forma cantada. A colação integral do libreto com o impresso da cantata permanece pendente."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Erfreute Zeit im neuen Bunde",
+          "form": "Ária",
+          "voices": "Contralto, duas trompas, dois oboés, violino solista, cordas e contínuo",
+          "analysis": "A escrita é concertante, com figuração do violino solista e respostas entre grupos instrumentais. A menção à sepultura contrasta com o movimento festivo do ritornelo.",
+          "listen": "Compare a agilidade da abertura à mudança de caráter quando a voz pronuncia “das Grab”.",
+          "pt": "Tempo alegre da nova aliança,\nem que nossa fé acolhe Jesus!\nCom que alegria, na hora derradeira,\nse prepara o lugar de repouso, a sepultura!",
+          "en": "Joyful time in the new covenant,\nwhen our faith holds Jesus!\nHow joyfully, at the final hour,\nthe resting place, the grave, is made ready!",
+          "de": "Erfreute Zeit im neuen Bunde,\nDa unser Glaube Jesum hält.\nWie freudig wird zur letzten Stunde\nDie Ruhestatt, das Grab bestellt!"
+        },
+        {
+          "title": "Herr, nun lässest du deinen Diener in Friede fahren",
+          "form": "Salmodia e recitativo",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "O baixo canta Simeão sobre o oitavo tom salmódico. As cordas reunidas e o contínuo entram em cânone nas seções salmodiadas, que alternam com o comentário em recitativo.",
+          "listen": "Separe a dicção mais medida do texto bíblico da liberdade das frases que começam em “Was uns als Menschen”.",
+          "pt": "Senhor, agora deixas teu servo partir em paz,\nconforme disseste.\nO que, como seres humanos, nos parece terrível\né para nós uma entrada na vida.\nA morte é\no fim deste tempo e desta aflição,\numa garantia que o Senhor nos deu\nem sinal de que fala de coração\ne de que, terminada a luta,\nquer conduzir-nos à paz.\nE porque o Salvador é agora\no consolo dos olhos, o refrigério do coração,\nque admira que o coração esqueça o medo da morte?\nEle pode proferir estas palavras de alegria:\nPois meus olhos viram teu Salvador,\nque preparaste diante de todos os povos.",
+          "en": "Lord, now you let your servant depart in peace,\nas you have said.\nWhat seems dreadful to us as human beings\nis for us an entrance into life.\nDeath is\nthe end of this time and distress,\na pledge the Lord has given us\nas a sign that he means it from his heart,\nand wants, when the struggle is done,\nto bring us to peace.\nAnd since the Saviour is now\nthe comfort of the eyes, the refreshment of the heart,\nwhat wonder that a heart forgets its fear of death?\nIt can utter these joyful words:\nFor my eyes have seen your Saviour,\nwhom you have prepared before all peoples.",
+          "de": "Herr, nun lässest du deinen Diener in Friede fahren,\nwie du gesaget hast.\nWas uns als Menschen schrecklich scheint,\nIst uns ein Eingang zu dem Leben.\nEs ist der Tod\nEin Ende dieser Zeit und Not,\nEin Pfand, so uns der Herr gegeben\nZum Zeichen, dass er's herzlich meint\nUnd uns will nach vollbrachtem Ringen\nZum Frieden bringen.\nUnd weil der Heiland nun\nDer Augen Trost, des Herzens Labsal ist,\nWas Wunder, dass ein Herz des Todes Furcht vergisst!\nEs kann den erfreuten Ausspruch tun:\nDenn meine Augen haben deinen Heiland gesehen,\nwelchen du bereitet hast für allen Völkern."
+        },
+        {
+          "title": "Eile, Herz, voll Freudigkeit",
+          "form": "Ária",
+          "voices": "Tenor, violino solista, cordas e contínuo",
+          "analysis": "Passagens rápidas em tercinas do violino tornam audível a pressa do coração. A voz participa desse movimento ao exortar o fiel a buscar auxílio na oração.",
+          "listen": "Ouça como os motivos rápidos do violino voltam na entrada vocal de “Eile”.",
+          "pt": "Apressa-te, coração cheio de alegria,\na comparecer diante do trono da graça.\nReceberás consolo\ne alcançarás misericórdia.\nSim, nas horas de aflição,\nora com vigor, fortalecido no espírito.",
+          "en": "Hasten, heart, full of joy,\nto come before the throne of grace.\nYou shall receive your comfort\nand obtain mercy.\nYes, in a time of sorrow,\npray with strength, strong in spirit.",
+          "de": "Eile, Herz, voll Freudigkeit\nVor den Gnadenstuhl zu treten\nDu sollst deinen Trost empfangen\nUnd Barmherzigkeit erlangen,\nJa, bei kummervoller Zeit,\nStark am Geiste, kräftig beten."
+        },
+        {
+          "title": "Ja, merkt dein Glaube noch viel Finsternis",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A brevidade do recitativo concentra a oposição entre a noite do túmulo e a luz que o fiel espera discernir. A voz dirige o argumento a um interlocutor que ainda tem dúvidas.",
+          "listen": "Acompanhe a sequência das palavras que descrevem escuridão, sombra, noite e luz.",
+          "pt": "Sim, se tua fé ainda percebe muita escuridão,\nteu Salvador pode dissipar as sombras da dúvida.\nSim, ainda que a noite da sepultura\ntorne terrível a última hora,\ncom certeza reconhecerás\nsua luz clara na própria morte.",
+          "en": "Yes, if your faith still perceives much darkness,\nyour Saviour can dispel the shadows of doubt.\nYes, even if the night of the grave\nmakes the final hour dreadful,\nyou shall surely recognise\nhis bright light in death itself.",
+          "de": "Ja, merkt dein Glaube noch viel Finsternis,\nDein Heiland kann der Zweifel Schatten trennen;\nJa, wenn des Grabes Nacht\nDie letzte Stunde schrecklich macht,\nSo wirst du doch gewiss\nSein helles Licht im Tode selbst erkennen."
+        },
+        {
+          "title": "Es ist das Heil und selig Licht",
+          "form": "Coral",
+          "voices": "Coro a quatro vozes, instrumentos em reforço e contínuo",
+          "analysis": "A quarta estrofe do hino de Lutero conclui o percurso em quatro vozes. O que Simeão viu é apresentado como luz para os povos e alegria de Israel.",
+          "listen": "Cante mentalmente a voz superior e compare este mesmo texto com o coral final da BWV 125.",
+          "pt": "Ele é a salvação e a luz bendita\npara os povos gentios,\npara iluminar os que não te conhecem\ne apascentá-los.\nEle é de teu povo Israel\no louvor, a honra, a alegria e o deleite.",
+          "en": "He is salvation and blessed light\nfor the Gentiles,\nto enlighten those who do not know you\nand to tend them.\nHe is for your people Israel\ntheir praise, honour, joy and delight.",
+          "de": "Es ist das Heil und selig Licht\nFür die Heiden,\nZu erleuchten, die dich kennen nicht,\nUnd zu weiden.\nEr ist deins Volks Israel\nDer Preis, Ehre, Freud und Wonne."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Robin Tyson · movimento 1",
+          "description": "Monteverdi Choir e English Baroque Soloists, direção de John Eliot Gardiner. Faixa 1 de 5, Erfreute Zeit im neuen Bunde. Link do canal de artista Robin Tyson - Topic.",
+          "url": "https://www.youtube.com/watch?v=ZDWOVsU9ROQ"
+        },
+        {
+          "performer": "Peter Harvey · movimento 2",
+          "description": "Monteverdi Choir e English Baroque Soloists, direção de John Eliot Gardiner. Faixa 2 de 5, Herr, nun lässest du deinen Diener in Friede fahren. Link do canal de artista Peter Harvey - Topic.",
+          "url": "https://www.youtube.com/watch?v=snPIiLoMioI"
+        },
+        {
+          "performer": "Paul Agnew · movimento 3",
+          "description": "Monteverdi Choir e English Baroque Soloists, direção de John Eliot Gardiner. Faixa 3 de 5, Eile, Herz, voll Freudigkeit. Link do canal de artista Paul Agnew - Topic.",
+          "url": "https://www.youtube.com/watch?v=5b9KknRxNEQ"
+        },
+        {
+          "performer": "Robin Tyson · movimento 4",
+          "description": "Monteverdi Choir e English Baroque Soloists, direção de John Eliot Gardiner. Faixa 4 de 5, Ja, merkt dein Glaube noch viel Finsternis. Link do canal de artista Robin Tyson - Topic.",
+          "url": "https://www.youtube.com/watch?v=UZc6wNTG_XY"
+        },
+        {
+          "performer": "English Baroque Soloists · movimento 5",
+          "description": "Monteverdi Choir e English Baroque Soloists, direção de John Eliot Gardiner. Faixa 5 de 5, Es ist das Heil und selig Licht. Link do canal de artista English Baroque Soloists - Topic.",
+          "url": "https://www.youtube.com/watch?v=LVh4ovelWDE"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Das Kantatenwerk — transcrição alemã consultada (edição de trabalho)",
+          "url": "https://github.com/marekjasiok/bach-cantatas/blob/512512b3a3c3299946caa75c960a7054190cba4f/data/nodes/83.yaml"
+        },
+        {
+          "title": "Martinho Lutero — texto alemão do hino, testemunho de 1524",
+          "url": "https://commons.wikimedia.org/wiki/File:Mit_Fried_und_Freud_ich_fahr_dahin.jpg"
+        },
+        {
+          "title": "Martinho Lutero — hino impresso no hinário de Valentin Babst (1545)",
+          "url": "https://commons.wikimedia.org/wiki/File:Mit_Fried_und_Freud_Babstsches_Gesangbuch_1545.jpg"
+        },
+        {
+          "title": "IMSLP — edições de partitura da BWV 83",
+          "url": "https://imslp.org/wiki/Erfreute_Zeit_im_neuen_Bunde,_BWV_83_(Bach,_Johann_Sebastian)"
+        },
+        {
+          "title": "Bach 333, disco 15 — índice discográfico dos movimentos e intérpretes",
+          "url": "https://github.com/ICMD/tonal-disc-catalog-en/blob/75911b3e63c9c63842b49c0166f0fce45317cabb/discs/6f/22/4c60c7732589988ccb6cafbd2071.tmd"
+        }
+      ]
+    }
+  },
+  {
+    "id": 125,
+    "status": "draft",
+    "study": {
+      "subtitle": "Em paz e alegria parto · cantata coral, Leipzig, 1725",
+      "facts": [
+        [
+          "Primeira execução",
+          "2 de fevereiro de 1725, Leipzig"
+        ],
+        [
+          "Ocasião",
+          "Purificação de Maria e apresentação de Jesus no Templo"
+        ],
+        [
+          "Libreto",
+          "Hino de Martinho Lutero, com paráfrases de autor não identificado"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ]
+      ],
+      "overview_title": "O hino de Simeão muda de voz ao longo da cantata.",
+      "overview": [
+        "O hino de Lutero de 1524 põe em versos o Nunc dimittis. Bach o faz ouvir no coro inicial, insere fragmentos da segunda estrofe no recitativo do baixo e reserva a última estrofe ao coral final.",
+        "As intervenções livres desenvolvem o contraste entre fragilidade do corpo e consolo. A luz vista no Templo se torna, no dueto, uma imagem que abrange todos os povos."
+      ],
+      "highlight": "No terceiro movimento, siga como o baixo alterna relato e canto coral dentro da mesma cena.",
+      "sections": [
+        [
+          "1. História e forma",
+          "Executada em Leipzig em 2 de fevereiro de 1725, a obra pertence ao ciclo de cantatas corais. A primeira e a quarta estrofes do hino são cantadas nos extremos; a segunda é entrelaçada com versos livres no terceiro movimento. O dueto trata da imagem de luz que atravessa a terceira estrofe."
+        ],
+        [
+          "2. Bíblia e poesia",
+          "Lucas 2:29–32 apresenta a despedida de Simeão, a salvação vista por seus olhos e a luz que se dirige aos povos. O hino de Lutero transforma a imagem da morte como sono em expressão de confiança. A menção ao trono da graça no quinto movimento recorda a linguagem de Hebreus 4:16."
+        ],
+        [
+          "3. Instrumentação",
+          "Escrita para solistas contralto, tenor e baixo, coro a quatro partes, corno, flauta transversal, oboé e oboé d’amore, cordas e contínuo. O corno reforça a melodia do coral. Na primeira ária, flauta e oboé d’amore entretecem suas linhas com a voz de contralto."
+        ],
+        [
+          "4. Escuta comparada",
+          "Na BWV 83 o cântico de Simeão é salmodiado em um movimento de baixo. Aqui, o mesmo tema bíblico se organiza pela melodia do hino de Lutero e pelo diálogo entre estrofes preservadas e poesia livre."
+        ],
+        [
+          "5. Base textual",
+          "O alemão dos seis movimentos segue a transcrição pública do Das Kantatenwerk. O testemunho de 1524 permite cotejar as estrofes do hino que Bach cita ou parafraseia, e o hinário de 1545 documenta a estrofe inicial. A colação da redação de todo o libreto com a partitura da cantata permanece pendente."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Mit Fried und Freud ich fahr dahin",
+          "form": "Fantasia sobre coral",
+          "voices": "Coro a quatro vozes, flauta transversal, oboé, cordas, corno com o soprano e contínuo",
+          "analysis": "A melodia do hino, sustentada no soprano, atravessa uma escrita instrumental e vocal mais móvel. A mudança de caráter no verso da morte-sono dá relevo ao ponto de chegada da estrofe.",
+          "listen": "Siga as frases longas do soprano, apoiadas pelo corno, através das outras vozes.",
+          "pt": "Em paz e alegria parto,\nna vontade de Deus.\nMeu coração e meu ânimo encontram consolo,\nmansos e tranquilos.\nComo Deus me prometeu,\na morte se tornou meu sono.",
+          "en": "In peace and joy I depart,\naccording to God's will.\nMy heart and mind are comforted,\ngentle and still.\nAs God has promised me,\ndeath has become my sleep.",
+          "de": "Mit Fried und Freud ich fahr dahin\nIn Gottes Willen;\nGetrost ist mir mein Herz und Sinn,\nSanft und stille;\nWie Gott mir verheißen hat,\nDer Tod ist mein Schlaf worden."
+        },
+        {
+          "title": "Ich will auch mit gebrochnen Augen",
+          "form": "Ária",
+          "voices": "Contralto, flauta transversal, oboé d’amore e contínuo",
+          "analysis": "O andamento lento e as linhas entrelaçadas dos sopros dão à ária uma escuta de proximidade. A fragilidade dos olhos e do corpo é contraposta à esperança que permanece.",
+          "listen": "Escute como a voz entra no diálogo de flauta e oboé d’amore e acompanhe a mudança da imagem dos olhos para o olhar de Jesus.",
+          "pt": "Mesmo com os olhos já sem luz,\nquero olhar para ti, meu fiel Salvador.\nAinda que a estrutura do meu corpo desmorone,\nmeu coração e minha esperança não cairão.\nMeu Jesus olha por mim na hora da morte\ne não deixa que me aconteça mal algum.",
+          "en": "Even with my eyes grown dim,\nI want to look towards you, my faithful Saviour.\nThough the fabric of my body breaks apart,\nmy heart and hope shall not fall.\nMy Jesus looks upon me as I die\nand lets no harm befall me.",
+          "de": "Ich will auch mit gebrochnen Augen\nNach dir, mein treuer Heiland, sehn.\nWenngleich des Leibes Bau zerbricht,\nDoch fällt mein Herz und Hoffen nicht.\nMein Jesus sieht auf mich im Sterben\nUnd lässet mir kein Leid geschehn."
+        },
+        {
+          "title": "O Wunder, dass ein Herz",
+          "form": "Recitativo com coral",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "O baixo alterna o comentário livre com versos da segunda estrofe de Lutero. Acompanhamento e melodia permitem distinguir a reflexão imediata das palavras herdadas do hino.",
+          "listen": "Procure a mudança para o coral em “Das macht Christus” e acompanhe suas reaparições entre os versos livres.",
+          "pt": "Ó maravilha: um coração\ndiante do túmulo que a carne detesta e da própria dor da morte\nnão se apavora!\nIsso é obra de Cristo, verdadeiro Filho de Deus,\no fiel Salvador,\nque já no leito de morte\ndeleita o espírito com doçura celeste;\na ele, Senhor, me deixaste ver,\nquando, chegado o tempo, um braço de fé abraçou a salvação do Senhor.\nE fazes saber,\nda parte do Deus excelso, Criador de todas as coisas,\nque ele é vida e salvação,\nconsolo e quinhão dos seres humanos,\nseu libertador da perdição\nna morte e no morrer.",
+          "en": "O wonder, that a heart\ndoes not recoil from the grave abhorred by the flesh, or even\nfrom the pain of death!\nChrist brings this about, the true Son of God,\nthe faithful Saviour,\nwho even on the deathbed\ndelights the spirit with heavenly sweetness.\nHim, Lord, you allowed me to see,\nwhen, at the fulfilled time, an arm of faith embraced the Lord's salvation.\nAnd you make known,\nfrom God on high, the Creator of all things,\nthat he is life and salvation,\nthe comfort and share of humankind,\ntheir deliverer from ruin\nin death and in dying.",
+          "de": "O Wunder, dass ein Herz\nVor der dem Fleisch verhassten Gruft und gar des Todes Schmerz\nSich nicht entsetzet!\nDas macht Christus, wahr' Gottes Sohn,\nDer treue Heiland,\nDer auf dem Sterbebette schon\nMit Himmelssüßigkeit den Geist ergötzet,\nDen du mich, Herr, hast sehen lan,\nDa in erfüllter Zeit ein Glaubensarm das Heil des Herrn umfinge;\nUnd machst bekannt\nVon dem erhabnen Gott, dem Schöpfer aller Dinge\nDass er sei das Leben und Heil,\nDer Menschen Trost und Teil,\nIhr Retter vom Verderben\nIm Tod und auch im Sterben."
+        },
+        {
+          "title": "Ein unbegreiflich Licht erfüllt den ganzen Kreis der Erden",
+          "form": "Dueto",
+          "voices": "Tenor, baixo, dois violinos e contínuo",
+          "analysis": "As duas vozes assumem o anúncio da luz e da promessa. A resposta e a imitação entre elas ampliam o alcance da declaração, em contraste com a meditação individual anterior.",
+          "listen": "Observe como a promessa “Wer glaubt, soll selig werden” passa de uma voz à outra.",
+          "pt": "Uma luz incompreensível enche todo o círculo da terra.\nRessoa com força, sem cessar,\numa palavra de promessa ardentemente esperada:\nquem crê será salvo.",
+          "en": "An incomprehensible light fills the whole circle of the earth.\nA much-desired word of promise\nrings out powerfully, on and on:\nwhoever believes shall be saved.",
+          "de": "Ein unbegreiflich Licht erfüllt den ganzen Kreis der Erden.\nEs schallet kräftig fort und fort\nEin höchst erwünscht Verheißungswort:\nWer glaubt, soll selig werden."
+        },
+        {
+          "title": "O unerschöpfter Schatz der Güte",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "O recitativo interpreta a promessa como convite aos fiéis. O movimento deixa a alternância do dueto e concentra o discurso na imagem da graça disponível ao mundo.",
+          "listen": "Siga a ligação entre “Stuhl der Gnaden”, o trono da graça, e o convite final ao reino.",
+          "pt": "Ó tesouro inesgotável de bondade\nque se abriu para nós, seres humanos!\nPara o mundo que atraiu sobre si ira e maldição,\nerigem-se um trono de graça\ne um sinal de vitória,\ne cada alma crente\né convidada ao reino de sua graça.",
+          "en": "O inexhaustible treasure of goodness\nthat has opened itself to us human beings!\nFor the world, which has drawn wrath and curse upon itself,\na throne of grace\nand a sign of victory are set up,\nand every believing soul\nis invited into his kingdom of grace.",
+          "de": "O unerschöpfter Schatz der Güte,\nSo sich uns Menschen aufgetan: es wird der Welt,\nSo Zorn und Fluch auf sich geladen,\nEin Stuhl der Gnaden\nUnd Siegeszeichen aufgestellt,\nUnd jedes gläubige Gemüte\nWird in sein Gnadenreich geladen."
+        },
+        {
+          "title": "Er ist das Heil und selge Licht",
+          "form": "Coral",
+          "voices": "Coro a quatro vozes, instrumentos em reforço e contínuo",
+          "analysis": "A última estrofe de Lutero fecha a cantata sobre a melodia que a iniciou. Ela reúne em forma estrófica o que o dueto celebrou como manifestação universal.",
+          "listen": "Compare a melodia despojada deste final com sua apresentação na fantasia de abertura.",
+          "pt": "Ele é a salvação e a luz bendita\npara os povos gentios,\npara iluminar os que não te conhecem\ne apascentá-los.\nEle é de teu povo Israel\no louvor, a honra, a alegria e o deleite.",
+          "en": "He is salvation and blessed light\nfor the Gentiles,\nto enlighten those who do not know you\nand to tend them.\nHe is for your people Israel\ntheir praise, honour, joy and delight.",
+          "de": "Er ist das Heil und selge Licht\nFür die Heiden,\nZu erleuchten, die dich kennen nicht,\nUnd zu weiden.\nEr ist deins Volks Israel\nDer Preis, Ehr, Freud und Wonne."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "English Baroque Soloists · movimento 1",
+          "description": "Monteverdi Choir e English Baroque Soloists, direção de John Eliot Gardiner. Faixa 1 de 6, Mit Fried und Freud ich fahr dahin. Link do canal de artista English Baroque Soloists - Topic.",
+          "url": "https://www.youtube.com/watch?v=rsxI9B6xeyM"
+        },
+        {
+          "performer": "Robin Tyson · movimento 2",
+          "description": "Monteverdi Choir e English Baroque Soloists, direção de John Eliot Gardiner. Faixa 2 de 6, Ich will auch mit gebrochnen Augen. Link do canal de artista Robin Tyson - Topic.",
+          "url": "https://www.youtube.com/watch?v=cUQe5KETgc4"
+        },
+        {
+          "performer": "Peter Harvey · movimento 3",
+          "description": "Monteverdi Choir e English Baroque Soloists, direção de John Eliot Gardiner. Faixa 3 de 6, O Wunder, dass ein Herz. Link do canal de artista Peter Harvey - Topic.",
+          "url": "https://www.youtube.com/watch?v=CCAR6K2CW4o"
+        },
+        {
+          "performer": "Paul Agnew · movimento 4",
+          "description": "Monteverdi Choir e English Baroque Soloists, direção de John Eliot Gardiner. Faixa 4 de 6, Ein unbegreiflich Licht erfüllt den ganzen Kreis der Erden. Link do canal de artista Paul Agnew - Topic.",
+          "url": "https://www.youtube.com/watch?v=aL8ZgCDSx1I"
+        },
+        {
+          "performer": "Robin Tyson · movimento 5",
+          "description": "Monteverdi Choir e English Baroque Soloists, direção de John Eliot Gardiner. Faixa 5 de 6, O unerschöpfter Schatz der Güte. Link do canal de artista Robin Tyson - Topic.",
+          "url": "https://www.youtube.com/watch?v=a0AvokWEBEU"
+        },
+        {
+          "performer": "English Baroque Soloists · movimento 6",
+          "description": "Monteverdi Choir e English Baroque Soloists, direção de John Eliot Gardiner. Faixa 6 de 6, Er ist das Heil und selge Licht. Link do canal de artista English Baroque Soloists - Topic.",
+          "url": "https://www.youtube.com/watch?v=NRj7IzvdIkI"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Das Kantatenwerk — transcrição alemã consultada (edição de trabalho)",
+          "url": "https://github.com/marekjasiok/bach-cantatas/blob/512512b3a3c3299946caa75c960a7054190cba4f/data/nodes/125.yaml"
+        },
+        {
+          "title": "Martinho Lutero — texto alemão do hino, testemunho de 1524",
+          "url": "https://commons.wikimedia.org/wiki/File:Mit_Fried_und_Freud_ich_fahr_dahin.jpg"
+        },
+        {
+          "title": "Martinho Lutero — hino impresso no hinário de Valentin Babst (1545)",
+          "url": "https://commons.wikimedia.org/wiki/File:Mit_Fried_und_Freud_Babstsches_Gesangbuch_1545.jpg"
+        },
+        {
+          "title": "IMSLP — edições de partitura da BWV 125",
+          "url": "https://imslp.org/wiki/Mit_Fried_und_Freud_ich_fahr_dahin,_BWV_125_(Bach,_Johann_Sebastian)"
+        },
+        {
+          "title": "Bach Cantatas Website — discografia da BWV 125",
+          "url": "https://www.bach-cantatas.com/BWV125.htm"
+        },
+        {
+          "title": "Bach 333, disco 28 — índice discográfico dos movimentos e intérpretes",
+          "url": "https://github.com/ICMD/tonal-disc-catalog-en/blob/75911b3e63c9c63842b49c0166f0fce45317cabb/discs/25/28/310eedc62a5b062cc55ed33005f7.tmd"
+        }
+      ]
+    }
+  }
+]

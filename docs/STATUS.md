@@ -23,3 +23,7 @@ No protótipo anterior do PR #1, a [execução 47165775994](https://github.com/h
 ## Integração com o percurso de Advento e Natal
 
 O PR #1 foi atualizado sobre a main em `e81199d`, preservando as mudanças editoriais do PR #3, incluindo a nova ficha da BWV 40 e seus oito movimentos. O build estrito local verificou as 11 mídias. A suíte Chromium passou com a reprodução dos sete movimentos da BWV 140, o fallback de vídeo, a navegação pelo percurso e as seis larguras testadas.
+
+## Retomada editorial de 07/12/2026
+
+Base `24b7a17`. O lote modular de dez fichas incorpora contextos, transcrições históricas, traduções PT/EN de trabalho e 58 análises por movimento sem modificar o protótipo visual. Reforçamos a validação dos campos e a correspondência entre o relatório compilado e a interface. O fluxo de pesquisa pode reaproveitar artefatos anteriores e mantém candidatos fora do site. Proveniência, escopo e pendências editoriais estão em [ACERVO.md](ACERVO.md).
