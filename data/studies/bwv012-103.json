@@ -1,0 +1,296 @@
+[
+  {
+    "id": 12,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/12.html"
+      },
+      {
+        "title": "Netherlands Bach Society — René Jacobs — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-12"
+      }
+    ],
+    "study": {
+      "subtitle": "Pranto, lamento, aflição, temor · Weimar, 1714",
+      "facts": [
+        [
+          "Primeira execução",
+          "22/04/1714"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Provavelmente Salomo Franck; Atos 14:22; Samuel Rodigast"
+        ],
+        [
+          "Ocasião",
+          "Jubilate — terceiro domingo após a Páscoa"
+        ]
+      ],
+      "overview_title": "Da tribulação à confiança.",
+      "overview": [
+        "A promessa de alegria de João 16 ilumina uma cantata que não disfarça a experiência da dor.",
+        "O baixo cromático do coro de abertura foi retomado por Bach no Crucifixus da Missa em si menor, BWV 232."
+      ],
+      "sections": [
+        [
+          "História",
+          "Executada em Weimar em 22 de abril de 1714, no início da série de cantatas mensais como Konzertmeister."
+        ],
+        [
+          "Bíblia",
+          "Atos 14:22 fornece a frase do recitativo. João 16:16–23 relaciona tristeza e alegria; a imagem do seguimento evoca Lucas 9:23."
+        ],
+        [
+          "Forma",
+          "Sinfonia, coro, recitativo, três árias e coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "Oboé, trompete, fagote, violinos, duas violas e contínuo; contralto, tenor, baixo e SATB. A instrumentação do coral final não está preservada."
+        ],
+        [
+          "Escuta",
+          "Compare o baixo ostinato cromático da segunda peça com o Crucifixus da BWV 232; observe o coral instrumental na ária de tenor."
+        ]
+      ],
+      "highlight": "Reconheça o baixo descendente do segundo movimento e o coral instrumental no sexto.",
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental",
+          "voices": "Oboé, cordas, fagote e contínuo",
+          "analysis": "O oboé solista estabelece um lamento sobre o tecido das cordas.",
+          "listen": "Siga a linha expressiva do oboé.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Weinen, Klagen, Sorgen, Zagen",
+          "form": "Coro",
+          "voices": "SATB, cordas, fagote e contínuo",
+          "analysis": "Um baixo cromático repetido sustenta as entradas vocais; o episódio central contrasta com o lamento inicial.",
+          "listen": "Identifique a descida do baixo antes de acompanhar as vozes.",
+          "de": "Weinen, Klagen,\nSorgen, Zagen,\nAngst und Not\nSind der Christen Tränenbrot,\nDie das Zeichen Jesu tragen.",
+          "pt": "Pranto, lamento,\naflição, temor,\nangústia e necessidade\nsão o pão de lágrimas dos cristãos\nque carregam o sinal de Jesus.",
+          "en": "Weeping, lamenting,\nworrying, trembling,\nanguish and distress\nare the bread of tears of Christians\nwho bear the sign of Jesus."
+        },
+        {
+          "title": "Wir müssen durch viel Trübsal",
+          "form": "Recitativo",
+          "voices": "Contralto, cordas, fagote e contínuo",
+          "analysis": "A palavra de Atos interpreta o lamento anterior como travessia rumo ao reino.",
+          "listen": "Observe a concisão da citação bíblica.",
+          "de": "Wir müssen durch viel Trübsal in das Reich Gottes eingehen.",
+          "pt": "Devemos entrar no reino de Deus por meio de muitas tribulações.",
+          "en": "We must enter the kingdom of God through much tribulation."
+        },
+        {
+          "title": "Kreuz und Krone sind verbunden",
+          "form": "Ária",
+          "voices": "Contralto, oboé e contínuo",
+          "analysis": "A relação entre cruz e coroa articula sofrimento e recompensa sem apagar o conflito.",
+          "listen": "Escute o diálogo do oboé com a voz.",
+          "de": "Kreuz und Krone sind verbunden,\nKampf und Kleinod sind vereint.\nChristen haben alle Stunden\nIhre Qual und ihren Feind,\nDoch ihr Trost sind Christi Wunden.",
+          "pt": "Cruz e coroa estão unidas,\nluta e prêmio estão ligados.\nOs cristãos têm a toda hora\nseu tormento e seu inimigo,\nmas seu consolo são as feridas de Cristo.",
+          "en": "Cross and crown are joined,\nstruggle and prize united.\nChristians have at every hour\ntheir torment and their enemy,\nyet their consolation is Christ's wounds."
+        },
+        {
+          "title": "Ich folge Christo nach",
+          "form": "Ária",
+          "voices": "Baixo, dois violinos e contínuo",
+          "analysis": "As figuras imitativas associam a ideia de seguir à relação entre as linhas instrumentais e a voz.",
+          "listen": "Observe as entradas sucessivas.",
+          "de": "Ich folge Christo nach,\nVon ihm will ich nicht lassen\nIm Wohl und Ungemach,\nIm Leben und Erblassen.\nIch küsse Christi Schmach,\nIch will sein Kreuz umfassen.\nIch folge Christo nach,\nVon ihm will ich nicht lassen.",
+          "pt": "Eu sigo a Cristo,\nnão quero afastar-me dele\nna prosperidade e na adversidade,\nna vida e ao empalidecer na morte.\nBeijo a afronta de Cristo,\nquero abraçar sua cruz.\nEu sigo a Cristo,\nnão quero afastar-me dele.",
+          "en": "I follow Christ,\nI will not leave him\nin prosperity and adversity,\nin life and in the pallor of death.\nI kiss Christ's disgrace,\nI wish to embrace his cross.\nI follow Christ,\nI will not leave him."
+        },
+        {
+          "title": "Sei getreu",
+          "form": "Ária",
+          "voices": "Tenor, trompete e contínuo",
+          "analysis": "O trompete apresenta a melodia de Jesu, meine Freude enquanto a voz exorta à fidelidade.",
+          "listen": "Siga a melodia instrumental em paralelo ao canto.",
+          "de": "Sei getreu, alle Pein\nWird doch nur ein Kleines sein.\nNach dem Regen\nBlüht der Segen,\nAlles Wetter geht vorbei.\nSei getreu, sei getreu!",
+          "pt": "Sê fiel, toda dor\nserá afinal pequena.\nDepois da chuva\nfloresce a bênção,\ntoda tempestade passa.\nSê fiel, sê fiel!",
+          "en": "Be faithful; all pain\nwill prove but a little thing.\nAfter the rain\nblessing blossoms,\nevery storm passes.\nBe faithful, be faithful!"
+        },
+        {
+          "title": "Was Gott tut, das ist wohlgetan",
+          "form": "Coral",
+          "voices": "SATB; instrumentação não preservada",
+          "analysis": "A estrofe de Rodigast encerra a obra com confiança na providência.",
+          "listen": "Compare a resolução do coral com o lamento inicial.",
+          "de": "Was Gott tut, das ist wohlgetan\nDabei will ich verbleiben,\nEs mag mich auf die rauhe Bahn\nNot, Tod und Elend treiben,\nSo wird Gott mich\nGanz väterlich\nIn seinen Armen halten:\nDrum lass ich ihn nur walten.",
+          "pt": "O que Deus faz é bem-feito;\nnisso quero permanecer.\nAinda que a aflição, a morte e a miséria\nme lancem por caminho áspero,\nDeus me conservará\ncomo um pai,\nem seus braços;\npor isso deixo que ele governe.",
+          "en": "What God does is well done;\nin this I will remain.\nThough distress, death and misery\ndrive me upon the rough path,\nGod will hold me\nwith fatherly care\nin his arms;\ntherefore I let him govern."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — René Jacobs",
+          "description": "Concerto integral na página oficial; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-12"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/12.html"
+        },
+        {
+          "title": "Netherlands Bach Society — René Jacobs — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-12"
+        }
+      ]
+    }
+  },
+  {
+    "id": 103,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/103.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Shunske Sato — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-103"
+      }
+    ],
+    "study": {
+      "subtitle": "Vós chorareis e lamentareis · Leipzig, 1725",
+      "facts": [
+        [
+          "Primeira execução",
+          "22/04/1725"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Christiana Mariana von Ziegler; João 16:20; Paul Gerhardt"
+        ],
+        [
+          "Ocasião",
+          "Jubilate — terceiro domingo após a Páscoa"
+        ]
+      ],
+      "overview_title": "A tristeza transformada em alegria.",
+      "overview": [
+        "A frase de despedida de Jesus contém uma oposição entre a alegria do mundo e a tristeza dos discípulos.",
+        "Bach explora o contraste na abertura e conduz a obra da súplica por cura ao júbilo da ária de tenor."
+      ],
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 22 de abril de 1725. O texto de Ziegler foi publicado posteriormente, em 1728."
+        ],
+        [
+          "Bíblia",
+          "João 16:20 fundamenta o primeiro movimento; Jeremias 8:22 explica a referência ao bálsamo de Gileade."
+        ],
+        [
+          "Forma",
+          "Coro com arioso de baixo, recitativo, ária, recitativo, ária e coral. Traduções próprias."
+        ],
+        [
+          "Instrumentação",
+          "Flauto piccolo, flauta traversa ou violino concertante conforme versão, dois oboés d’amore, trompete, cordas e contínuo; contralto, tenor e SATB."
+        ],
+        [
+          "Escuta",
+          "Observe o cromatismo doloroso do coro, a intervenção do baixo e a entrada do trompete na ária de tenor."
+        ]
+      ],
+      "highlight": "Compare o cromatismo inicial com a alegria da quinta peça.",
+      "movements": [
+        {
+          "title": "Ihr werdet weinen und heulen",
+          "form": "Coro e arioso",
+          "voices": "SATB, flauto piccolo, oboés d’amore, cordas e contínuo",
+          "analysis": "O coro contrapõe sofrimento e júbilo; a voz grave interrompe a textura com a palavra de Cristo.",
+          "listen": "Ouça as linhas cromáticas associadas ao choro.",
+          "de": "Ihr werdet weinen und heulen, aber die Welt wird sich freuen.\nIhr aber werdet traurig sein.\nDoch eure Traurigkeit soll in Freude verkehret werden.",
+          "pt": "Vós chorareis e lamentareis, mas o mundo se alegrará.\nVós, porém, estareis tristes.\nMas vossa tristeza se transformará em alegria.",
+          "en": "You will weep and lament, but the world will rejoice.\nYou, however, will be sorrowful.\nYet your sorrow shall be turned into joy."
+        },
+        {
+          "title": "Wer sollte nicht in Klagen untergehn",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A ausência do Salvador é vivida como aflição pessoal.",
+          "listen": "Observe as perguntas e a aparente falta de resposta.",
+          "de": "Wer sollte nicht in Klagen untergehn,\nWenn uns der Liebste wird entrissen?\nDer Seelen Heil, die Zuflucht kranker Herzen\nAcht nicht auf unsre Schmerzen.",
+          "pt": "Quem não sucumbiria em lamentos\nquando nos é arrancado o mais amado?\nA salvação das almas, o refúgio dos corações enfermos,\nnão atenta para nossas dores.",
+          "en": "Who would not sink into lamentation\nwhen the dearest one is torn from us?\nThe salvation of souls, the refuge of sick hearts,\npays no heed to our pain."
+        },
+        {
+          "title": "Kein Arzt ist außer dir zu finden",
+          "form": "Ária",
+          "voices": "Contralto, violino concertante ou flauta traversa, contínuo",
+          "analysis": "A metáfora da cura transforma a tristeza em oração que termina em esperança.",
+          "listen": "Escute o diálogo da voz com o instrumento solista.",
+          "de": "Kein Arzt ist außer dir zu finden,\nIch suche durch ganz Gilead;\nWer heilt die Wunden meiner Sünden,\nWeil man hier keinen Balsam hat?\nVerbirgst du dich, so muss ich sterben.\nErbarme dich, ach, höre doch!\nDu suchest ja nicht mein Verderben,\nWohlan, so hofft mein Herze noch.",
+          "pt": "Nenhum médico se encontra além de ti,\nprocuro por toda Gileade;\nquem cura as feridas dos meus pecados,\nse aqui não há bálsamo?\nSe te ocultas, devo morrer.\nTem misericórdia, ah, ouve-me!\nTu não procuras minha perdição;\nassim, meu coração ainda espera.",
+          "en": "No physician is to be found apart from you,\nI search throughout Gilead;\nwho heals the wounds of my sins,\nsince there is no balm here?\nIf you hide yourself, I must die.\nHave mercy, ah, hear me!\nYou do not seek my destruction;\ntherefore my heart still hopes."
+        },
+        {
+          "title": "Du wirst mich nach der Angst",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A confiança na palavra de promessa prepara a mudança para a alegria.",
+          "listen": "Reconheça o retorno do texto evangélico.",
+          "de": "Du wirst mich nach der Angst auch wiederum erquicken;\nSo will ich mich zu deiner Ankunft schicken,\nIch traue dem Verheißungswort,\nDass meine Traurigkeit\nIn Freude soll verkehret werden.",
+          "pt": "Depois da angústia voltarás a revigorar-me;\nassim me prepararei para tua chegada.\nConfio na palavra da promessa,\nde que minha tristeza\nse transformará em alegria.",
+          "en": "After anguish you will refresh me again;\nthus I will prepare for your arrival.\nI trust the word of promise\nthat my sorrow\nshall be turned into joy."
+        },
+        {
+          "title": "Erholet euch, betrübte Sinnen",
+          "form": "Ária",
+          "voices": "Tenor, trompete, oboés d’amore, cordas e contínuo",
+          "analysis": "O caráter festivo assinala a transformação emocional prometida no início.",
+          "listen": "Ouça a presença jubilosa do trompete.",
+          "de": "Erholet euch, betrübte Sinnen,\nIhr tut euch selber allzu weh.\nLasst von dem traurigen Beginnen,\nEh ich in Tränen untergeh,\nMein Jesus lässt sich wieder sehen,\nO Freude, der nichts gleichen kann!\nWie wohl ist mir dadurch geschehen,\nNimm, nimm mein Herz zum Opfer an!",
+          "pt": "Recobrai-vos, sentidos entristecidos,\ncausais a vós mesmos demasiada dor.\nAbandonai esse triste intento,\nantes que eu sucumba em lágrimas;\nmeu Jesus torna a mostrar-se,\nó alegria sem igual!\nQue bem isso me trouxe!\nRecebe, recebe meu coração como oferta!",
+          "en": "Recover, sorrowful senses,\nyou cause yourselves too much pain.\nAbandon this sad undertaking\nbefore I drown in tears;\nmy Jesus appears again,\nO joy that nothing can equal!\nWhat good has come to me thereby!\nAccept, accept my heart as an offering!"
+        },
+        {
+          "title": "Ich hab dich einen Augenblick",
+          "form": "Coral",
+          "voices": "SATB, trompete, flauta, oboés d’amore, cordas e contínuo",
+          "analysis": "A estrofe de Gerhardt encerra a obra como palavra de consolo.",
+          "listen": "Observe como o coral responde ao texto do primeiro movimento.",
+          "de": "Ich hab dich einen Augenblick,\nO liebes Kind, verlassen;\nSieh aber, sieh, mit großem Glück\nUnd Trost ohn alle Maßen\nWill ich dir schon die Freudenkron\nAufsetzen und verehren;\nDein kurzes Leid soll sich in Freud\nUnd ewig Wohl verkehren.",
+          "pt": "Eu te deixei por um instante,\nó filho amado;\nmas vê, vê, com grande felicidade\ne consolo sem medida\nquero colocar sobre ti a coroa da alegria\ne presenteá-la a ti;\nteu breve sofrimento se converterá em alegria\ne eterna felicidade.",
+          "en": "I left you for a moment,\nO beloved child;\nbut see, see, with great happiness\nand comfort beyond all measure\nI will place the crown of joy upon you\nand bestow it on you;\nyour brief suffering shall turn into joy\nand eternal well-being."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Shunske Sato",
+          "description": "Concerto integral na página oficial; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-103"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/103.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Shunske Sato — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-103"
+        }
+      ]
+    }
+  }
+]
