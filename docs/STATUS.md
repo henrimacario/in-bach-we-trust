@@ -23,3 +23,11 @@ No protótipo anterior do PR #1, a [execução 47165775994](https://github.com/h
 ## Integração com o percurso de Advento e Natal
 
 O PR #1 foi atualizado sobre a main em `e81199d`, preservando as mudanças editoriais do PR #3, incluindo a nova ficha da BWV 40 e seus oito movimentos. O build estrito local verificou as 11 mídias. A suíte Chromium passou com a reprodução dos sete movimentos da BWV 140, o fallback de vídeo, a navegação pelo percurso e as seis larguras testadas.
+
+
+## Consolidação editorial — 07/12/2026
+
+- Baseline: 24b7a1737666ac379e0e58d0b28a6e26ec166c24.
+- PRs #14–29 reunidos em 44 arquivos JSON novos, sem alteração do código ou layout. BWV 72 preexistente preservada. Contagem registrada nos lotes: 73 estudos preliminares e 487 movimentos.
+- Verificação de caminhos únicos e preservação dos blobs originais realizada; CI integrado e verificação completa de IDs ainda pendentes. Os PRs individuais permanecem abertos.
+- PR #13 separado por conter alterações de pipeline e testes. Revisão especializada, confirmação de direitos e testes reais de reprodução permanecem necessários. BWV 69a e BWV 11 requerem inclusão específica no catálogo.
