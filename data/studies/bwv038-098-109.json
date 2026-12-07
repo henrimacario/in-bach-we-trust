@@ -1,0 +1,418 @@
+[
+  {
+    "id": 109,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/109.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — referência de concerto",
+        "url": "https://bachipedia.org/en/werke/bwv-109-ich-glaube-lieber-herr-hilf-meinem-unglauben-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Creio, amado Senhor; ajuda minha incredulidade!",
+      "facts": [
+        [
+          "Primeira execução",
+          "17/10/1723"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Marcos 9:24; Lazarus Spengler (1524)"
+        ],
+        [
+          "Ocasião",
+          "21º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Creio, amado Senhor; ajuda minha incredulidade!",
+      "overview": [
+        "O clamor do pai em Marcos dá voz à tensão entre fé e dúvida. A leitura litúrgica de João 4:46–54 complementa esse tema pela confiança na palavra de Jesus.",
+        "Cantata do primeiro ciclo de Leipzig. A oposição dramática do recitativo de tenor encontra resposta no recitativo e na ária de contralto."
+      ],
+      "highlight": "Escute a alternância de esperança e temor no segundo movimento e compare as duas árias.",
+      "sections": [
+        [
+          "História",
+          "Cantata do primeiro ciclo de Leipzig. A oposição dramática do recitativo de tenor encontra resposta no recitativo e na ária de contralto."
+        ],
+        [
+          "Bíblia",
+          "Marcos 9:24; João 4:46–54; Isaías 59:1; Mateus 12:20."
+        ],
+        [
+          "Forma",
+          "Coro, Recitativo, Ária, Recitativo, Ária, Coral elaborado. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB, contralto e tenor solistas, corno da caccia, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Escute a alternância de esperança e temor no segundo movimento e compare as duas árias."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ich glaube, lieber Herr, hilf meinem Unglauben!",
+          "form": "Coro",
+          "voices": "SATB, corno da caccia, oboés, cordas e contínuo",
+          "analysis": "A brevidade do texto bíblico permite explorar reiteradamente a tensão entre fé e incredulidade.",
+          "listen": "Siga as entradas vocais e o ritornelo instrumental.",
+          "de": "Ich glaube, lieber Herr, hilf meinem Unglauben!",
+          "pt": "Creio, amado Senhor; ajuda minha incredulidade!",
+          "en": "I believe, dear Lord; help my unbelief!"
+        },
+        {
+          "title": "Des Herren Hand ist ja noch nicht verkürzt",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "Afirmações confiantes alternam com respostas marcadas por dúvida.",
+          "listen": "Observe a recorrência de «Ach nein».",
+          "de": "Des Herren Hand ist ja noch nicht verkürzt,\nMir kann geholfen werden.\nAch nein, ich sinke schon zur Erden\nVor Sorge, dass sie mich zu Boden stürzt.\nDer Höchste will, sein Vaterherze bricht.\nAch nein! er hört die Sünder nicht.\nEr wird, er muss dir bald zu helfen eilen,\nUm deine Not zu heilen.\nAch nein, es bleibet mir um Trost sehr bange;\nAch Herr, wie lange?",
+          "pt": "A mão do Senhor ainda não se encurtou,\nmeu auxílio é possível.\nAh, não, já desabo por terra,\npor causa da preocupação que me derruba.\nO Altíssimo quer ajudar, seu coração paterno se comove.\nAh, não! Ele não ouve os pecadores.\nEle virá, deve apressar-se em socorrer-te,\npara curar tua aflição.\nAh, não, continuo muito angustiado pela falta de consolo;\nah, Senhor, até quando?",
+          "en": "The Lord's hand is not yet shortened,\nI can be helped.\nAh no, I already sink to the ground\nfrom anxiety that casts me down.\nThe Most High wills it, his fatherly heart breaks.\nAh no! He does not hear sinners.\nHe will, he must soon hasten to help you,\nto heal your distress.\nAh no, I remain very anxious for comfort;\nah Lord, how long?"
+        },
+        {
+          "title": "Wie zweifelhaftig ist mein Hoffen",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A instabilidade emocional é expressa pela escrita vocal e instrumental.",
+          "listen": "Observe as figuras de hesitação e as imagens do pavio e da cana.",
+          "de": "Wie zweifelhaftig ist mein Hoffen,\nWie wanket mein geängstigt Herz!\nDes Glaubens Docht glimmt kaum hervor,\nEs bricht dies fast zustoßne Rohr,\nDie Furcht macht stetig neuen Schmerz.",
+          "pt": "Quão duvidosa é minha esperança,\nquanto vacila meu coração angustiado!\nO pavio da fé mal brilha,\nrompe-se esta cana quase esmagada,\no temor produz incessantemente nova dor.",
+          "en": "How doubtful is my hope,\nhow my anxious heart wavers!\nThe wick of faith scarcely glimmers,\nthis almost crushed reed breaks,\nfear continually causes fresh pain."
+        },
+        {
+          "title": "O fasse dich, du zweifelhafter Mut",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "O discurso muda da dúvida para a confiança na promessa.",
+          "listen": "Observe a imagem dos olhos da fé.",
+          "de": "O fasse dich, du zweifelhafter Mut,\nWeil Jesus itzt noch Wunder tut!\nDie Glaubensaugen werden schauen\nDas Heil des Herrn;\nScheint die Erfüllung allzufern,\nSo kannst du doch auf die Verheißung bauen.",
+          "pt": "Ó, recompõe-te, espírito duvidoso,\npois Jesus ainda opera maravilhas!\nOs olhos da fé contemplarão\na salvação do Senhor;\nainda que o cumprimento pareça demasiado distante,\npodes confiar na promessa.",
+          "en": "O compose yourself, doubting spirit,\nfor Jesus still works wonders now!\nThe eyes of faith will behold\nthe salvation of the Lord;\nthough its fulfilment seems far away,\nyou can nevertheless build upon the promise."
+        },
+        {
+          "title": "Der Heiland kennet ja die Seinen",
+          "form": "Ária",
+          "voices": "Contralto, dois oboés e contínuo",
+          "analysis": "A nova sonoridade acompanha a afirmação de que a fé recebe auxílio.",
+          "listen": "Distinga as duas linhas dos oboés.",
+          "de": "Der Heiland kennet ja die Seinen,\nWenn ihre Hoffnung hülflos liegt.\nWenn Fleisch und Geist in ihnen streiten,\nSo steht er ihnen selbst zur Seiten,\nDamit zuletzt der Glaube siegt.",
+          "pt": "O Salvador conhece os seus,\nquando sua esperança jaz desamparada.\nQuando carne e espírito neles combatem,\nele próprio permanece a seu lado,\npara que enfim a fé vença.",
+          "en": "The Saviour knows his own,\nwhen their hope lies helpless.\nWhen flesh and spirit contend within them,\nhe himself stands by their side,\nso that faith may triumph at last."
+        },
+        {
+          "title": "Wer hofft in Gott und dem vertraut",
+          "form": "Coral elaborado",
+          "voices": "SATB, corno da caccia, oboés, cordas e contínuo",
+          "analysis": "A estrofe final expressa coletivamente a confiança que o texto desenvolveu.",
+          "listen": "Acompanhe as frases do coral no conjunto instrumental.",
+          "de": "Wer hofft in Gott und dem vertraut,\nDer wird nimmer zuschanden;\nDenn wer auf diesen Felsen baut,\nOb ihm gleich geht zuhanden\nViel Unfalls hie, hab ich doch nie\nDen Menschen sehen fallen,\nDer sich verlässt auf Gottes Trost;\nEr hilft sein'n Gläubgen allen.",
+          "pt": "Quem espera em Deus e nele confia\njamais será envergonhado;\npois quem edifica sobre esta rocha,\nainda que aqui lhe sobrevenham\nmuitas adversidades, jamais vi\ncair aquele homem\nque se apoia no consolo de Deus;\nele auxilia todos os seus fiéis.",
+          "en": "Whoever hopes in God and trusts him\nwill never be put to shame;\nfor whoever builds upon this rock,\nthough much misfortune\nbefalls him here, I have never\nseen that person fall\nwho relies on God's comfort;\nhe helps all his faithful."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência oficial de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-109-ich-glaube-lieber-herr-hilf-meinem-unglauben-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/109.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — referência de concerto",
+          "url": "https://bachipedia.org/en/werke/bwv-109-ich-glaube-lieber-herr-hilf-meinem-unglauben-3/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/38.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — referência de concerto",
+        "url": "https://bachipedia.org/en/werke/bwv-38-aus-tiefer-not-schrei-ich-zu-dir-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Das profundezas clamo a ti",
+      "facts": [
+        [
+          "Primeira execução",
+          "29/10/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Martin Luther (1524); paráfrases anônimas"
+        ],
+        [
+          "Ocasião",
+          "21º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Das profundezas clamo a ti",
+      "overview": [
+        "O hino de Luther baseado no Salmo 130 estrutura a cantata. A abertura em estilo de moteto e os quatro trombones destacam o caráter austero da súplica.",
+        "Cantata coral do segundo ciclo de Leipzig. O mesmo hino fundamenta os corais de órgão BWV 686 e 687."
+      ],
+      "highlight": "Compare a polifonia da abertura com o trio vocal do quinto movimento.",
+      "sections": [
+        [
+          "História",
+          "Cantata coral do segundo ciclo de Leipzig. O mesmo hino fundamenta os corais de órgão BWV 686 e 687."
+        ],
+        [
+          "Bíblia",
+          "Salmo 130; João 4:46–54; Salmo 23."
+        ],
+        [
+          "Forma",
+          "Fantasia coral em estilo de moteto, Recitativo, Ária, Recitativo com coral instrumental, Trio, Coral. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, quatro trombones, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a polifonia da abertura com o trio vocal do quinto movimento."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Aus tiefer Not schrei ich zu dir",
+          "form": "Fantasia coral em estilo de moteto",
+          "voices": "SATB, quatro trombones, oboés, cordas e contínuo",
+          "analysis": "As vozes são reforçadas pelos instrumentos; o caráter modal e a escrita contrapontística conferem gravidade ao hino.",
+          "listen": "Siga a melodia e as imitações entre as vozes.",
+          "de": "Aus tiefer Not schrei ich zu dir,\nHerr Gott, erhör mein Rufen;\nDein gnädig Ohr neig her zu mir\nUnd meiner Bitt sie öffne!\nDenn so du willt das sehen an,\nWas Sünd und Unrecht ist getan,\nWer kann, Herr, vor dir bleiben?",
+          "pt": "Das profundezas clamo a ti,\nSenhor Deus, ouve meu clamor;\ninclina para mim teu ouvido misericordioso\ne abre-o à minha súplica!\nPois se quiseres considerar\no pecado e a injustiça cometidos,\nquem, Senhor, poderá subsistir diante de ti?",
+          "en": "Out of deep distress I cry to you,\nLord God, hear my calling;\nincline your gracious ear towards me\nand open it to my plea!\nFor if you wish to regard\nthe sin and wrong that have been done,\nwho, Lord, can remain before you?"
+        },
+        {
+          "title": "In Jesu Gnade wird allein",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A declamação relaciona a oração à graça e à palavra de Jesus.",
+          "listen": "Observe a interrogação conclusiva.",
+          "de": "In Jesu Gnade wird allein\nDer Trost vor uns und die Vergebung sein,\nWeil durch des Satans Trug und List\nDer Menschen ganzes Leben\nVor Gott ein Sündengreuel ist.\nWas könnte nun\nDie Geistesfreudigkeit zu unserm Beten geben,\nWo Jesu Geist und Wort nicht neue Wunder tun?",
+          "pt": "Somente na graça de Jesus\nhaverá para nós consolo e perdão,\npois pelo engano e astúcia de Satanás\ntoda a vida dos homens\né diante de Deus uma abominação de pecado.\nQue poderia então\nconceder alegria espiritual à nossa oração,\nse o Espírito e a Palavra de Jesus não operassem novas maravilhas?",
+          "en": "In Jesus' grace alone\nwill there be comfort and forgiveness for us,\nfor through Satan's deceit and cunning\nhumanity's whole life\nis an abomination of sin before God.\nWhat then could\ngive spiritual joy to our praying,\nif Jesus' Spirit and word did not work new wonders?"
+        },
+        {
+          "title": "Ich höre mitten in den Leiden",
+          "form": "Ária",
+          "voices": "Tenor, dois oboés e contínuo",
+          "analysis": "A linha dos oboés acompanha a promessa de consolo no sofrimento.",
+          "listen": "Escute o diálogo dos sopros com a voz.",
+          "de": "Ich höre mitten in den Leiden\nEin Trostwort, so mein Jesus spricht.\nDrum, o geängstigtes Gemüte,\nVertraue deines Gottes Güte,\nSein Wort besteht und fehlet nicht,\nSein Trost wird niemals von dir scheiden!",
+          "pt": "Ouço em meio aos sofrimentos\numa palavra de consolo que meu Jesus pronuncia.\nPor isso, ó coração angustiado,\nconfia na bondade de teu Deus,\nsua Palavra subsiste e não falha,\nseu consolo jamais se apartará de ti!",
+          "en": "Amid suffering I hear\na word of comfort that my Jesus speaks.\nTherefore, O anxious heart,\ntrust your God's goodness,\nhis word endures and does not fail,\nhis comfort will never depart from you!"
+        },
+        {
+          "title": "Ach! Dass mein Glaube noch so schwach",
+          "form": "Recitativo com coral instrumental",
+          "voices": "Soprano e contínuo",
+          "analysis": "A melodia do hino no contínuo serve de base à reflexão sobre a fraqueza da fé.",
+          "listen": "Procure a melodia coral no baixo.",
+          "de": "Ach! Dass mein Glaube noch so schwach,\nUnd dass ich mein Vertrauen\nAuf feuchtem Grunde muss erbauen!\nWie ofte müssen neue Zeichen\nMein Herz erweichen?\nWie? kennst du deinen Helfer nicht,\nDer nur ein einzig Trostwort spricht,\nUnd gleich erscheint,\nEh deine Schwachheit es vermeint,\nDie Rettungsstunde.\nVertraue nur der Allmachtshand und seiner Wahrheit Munde!",
+          "pt": "Ah, que minha fé ainda seja tão fraca,\ne que eu tenha de edificar minha confiança\nsobre terreno úmido!\nQuantas vezes novos sinais precisam\nabrandar meu coração?\nComo? Não conheces teu auxiliador,\nque pronuncia uma única palavra de consolo,\ne logo aparece,\nantes que tua fraqueza o imagine,\na hora da salvação?\nConfia somente na mão onipotente e na boca de sua verdade!",
+          "en": "Ah, that my faith is still so weak,\nand that I must build my trust\non damp ground!\nHow often must new signs\nsoften my heart?\nWhat? Do you not know your helper,\nwho speaks a single word of comfort,\nand immediately there appears,\nbefore your weakness expects it,\nthe hour of deliverance?\nTrust only the hand of omnipotence and the mouth of his truth!"
+        },
+        {
+          "title": "Wenn meine Trübsal als mit Ketten",
+          "form": "Trio",
+          "voices": "Soprano, contralto, baixo e contínuo",
+          "analysis": "As três vozes entrelaçadas dão expressão às cadeias da aflição e à expectativa de libertação.",
+          "listen": "Compare o caráter das duas metades do texto.",
+          "de": "Wenn meine Trübsal als mit Ketten\nEin Unglück an dem andern hält,\nSo wird mich doch mein Heil erretten,\nDass alles plötzlich von mir fällt.\nWie bald erscheint des Trostes Morgen\nAuf diese Nacht der Not und Sorgen!",
+          "pt": "Quando minha tribulação, como por cadeias,\nprende uma desgraça à outra,\nminha salvação ainda assim me resgatará,\npara que tudo subitamente caia de mim.\nQuão cedo aparece a manhã do consolo\napós esta noite de aflição e preocupações!",
+          "en": "When my distress, as with chains,\nholds one misfortune to another,\nyet my salvation will rescue me,\nso that all suddenly falls away from me.\nHow soon the morning of comfort appears\nafter this night of distress and cares!"
+        },
+        {
+          "title": "Ob bei uns ist der Sünden viel",
+          "form": "Coral",
+          "voices": "SATB, quatro trombones, oboés, cordas e contínuo",
+          "analysis": "A estrofe final afirma a graça como maior que a culpa.",
+          "listen": "Compare a harmonização final com a abertura.",
+          "de": "Ob bei uns ist der Sünden viel,\nBei Gott ist viel mehr Gnade;\nSein Hand zu helfen hat kein Ziel,\nWie groß auch sei der Schade.\nEr ist allein der gute Hirt,\nDer Israel erlösen wird\nAus seinen Sünden allen.",
+          "pt": "Ainda que haja muitos pecados entre nós,\nem Deus há muito mais graça;\nsua mão auxiliadora não tem limite,\npor maior que seja o dano.\nSomente ele é o bom pastor,\nque redimirá Israel\nde todos os seus pecados.",
+          "en": "Though there be many sins among us,\nwith God there is much more grace;\nhis helping hand has no limit,\nhowever great the harm.\nHe alone is the good shepherd,\nwho will redeem Israel\nfrom all its sins."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência oficial de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-38-aus-tiefer-not-schrei-ich-zu-dir-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/38.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — referência de concerto",
+          "url": "https://bachipedia.org/en/werke/bwv-38-aus-tiefer-not-schrei-ich-zu-dir-3/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 98,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/98.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — referência de concerto",
+        "url": "https://bachipedia.org/en/werke/bwv-98-was-gott-tut-das-ist-wohlgetan-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "O que Deus faz é bem-feito",
+      "facts": [
+        [
+          "Primeira execução",
+          "10/11/1726"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Samuel Rodigast (hino inicial); Christoph Birkmann (texto restante atribuído)"
+        ],
+        [
+          "Ocasião",
+          "21º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "O que Deus faz é bem-feito",
+      "overview": [
+        "O hino inicial introduz a confiança na providência. A sequência de recitativos e árias desenvolve essa ideia sem um coral final independente.",
+        "Cantata de Leipzig de 1726. Distingue-se das BWV 99 e 100, que utilizam o mesmo hino inicial em outras ocasiões e formações."
+      ],
+      "highlight": "Compare a abertura coral com a ária de soprano e a linha em uníssono dos violinos na conclusão.",
+      "sections": [
+        [
+          "História",
+          "Cantata de Leipzig de 1726. Distingue-se das BWV 99 e 100, que utilizam o mesmo hino inicial em outras ocasiões e formações."
+        ],
+        [
+          "Bíblia",
+          "João 4:46–54; Mateus 7:7; Gênesis 32:26."
+        ],
+        [
+          "Forma",
+          "Coro coral, Recitativo, Ária, Recitativo, Ária. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, dois oboés, taille, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a abertura coral com a ária de soprano e a linha em uníssono dos violinos na conclusão."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Was Gott tut, das ist wohlgetan",
+          "form": "Coro coral",
+          "voices": "SATB, dois oboés, taille, cordas e contínuo",
+          "analysis": "A primeira estrofe do hino estabelece o tema da confiança.",
+          "listen": "Siga a melodia do soprano entre as linhas instrumentais.",
+          "de": "Was Gott tut, das ist wohlgetan,\nEs bleibt gerecht sein Wille;\nWie er fängt meine Sachen an,\nWill ich ihm halten stille.\nEr ist mein Gott,\nDer in der Not\nMich wohl weiß zu erhalten;\nDrum lass ich ihn nur walten.",
+          "pt": "O que Deus faz é bem-feito,\nsua vontade permanece justa;\ncomo ele encaminha meus assuntos,\nquero permanecer quieto diante dele.\nEle é meu Deus,\nque na aflição\nbem sabe sustentar-me;\npor isso deixo que ele governe.",
+          "en": "What God does is well done,\nhis will remains righteous;\nas he undertakes my affairs,\nI will remain still before him.\nHe is my God,\nwho in distress\nknows well how to sustain me;\ntherefore I let him govern."
+        },
+        {
+          "title": "Ach Gott! wenn wirst du mich einmal",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A pergunta sobre a duração da dor dá lugar à confiança.",
+          "listen": "Observe a mudança em «Der Herr ist denen allen nah».",
+          "de": "Ach Gott! wenn wirst du mich einmal\nVon meiner Leidensqual,\nVon meiner Angst befreien?\nWie lange soll ich Tag und Nacht\nUm Hilfe schreien?\nUnd ist kein Retter da!\nDer Herr ist denen allen nah,\nDie seiner Macht\nUnd seiner Huld vertrauen.\nDrum will ich meine Zuversicht\nAuf Gott alleine bauen,\nDenn er verlässt die Seinen nicht.",
+          "pt": "Ah, Deus! Quando enfim me libertarás\ndo tormento do sofrimento,\nde minha angústia?\nAté quando, dia e noite,\nclamarei por auxílio?\nE não há salvador presente!\nO Senhor está perto de todos aqueles\nque em seu poder\ne em seu favor confiam.\nPor isso quero edificar minha confiança\nsomente em Deus,\npois ele não abandona os seus.",
+          "en": "Ah God! When will you at last free me\nfrom the torment of my suffering,\nfrom my anxiety?\nHow long shall I day and night\ncry for help?\nAnd there is no rescuer here!\nThe Lord is near to all those\nwho trust his power\nand his favour.\nTherefore I will build my confidence\non God alone,\nfor he does not forsake his own."
+        },
+        {
+          "title": "Hört, ihr Augen, auf zu weinen!",
+          "form": "Ária",
+          "voices": "Soprano, oboé solo e contínuo",
+          "analysis": "A voz e o oboé desenvolvem a súplica pela serenidade.",
+          "listen": "Escute a recorrência da exortação inicial.",
+          "de": "Hört, ihr Augen, auf zu weinen!\nTrag ich doch\nMit Geduld mein schweres Joch.\nGott, der Vater, lebet noch,\nVon den Seinen\nLässt er keinen.\nHört, ihr Augen, auf zu weinen!",
+          "pt": "Cessai, ó olhos, de chorar!\nAinda assim carrego\ncom paciência meu pesado jugo.\nDeus, o Pai, ainda vive,\nnenhum dos seus\nele abandona.\nCessai, ó olhos, de chorar!",
+          "en": "Cease, O eyes, from weeping!\nYet I bear\nmy heavy yoke with patience.\nGod the Father still lives,\nnone of his own\ndoes he abandon.\nCease, O eyes, from weeping!"
+        },
+        {
+          "title": "Gott hat ein Herz, das des Erbarmens Überfluss",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A compaixão divina fundamenta a oração persistente.",
+          "listen": "Observe a citação evangélica sobre bater à porta.",
+          "de": "Gott hat ein Herz, das des Erbarmens Überfluss;\nUnd wenn der Mund vor seinen Ohren klagt\nUnd ihm des Kreuzes Schmerz\nIm Glauben und Vertrauen sagt,\nSo bricht in ihm das Herz,\nDass er sich über uns erbarmen muss.\nEr hält sein Wort;\nEr saget: Klopfet an,\nSo wird euch aufgetan!\nDrum lasst uns alsofort,\nWenn wir in höchsten Nöten schweben,\nDas Herz zu Gott allein erheben!",
+          "pt": "Deus tem um coração que transborda misericórdia;\ne quando a boca diante de seus ouvidos lamenta\ne lhe relata a dor da cruz\ncom fé e confiança,\nseu coração se comove,\nde modo que se compadece de nós.\nEle guarda sua Palavra;\ndiz: batei,\ne vos será aberto!\nPortanto, imediatamente,\nquando estivermos em extremas aflições,\nelevemos o coração somente a Deus!",
+          "en": "God has a heart overflowing with mercy;\nand when the mouth complains before his ears\nand tells him the pain of the cross\nin faith and trust,\nhis heart is moved,\nso that he must have mercy upon us.\nHe keeps his word;\nhe says: knock,\nand it will be opened to you!\nTherefore at once,\nwhen we are in utmost distress,\nlet us lift our hearts to God alone!"
+        },
+        {
+          "title": "Meinen Jesum lass ich nicht",
+          "form": "Ária",
+          "voices": "Baixo, violinos em uníssono e contínuo",
+          "analysis": "A linha unificada dos violinos acompanha a afirmação final de confiança. O início alude ao hino homônimo.",
+          "listen": "Observe a insistência da frase inicial e a ausência de um coral posterior.",
+          "de": "Meinen Jesum lass ich nicht,\nBis mich erst sein Angesicht\nWird erhören oder segnen.\nEr allein\nSoll mein Schutz in allem sein,\nWas mir Übels kann begegnen.",
+          "pt": "Não abandonarei meu Jesus,\naté que sua face\nme ouça ou abençoe.\nSomente ele\nserá minha proteção em tudo\no que de mau me possa acontecer.",
+          "en": "I will not let go of my Jesus,\nuntil his countenance\nhears or blesses me.\nHe alone\nshall be my protection in everything\nevil that may befall me."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência oficial de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-98-was-gott-tut-das-ist-wohlgetan-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/98.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — referência de concerto",
+          "url": "https://bachipedia.org/en/werke/bwv-98-was-gott-tut-das-ist-wohlgetan-3/"
+        }
+      ]
+    }
+  }
+]
