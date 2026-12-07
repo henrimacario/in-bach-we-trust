@@ -5,8 +5,8 @@ from pathlib import Path
 from editorial import compile_catalog, load_batches, read_const
 from stage_libretti import extract_candidate
 
-def fixture():
-    return {"id": 2, "status": "draft", "study": {
+def fixture(bwv=2):
+    return {"id": bwv, "status": "draft", "study": {
         "subtitle": "Exemplo", "facts": [["Data","Exemplo"]], "overview_title": "Exemplo",
         "overview": ["Exemplo"], "highlight": "Exemplo", "sections": [["1","Exemplo"]],
         "movements": [{k: "Exemplo" for k in ("title","form","voices","analysis","listen","de","pt","en")}],
@@ -28,6 +28,29 @@ class PipelineTests(unittest.TestCase):
         for w in original:
             if w.get("study"):
                 self.assertEqual(w, next(x for x in actual if x["id"] == w["id"]))
+
+    def test_multiple_batches_keep_pending_records_and_sources(self):
+        original_source = {"title": "Fonte de catálogo", "url": "https://example.org/"}
+        catalog = [
+            {"id": 2, "title": "Primeira obra", "sources": [original_source]},
+            {"id": 3, "title": "Segunda obra"},
+            {"id": 4, "title": "Obra pendente", "status": "catalogued"},
+        ]
+        html = f"const W={json.dumps(catalog)};"
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "a.json").write_text(json.dumps([fixture(3)]), encoding="utf-8")
+            (Path(tmp) / "b.json").write_text(json.dumps([fixture(2)]), encoding="utf-8")
+            compiled, report = compile_catalog(html, tmp)
+
+        _, _, works = read_const(compiled, "W")
+        self.assertEqual([work["id"] for work in works], [2, 3, 4])
+        self.assertEqual([work["status"] for work in works], ["draft", "draft", "catalogued"])
+        self.assertEqual(works[0]["study"]["sources"], [original_source])
+        self.assertEqual(works[2], catalog[2])
+        self.assertEqual(report["batch_ids"], [2, 3])
+        self.assertEqual(report["studies_preliminary"], 2)
+        self.assertEqual(report["movements"], 2)
+        self.assertEqual([work["id"] for work in report["pending"]], [4])
     def test_reject_duplicate_and_overwrite(self):
         with tempfile.TemporaryDirectory() as tmp:
             p = Path(tmp) / "batch.json"
@@ -44,6 +67,27 @@ class PipelineTests(unittest.TestCase):
             (Path(tmp)/"batch.json").write_text(json.dumps([patch]))
             with self.assertRaises(ValueError):
                 load_batches([{"id":2}],tmp)
+
+    def test_reject_invalid_study_shapes(self):
+        cases = [
+            ("overview", "Parágrafo fora de uma lista"),
+            ("overview", [["Parágrafo aninhado"]]),
+            ("facts", [["Data"]]),
+            ("sections", [["Contexto", ""]]),
+            ("recordings", {"performer": "Intérprete"}),
+            ("recordings", [None]),
+            ("sources", None),
+            ("sources", {"title": "Fonte", "url": "https://example.org/"}),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "batch.json"
+            for field, value in cases:
+                with self.subTest(field=field, value=value):
+                    patch = fixture()
+                    patch["study"][field] = value
+                    path.write_text(json.dumps([patch]), encoding="utf-8")
+                    with self.assertRaises(ValueError):
+                        load_batches([{"id": 2}], tmp)
     def test_staging_excludes_modern_translation(self):
         source = {"bwv_num":"2", "work_name":"Fixture", "movements":[
             {"mvt_num":"1","mvt_text_type":"instrumental","mvt_texts":[]},

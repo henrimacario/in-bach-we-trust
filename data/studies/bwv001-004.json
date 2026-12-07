@@ -1,0 +1,294 @@
+[
+  {
+    "id": 1,
+    "status": "draft",
+    "study": {
+      "subtitle": "A estrela da manhã · Anunciação de Maria · Leipzig, 1725",
+      "facts": [
+        [
+          "Primeira execução",
+          "25 de março de 1725"
+        ],
+        [
+          "Ocasião",
+          "Anunciação de Maria"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Coral de Philipp Nicolai e paráfrases anônimas"
+        ]
+      ],
+      "overview_title": "A luz que conduz ao noivo.",
+      "overview": [
+        "Em 1725, a festa da Anunciação coincidiu com o Domingo de Ramos. A cantata parte do hino de Philipp Nicolai e usa a imagem de Cristo como estrela, rei e noivo. As palavras de Gabriel situam a obra na festa mariana, enquanto o desejo pela chegada de Cristo marca a última estrofe.",
+        "Bach abre e fecha com o coral. No interior, dois pares de recitativo e ária passam da expectativa narrada à resposta individual. O oboé da caccia colore a oração do soprano e o conjunto de cordas dá corpo ao canto de louvor do tenor."
+      ],
+      "highlight": "Compare o brilho dos violinos solistas no primeiro movimento com o retorno das cordas na ária do tenor.",
+      "sections": [
+        [
+          "Ocasião e forma",
+          "A cantata pertence ao ciclo de cantatas-corais em Leipzig. Preserva literalmente as estrofes exteriores de Nicolai, com paráfrases anônimas para os movimentos intermediários. O número BWV 1 decorre da ordem do catálogo, sem relação com a cronologia da composição."
+        ],
+        [
+          "Imagem e Escritura",
+          "A raiz de Jessé e o filho de Davi relacionam a estrela à linhagem messiânica (Isaías 11:1 e Lucas 1:32). O Alfa e Ômega do coral final evoca Apocalipse 22:13, e a estrela matutina remete a Apocalipse 22:16. O baixo liga a luz divina ao corpo e sangue do Salvador."
+        ],
+        [
+          "Arquitetura sonora",
+          "Na fantasia de abertura, o soprano sustenta a melodia do hino enquanto os instrumentos solistas mantêm o movimento e os registros graves sustentam a harmonia. O último coral fecha a obra em escrita de quatro vozes, com a segunda trompa soando acima da textura habitual."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Wie schön leuchtet der Morgenstern",
+          "form": "Fantasia coral",
+          "voices": "Coro SATB, duas trompas, dois oboés da caccia, violinos concertantes e cordas, contínuo",
+          "analysis": "A melodia do hino aparece em valores longos no soprano. Violinos concertantes lançam figuras mais rápidas, cercadas pelo conjunto de sopros e cordas. As entradas das vozes graves preparam e comentam as frases do coral.",
+          "listen": "Identifique primeiro a frase sustentada do soprano e depois acompanhe as respostas dos violinos.",
+          "de": "Wie schön leuchtet der Morgenstern\nVoll Gnad und Wahrheit von dem Herrn,\nDie süße Wurzel Jesse!\nDu Sohn David aus Jakobs Stamm,\nMein König und mein Bräutigam,\nHast mir mein Herz besessen,\nLieblich,\nFreundlich,\nSchön und herrlich, groß und ehrlich, reich von Gaben,\nHoch und sehr prächtig erhaben.",
+          "pt": "Como brilha bela a estrela da manhã,\nCheia da graça e verdade do Senhor,\nDoce raiz de Jessé!\nFilho de Davi, da linhagem de Jacó,\nMeu rei e meu noivo,\nTomaste posse do meu coração.\nAmável,\nAfável,\nBelo e glorioso, nobre e honrado, rico em dons,\nElevado em esplendor e majestade.",
+          "en": "How beautifully the morning star shines,\nFull of grace and truth from the Lord,\nThe sweet root of Jesse!\nSon of David, of Jacob’s line,\nMy king and my bridegroom,\nYou have taken possession of my heart.\nLovely,\nKind,\nBeautiful and glorious, great and honourable, rich in gifts,\nExalted in splendour and majesty."
+        },
+        {
+          "title": "Du wahrer Gottes und Marien Sohn",
+          "form": "Recitativo secco",
+          "voices": "Tenor, contínuo",
+          "analysis": "O tenor troca a celebração coral por uma fala apoiada no contínuo. O texto reúne o anúncio de Gabriel, a expectativa dos antepassados e a promessa figurada pelo pão do céu.",
+          "listen": "Escute a mudança de registro da narração de Gabriel para a exclamação «O Süßigkeit».",
+          "de": "Du wahrer Gottes und Marien Sohn,\nDu König derer Auserwählten,\nWie süß ist uns dies Lebenswort,\nNach dem die ersten Väter schon\nSo Jahr' als Tage zählten,\nDas Gabriel mit Freuden dort\nIn Bethlehem verheißen!\nO Süßigkeit, o Himmelsbrot!\nDas weder Grab, Gefahr, noch Tod\nAus unsern Herzen reißen.",
+          "pt": "Tu, verdadeiro Filho de Deus e de Maria,\nRei dos eleitos,\nQuão doce nos é esta palavra de vida,\nPela qual os antigos pais já contavam\nOs anos como se fossem dias,\nA palavra que Gabriel, com alegria,\nPrometeu em Belém!\nÓ doçura, ó pão do céu!\nNem túmulo, perigo ou morte\nPodem arrancá-lo de nossos corações.",
+          "en": "You, true Son of God and Mary,\nKing of the chosen,\nHow sweet this word of life is to us,\nFor which our forebears once counted\nYears as though they were days,\nThe word that Gabriel joyfully\nPromised at Bethlehem!\nO sweetness, O bread of heaven!\nNeither grave, danger nor death\nCan tear it from our hearts."
+        },
+        {
+          "title": "Erfüllet, ihr himmlischen göttlichen Flammen",
+          "form": "Ária",
+          "voices": "Soprano, oboé da caccia, contínuo",
+          "analysis": "O oboé da caccia fornece uma segunda linha expressiva em torno da voz. O texto pede que as chamas preencham o peito fiel, e a continuidade do acompanhamento mantém a oração em movimento.",
+          "listen": "Note quando o oboé antecipa e quando prolonga uma ideia cantada pelo soprano.",
+          "de": "Erfüllet, ihr himmlischen göttlichen Flammen,\nDie nach euch verlangende gläubige Brust!\nDie Seelen empfinden die kräftigsten Triebe\nDer brünstigsten Liebe\nUnd schmecken auf Erden die himmlische Lust.",
+          "pt": "Enchei, chamas celestes e divinas,\nO peito fiel que por vós anseia!\nAs almas sentem os impulsos mais fortes\nDo amor mais ardente\nE saboreiam na terra o deleite celeste.",
+          "en": "Fill, you heavenly, divine flames,\nThe faithful breast that longs for you!\nSouls feel the strongest stirrings\nOf the most fervent love\nAnd taste heavenly delight on earth."
+        },
+        {
+          "title": "Ein irdscher Glanz, ein leiblich Licht",
+          "form": "Recitativo secco",
+          "voices": "Baixo, contínuo",
+          "analysis": "A declamação começa pela recusa do brilho terrestre e se volta para o bem divino que dá alento. A imagem do corpo e do sangue do Salvador introduz a dimensão sacramental da gratidão.",
+          "listen": "Siga o argumento desde «Ein Freudenschein» até a resolução em «Dank und Preis».",
+          "de": "Ein irdscher Glanz, ein leiblich Licht\nRührt meine Seele nicht;\nEin Freudenschein ist mir von Gott entstanden,\nDenn ein vollkommnes Gut,\nDes Heilands Leib und Blut,\nIst zur Erquickung da.\nSo muss uns ja\nDer überreiche Segen,\nDer uns von Ewigkeit bestimmt\nUnd unser Glaube zu sich nimmt,\nZum Dank und Preis bewegen.",
+          "pt": "Um brilho terreno, uma luz corporal,\nNão comove minha alma.\nDe Deus me veio um clarão de alegria,\nPois um bem perfeito,\nO corpo e o sangue do Salvador,\nEstá aqui para nos dar alento.\nAssim, a bênção superabundante,\nDestinada a nós desde a eternidade\nE que a nossa fé acolhe,\nHá de nos mover à gratidão e ao louvor.",
+          "en": "An earthly gleam, a bodily light,\nDoes not stir my soul.\nA radiance of joy has come to me from God,\nFor a perfect good,\nThe Saviour’s body and blood,\nIs there to give us strength.\nSo the abundant blessing,\nAppointed for us from eternity\nAnd received by our faith,\nMust move us to thanks and praise."
+        },
+        {
+          "title": "Unser Mund und Ton der Saiten",
+          "form": "Ária",
+          "voices": "Tenor, violinos concertantes, cordas e contínuo",
+          "analysis": "O poema reúne a boca e o som das cordas. A escrita concertante torna essa associação audível, fazendo a linha de tenor circular por uma textura mais cheia que a da primeira ária.",
+          "listen": "Observe como o impulso das cordas se mantém enquanto o tenor oferece louvor.",
+          "de": "Unser Mund und Ton der Saiten\nSollen dir\nFür und für\nDank und Opfer zubereiten.\nHerz und Sinnen sind erhoben,\nLebenslang\nMit Gesang,\nGroßer König, dich zu loben.",
+          "pt": "Nossa boca e o som das cordas\nDevem preparar para ti,\nSempre e para sempre,\nAgradecimento e oferta.\nCoração e sentidos se elevam\nPor toda a vida,\nEm canto,\nÓ grande Rei, para te louvar.",
+          "en": "Our mouth and the sound of strings\nShall prepare for you,\nFor ever and ever,\nThanksgiving and an offering.\nHeart and senses are lifted\nThroughout our lives,\nIn song,\nTo praise you, great King."
+        },
+        {
+          "title": "Wie bin ich doch so herzlich froh",
+          "form": "Coral final",
+          "voices": "Coro SATB, sopros e cordas, contínuo",
+          "analysis": "O coral retorna em vozes harmonizadas. A trompa adicional desenha uma linha própria sobre o canto. Os dois «Amen» suspendem brevemente a frase antes do apelo pela chegada do noivo.",
+          "listen": "Escute a trompa sobre as vozes e depois a expectativa que encerra a obra.",
+          "de": "Wie bin ich doch so herzlich froh,\nDass mein Schatz ist das A und O,\nDer Anfang und das Ende;\nEr wird mich doch zu seinem Preis\nAufnehmen in das Paradeis,\nDes klopf ich in die Hände.\nAmen!\nAmen!\nKomm, du schöne Freudenkrone, bleib nicht lange,\nDeiner wart ich mit Verlangen.",
+          "pt": "Como estou alegre de todo o coração,\nPois meu tesouro é o Alfa e o Ômega,\nO princípio e o fim.\nEle me acolherá no paraíso\nPara seu louvor,\nE por isso bato palmas.\nAmém!\nAmém!\nVem, bela coroa de alegria, não tardes.\nEspero por ti com desejo.",
+          "en": "How glad I am with all my heart,\nFor my treasure is the Alpha and the Omega,\nThe beginning and the end.\nHe will welcome me into paradise\nTo his praise,\nAnd for that I clap my hands.\nAmen!\nAmen!\nCome, beautiful crown of joy, do not delay.\nI wait for you with longing."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "url": "https://www.youtube.com/watch?v=LucVZEqLH0M",
+          "description": "Concerto de intérpretes, publicado no canal oficial. Identificação conferida nos metadados do provedor; reprodução sujeita à disponibilidade externa."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Philipp Nicolai · Freudenspiegel des ewigen Lebens, 1599, p. 409",
+          "url": "https://commons.wikimedia.org/wiki/File:Freudenspiegel_de%C3%9F_ewigen_Lebens_409.jpg"
+        },
+        {
+          "title": "Bach-Gesellschaft · edição de 1851, vol. 1, início da partitura",
+          "url": "https://commons.wikimedia.org/wiki/File:BGA_Vol._1%2C_p._1_%28start_of_the_score_of_BWV_1%29%2C_1851.jpg"
+        },
+        {
+          "title": "Parte original de execução do contínuo transposto · p. 3",
+          "url": "https://commons.wikimedia.org/wiki/File:BWV1-original_performance_part_of_transposed_continuo-p3.png"
+        },
+        {
+          "title": "Texto histórico das seções cantadas · transcrição auxiliar, edição digital fixada",
+          "url": "https://github.com/marekjasiok/bach-cantatas/blob/512512b3a3c3299946caa75c960a7054190cba4f/data/nodes/1.yaml"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto no canal oficial",
+          "url": "https://www.youtube.com/watch?v=LucVZEqLH0M"
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "status": "draft",
+    "study": {
+      "subtitle": "Cristo jazia nos laços da morte · Páscoa",
+      "facts": [
+        [
+          "Origem",
+          "Obra inicial, geralmente situada em 1707–08"
+        ],
+        [
+          "Transmissão",
+          "Partes de Leipzig de 1724–25"
+        ],
+        [
+          "Movimentos",
+          "Sinfonia e sete estrofes"
+        ],
+        [
+          "Libreto",
+          "Coral pascal de Martinho Lutero"
+        ]
+      ],
+      "overview_title": "A mesma melodia da morte à festa.",
+      "overview": [
+        "A sinfonia e as sete estrofes de Lutero formam uma cantata em que quase toda a música se constrói em torno da melodia do hino. Em vez de paráfrases e recitativos, Bach conserva as estrofes e muda a textura a cada uma.",
+        "A primeira estrofe anuncia a ressurreição. O centro encena a luta de morte e vida. O fecho atravessa as imagens do cordeiro, da luz e da refeição pascal. A data exata da composição inicial é incerta; as partes sobreviventes documentam a tradição de execução em Leipzig."
+      ],
+      "highlight": "Acompanhe a melodia do hino quando passa do soprano ao tenor, depois ao contralto e às outras vozes.",
+      "sections": [
+        [
+          "Transmissão e versões",
+          "A datação inicial costuma apontar para os anos de Mühlhausen. A música conhecida depende das partes de Leipzig; a configuração da primeira execução não pode ser reconstruída com certeza. As indicações de corneto e trombones dizem respeito à tradição transmitida."
+        ],
+        [
+          "Eixo bíblico",
+          "No centro da cantata, a vida engole a morte, imagem de Isaías 25:8 retomada em 1 Coríntios 15:54. A estrofe do cordeiro relê as portas marcadas pelo sangue em Êxodo 12. A última recorda o contraste entre o fermento velho e a festa em 1 Coríntios 5:7–8."
+        ],
+        [
+          "Variedade estrófica",
+          "As estrofes centrais alternam solos, duetos e coro. A melodia pode ser esboçada nos instrumentos, sustentada em notas longas ou submetida à imitação. A palavra «Halleluja» ganha uma configuração diferente ao fim de cada estrofe."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Abertura instrumental",
+          "voices": "Cordas, contínuo",
+          "analysis": "Os primeiros intervalos associados ao hino surgem nas cordas antes da entrada vocal. A escrita concentrada estabelece o clima da obra e dá à melodia um começo instrumental.",
+          "listen": "Guarde o contorno inicial das cordas. Ele volta com palavras na primeira estrofe.",
+          "de": "Instrumentalsatz ohne gesungenen Text.",
+          "pt": "Movimento instrumental, sem texto cantado.",
+          "en": "Instrumental movement, with no sung text."
+        },
+        {
+          "title": "Christ lag in Todesbanden",
+          "form": "Versus I · fantasia coral",
+          "voices": "Coro SATB, cordas, contínuo; sopros colla parte na tradição de Leipzig",
+          "analysis": "A melodia do hino está no soprano e serve de referência enquanto as vozes inferiores a cercam de movimento. A seção final amplia o «Halleluja» e muda o impulso rítmico da estrofe.",
+          "listen": "Compare o canto firme do soprano no início com a energia das entradas no «Halleluja».",
+          "de": "Christ lag in Todesbanden\nFür unsre Sünd gegeben,\nEr ist wieder erstanden\nUnd hat uns bracht das Leben;\nDes wir sollen fröhlich sein,\nGott loben und ihm dankbar sein\nUnd singen halleluja,\nHalleluja!",
+          "pt": "Cristo jazia nos laços da morte,\nEntregue por nosso pecado.\nEle ressuscitou\nE nos trouxe a vida.\nPor isso devemos nos alegrar,\nLouvar a Deus e lhe agradecer,\nE cantar aleluia.\nAleluia!",
+          "en": "Christ lay in the bonds of death,\nGiven up for our sin.\nHe has risen again\nAnd brought us life.\nTherefore we should rejoice,\nPraise God and be grateful to him,\nAnd sing alleluia.\nAlleluia!"
+        },
+        {
+          "title": "Den Tod niemand zwingen kunnt",
+          "form": "Versus II · dueto",
+          "voices": "Soprano e contralto, contínuo; reforços colla parte na tradição de Leipzig",
+          "analysis": "As duas vozes sobre o contínuo dão à estrofe um perfil mais íntimo. A imitação deixa o texto da impotência humana passar de uma voz para outra, em tensão com o final jubiloso obrigatório do hino.",
+          "listen": "Escute a distância entre as entradas do soprano e do contralto sobre o baixo.",
+          "de": "Den Tod niemand zwingen kunnt\nBei allen Menschenkindern,\nDas macht' alles unsre Sünd,\nKein Unschuld war zu finden.\nDavon kam der Tod so bald\nUnd nahm über uns Gewalt,\nHielt uns in seinem Reich gefangen.\nHalleluja!",
+          "pt": "Ninguém entre os filhos dos homens\nPodia vencer a morte.\nFoi nosso pecado que causou tudo isso.\nNão se encontrava inocência.\nAssim veio tão depressa a morte,\nTomou poder sobre nós\nE nos manteve presos em seu reino.\nAleluia!",
+          "en": "No one among the children of humankind\nCould overcome death.\nOur sin brought all this about.\nNo innocence was to be found.\nThen death came so swiftly,\nTook power over us,\nAnd kept us captive in its kingdom.\nAlleluia!"
+        },
+        {
+          "title": "Jesus Christus, Gottes Sohn",
+          "form": "Versus III · solo",
+          "voices": "Tenor, violinos, contínuo",
+          "analysis": "O canto do tenor se apoia na figuração dos violinos. A afirmação de que resta à morte só sua aparência interrompe o fluxo, antes que o fim da estrofe recupere movimento.",
+          "listen": "Repare como o acompanhamento muda de gesto em «Da bleibet nichts».",
+          "de": "Jesus Christus, Gottes Sohn,\nAn unser Statt ist kommen\nUnd hat die Sünde weggetan,\nDamit dem Tod genommen\nAll sein Recht und sein Gewalt,\nDa bleibet nichts denn Tods Gestalt,\nDen Stach'l hat er verloren.\nHalleluja!",
+          "pt": "Jesus Cristo, Filho de Deus,\nVeio em nosso lugar\nE tirou o pecado.\nCom isso, tomou da morte\nTodo o seu direito e poder.\nNada resta senão a figura da morte.\nEla perdeu seu aguilhão.\nAleluia!",
+          "en": "Jesus Christ, the Son of God,\nHas come in our place\nAnd taken away sin.\nThus he stripped death\nOf all its right and power.\nOnly the outward shape of death remains.\nIt has lost its sting.\nAlleluia!"
+        },
+        {
+          "title": "Es war ein wunderlicher Krieg",
+          "form": "Versus IV · coro",
+          "voices": "Coro SATB, contínuo",
+          "analysis": "Na estrofe central, o coral é sustentado pelo contralto enquanto as outras vozes o cercam em escrita imitativa. O entrelaçamento contrapontístico dá forma à luta indicada pelo texto.",
+          "listen": "Siga a linha do contralto enquanto reconhece os motivos breves espalhados pelo coro.",
+          "de": "Es war ein wunderlicher Krieg,\nDa Tod und Leben rungen,\nDas Leben behielt den Sieg,\nEs hat den Tod verschlungen.\nDie Schrift hat verkündigt das,\nWie ein Tod den andern fraß,\nEin Spott aus dem Tod ist worden.\nHalleluja!",
+          "pt": "Foi uma luta prodigiosa,\nEm que morte e vida se enfrentaram.\nA vida ficou com a vitória\nE engoliu a morte.\nA Escritura anunciou\nComo uma morte devorou a outra,\nE a morte foi feita motivo de escárnio.\nAleluia!",
+          "en": "It was a wondrous battle\nIn which death and life wrestled.\nLife won the victory\nAnd swallowed up death.\nScripture had proclaimed\nHow one death devoured the other,\nAnd death became an object of mockery.\nAlleluia!"
+        },
+        {
+          "title": "Hier ist das rechte Osterlamm",
+          "form": "Versus V · solo",
+          "voices": "Baixo, cordas, contínuo",
+          "analysis": "A amplitude da linha do baixo dá peso à imagem do cordeiro. O texto sobre o sangue que marca a porta recoloca a experiência da Páscoa de Êxodo no centro da escuta cristã da crucifixão.",
+          "listen": "Escute os contrastes de duração nas frases sobre a cruz e a chegada da morte.",
+          "de": "Hier ist das rechte Osterlamm,\nDavon Gott hat geboten,\nDas ist hoch an des Kreuzes Stamm\nIn heißer Lieb gebraten,\nDas Blut zeichnet unsre Tür,\nDas hält der Glaub dem Tode für,\nDer Würger kann uns nicht mehr schaden.\nHalleluja!",
+          "pt": "Aqui está o verdadeiro cordeiro pascal,\nDo qual Deus deu o mandamento.\nNo alto do madeiro da cruz\nFoi assado em amor ardente.\nO sangue marca nossa porta.\nA fé o apresenta diante da morte.\nO exterminador já não nos pode ferir.\nAleluia!",
+          "en": "Here is the true Paschal lamb,\nWhich God had commanded,\nRoasted high on the wood of the cross\nIn burning love.\nIts blood marks our door.\nFaith holds it up before death.\nThe destroyer can no longer harm us.\nAlleluia!"
+        },
+        {
+          "title": "So feiern wir das hohe Fest",
+          "form": "Versus VI · dueto",
+          "voices": "Soprano e tenor, contínuo",
+          "analysis": "As duas vozes e o baixo sustentam a passagem da noite para a festa. O impulso mais dançante distingue esta estrofe da primeira metade da cantata.",
+          "listen": "Compare a leveza deste dueto com o dueto da segunda estrofe sobre o domínio da morte.",
+          "de": "So feiern wir das hohe Fest\nMit Herzensfreud und Wonne,\nDas uns der Herre scheinen lässt,\nEr ist selber die Sonne,\nDer durch seiner Gnade Glanz\nErleuchtet unsre Herzen ganz,\nDer Sünden Nacht ist verschwunden.\nHalleluja!",
+          "pt": "Assim celebramos a grande festa\nCom alegria no coração e júbilo,\nQue o Senhor faz brilhar para nós.\nEle próprio é o sol\nQue, pelo esplendor de sua graça,\nIlumina por inteiro nossos corações.\nA noite dos pecados desapareceu.\nAleluia!",
+          "en": "Thus we celebrate the great feast\nWith joy of heart and delight,\nWhich the Lord makes shine upon us.\nHe himself is the sun\nWhich through the radiance of his grace\nLights up our hearts entirely.\nThe night of sins has disappeared.\nAlleluia!"
+        },
+        {
+          "title": "Wir essen und leben wohl",
+          "form": "Versus VII · coral",
+          "voices": "Coro SATB, conjunto colla parte e contínuo",
+          "analysis": "O hino chega a uma harmonização direta. Depois das texturas variadas das estrofes anteriores, as quatro vozes apresentam juntas a imagem da mesa pascal e seu «Halleluja».",
+          "listen": "Ouça o retorno à declamação conjunta e compare o fecho com o da fantasia de abertura.",
+          "de": "Wir essen und leben wohl\nIn rechten Osterfladen,\nDer alte Sauerteig nicht soll\nSein bei dem Wort der Gnaden,\nChristus will die Koste sein\nUnd speisen die Seel allein,\nDer Glaub will keins andern leben.\nHalleluja!",
+          "pt": "Comemos e vivemos bem\nCom os verdadeiros pães da Páscoa.\nO velho fermento não deve\nMisturar-se à palavra da graça.\nCristo quer ser o alimento\nE nutrir a alma, só ele.\nA fé de nenhum outro quer viver.\nAleluia!",
+          "en": "We eat and live well\nOn the true bread of Easter.\nThe old leaven must have no place\nWith the word of grace.\nChrist wills to be our food\nAnd alone to nourish the soul.\nFaith will live on nothing else.\nAlleluia!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society · René Jacobs",
+          "url": "https://www.youtube.com/watch?v=uQNBDsDdLeE",
+          "description": "Concerto de intérpretes, publicado no canal oficial. Identificação conferida nos metadados do provedor; reprodução sujeita à disponibilidade externa."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Johann Walter · Walthersches Gesangbuch, edição de 1524, f. B6v",
+          "url": "https://commons.wikimedia.org/wiki/File:Walthersches_Gesangbuch_B6v.jpg"
+        },
+        {
+          "title": "Martinho Lutero · edição histórica do hino de 1545",
+          "url": "https://commons.wikimedia.org/wiki/File:Christ.lag_in_Todes_Banden_(1545).jpg"
+        },
+        {
+          "title": "Parte de soprano · transmissão de Leipzig de 1724",
+          "url": "https://commons.wikimedia.org/wiki/File:Christ_lag_in_Todesbanden_soprano-autograph_1724.png"
+        },
+        {
+          "title": "Texto histórico das seções cantadas · transcrição auxiliar, edição digital fixada",
+          "url": "https://github.com/marekjasiok/bach-cantatas/blob/512512b3a3c3299946caa75c960a7054190cba4f/data/nodes/4.yaml"
+        },
+        {
+          "title": "Netherlands Bach Society · René Jacobs — concerto no canal oficial",
+          "url": "https://www.youtube.com/watch?v=uQNBDsDdLeE"
+        }
+      ]
+    }
+  }
+]

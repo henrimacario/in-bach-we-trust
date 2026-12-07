@@ -32,15 +32,27 @@ def validate_study(work):
     for key in ("subtitle", "overview_title", "highlight"):
         if not nonempty(study[key]):
             raise ValueError(f"BWV {bwv}: campo textual inválido: {key}")
-    if not isinstance(study["movements"], list):
-        raise ValueError(f"BWV {bwv}: movimentos inválidos")
+    if not isinstance(study["overview"], list) or not all(map(nonempty, study["overview"])):
+        raise ValueError(f"BWV {bwv}: visão geral inválida")
+    for key in ("facts", "sections"):
+        entries = study[key]
+        if not isinstance(entries, list) or any(
+            not isinstance(pair, list) or len(pair) != 2 or not all(map(nonempty, pair))
+            for pair in entries
+        ):
+            raise ValueError(f"BWV {bwv}: pares editoriais inválidos: {key}")
+    for key in ("movements", "sources", "recordings"):
+        if not isinstance(study[key], list):
+            raise ValueError(f"BWV {bwv}: lista inválida: {key}")
     for n, movement in enumerate(study["movements"], 1):
         if not isinstance(movement, dict) or any(not nonempty(movement.get(key)) for key in MOVEMENT_FIELDS):
             raise ValueError(f"BWV {bwv}/{n}: movimento incompleto")
     for source in study["sources"]:
         validate_source(source, bwv)
     for recording in study["recordings"]:
-        if not all(nonempty(recording.get(k)) for k in ("performer", "description", "url")):
+        if not isinstance(recording, dict) or not all(
+            nonempty(recording.get(k)) for k in ("performer", "description", "url")
+        ):
             raise ValueError(f"BWV {bwv}: referência de gravação incompleta")
         validate_source({"title": recording["performer"], "url": recording["url"]}, bwv)
 
@@ -65,14 +77,17 @@ def load_batches(catalog, directory):
             if patch["status"] != "draft":
                 raise ValueError(f"{path}: apenas estudo preliminar permitido")
             candidate = {**by_id[bwv], **copy.deepcopy(patch)}
+            validate_study(candidate)
             # Preservar referências bibliográficas existentes e acrescentar as novas.
             merged_sources = {}
-            for source in [*by_id[bwv].get("sources", []), *candidate.get("sources", []), *candidate["study"]["sources"]]:
-                validate_source(source, bwv)
-                merged_sources.setdefault(source["url"], source)
+            for sources in (by_id[bwv].get("sources", []), candidate.get("sources", []), candidate["study"]["sources"]):
+                if not isinstance(sources, list):
+                    raise ValueError(f"BWV {bwv}: lista inválida: sources")
+                for source in sources:
+                    validate_source(source, bwv)
+                    merged_sources.setdefault(source["url"], source)
             candidate["sources"] = list(merged_sources.values())
             candidate["study"]["sources"] = candidate["sources"]
-            validate_study(candidate)
             by_id[bwv].update(candidate)
             imported.add(bwv)
     return output, sorted(imported)
