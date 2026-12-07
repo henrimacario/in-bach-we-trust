@@ -1,0 +1,105 @@
+{
+  "id": 147,
+  "status": "research_only",
+  "title": "Herz und Mund und Tat und Leben",
+  "date": "1723-07-02",
+  "occasion": "Visitação de Maria",
+  "version": "Leipzig, ampliação de material de Weimar de 1716",
+  "librettist": "Salomo Franck; ampliação anônima; Martin Jahn (1661), estrofes dos corais",
+  "sources": [
+    {
+      "title": "Walter F. Bischof — libreto histórico e instrumentação",
+      "url": "https://sites.ualberta.ca/~wfb/cantatas/147.html",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "All of Bach — história, movimentos e créditos",
+      "url": "https://www.bachvereniging.nl/en/bwv/bwv-147",
+      "checked": "2026-12-07"
+    }
+  ],
+  "recording": {
+    "performer": "Netherlands Bach Society",
+    "conductor": "Marcus Creed",
+    "recorded": "2018-12-13",
+    "released": "2020-12-24",
+    "venue": "Grote Kerk, Naarden",
+    "url": "https://www.bachvereniging.nl/en/bwv/bwv-147",
+    "embedded_playback": "not_tested"
+  },
+  "movements": [
+    {
+      "number": 1,
+      "title": "Herz und Mund und Tat und Leben",
+      "form": "Coro",
+      "voices": "SATB, trompete, dois oboés, cordas e contínuo",
+      "theme": "Testemunho de fé mediante palavra e ação."
+    },
+    {
+      "number": 2,
+      "title": "Gebenedeiter Mund!",
+      "form": "Recitativo",
+      "voices": "Tenor, cordas e contínuo",
+      "theme": "Maria como exemplo de gratidão e testemunho."
+    },
+    {
+      "number": 3,
+      "title": "Schäme dich, o Seele, nicht",
+      "form": "Ária",
+      "voices": "Contralto, oboé d’amore e contínuo",
+      "theme": "Confissão de fé sem vergonha."
+    },
+    {
+      "number": 4,
+      "title": "Verstockung kann Gewaltige verblenden",
+      "form": "Recitativo",
+      "voices": "Baixo e contínuo",
+      "theme": "Queda dos poderosos e elevação dos humildes; dia da salvação."
+    },
+    {
+      "number": 5,
+      "title": "Bereite dir, Jesu, noch itzo die Bahn",
+      "form": "Ária",
+      "voices": "Soprano, violino solo e contínuo",
+      "theme": "Preparação do caminho interior."
+    },
+    {
+      "number": 6,
+      "title": "Wohl mir, dass ich Jesum habe",
+      "form": "Coral — fim da parte I",
+      "voices": "SATB, trompete, dois oboés, cordas e contínuo",
+      "theme": "Confiança em Cristo nas adversidades."
+    },
+    {
+      "number": 7,
+      "title": "Hilf, Jesu, hilf",
+      "form": "Ária — parte II",
+      "voices": "Tenor e contínuo",
+      "theme": "Pedido de auxílio para confessar Cristo em todas as circunstâncias."
+    },
+    {
+      "number": 8,
+      "title": "Der höchsten Allmacht Wunderhand",
+      "form": "Recitativo",
+      "voices": "Contralto, dois oboés da caccia e contínuo",
+      "theme": "João no ventre de Isabel e a alegria da visitação."
+    },
+    {
+      "number": 9,
+      "title": "Ich will von Jesu Wundern singen",
+      "form": "Ária",
+      "voices": "Baixo, trompete, dois oboés, cordas e contínuo",
+      "theme": "Resolução de louvar as obras de Jesus."
+    },
+    {
+      "number": 10,
+      "title": "Jesus bleibet meine Freude",
+      "form": "Coral — fim da parte II",
+      "voices": "SATB, trompete, dois oboés, cordas e contínuo",
+      "theme": "Retorno da música do sexto movimento com outra estrofe."
+    }
+  ],
+  "pending": [
+    "Transferência integral do texto alemão; traduções próprias PT/EN; análise detalhada; revisão especializada; teste de reprodução."
+  ]
+}
