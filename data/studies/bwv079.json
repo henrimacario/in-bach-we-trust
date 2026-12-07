@@ -1,0 +1,164 @@
+[
+  {
+    "id": 79,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/79.html"
+      },
+      {
+        "title": "Bachipedia — J. S. Bach-Stiftung, concerto e análise",
+        "url": "https://bachipedia.org/werke/bwv-79-gott-der-herr-ist-sonn-und-schild/"
+      },
+      {
+        "title": "University of Illinois — contexto histórico e versões",
+        "url": "https://iopn.library.illinois.edu/scalar/bachcantatas/bwv79bca184"
+      },
+      {
+        "title": "IMSLP — partitura histórica",
+        "url": "https://imslp.org/wiki/Gott_der_Herr_ist_Sonn_und_Schild%2C_BWV_79_%28Bach%2C_Johann_Sebastian%29"
+      }
+    ],
+    "study": {
+      "subtitle": "Deus, o Senhor, é sol e escudo",
+      "facts": [
+        [
+          "Primeira execução",
+          "31/10/1725, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Autor anônimo; Salmo 84; Martin Rinckart e Ludwig Helmbold"
+        ],
+        [
+          "Ocasião",
+          "Festa da Reforma"
+        ]
+      ],
+      "overview_title": "Proteção divina, gratidão e confissão de fé",
+      "overview": [
+        "A obra celebra a festa da Reforma com sonoridade festiva de trompas e tímpanos, articulando confiança, gratidão e súplica.",
+        "A linguagem sobre adversários reflete a situação confessional do século XVIII; a apresentação histórica não constitui endosso da hostilidade religiosa."
+      ],
+      "highlight": "Compare o motivo das trompas na abertura e no coral Nun danket alle Gott.",
+      "sections": [
+        [
+          "História",
+          "Executada em 31 de outubro de 1725; reapresentação posterior provável em 1730, com alterações instrumentais."
+        ],
+        [
+          "Bíblia",
+          "Salmo 84:11 (84:12 na numeração alemã); 1 Timóteo 2:5."
+        ],
+        [
+          "Forma",
+          "Coro, ária, coral, recitativo, dueto e coral."
+        ],
+        [
+          "Instrumentação",
+          "Soli soprano, contralto e baixo; coro SATB, duas trompas, tímpanos, oboés, cordas e contínuo; flautas na versão posterior."
+        ],
+        [
+          "Relações musicais",
+          "O coro e o dueto foram reutilizados na BWV 236; a ária de contralto, na BWV 234."
+        ],
+        [
+          "Escuta",
+          "Identifique o contraste entre a abertura festiva, a intimidade das árias e os dois corais."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Gott der Herr ist Sonn und Schild",
+          "form": "Coro",
+          "voices": "SATB, duas trompas, tímpanos, oboés, cordas e contínuo; flautas em versão posterior",
+          "analysis": "A introdução instrumental combina fanfarra das trompas e escrita contrapontística, preparando a proclamação do Salmo 84. O mesmo material foi reaproveitado na missa BWV 236.",
+          "listen": "Reconheça o motivo das trompas e a entrada do coro após o ritornello.",
+          "de": "Gott der Herr ist Sonn und Schild. Der Herr gibt Gnade und Ehre, er wird kein Gutes mangeln lassen den Frommen.",
+          "pt": "Deus, o Senhor, é sol e escudo. O Senhor concede graça e honra; não deixará faltar bem algum aos piedosos.",
+          "en": "God the Lord is sun and shield. The Lord grants grace and honour; he will withhold no good thing from the devout."
+        },
+        {
+          "title": "Gott ist unsre Sonn und Schild!",
+          "form": "Ária",
+          "voices": "Contralto, oboé solo (ou flauta transversal em versão posterior) e contínuo",
+          "analysis": "A formação reduzida transforma a afirmação coletiva em confiança pessoal. O texto contrapõe a proteção divina às ameaças, em linguagem polêmica própria da época.",
+          "listen": "Distinga os retornos do tema do instrumento solo e a declamação das palavras de ameaça.",
+          "de": "Gott ist unsre Sonn und Schild!\nDarum rühmet dessen Güte\nUnser dankbares Gemüte,\nDie er für sein Häuflein hegt.\nDenn er will uns ferner schützen,\nOb die Feinde Pfeile schnitzen\nUnd ein Lästerhund gleich billt.",
+          "pt": "Deus é nosso sol e escudo!\nPor isso nosso coração agradecido\nlouva a bondade\nque ele nutre por seu pequeno rebanho.\nPois continuará a proteger-nos,\nainda que os inimigos talhem flechas\ne um cão blasfemo ladre.",
+          "en": "God is our sun and shield!\nTherefore our grateful hearts\npraise the goodness\nhe cherishes for his little flock.\nFor he will continue to protect us,\nthough enemies carve arrows\nand a blasphemous hound barks."
+        },
+        {
+          "title": "Nun danket alle Gott",
+          "form": "Coral",
+          "voices": "SATB, trompas, tímpanos, oboés, cordas e contínuo; flautas na versão posterior",
+          "analysis": "A estrofe de Martin Rinckart é apresentada em meio ao retorno do motivo festivo das trompas. A textura coloca lado a lado o canto comunitário e a celebração instrumental.",
+          "listen": "Siga a melodia coral e compare as intervenções das trompas com o primeiro movimento.",
+          "de": "Nun danket alle Gott\nMit Herzen, Mund und Händen,\nDer große Dinge tut\nAn uns und allen Enden,\nDer uns von Mutterleib\nUnd Kindesbeinen an\nUnzählig viel zugut\nUnd noch itzund getan.",
+          "pt": "Agora agradecei todos a Deus\ncom coração, boca e mãos,\naquele que faz grandes coisas\npor nós e em toda parte,\nque desde o ventre materno\ne desde a nossa infância\nnos fez incontáveis benefícios\ne ainda hoje os faz.",
+          "en": "Now thank God, all of you,\nwith hearts, mouths and hands,\nwho does great things\nfor us and everywhere,\nwho from our mother's womb\nand from our childhood\nhas done us countless good things\nand does so even now."
+        },
+        {
+          "title": "Gottlob, wir wissen",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A declamação abandona a solenidade exterior e formula a compreensão luterana da mediação de Cristo. A imagem do jugo alheio deve ser lida no contexto das controvérsias confessionais da Reforma.",
+          "listen": "Observe a mudança da declaração de certeza para a oração pelos demais.",
+          "de": "Gottlob, wir wissen\nDen rechten Weg zur Seligkeit;\nDenn, Jesu, du hast ihn uns durch dein Wort gewiesen,\nDrum bleibt dein Name jederzeit gepriesen.\nWeil aber viele noch\nZu dieser Zeit\nAn fremdem Joch\nAus Blindheit ziehen müssen,\nAch! so erbarme dich\nAuch ihrer gnädiglich,\nDass sie den rechten Weg erkennen\nUnd dich bloß ihren Mittler nennen.",
+          "pt": "Louvado seja Deus, conhecemos\no caminho certo para a salvação;\npois, Jesus, tu no-lo mostraste por tua palavra,\npor isso teu nome seja sempre louvado.\nMas como muitos ainda,\nneste tempo,\npor cegueira precisam puxar\num jugo alheio,\nah! compadece-te\ntambém deles com graça,\npara que reconheçam o caminho certo\ne chamem somente a ti seu mediador.",
+          "en": "Praise God, we know\nthe right way to salvation;\nfor, Jesus, you have shown it to us through your word,\ntherefore your name be praised at all times.\nBut since many still,\nin this age,\nmust pull a foreign yoke\nout of blindness,\nah, graciously have mercy\non them as well,\nthat they may recognise the right way\nand call you alone their mediator."
+        },
+        {
+          "title": "Gott, ach Gott, verlass die Deinen",
+          "form": "Ária — dueto",
+          "voices": "Soprano, baixo, dois violinos e contínuo",
+          "analysis": "O dueto coloca duas vozes em diálogo, articulando uma súplica comum. Bach reaproveitou esta música na missa BWV 236.",
+          "listen": "Acompanhe a relação entre as vozes e o movimento contínuo dos violinos.",
+          "de": "Gott, ach Gott, verlass die Deinen\nNimmermehr!\nLass dein Wort uns helle scheinen;\nObgleich sehr\nWider uns die Feinde toben,\nSo soll unser Mund dich loben.",
+          "pt": "Deus, ah Deus, jamais abandones\nos teus!\nDeixa tua palavra brilhar claramente para nós;\nainda que os inimigos\nse enfureçam muito contra nós,\nnossa boca há de louvar-te.",
+          "en": "God, ah God, never abandon\nthose who are yours!\nLet your word shine brightly for us;\nthough enemies\nrage fiercely against us,\nour mouths shall praise you."
+        },
+        {
+          "title": "Erhalt uns in der Wahrheit",
+          "form": "Coral",
+          "voices": "SATB, trompas, tímpanos, oboés, cordas e contínuo; flautas na versão posterior",
+          "analysis": "A estrofe de Ludwig Helmbold condensa o tema da obra em uma oração pela verdade, liberdade e louvor a Deus por Cristo.",
+          "listen": "Compare a concisão deste coral com a elaboração instrumental do terceiro movimento.",
+          "de": "Erhalt uns in der Wahrheit,\nGib ewigliche Freiheit,\nZu preisen deinen Namen\nDurch Jesum Christum. Amen.",
+          "pt": "Conserva-nos na verdade,\nconcede liberdade eterna\npara louvar teu nome\npor Jesus Cristo. Amém.",
+          "en": "Preserve us in the truth,\ngrant eternal freedom\nto praise your name\nthrough Jesus Christ. Amen."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
+          "description": "Concerto integral na Bachipedia; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-79-gott-der-herr-ist-sonn-und-schild/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/79.html"
+        },
+        {
+          "title": "Bachipedia — J. S. Bach-Stiftung, concerto e análise",
+          "url": "https://bachipedia.org/werke/bwv-79-gott-der-herr-ist-sonn-und-schild/"
+        },
+        {
+          "title": "University of Illinois — contexto histórico e versões",
+          "url": "https://iopn.library.illinois.edu/scalar/bachcantatas/bwv79bca184"
+        },
+        {
+          "title": "IMSLP — partitura histórica",
+          "url": "https://imslp.org/wiki/Gott_der_Herr_ist_Sonn_und_Schild%2C_BWV_79_%28Bach%2C_Johann_Sebastian%29"
+        }
+      ]
+    }
+  }
+]
