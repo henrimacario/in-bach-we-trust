@@ -1,0 +1,322 @@
+[
+  {
+    "id": 101,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/101.html"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/bwv-101-nimm-von-uns-herr-du-treuer-gott-2/"
+      }
+    ],
+    "study": {
+      "subtitle": "Afasta de nós, Senhor, Deus fiel",
+      "facts": [
+        [
+          "Primeira execução",
+          "13/08/1724"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Martin Moller (1584); interpolações e paráfrases anônimas"
+        ],
+        [
+          "Ocasião",
+          "10º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Uma oração coletiva por misericórdia e paz.",
+      "overview": [
+        "O hino penitencial de Moller estrutura a obra, na melodia tradicional de Vater unser im Himmelreich. O pedido de proteção contra guerra, epidemias e carestia reflete a experiência histórica das comunidades europeias.",
+        "A fantasia coral e o dueto de soprano e contralto utilizam a melodia do hino em contextos contrastantes. As peças alternam a linguagem de juízo com súplicas de misericórdia."
+      ],
+      "highlight": "Reconheça a melodia do hino no coro inicial, nos recitativos interpolados e no dueto; compare o timbre dos oboés na ária de baixo.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 13/08/1724; 10º domingo após a Trindade. A fantasia coral e o dueto de soprano e contralto utilizam a melodia do hino em contextos contrastantes. As peças alternam a linguagem de juízo com súplicas de misericórdia."
+        ],
+        [
+          "Bíblia",
+          "Lucas 19:41–48; João 8:44; 1 Pedro 5:8. A oração por Jerusalém e pela própria comunidade pertence ao contexto litúrgico e não constitui atribuição de culpa coletiva."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Ária, Coral e recitativo, Ária, Coral e recitativo, Dueto, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, corneta e três trombones na realização da Bach-Stiftung (metais dobrando as vozes), flauta traversa ou violino solo conforme versão, dois oboés, taille, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Reconheça a melodia do hino no coro inicial, nos recitativos interpolados e no dueto; compare o timbre dos oboés na ária de baixo."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Nimm von uns, Herr, du treuer Gott",
+          "form": "Fantasia coral",
+          "voices": "SATB, metais dobrando as vozes, flauta ou violino, oboés, taille, cordas e contínuo",
+          "analysis": "A melodia coral em notas longas emerge de um tecido contrapontístico de grande densidade.",
+          "listen": "Siga a linha do soprano e as entradas das demais vozes.",
+          "de": "Nimm von uns Herr, du treuer Gott,\nDie schwere Straf und große Not,\nDie wir mit Sünden ohne Zahl\nVerdienet haben allzumal.\nBehüt für Krieg und teurer Zeit,\nFür Seuchen, Feur und großem Leid.",
+          "pt": "Afasta de nós, Senhor, Deus fiel,\no pesado castigo e a grande aflição,\nque todos merecemos\npor pecados sem número.\nGuarda-nos da guerra e da carestia,\ndas epidemias, do fogo e do grande sofrimento.",
+          "en": "Take from us, Lord, faithful God,\nthe severe punishment and great distress\nthat we have all deserved\nthrough sins without number.\nProtect us from war and scarcity,\nfrom epidemics, fire and great suffering."
+        },
+        {
+          "title": "Handle nicht nach deinen Rechten",
+          "form": "Ária",
+          "voices": "Tenor, flauta traversa ou violino solo e contínuo",
+          "analysis": "A escrita concertante acompanha a súplica para que cesse a punição.",
+          "listen": "Escute a linha solista e sua relação com o tenor.",
+          "de": "Handle nicht nach deinen Rechten\nMit uns bösen Sündenknechten,\nLass das Schwert der Feinde ruhn!\nHöchster, höre unser Flehen,\nDass wir nicht durch sündlich Tun\nWie Jerusalem vergehen!",
+          "pt": "Não procedas segundo teus justos decretos\nconosco, maus servos do pecado;\ndeixa repousar a espada dos inimigos!\nAltíssimo, ouve nossa súplica,\npara que por ações pecaminosas\nnão pereçamos como Jerusalém!",
+          "en": "Do not deal according to your judgments\nwith us wicked servants of sin;\nlet the sword of the enemies rest!\nMost High, hear our pleading,\nthat through sinful deeds\nwe may not perish like Jerusalem!"
+        },
+        {
+          "title": "Ach! Herr Gott, durch die Treue dein",
+          "form": "Coral e recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A alternância entre hino e comentário declamado transforma a oração comunitária em súplica individual.",
+          "listen": "Distinga as frases da melodia coral das interpolações.",
+          "de": "Ach! Herr Gott, durch die Treue dein\nWird unser Land in Frieden und Ruhe sein.\nWenn uns ein Unglückswetter droht,\nSo rufen wir,\nBarmherziger Gott, zu dir\nIn solcher Not:\nMit Trost und Rettung uns erschein!\nDu kannst dem feindlichen Zerstören\nDurch deine Macht und Hilfe wehren.\nBeweis an uns deine große Gnad\nUnd straf uns nicht auf frischer Tat,\nWenn unsre Füsse wanken wollten\nUnd wir aus Schwachheit straucheln sollten.\nWohn uns mit deiner Güte bei\nUnd gib, dass wir\nNur nach dem Guten streben,\nDamit allhier\nUnd auch in jenem Leben\nDein Zorn und Grimm fern von uns sei.",
+          "pt": "Ah, Senhor Deus, por tua fidelidade\nnossa terra estará em paz e repouso.\nQuando uma tempestade de desgraça nos ameaça,\nclamamos,\nDeus misericordioso, a ti\nem tal aflição:\naparece-nos com consolo e salvação!\nPodes impedir a destruição inimiga\npor teu poder e auxílio.\nManifesta-nos tua grande graça\ne não nos castigues no próprio ato,\nquando nossos pés quiserem vacilar\ne tropeçarmos por fraqueza.\nHabita conosco com tua bondade\ne concede que\nbusquemos somente o bem,\npara que aqui\ne também naquela vida\ntua ira e teu furor estejam longe de nós.",
+          "en": "Ah, Lord God, through your faithfulness\nour land will be in peace and rest.\nWhen a storm of calamity threatens us,\nwe call,\nmerciful God, to you\nin such distress:\nappear to us with comfort and salvation!\nYou can prevent hostile destruction\nthrough your power and help.\nShow us your great grace\nand do not punish us in the very act,\nwhen our feet would waver\nand we stumble through weakness.\nDwell with us in your goodness\nand grant that we\nstrive only for good,\nso that here\nand also in that life\nyour anger and fury may be far from us."
+        },
+        {
+          "title": "Warum willst du so zornig sein?",
+          "form": "Ária",
+          "voices": "Baixo, dois oboés, taille e contínuo",
+          "analysis": "O trio de palhetas duplas cria uma sonoridade dramática para a pergunta sobre a ira divina; a súplica por paciência contrasta com ela.",
+          "listen": "Observe as mudanças de caráter entre a pergunta e o pedido.",
+          "de": "Warum willst du so zornig sein?\nEs schlagen deines Eifers Flammen\nSchon über unserm Haupt zusammen.\nAch, stelle doch die Strafen ein\nUnd trag aus väterlicher Huld\nMit unserm schwachen Fleisch Geduld!",
+          "pt": "Por que queres estar tão irado?\nAs chamas de teu zelo já se unem\nsobre nossas cabeças.\nAh, suspende os castigos\ne, por paternal favor,\ntem paciência com nossa carne fraca!",
+          "en": "Why do you wish to be so angry?\nThe flames of your zeal already converge\nabove our heads.\nAh, suspend the punishments\nand in fatherly favour\nbear patiently with our weak flesh!"
+        },
+        {
+          "title": "Die Sünd hat uns verderbet sehr",
+          "form": "Coral e recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "O coral alterna com a reflexão sobre os obstáculos ao bem.",
+          "listen": "Ouça o retorno da melodia a cada passagem da oração.",
+          "de": "Die Sünd hat uns verderbet sehr.\nSo müssen auch die Frömmsten sagen\nUnd mit betränten Augen klagen:\nDer Teufel plagt uns noch viel mehr.\nJa, dieser böse Geist,\nDer schon von Anbeginn ein Mörder heißt,\nSucht uns um unser Heil zu bringen\nUnd als ein Löwe zu verschlingen.\nDie Welt, auch unser Fleisch und Blut\nUns allezeit verführen tut.\nWir treffen hier auf dieser schmalen Bahn\nSehr viel Hindernis im Guten an.\nSolch Elend kennst du, Herr, allein:\nHilf, Helfer, hilf uns Schwachen,\nDu kannst uns stärker machen!\nAch, lass uns dir befohlen sein.",
+          "pt": "O pecado nos corrompeu muito.\nAssim devem dizer até os mais piedosos\ne lamentar com olhos banhados de lágrimas:\no diabo nos atormenta ainda mais.\nSim, esse espírito maligno,\nchamado assassino desde o princípio,\nprocura privar-nos da salvação\ne devorar-nos como leão.\nO mundo, também nossa carne e sangue,\nseduzem-nos a todo tempo.\nEncontramos aqui, neste caminho estreito,\nmuitos obstáculos ao bem.\nSomente tu, Senhor, conheces tal miséria:\nsocorre, auxiliador, socorre-nos, fracos,\ntu podes tornar-nos mais fortes!\nAh, deixa-nos entregues aos teus cuidados.",
+          "en": "Sin has corrupted us greatly.\nThus even the most devout must say\nand lament with tearful eyes:\nthe devil torments us still more.\nIndeed, that evil spirit,\ncalled a murderer from the beginning,\nseeks to deprive us of salvation\nand devour us like a lion.\nThe world, and our flesh and blood too,\nconstantly entice us.\nHere on this narrow path we encounter\nmany obstacles to good.\nYou alone, Lord, know such misery:\nhelp, helper, help us weak ones,\nyou can make us stronger!\nAh, let us be entrusted to your care."
+        },
+        {
+          "title": "Gedenk an Jesu bittern Tod!",
+          "form": "Dueto",
+          "voices": "Soprano, contralto, flauta traversa ou violino solo, oboé da caccia e contínuo",
+          "analysis": "A súplica pela misericórdia une duas vozes e dois instrumentos de timbres diferentes; a melodia coral integra a textura.",
+          "listen": "Identifique o hino e o entrelaçamento das linhas.",
+          "de": "Gedenk an Jesu bittern Tod!\nNimm, Vater, deines Sohnes Schmerzen\nUnd seiner Wunden Pein zu Herzen,\nDie sind ja für die ganze Welt\nDie Zahlung und das Lösegeld;\nErzeig auch mir zu aller Zeit,\nBarmherzger Gott, Barmherzigkeit!\nIch seufze stets in meiner Not:\nGedenk an Jesu bittern Tod!",
+          "pt": "Lembra-te da amarga morte de Jesus!\nPai, toma a peito as dores de teu Filho\ne o tormento de suas feridas,\nque são, para o mundo inteiro,\no pagamento e o resgate;\nmostra também a mim, a todo tempo,\nDeus misericordioso, misericórdia!\nSuspiro sempre em minha aflição:\nlembra-te da amarga morte de Jesus!",
+          "en": "Remember Jesus' bitter death!\nFather, take to heart your Son's pains\nand the anguish of his wounds,\nwhich are for the whole world\nthe payment and the ransom;\nshow me too at all times,\nmerciful God, mercy!\nI sigh always in my distress:\nremember Jesus' bitter death!"
+        },
+        {
+          "title": "Leit uns mit deiner rechten Hand",
+          "form": "Coral",
+          "voices": "SATB, flauta, metais, oboés, taille, cordas e contínuo",
+          "analysis": "O coral final amplia o pedido de direção para a cidade e a terra.",
+          "listen": "Compare a harmonização simples com a fantasia inicial.",
+          "de": "Leit uns mit deiner rechten Hand\nUnd segne unser Stadt und Land;\nGib uns allzeit dein heilges Wort,\nBehüt für's Teufels List und Mord;\nVerleih ein selges Stündelein,\nAuf dass wir ewig bei dir sein.",
+          "pt": "Guia-nos com tua mão direita\ne abençoa nossa cidade e nossa terra;\ndá-nos sempre tua santa Palavra,\nguarda-nos da astúcia e do assassinato do diabo;\nconcede-nos uma hora bem-aventurada,\npara que eternamente estejamos contigo.",
+          "en": "Guide us with your right hand\nand bless our city and land;\ngive us always your holy word,\nprotect us from the devil's cunning and murder;\ngrant us a blessed final hour,\nthat we may be with you forever."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de referência; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-101-nimm-von-uns-herr-du-treuer-gott-2/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/101.html"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/bwv-101-nimm-von-uns-herr-du-treuer-gott-2/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 102,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/102.html"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/herr-deine-augen-sehen-nach-dem-glauben-en/"
+      },
+      {
+        "title": "Netherlands Bach Society — Missa BWV 235",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-235"
+      },
+      {
+        "title": "Bach Cantatas Website — reaproveitamentos BWV 102",
+        "url": "https://www.bach-cantatas.com/BWV102-D4.htm"
+      }
+    ],
+    "study": {
+      "subtitle": "Senhor, teus olhos procuram a fé",
+      "facts": [
+        [
+          "Primeira execução",
+          "25/08/1726"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Jeremias 5:3; Romanos 2:4–5; Johann Heermann"
+        ],
+        [
+          "Ocasião",
+          "10º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "A paciência divina e o chamado à conversão.",
+      "overview": [
+        "A primeira parte contrapõe a obstinação humana à bondade divina; a segunda insiste na urgência da mudança de vida.",
+        "A estrutura de duas partes (4 + 3) coloca passagens de Jeremias e Romanos em pontos decisivos. O coro foi reutilizado no Kyrie da Missa BWV 235; as árias dos movimentos 3 e 5 foram reelaboradas na Missa BWV 233."
+      ],
+      "highlight": "Compare os temas contrapontísticos do primeiro coro com o arioso bíblico e a flauta da quinta peça.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 25/08/1726. O coro inicial foi reaproveitado na BWV 235 e as duas árias na BWV 233."
+        ],
+        [
+          "Bíblia",
+          "Jeremias 5:3; Romanos 2:4–5 (Bischof indica 2:4–7); Lucas 19:41–48. O texto efetivamente cantado da quarta peça corresponde aos versículos 4–5."
+        ],
+        [
+          "Forma",
+          "Coro — parte I, Recitativo, Ária, Arioso, Ária — parte II, Recitativo acompanhado, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Contralto, tenor, baixo, SATB, flauta traversa solo, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare os temas contrapontísticos do primeiro coro com o arioso bíblico e a flauta da quinta peça."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Herr, deine Augen sehen nach dem Glauben!",
+          "form": "Coro — parte I",
+          "voices": "SATB, dois oboés, cordas e contínuo",
+          "analysis": "A extensa construção coral alterna declarações incisivas e contraponto para representar a obstinação.",
+          "listen": "Acompanhe as mudanças de frase e as imitações.",
+          "de": "Herr, deine Augen sehen nach dem Glauben! Du schlägest sie, aber sie fühlen's nicht; du plagest sie, aber sie bessern sich nicht. Sie haben ein härter Angesicht denn ein Fels und wollen sich nicht bekehren.",
+          "pt": "Senhor, teus olhos procuram a fé! Tu os feres, mas não o sentem; tu os afliges, mas não se corrigem. Têm o rosto mais duro que uma rocha e não querem converter-se.",
+          "en": "Lord, your eyes look for faith! You strike them, but they do not feel it; you afflict them, but they do not amend themselves. Their faces are harder than rock, and they refuse to repent."
+        },
+        {
+          "title": "Wo ist das Ebenbild",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "As perguntas confrontam a vontade humana com a imagem de Deus.",
+          "listen": "Observe o contraste entre mansidão e obstinação.",
+          "de": "Wo ist das Ebenbild, das Gott uns eingepräget,\nWenn der verkehrte Will sich ihm zuwiderleget?\nWo ist die Kraft von seinem Wort,\nWenn alle Besserung weicht aus dem Herzen fort?\nDer Höchste suchet uns durch Sanftmut zwar zu zähmen,\nOb der verirrte Geist sich wollte noch bequemen;\nDoch, fährt er fort in dem verstockten Sinn,\nSo gibt er ihn in's Herzens Dünkel hin.",
+          "pt": "Onde está a imagem que Deus imprimiu em nós,\nquando a vontade desviada se opõe a ele?\nOnde está o poder de sua Palavra,\nquando toda correção se afasta do coração?\nO Altíssimo procura domar-nos pela mansidão,\npara ver se o espírito extraviado ainda se dispõe a ceder;\nmas, se persevera em sua obstinação,\nentrega-o à presunção do coração.",
+          "en": "Where is the image God impressed upon us,\nwhen the perverse will opposes him?\nWhere is the power of his word,\nwhen all amendment departs from the heart?\nThe Most High seeks to tame us through gentleness,\nto see whether the straying spirit might still yield;\nyet if it persists in obstinacy,\nhe gives it over to the conceit of the heart."
+        },
+        {
+          "title": "Weh der Seele, die den Schaden",
+          "form": "Ária",
+          "voices": "Contralto, oboé e contínuo",
+          "analysis": "A linha do oboé e as pausas vocais tornam sensível o lamento pela alma indiferente.",
+          "listen": "Ouça a articulação das frases curtas e as suspensões.",
+          "de": "Weh der Seele, die den Schaden\nNicht mehr kennt\nUnd, die Straf auf sich zu laden,\nStörrig rennt,\nJa von ihres Gottes Gnaden\nSelbst sich trennt.",
+          "pt": "Ai da alma que já não reconhece\no dano\ne, para atrair sobre si o castigo,\ncorre obstinadamente,\nsim, separa-se por si mesma\nda graça de seu Deus.",
+          "en": "Woe to the soul that no longer knows\nits harm\nand, to load punishment upon itself,\nruns stubbornly,\nindeed separates itself\nfrom the grace of its God."
+        },
+        {
+          "title": "Verachtest du den Reichtum seiner Gnade",
+          "form": "Arioso",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A declamação bíblica de Romanos confronta o desprezo pela paciência divina.",
+          "listen": "Observe as perguntas e a aceleração do discurso.",
+          "de": "Verachtest du den Reichtum seiner Gnade, Geduld und Langmütigkeit? Weißest du nicht, dass dich Gottes Güte zur Buße locket? Du aber nach deinem verstockten und unbußfertigen Herzen häufest dir selbst den Zorn auf den Tag des Zorns und der Offenbarung des gerechten Gerichts Gottes.",
+          "pt": "Desprezas a riqueza de sua graça, paciência e longanimidade? Não sabes que a bondade de Deus te atrai ao arrependimento? Mas, segundo teu coração obstinado e impenitente, acumulas ira para ti mesmo no dia da ira e da revelação do justo juízo de Deus.",
+          "en": "Do you despise the richness of his grace, patience and forbearance? Do you not know that God's goodness draws you to repentance? But according to your hardened and impenitent heart you store up wrath for yourself on the day of wrath and revelation of God's righteous judgment."
+        },
+        {
+          "title": "Erschrecke doch",
+          "form": "Ária — parte II",
+          "voices": "Tenor, flauta traversa solo e contínuo",
+          "analysis": "A escrita ágil da flauta contrasta com a imagem da paciência que avança lentamente.",
+          "listen": "Compare o movimento instrumental com a metáfora do pé de chumbo.",
+          "de": "Erschrecke doch,\nDu allzu sichre Seele!\nDenk, was dich würdig zähle\nDer Sünden Joch.\nDie Gotteslangmut geht auf einem Fuß von Blei,\nDamit der Zorn hernach dir desto schwerer sei.",
+          "pt": "Estremece, pois,\nó alma excessivamente segura!\nPensa no que o jugo dos pecados\nte faz merecer.\nA longanimidade de Deus caminha com pé de chumbo,\npara que depois a ira te seja tanto mais pesada.",
+          "en": "Be alarmed, then,\nyou all too confident soul!\nConsider what the yoke of sins\nmakes you deserve.\nGod's forbearance walks on a foot of lead,\nso that afterward wrath may be all the heavier for you."
+        },
+        {
+          "title": "Beim Warten ist Gefahr",
+          "form": "Recitativo acompanhado",
+          "voices": "Contralto, dois oboés e contínuo",
+          "analysis": "A urgência da conversão é expressa pela oposição entre tempo e eternidade.",
+          "listen": "Ouça a intervenção dos oboés e a pergunta sobre o adiamento.",
+          "de": "Beim Warten ist Gefahr;\nWillst du die Zeit verlieren?\nDer Gott, der ehmals gnädig war,\nKann leichtlich dich vor seinen Richtstuhl führen.\nWo bleibt sodann die Buß? Es ist ein Augenblick,\nDer Zeit und Ewigkeit, der Leib und Seele scheidet;\nVerblendter Sinn, ach kehre doch zurück,\nDass dich dieselbe Stund nicht finde unbereitet!",
+          "pt": "Na espera há perigo;\nqueres perder o tempo?\nO Deus que antes foi misericordioso\npode facilmente levar-te diante de seu tribunal.\nOnde ficará então o arrependimento? É um instante\nque separa tempo e eternidade, corpo e alma;\nmente cegada, ah, volta,\npara que aquela hora não te encontre despreparada!",
+          "en": "There is danger in waiting;\ndo you wish to lose the time?\nThe God who formerly was gracious\ncan easily bring you before his judgment seat.\nWhere then is repentance? It is a moment\nthat separates time and eternity, body and soul;\nblinded mind, ah, turn back,\nthat that hour may not find you unprepared!"
+        },
+        {
+          "title": "Heut lebst du, heut bekehre dich",
+          "form": "Coral",
+          "voices": "SATB, flauta traversa, oboés, cordas e contínuo",
+          "analysis": "As duas estrofes de Heermann concluem a advertência com uma oração por auxílio.",
+          "listen": "Observe a passagem da exortação à súplica dirigida a Jesus.",
+          "de": "Heut lebst du, heut bekehre dich,\nEh morgen kömmt, kann's ändern sich;\nWer heut ist frisch, gesund und rot,\nIst morgen krank, ja wohl gar tot.\nSo du nun stirbest ohne Buß,\nDein Leib und Seel dort brennen muss.\nHilf, o Herr Jesu, hilf du mir,\nDass ich noch heute komm zu dir\nUnd Buße tu den Augenblick,\nEh mich der schnelle Tod hinrück,\nAuf dass ich heut und jederzeit\nZu meiner Heimfahrt sei bereit.",
+          "pt": "Hoje vives, hoje converte-te;\nantes que venha amanhã, tudo pode mudar.\nQuem hoje está vigoroso, saudável e corado,\namanhã está doente, talvez até morto.\nSe morreres sem arrependimento,\ncorpo e alma deverão arder lá.\nSocorre, ó Senhor Jesus, socorre-me,\npara que ainda hoje eu venha a ti\ne me arrependa neste instante,\nantes que a morte veloz me leve,\npara que hoje e a todo tempo\nesteja pronto para voltar ao lar.",
+          "en": "Today you live, today repent;\nbefore tomorrow comes, things may change.\nWho today is vigorous, healthy and rosy\nis tomorrow sick, perhaps even dead.\nIf you die without repentance,\nyour body and soul must burn there.\nHelp, O Lord Jesus, help me,\nthat I may come to you still today\nand repent this very moment,\nbefore swift death carries me away,\nso that today and at all times\nI may be ready for my homeward journey."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de referência; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/herr-deine-augen-sehen-nach-dem-glauben-en/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/102.html"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/herr-deine-augen-sehen-nach-dem-glauben-en/"
+        },
+        {
+          "title": "Netherlands Bach Society — Missa BWV 235",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-235"
+        },
+        {
+          "title": "Bach Cantatas Website — reaproveitamentos BWV 102",
+          "url": "https://www.bach-cantatas.com/BWV102-D4.htm"
+        }
+      ]
+    }
+  }
+]
