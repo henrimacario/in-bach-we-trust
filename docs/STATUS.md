@@ -33,3 +33,5 @@ O PR #1 foi atualizado sobre a main em `e81199d`, preservando as mudanças edito
 - PR #13 separado por conter alterações de pipeline e testes. Revisão especializada, confirmação de direitos e testes reais de reprodução permanecem necessários. BWV 69a e BWV 11 requerem inclusão específica no catálogo.
 
 - Lote 17: BWV 33, 77 e 164 acrescentadas (18 movimentos), com releitura dos campos estruturais concluída. Total acumulado registrado: 76 estudos e 505 movimentos; 45 novos arquivos JSON. Os 16 lotes anteriores passaram no CI individual. CI do conjunto ainda pendente. Próximo lote: BWV 25, 78 e 17.
+
+- Lote 18: BWV 17, 25, 78, 51, 99 e 138 (38 movimentos), 14º e 15º domingos após a Trindade. Total registrado: 82 estudos novos, 543 movimentos, 47 novos JSONs. CI integrado do lote 17 aprovado em 6b11f1b; arquivos do lote 18 relidos e validados estruturalmente. CI atualizado, revisão especializada e reprodução incorporada pendentes. Próximas: BWV 161, 95, 8, 27, 148 e 114.
