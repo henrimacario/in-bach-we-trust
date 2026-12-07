@@ -1,0 +1,128 @@
+[
+  {
+    "id": 54,
+    "status": "draft",
+    "mood": "Vigilância e resistência",
+    "video": [
+      "tBwjv-QJhIk",
+      "Netherlands Bach Society"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=tBwjv-QJhIk",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://webdocs.cs.ualberta.ca/~wfb/cantatas/54.html"
+      },
+      {
+        "title": "All of Bach — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-54"
+      },
+      {
+        "title": "Netherlands Bach Society — vídeo integral",
+        "url": "https://www.youtube.com/watch?v=tBwjv-QJhIk"
+      }
+    ],
+    "study": {
+      "subtitle": "Resiste ao pecado · Weimar, provavelmente 1714",
+      "facts": [
+        [
+          "Primeira execução",
+          "Possivelmente 04/03/1714"
+        ],
+        [
+          "Movimentos",
+          "3"
+        ],
+        [
+          "Libreto",
+          "Georg Christian Lehms, 1711"
+        ],
+        [
+          "Ocasião",
+          "Oculi no libreto; execução discutida"
+        ]
+      ],
+      "overview_title": "A resistência interior ao pecado.",
+      "overview": [
+        "Uma única voz articula advertência, denúncia e resistência. A data da execução não é certa.",
+        "A tensão harmônica e o contraponto traduzem musicalmente o conflito."
+      ],
+      "highlight": "Compare a dissonância inicial com a imitação da ária final.",
+      "sections": [
+        [
+          "História",
+          "Cantata de Weimar; a data de 4 de março de 1714 é hipótese."
+        ],
+        [
+          "Bíblia",
+          "A ária final evoca 1 João 3:8; o túmulo caiado, Mateus 23:27; a resistência, Tiago 4:7."
+        ],
+        [
+          "Forma",
+          "Duas árias e um recitativo. O libreto é completo."
+        ],
+        [
+          "Instrumentação",
+          "Contralto, dois violinos, duas violas e contínuo"
+        ],
+        [
+          "Escuta",
+          "Observe a tensão harmônica e a escrita imitativa. Traduções próprias do alemão histórico."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Widerstehe doch der Sünde",
+          "form": "Ária",
+          "voices": "Contralto, dois violinos, duas violas e contínuo",
+          "analysis": "A dissonância inicial estabelece o conflito.",
+          "listen": "Ouça a resolução retardada.",
+          "de": "Widerstehe doch der Sünde,\nSonst ergreifet dich ihr Gift.\nLass dich nicht den Satan blenden;\nDenn die Gottes Ehre schänden,\nTrifft ein Fluch, der tödlich ist.",
+          "pt": "Resiste ao pecado,\nsenão seu veneno te dominará.\nNão te deixes cegar por Satanás;\npois aos que desonram a glória de Deus\natinge uma maldição mortal.",
+          "en": "Resist sin,\nor its poison will seize you.\nDo not let Satan blind you;\nfor those who dishonour God's glory\nare struck by a deadly curse."
+        },
+        {
+          "title": "Die Art verruchter Sünden",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A declamação contrasta aparência e realidade.",
+          "listen": "Observe o registro grave no túmulo.",
+          "de": "Die Art verruchter Sünden\nIst zwar von außen wunderschön;\nAllein man muss\nHernach mit Kummer und Verdruss\nViel Ungemach empfinden.\nVon außen ist sie Gold;\nDoch, will man weiter gehn,\nSo zeigt sich nur ein leerer Schatten\nUnd übertünchtes Grab.\nSie ist den Sodomsäpfeln gleich,\nUnd die sich mit derselben gatten,\nGelangen nicht in Gottes Reich.\nSie ist als wie ein scharfes Schwert,\nDas uns durch Leib und Seele fährt.",
+          "pt": "A natureza dos pecados perversos\né exteriormente belíssima;\ncontudo, depois, com tristeza e desgosto,\nhá de se experimentar\nmuita aflição.\nPor fora é ouro;\nmas, se examinarmos mais de perto,\nmostra-se apenas uma sombra vazia\ne um túmulo caiado.\nÉ como as maçãs de Sodoma,\ne os que a ela se unem\nnão entram no reino de Deus.\nÉ como uma espada afiada\nque atravessa nosso corpo e alma.",
+          "en": "The nature of wicked sins\nis outwardly beautiful;\nyet afterwards, with grief and distress,\none must experience\nmuch misery.\nOutwardly it is gold;\nbut if we look further,\nonly an empty shadow appears\nand a whitewashed grave.\nIt resembles the apples of Sodom,\nand those who unite themselves with it\ndo not enter God's kingdom.\nIt is like a sharp sword\nthat passes through body and soul."
+        },
+        {
+          "title": "Wer Sünde tut, der ist vom Teufel",
+          "form": "Ária",
+          "voices": "Contralto, dois violinos, duas violas e contínuo",
+          "analysis": "A escrita imitativa anima a exortação.",
+          "listen": "Siga o motivo entre voz e cordas.",
+          "de": "Wer Sünde tut, der ist vom Teufel,\nDenn dieser hat sie aufgebracht.\nDoch wenn man ihren schnöden Banden\nMit rechter Andacht widerstanden,\nHat sie sich gleich davongemacht.",
+          "pt": "Quem comete pecado é do diabo,\npois este o suscitou.\nMas quando se resiste aos seus vis grilhões\ncom verdadeira devoção,\nele logo se afasta.",
+          "en": "Whoever sins is of the devil,\nfor he brought sin forth.\nBut when its vile bonds are resisted\nwith true devotion,\nit soon departs."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Lars Ulrik Mortensen",
+          "description": "Execução integral oficial; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-54"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://webdocs.cs.ualberta.ca/~wfb/cantatas/54.html"
+        },
+        {
+          "title": "All of Bach — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-54"
+        },
+        {
+          "title": "Netherlands Bach Society — vídeo integral",
+          "url": "https://www.youtube.com/watch?v=tBwjv-QJhIk"
+        }
+      ]
+    }
+  }
+]
