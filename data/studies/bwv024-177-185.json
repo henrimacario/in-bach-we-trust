@@ -1,0 +1,431 @@
+[
+  {
+    "id": 24,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/24.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — referência de escuta",
+        "url": "https://bachipedia.org/en/werke/bwv-24-ein-ungefaerbt-gemuete-4/"
+      }
+    ],
+    "study": {
+      "subtitle": "Um coração sem dissimulação · Leipzig, 1723",
+      "facts": [
+        [
+          "Primeira execução",
+          "20/06/1723"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Erdmann Neumeister; Mateus 7:12; Johann Heermann"
+        ],
+        [
+          "Ocasião",
+          "4º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "A sinceridade como fundamento das relações humanas.",
+      "overview": [
+        "O libreto dispõe dois recitativos e duas árias em torno do mandamento de Cristo, apresentado pelo coro central.",
+        "A crítica à hipocrisia encontra resposta na oração final por saúde, integridade e consciência pura."
+      ],
+      "highlight": "Compare os recitativos de tenor e baixo e a elaboração contrapontística da regra de ouro.",
+      "sections": [
+        [
+          "História",
+          "Estreou em Leipzig em 20 de junho de 1723, no mesmo culto em que foi retomada a BWV 185. A relação entre as duas obras permite comparar a produção de Weimar e o primeiro ciclo de Leipzig."
+        ],
+        [
+          "Bíblia",
+          "Mateus 7:12; Lucas 6:36–42; Gênesis 6:5; Mateus 7:15. A expressão sobre fidelidade alemã reflete a retórica histórica do libreto, não uma superioridade nacional."
+        ],
+        [
+          "Forma",
+          "Ária, Recitativo, Coro, Recitativo acompanhado, Ária, Coral. Traduções próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Contralto, tenor, baixo, SATB, clarino, dois oboés, dois oboés d’amore, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare os recitativos de tenor e baixo e a elaboração contrapontística da regra de ouro."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ein ungefärbt Gemüte",
+          "form": "Ária",
+          "voices": "Contralto, cordas e contínuo",
+          "analysis": "A abertura apresenta a sinceridade em uma textura de solista e cordas.",
+          "listen": "Observe a linha instrumental que antecede a entrada vocal.",
+          "de": "Ein ungefärbt Gemüte\nVon deutscher Treu und Güte\nMacht uns vor Gott und Menschen schön.\nDer Christen Tun und Handel,\nIhr ganzer Lebenswandel\nSoll auf dergleichen Fuße stehn.",
+          "pt": "Um coração sem dissimulação,\nde fidelidade e bondade alemãs,\ntorna-nos belos diante de Deus e dos homens.\nAs ações e os negócios dos cristãos,\ntoda a sua conduta de vida,\ndevem firmar-se sobre tal fundamento.",
+          "en": "An undisguised heart,\nof German faithfulness and goodness,\nmakes us beautiful before God and humankind.\nThe deeds and dealings of Christians,\ntheir entire conduct of life,\nshould stand upon such a foundation."
+        },
+        {
+          "title": "Die Redlichkeit",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A integridade é descrita como dom divino e dever na relação com o próximo.",
+          "listen": "Acompanhe a passagem da reflexão à exortação final.",
+          "de": "Die Redlichkeit\nIst eine von den Gottesgaben.\nDass sie bei unsrer Zeit\nSo wenig Menschen haben,\nDas macht, sie bitten Gott nicht drum.\nDenn von Natur geht unsers Herzens Dichten\nMit lauter Bösem um;\nSoll's seinen Weg auf etwas Gutes richten,\nSo muss es Gott durch seinen Geist regieren\nUnd auf der Bahn der Tugend führen.\nVerlangst du Gott zum Freunde,\nSo mache dir den Nächsten nicht zum Feinde\nDurch Falschheit, Trug und List!\nEin Christ\nSoll sich der Taubenart bestreben\nUnd ohne Falsch und Tücke leben.\nMach aus dir selbst ein solches Bild,\nWie du den Nächsten haben willt!",
+          "pt": "A honestidade\né um dos dons de Deus.\nSe em nosso tempo\ntão poucas pessoas a possuem,\né porque não a pedem a Deus.\nPois por natureza os pensamentos de nosso coração\nocupam-se de todo mal;\nse devem dirigir-se a algo bom,\nDeus precisa governá-los por seu Espírito\ne conduzi-los pelo caminho da virtude.\nSe desejas Deus como amigo,\nnão faças de teu próximo um inimigo\npor falsidade, fraude e astúcia!\nO cristão\ndeve buscar a índole da pomba\ne viver sem falsidade nem malícia.\nFaze de ti mesmo a imagem\ndaquilo que desejas encontrar no próximo!",
+          "en": "Integrity\nis one of God's gifts.\nThat so few people\npossess it in our time\ncomes from their not asking God for it.\nFor by nature the imaginings of our heart\ndeal with nothing but evil;\nif they are to turn towards something good,\nGod must govern them through his Spirit\nand lead them along the path of virtue.\nIf you desire God as your friend,\ndo not make your neighbour your enemy\nthrough falsehood, deceit and cunning!\nA Christian\nshould strive for the nature of the dove\nand live without falsehood or malice.\nMake yourself an image\nof what you wish your neighbour to be!"
+        },
+        {
+          "title": "Alles nun, das ihr wollet",
+          "form": "Coro",
+          "voices": "SATB, clarino, oboés, cordas e contínuo",
+          "analysis": "O versículo central é desenvolvido em seções corais contrastantes e escrita imitativa.",
+          "listen": "Observe a passagem da proclamação coletiva ao contraponto.",
+          "de": "Alles nun, das ihr wollet, dass euch die Leute tun sollen, das tut ihr ihnen.",
+          "pt": "Portanto, tudo quanto quereis que os outros vos façam, fazei-o também a eles.",
+          "en": "Therefore, whatever you wish people to do to you, do also to them."
+        },
+        {
+          "title": "Die Heuchelei",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A presença das cordas acentua as imagens dramáticas da hipocrisia.",
+          "listen": "Escute a enumeração dos vícios e a oração final.",
+          "de": "Die Heuchelei\nIst eine Brut, die Belial gehecket.\nWer sich in ihre Larve stecket,\nDer trägt des Teufels Liberei.\nWie? lassen sich denn Christen\nDergleichen auch gelüsten?\nGott sei's geklagt! die Redlichkeit ist teuer.\nManch teuflisch Ungeheuer\nSieht wie ein Engel aus.\nMan kehrt den Wolf hinein,\nDen Schafspelz kehrt man raus.\nWie könnt es ärger sein?\nVerleumden, Schmähn und Richten,\nVerdammen und Vernichten\nIst überall gemein.\nSo geht es dort, so geht es hier.\nDer liebe Gott behüte mich dafür!",
+          "pt": "A hipocrisia\né uma cria gerada por Belial.\nQuem se esconde sob sua máscara\nveste a libré do diabo.\nComo? Também os cristãos\nse deixam seduzir por semelhantes coisas?\nLamentemo-lo diante de Deus! A honestidade é rara.\nMuito monstro diabólico\nparece um anjo.\nEsconde-se o lobo por dentro,\nmostra-se por fora a pele de ovelha.\nComo poderia ser pior?\nCaluniar, insultar e julgar,\ncondenar e destruir\né comum por toda parte.\nAssim acontece lá, assim acontece aqui.\nQue o amado Deus me guarde disso!",
+          "en": "Hypocrisy\nis a brood begotten by Belial.\nWhoever hides behind its mask\nwears the devil's livery.\nWhat? Do Christians too\nallow themselves to desire such things?\nLament it before God! Integrity is rare.\nMany a devilish monster\nlooks like an angel.\nThe wolf is turned inward,\nthe sheep's fleece outward.\nHow could it be worse?\nSlandering, reviling and judging,\ncondemning and destroying\nare common everywhere.\nSo it goes there, so it goes here.\nMay dear God preserve me from it!"
+        },
+        {
+          "title": "Treu und Wahrheit sei der Grund",
+          "form": "Ária",
+          "voices": "Tenor, dois oboés d’amore e contínuo",
+          "analysis": "O diálogo dos sopros acompanha a união entre palavra e intenção.",
+          "listen": "Observe as frases paralelas dos oboés.",
+          "de": "Treu und Wahrheit sei der Grund\nAller deiner Sinnen,\nWie von außen Wort und Mund,\nSei das Herz von innen.\nGütig sein und tugendreich\nMacht uns Gott und Engeln gleich.",
+          "pt": "Fidelidade e verdade sejam o fundamento\nde todos os teus pensamentos;\nassim como exteriormente a palavra e a boca,\nseja interiormente o coração.\nSer bondoso e rico em virtudes\ntorna-nos semelhantes a Deus e aos anjos.",
+          "en": "Faithfulness and truth be the foundation\nof all your thoughts;\nas word and mouth are outwardly,\nso let the heart be within.\nTo be kind and rich in virtue\nmakes us like God and the angels."
+        },
+        {
+          "title": "O Gott, du frommer Gott",
+          "form": "Coral",
+          "voices": "SATB, clarino, oboés, cordas e contínuo",
+          "analysis": "A estrofe de Heermann encerra a instrução moral em oração.",
+          "listen": "Perceba as intervenções instrumentais entre as frases.",
+          "de": "O Gott, du frommer Gott,\nDu Brunnquell aller Gaben,\nOhn den nichts ist, was ist,\nVon dem wir alles haben,\nGesunden Leib gib mir,\nUnd dass in solchem Leib\nEin unverletzte Seel\nUnd rein Gewissen bleib.",
+          "pt": "Ó Deus, tu, Deus bondoso,\nfonte de todos os dons,\nsem quem nada do que existe existiria,\nde quem tudo recebemos,\ndá-me um corpo saudável,\ne que em tal corpo\npermaneçam uma alma intacta\ne uma consciência pura.",
+          "en": "O God, you gracious God,\nfountain of all gifts,\nwithout whom nothing that is would exist,\nfrom whom we have all things,\ngrant me a healthy body,\nand that within such a body\nan unharmed soul\nand pure conscience may remain."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência integral de escuta; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-24-ein-ungefaerbt-gemuete-4/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/24.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — referência de escuta",
+          "url": "https://bachipedia.org/en/werke/bwv-24-ein-ungefaerbt-gemuete-4/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 177,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/177.html"
+      },
+      {
+        "title": "Bloomington Bach Cantata Project — Jennifer Kirby — referência de escuta",
+        "url": "https://www.youtube.com/watch?v=lcg_-XkUoDI"
+      },
+      {
+        "title": "Bachipedia — contexto e concerto ainda não disponibilizado",
+        "url": "https://bachipedia.org/en/werke/bwv-177-ich-ruf-zu-dir-herr-jesu-christ/"
+      }
+    ],
+    "video": [
+      "lcg_-XkUoDI",
+      "Bloomington Bach Cantata Project — Jennifer Kirby"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=lcg_-XkUoDI",
+    "study": {
+      "subtitle": "Clamo a ti, Senhor Jesus Cristo · Leipzig, 1732",
+      "facts": [
+        [
+          "Primeira execução",
+          "06/07/1732"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Johann Agricola (atribuição provável, 1529)"
+        ],
+        [
+          "Ocasião",
+          "4º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "A oração pela fé, pelo perdão e pela perseverança.",
+      "overview": [
+        "As cinco estrofes do hino são conservadas sem paráfrases livres. A fantasia coral inicial e as três árias conduzem à harmonização final.",
+        "A obra completa posteriormente uma lacuna do ciclo coral e permite comparar o mesmo hino com a BWV 185."
+      ],
+      "highlight": "Compare as texturas contrastantes das três árias, sobretudo o fagote e o violino na quarta peça.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 6 de julho de 1732. A cantata foi acrescentada ao ciclo coral de 1724–25; a atribuição do hino a Agricola é tradicional, não absolutamente segura."
+        ],
+        [
+          "Bíblia",
+          "Lucas 6:36–42; Efésios 2:8–10; Mateus 6:12–15."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Ária, Ária, Ária, Coral. Traduções próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, contralto, tenor, SATB, oboés, oboé da caccia, fagote, violino concertante, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare as texturas contrastantes das três árias, sobretudo o fagote e o violino na quarta peça."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ich ruf zu dir, Herr Jesu Christ",
+          "form": "Fantasia coral",
+          "voices": "SATB, oboés, violino concertante, cordas e contínuo",
+          "analysis": "A melodia do hino é envolvida pelo movimento instrumental concertante.",
+          "listen": "Siga o cantus firmus e o violino.",
+          "de": "Ich ruf zu dir, Herr Jesu Christ,\nIch bitt, erhör mein Klagen,\nVerleih mir Gnad zu dieser Frist,\nLass mich doch nicht verzagen;\nDen rechten Glauben, Herr, ich mein,\nDen wollest du mir geben,\nDir zu leben,\nMeinm Nächsten nütz zu sein,\nDein Wort zu halten eben.",
+          "pt": "Clamo a ti, Senhor Jesus Cristo,\nrogo-te, ouve meu lamento,\nconcede-me graça neste tempo,\nnão me deixes desanimar;\na verdadeira fé, Senhor, é o que desejo,\nqueiras concedê-la a mim,\npara viver para ti,\nser útil ao meu próximo\ne guardar fielmente tua Palavra.",
+          "en": "I call to you, Lord Jesus Christ,\nI beg you, hear my lament,\ngrant me grace in this time,\ndo not let me despair;\nthe true faith, Lord, is what I desire,\nmay you grant it to me,\nto live for you,\nto be of use to my neighbour,\nand to keep your word faithfully."
+        },
+        {
+          "title": "Ich bitt noch mehr, o Herre Gott",
+          "form": "Ária",
+          "voices": "Contralto e contínuo",
+          "analysis": "A oração ganha intimidade na combinação de voz e baixo.",
+          "listen": "Observe o caráter concentrado da textura.",
+          "de": "Ich bitt noch mehr, o Herre Gott,\nDu kannst es mir wohl geben:\nDass ich werd nimmermehr zu Spott,\nDie Hoffnung gib darneben,\nVoraus, wenn ich muss hier davon,\nDass ich dir mög vertrauen\nUnd nicht bauen\nAuf alles mein Tun,\nSonst wird mich's ewig reuen.",
+          "pt": "Peço ainda mais, ó Senhor Deus,\ntu bem podes conceder-me:\nque eu jamais seja motivo de escárnio;\ndá-me também a esperança,\nsobretudo quando eu tiver de partir daqui,\npara que possa confiar em ti\ne não edificar\nsobre todas as minhas ações,\nsenão eternamente me arrependerei.",
+          "en": "I ask still more, O Lord God,\nyou can indeed grant it to me:\nthat I may never become a mockery;\ngrant me hope besides,\nespecially when I must depart from here,\nthat I may trust in you\nand not build\nupon all my deeds,\notherwise I shall eternally regret it."
+        },
+        {
+          "title": "Verleih, dass ich aus Herzensgrund",
+          "form": "Ária",
+          "voices": "Soprano, oboé da caccia e contínuo",
+          "analysis": "O timbre do oboé acompanha a súplica pelo perdão e pela vida nova.",
+          "listen": "Escute o diálogo da voz e do sopro.",
+          "de": "Verleih, dass ich aus Herzensgrund\nMein' Feinden mög vergeben,\nVerzeih mir auch zu dieser Stund,\nGib mir ein neues Leben;\nDein Wort mein Speis lass allweg sein,\nDamit mein Seel zu nähren,\nMich zu wehren,\nWenn Unglück geht daher,\nDas mich bald möcht abkehren.",
+          "pt": "Concede-me que do fundo do coração\npossa perdoar meus inimigos,\nperdoa-me também nesta hora,\ndá-me uma vida nova;\nque tua Palavra seja sempre meu alimento,\npara nutrir minha alma,\npara defender-me,\nquando vier a adversidade\nque logo poderia afastar-me.",
+          "en": "Grant that from the depths of my heart\nI may forgive my enemies,\nforgive me also at this hour,\ngive me a new life;\nlet your word always be my food,\nto nourish my soul,\nto defend me,\nwhen adversity approaches\nwhich might soon turn me away."
+        },
+        {
+          "title": "Lass mich kein Lust noch Furcht von dir",
+          "form": "Ária",
+          "voices": "Tenor, violino concertante, fagote obbligato e contínuo",
+          "analysis": "As linhas virtuosísticas dos instrumentos contrastam com a afirmação de que a graça não é adquirida pelas obras.",
+          "listen": "Distinga o registro grave do fagote e o agudo do violino.",
+          "de": "Lass mich kein Lust noch Furcht von dir\nIn dieser Welt abwenden.\nBeständigsein ans End gib mir,\nDu hast's allein in Händen;\nUnd wem du's gibst, der hat's umsonst:\nEs kann niemand ererben\nNoch erwerben\nDurch Werke deine Gnad,\nDie uns errett' vom Sterben.",
+          "pt": "Não permitas que prazer nem temor\nme afastem de ti neste mundo.\nDá-me constância até o fim,\nsomente tu a tens em mãos;\ne aquele a quem a concedes recebe-a gratuitamente:\nninguém pode herdar\nnem adquirir\npelas obras tua graça,\nque nos livra da morte.",
+          "en": "Let neither pleasure nor fear\nturn me away from you in this world.\nGrant me steadfastness to the end,\nyou alone hold it in your hands;\nand whoever receives it from you has it freely:\nno one can inherit\nor acquire\nthrough works your grace,\nwhich rescues us from death."
+        },
+        {
+          "title": "Ich lieg im Streit und widerstreb",
+          "form": "Coral",
+          "voices": "SATB, oboés, cordas, fagote e contínuo",
+          "analysis": "A estrofe final reúne a comunidade na súplica por auxílio.",
+          "listen": "Compare a melodia com a abertura.",
+          "de": "Ich lieg im Streit und widerstreb,\nHilf, o Herr Christ, dem Schwachen!\nAn deiner Gnad allein ich kleb,\nDu kannst mich stärker machen.\nKömmt nun Anfechtung, Herr, so wehr,\nDass sie mich nicht umstoßen.\nDu kannst maßen,\nDass mir's nicht bring Gefahr;\nIch weiß, du wirst's nicht lassen.",
+          "pt": "Estou em combate e resisto,\nsocorre o fraco, ó Senhor Cristo!\nSomente à tua graça me apego,\ntu podes tornar-me mais forte.\nSe vier a tentação, Senhor, detém-na,\npara que não me derrube.\nTu podes moderá-la,\npara que não me traga perigo;\nsei que não deixarás de fazê-lo.",
+          "en": "I am in conflict and resist,\nhelp the weak, O Lord Christ!\nTo your grace alone I cling,\nyou can make me stronger.\nIf temptation comes, Lord, restrain it,\nso that it does not overthrow me.\nYou can moderate it,\nso that it brings me no danger;\nI know you will not fail to do so."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Bloomington Bach Cantata Project — Jennifer Kirby",
+          "description": "Programa de 02/02/2025: execução de 0:00 a 25:02, palestra e segunda execução a partir de 47:36. Reprodução incorporada não testada.",
+          "url": "https://www.youtube.com/watch?v=lcg_-XkUoDI"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/177.html"
+        },
+        {
+          "title": "Bloomington Bach Cantata Project — Jennifer Kirby — referência de escuta",
+          "url": "https://www.youtube.com/watch?v=lcg_-XkUoDI"
+        },
+        {
+          "title": "Bachipedia — contexto e concerto ainda não disponibilizado",
+          "url": "https://bachipedia.org/en/werke/bwv-177-ich-ruf-zu-dir-herr-jesu-christ/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 185,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/185.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Alfredo Bernardini — referência de escuta",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-185"
+      }
+    ],
+    "study": {
+      "subtitle": "Coração misericordioso do amor eterno · Weimar, 1715",
+      "facts": [
+        [
+          "Primeira execução",
+          "14/07/1715"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Salomo Franck; Johann Agricola"
+        ],
+        [
+          "Ocasião",
+          "4º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "A misericórdia começa na transformação do próprio coração.",
+      "overview": [
+        "O dueto inicial pede que o amor divino transforme o fiel; o oboé apresenta a melodia do coral que concluirá a obra.",
+        "As imagens de semeadura, colheita, medida e autoexame desenvolvem a leitura evangélica."
+      ],
+      "highlight": "Reconheça a melodia de Ich ruf zu dir no dueto e no coral final; compare com BWV 177.",
+      "sections": [
+        [
+          "História",
+          "Estreou em Weimar em 14 de julho de 1715. Retomada em Leipzig em 20 de junho de 1723, com clarino no lugar do oboé na abertura; houve novas execuções posteriores."
+        ],
+        [
+          "Bíblia",
+          "Lucas 6:36–42; Mateus 7:3–5; Gálatas 6:7–9."
+        ],
+        [
+          "Forma",
+          "Dueto com coral instrumental, Recitativo acompanhado, Ária, Recitativo, Ária, Coral. Traduções próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Quatro solistas, SATB, oboé (ou trompete conforme versão), cordas, fagote e contínuo."
+        ],
+        [
+          "Escuta",
+          "Reconheça a melodia de Ich ruf zu dir no dueto e no coral final; compare com BWV 177."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Barmherziges Herze der ewigen Liebe",
+          "form": "Dueto com coral instrumental",
+          "voices": "Soprano, tenor, oboé ou trompete e contínuo",
+          "analysis": "As duas vozes dialogam em torno da melodia coral instrumental.",
+          "listen": "Siga separadamente a melodia do oboé.",
+          "de": "Barmherziges Herze der ewigen Liebe,\nErrege, bewege mein Herze durch dich;\nDamit ich Erbarmen und Gütigkeit übe,\nO Flamme der Liebe, zerschmelze du mich!",
+          "pt": "Coração misericordioso do amor eterno,\ndesperta, move meu coração por ti;\npara que eu pratique misericórdia e bondade,\nó chama do amor, derrete-me!",
+          "en": "Merciful heart of eternal love,\nstir and move my heart through yourself;\nthat I may practise mercy and kindness,\nO flame of love, melt me!"
+        },
+        {
+          "title": "Ihr Herzen, die ihr euch",
+          "form": "Recitativo acompanhado",
+          "voices": "Contralto, cordas, fagote e contínuo",
+          "analysis": "A declamação contrapõe a dureza do coração ao perdão e à generosidade.",
+          "listen": "Ouça a mudança da advertência ao imperativo de perdoar.",
+          "de": "Ihr Herzen, die ihr euch\nIn Stein und Fels verkehret,\nZerfließt und werdet weich,\nErwägt, was euch der Heiland lehret,\nÜbt, übt Barmherzigkeit\nUnd sucht noch auf der Erden\nDem Vater gleich zu werden!\nAch! greifet nicht durch das verbotne Richten\nDem Allerhöchsten ins Gericht,\nSonst wird sein Eifer euch zernichten.\nVergebt, so wird euch auch vergeben;\nGebt, gebt in diesem Leben;\nMacht euch ein Kapital,\nDas dort einmal\nGott wiederzahlt mit reichen Interessen;\nDenn wie ihr messt, wird man euch wieder messen.",
+          "pt": "Ó corações que vos\ntransformastes em pedra e rocha,\nderretei-vos e tornai-vos brandos,\nconsiderai o que o Salvador vos ensina,\npraticai, praticai a misericórdia\ne procurai ainda na terra\ntornar-vos semelhantes ao Pai!\nAh, não intervenhais, pelo julgamento proibido,\nno juízo do Altíssimo,\nsenão seu zelo vos destruirá.\nPerdoai, e também sereis perdoados;\ndai, dai nesta vida;\nconstituí para vós um capital\nque um dia, lá,\nDeus vos restituirá com ricos juros;\npois com a medida com que medis, sereis medidos.",
+          "en": "You hearts that have\nturned into stone and rock,\ndissolve and become soft,\nconsider what the Saviour teaches you,\npractise, practise mercy\nand strive while still on earth\nto become like the Father!\nAh, do not intrude through forbidden judgement\nupon the judgement of the Most High,\nor his zeal will destroy you.\nForgive, and you shall also be forgiven;\ngive, give in this life;\nmake yourselves a capital\nwhich there one day\nGod will repay with abundant interest;\nfor as you measure, so shall you be measured."
+        },
+        {
+          "title": "Sei bemüht in dieser Zeit",
+          "form": "Ária",
+          "voices": "Contralto, oboé, cordas, fagote e contínuo",
+          "analysis": "A figuração instrumental acompanha a metáfora da semeadura.",
+          "listen": "Observe o movimento contínuo das linhas.",
+          "de": "Sei bemüht in dieser Zeit,\nSeele, reichlich auszustreuen,\nSoll die Ernte dich erfreuen\nIn der reichen Ewigkeit,\nWo, wer Gutes ausgesäet,\nFröhlich nach den Garben gehet.",
+          "pt": "Esforça-te neste tempo,\nó alma, por semear abundantemente,\nse a colheita há de alegrar-te\nna rica eternidade,\nonde quem semeou o bem\nvai alegremente ao encontro dos feixes.",
+          "en": "Strive in this time,\nO soul, to scatter seed abundantly,\nif the harvest is to delight you\nin rich eternity,\nwhere whoever has sown good\njoyfully goes to gather the sheaves."
+        },
+        {
+          "title": "Die Eigenliebe schmeichelt sich",
+          "form": "Recitativo",
+          "voices": "Baixo, fagote e contínuo",
+          "analysis": "A imagem da trave e do argueiro fundamenta o chamado ao autoexame.",
+          "listen": "Escute as perguntas finais.",
+          "de": "Die Eigenliebe schmeichelt sich!\nBestrebe dich,\nErst deinen Balken auszuziehen,\nDenn magst du dich um Splitter auch bemühen,\nDie in des Nächsten Augen sein.\nIst gleich dein Nächster nicht vollkommen rein,\nSo wisse, dass auch du kein Engel,\nVerbessre deine Mängel!\nWie kann ein Blinder mit dem andern\nDoch recht und richtig wandern?\nWie, fallen sie zu ihrem Leide\nNicht in die Gruben alle beide?",
+          "pt": "O amor-próprio lisonjeia-se!\nEsforça-te\nprimeiro por retirar tua própria trave;\ndepois poderás ocupar-te dos argueiros\nque estão nos olhos do próximo.\nAinda que teu próximo não seja perfeitamente puro,\nsabe que tampouco és um anjo;\ncorrige teus defeitos!\nComo pode um cego com outro\ncaminhar de maneira reta e correta?\nAcaso não caem ambos,\npara sua desgraça, nas covas?",
+          "en": "Self-love flatters itself!\nStrive\nfirst to remove your own beam;\nthen you may concern yourself with the specks\nthat are in your neighbour's eyes.\nThough your neighbour is not perfectly pure,\nknow that you too are no angel;\ncorrect your own faults!\nHow can one blind person with another\nwalk straight and rightly?\nDo they not both fall,\nto their sorrow, into the pits?"
+        },
+        {
+          "title": "Das ist der Christen Kunst",
+          "form": "Ária",
+          "voices": "Baixo, fagote e contínuo",
+          "analysis": "A textura reduzida realça a síntese ética do libreto.",
+          "listen": "Perceba o retorno da frase-título.",
+          "de": "Das ist der Christen Kunst:\nNur Gott und sich erkennen,\nVon wahrer Liebe brennen,\nNicht unzulässig richten,\nNoch fremdes Tun vernichten,\nDes Nächsten nicht vergessen,\nMit reichem Maße messen:\nDas macht bei Gott und Menschen Gunst,\nDas ist der Christen Kunst.",
+          "pt": "Esta é a arte dos cristãos:\nconhecer Deus e a si mesmos,\narder de verdadeiro amor,\nnão julgar indevidamente,\nnem destruir a obra alheia,\nnão esquecer o próximo,\nmedir com medida generosa:\nisso alcança favor diante de Deus e dos homens,\nesta é a arte dos cristãos.",
+          "en": "This is the Christian's art:\nto know God and oneself,\nto burn with true love,\nnot to judge improperly,\nnor destroy another's deeds,\nnot to forget one's neighbour,\nto measure with abundant measure:\nthis wins favour with God and humankind,\nthis is the Christian's art."
+        },
+        {
+          "title": "Ich ruf zu dir, Herr Jesu Christ",
+          "form": "Coral",
+          "voices": "SATB, oboé ou trompete, cordas, fagote e contínuo",
+          "analysis": "A oração final explicita em palavras o coral instrumental da abertura.",
+          "listen": "Compare a variante textual de Bischof com BWV 177.",
+          "de": "Ich ruf zu dir, Herr Jesu Christ,\nIch bitt, erhör mein Klagen,\nVerleih mir Gnad zu dieser Frist,\nLass mich doch nicht verzagen;\nDen rechten Weg, o Herr, ich mein,\nDen wollest du mir geben,\nDir zu leben,\nMein'm Nächsten nütz zu sein,\nDein Wort zu halten eben.",
+          "pt": "Clamo a ti, Senhor Jesus Cristo,\nrogo-te, ouve meu lamento,\nconcede-me graça neste tempo,\nnão me deixes desanimar;\no caminho reto, ó Senhor, é o que desejo,\nqueiras concedê-lo a mim,\npara viver para ti,\nser útil ao meu próximo\ne guardar fielmente tua Palavra.",
+          "en": "I call to you, Lord Jesus Christ,\nI beg you, hear my lament,\ngrant me grace in this time,\ndo not let me despair;\nthe right path, O Lord, is what I desire,\nmay you grant it to me,\nto live for you,\nto be of use to my neighbour,\nand to keep your word faithfully."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Alfredo Bernardini",
+          "description": "Referência integral de escuta; reprodução incorporada ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-185"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/185.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Alfredo Bernardini — referência de escuta",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-185"
+        }
+      ]
+    }
+  }
+]

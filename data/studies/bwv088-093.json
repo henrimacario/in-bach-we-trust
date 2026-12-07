@@ -1,0 +1,306 @@
+[
+  {
+    "id": 88,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/88.html"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/bwv-88-siehe-ich-will-viel-fischer-aussenden-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Eis que enviarei muitos pescadores · Leipzig, 1726",
+      "facts": [
+        [
+          "Primeira execução",
+          "21/07/1726"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Jeremias 16:16; Lucas 5:10; Georg Neumark"
+        ],
+        [
+          "Ocasião",
+          "5º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "O chamado de Deus e a fidelidade na tarefa recebida.",
+      "overview": [
+        "A primeira parte confronta as imagens de pesca e caça do profeta Jeremias, reinterpretadas pelo libreto à luz da busca divina pelos que se desviam.",
+        "A segunda parte apresenta a palavra de Jesus a Simão e aplica a vocação à responsabilidade do fiel. O coral final é compartilhado com BWV 93."
+      ],
+      "highlight": "Compare a seção de pesca com a de caça na abertura, e acompanhe a palavra de Jesus no início da segunda parte.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 21 de julho de 1726. A divisão em duas partes (3 + 4) é preservada; a obra pertence à série de cantatas com textos bíblicos em ambas as partes."
+        ],
+        [
+          "Bíblia",
+          "Jeremias 16:16 (no contexto original, imagem de juízo); Lucas 5:1–11; Mateus 25:14–30. O libreto associa a pesca e a caça à busca e ao chamado de Deus."
+        ],
+        [
+          "Forma",
+          "Ária — parte I, Recitativo, Ária, Recitativo e ária — parte II, Dueto, Recitativo, Coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "Quatro solistas, SATB, duas trompas, dois oboés d’amore, taille, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a seção de pesca com a de caça na abertura, e acompanhe a palavra de Jesus no início da segunda parte."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Siehe, ich will viel Fischer aussenden",
+          "form": "Ária — parte I",
+          "voices": "Baixo, trompas, oboés d’amore, taille, cordas e contínuo",
+          "analysis": "A abertura muda de caráter entre a pesca e a caça; os sinais das trompas intensificam a segunda imagem.",
+          "listen": "Identifique a mudança de andamento e o contraste instrumental.",
+          "de": "Siehe, ich will viel Fischer aussenden, spricht der Herr, die sollen sie fischen. Und darnach will ich viel Jäger aussenden, die sollen sie fahen auf allen Bergen und allen Hügeln und in allen Steinritzen.",
+          "pt": "Eis que enviarei muitos pescadores, diz o Senhor, e eles os pescarão. Depois enviarei muitos caçadores, e eles os apanharão em todos os montes, em todas as colinas e em todas as fendas das rochas.",
+          "en": "Behold, I will send out many fishermen, says the Lord, and they shall fish them. And afterwards I will send out many hunters, and they shall catch them on every mountain and every hill and in every cleft of the rocks."
+        },
+        {
+          "title": "Wie leichtlich könnte doch der Höchste uns entbehren",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "As perguntas sobre o afastamento humano preparam a resposta da ária seguinte.",
+          "listen": "Observe a pergunta final, que permanece sem resposta até a próxima peça.",
+          "de": "Wie leichtlich könnte doch der Höchste uns entbehren\nUnd seine Gnade von uns kehren,\nWenn der verkehrte Sinn sich böslich von ihm trennt\nUnd mit verstocktem Mut\nIn sein Verderben rennt.\nWas aber tut\nSein vatertreu Gemüte?\nTritt er mit seiner Güte\nVon uns, gleich so wie wir von ihm, zurück,\nUnd überlässt er uns der Feinde List und Tück?",
+          "pt": "Quão facilmente poderia o Altíssimo prescindir de nós\ne afastar de nós sua graça,\nquando a mente pervertida dele se separa maliciosamente\ne, com ânimo obstinado,\ncorre para sua perdição.\nMas o que faz\nseu coração fiel de Pai?\nAfasta-se ele de nós com sua bondade,\nassim como nós nos afastamos dele,\ne nos entrega à astúcia e malícia dos inimigos?",
+          "en": "How easily the Most High could do without us\nand turn his grace away from us,\nwhen the perverse mind separates itself wickedly from him\nand with stubborn resolve\nrushes into its ruin.\nBut what does\nhis fatherly faithful heart do?\nDoes he withdraw his goodness\nfrom us, just as we withdraw from him,\nand abandon us to the cunning and malice of enemies?"
+        },
+        {
+          "title": "Nein, Gott ist allezeit geflissen",
+          "form": "Ária",
+          "voices": "Tenor, oboés d’amore, cordas e contínuo",
+          "analysis": "A negação inicial responde diretamente ao recitativo e afirma a graça que procura os desviados.",
+          "listen": "Escute o peso da palavra Nein e a linha melódica que a segue.",
+          "de": "Nein, Gott ist allezeit geflissen,\nUns auf gutem Weg zu wissen\nUnter seiner Gnade Schein.\nJa, wenn wir verirret sein\nUnd die rechte Bahn verlassen,\nWill er uns gar suchen lassen.",
+          "pt": "Não, Deus está sempre empenhado\nem saber-nos no bom caminho,\nsob o brilho de sua graça.\nSim, quando estamos extraviados\ne abandonamos a vereda reta,\nele quer até mandar procurar-nos.",
+          "en": "No, God is always intent\non knowing us to be on the good path\nunder the radiance of his grace.\nIndeed, when we have gone astray\nand left the right road,\nhe even wishes to have us sought."
+        },
+        {
+          "title": "Jesus sprach zu Simon",
+          "form": "Recitativo e ária — parte II",
+          "voices": "Tenor, baixo, cordas e contínuo",
+          "analysis": "O tenor introduz a narrativa e o baixo assume a palavra de Cristo.",
+          "listen": "Distinga a narração da fala de Jesus.",
+          "de": "[Tenor] Jesus sprach zu Simon:\n[Bass] Fürchte dich nicht; denn von nun an wirst du Menschen fahen.",
+          "pt": "[Tenor] Jesus disse a Simão:\n[Baixo] Não temas, pois de agora em diante pescarás homens.",
+          "en": "[Tenor] Jesus said to Simon:\n[Bass] Do not fear; for from now on you shall catch people."
+        },
+        {
+          "title": "Beruft Gott selbst, so muss der Segen",
+          "form": "Dueto",
+          "voices": "Soprano, contralto, oboés d’amore, violinos e contínuo",
+          "analysis": "O diálogo vocal dá expressão à confiança no chamado e à responsabilidade de fazer frutificar o dom recebido.",
+          "listen": "Siga as entradas das duas vozes e a metáfora do talento.",
+          "de": "Beruft Gott selbst, so muss der Segen\nAuf allem unsern Tun\nIm Übermaße ruhn,\nStünd uns gleich Furcht und Sorg entgegen.\nDas Pfund, so er uns ausgetan,\nWill er mit Wucher wiederhaben;\nWenn wir es nur nicht selbst vergraben,\nSo hilft er gern, damit es fruchten kann.",
+          "pt": "Se o próprio Deus chama, então a bênção\nhá de repousar abundantemente\nsobre todas as nossas ações,\nainda que temor e preocupação nos enfrentem.\nO talento que nos confiou\nquer recebê-lo de volta com juros;\nse apenas não o enterrarmos nós mesmos,\nele de boa vontade ajuda para que frutifique.",
+          "en": "If God himself calls, then blessing\nmust rest abundantly\nupon all our deeds,\neven if fear and care confront us.\nThe talent he has entrusted to us\nhe wishes to receive back with interest;\nif only we do not bury it ourselves,\nhe gladly helps so that it may bear fruit."
+        },
+        {
+          "title": "Was kann dich denn in deinem Wandel schrecken",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A declamação transforma a vocação em exortação à perseverança.",
+          "listen": "Observe a sequência de obstáculos e o encorajamento final.",
+          "de": "Was kann dich denn in deinem Wandel schrecken,\nWenn dir, mein Herz, Gott selbst die Hände reicht?\nVor dessen bloßem Wink schon alles Unglück weicht,\nUnd der dich mächtiglich kann schützen und bedecken.\nKommt Mühe, Überlast, Neid, Plag und Falschheit her\nUnd trachtet, was du tust, zu stören und zu hindern,\nLass kurzes Ungemach den Vorsatz nicht vermindern;\nDas Werk, so er bestimmt, wird keinem je zu schwer.\nGeh allzeit freudig fort, du wirst am Ende sehen,\nDass, was dich eh gequält, dir sei zu Nutz geschehen!",
+          "pt": "Que pode então assustar-te em tua caminhada,\nse, meu coração, o próprio Deus te estende as mãos?\nDiante de um simples gesto seu recua toda desgraça,\ne ele pode proteger-te e abrigar-te poderosamente.\nSe vierem esforço, sobrecarga, inveja, tormento e falsidade,\nprocurando perturbar e impedir o que fazes,\nnão deixes breve adversidade enfraquecer tua resolução;\na obra que ele determina jamais será pesada demais para alguém.\nProssegue sempre alegremente; ao fim verás\nque aquilo que antes te atormentou aconteceu para teu proveito!",
+          "en": "What then can frighten you in your journey,\nif, my heart, God himself reaches out his hands to you?\nAt his mere gesture all misfortune retreats,\nand he can powerfully protect and shelter you.\nIf toil, overload, envy, affliction and falsehood arise\nand seek to disturb and hinder what you do,\ndo not let brief adversity weaken your resolve;\nthe work he appoints will never be too heavy for anyone.\nProceed joyfully at all times; in the end you will see\nthat what once tormented you happened for your benefit!"
+        },
+        {
+          "title": "Sing, bet und get auf Gottes Wegen",
+          "form": "Coral",
+          "voices": "SATB, oboés d’amore, taille, cordas e contínuo",
+          "analysis": "O hino de Neumark associa confiança à prática fiel do que foi confiado.",
+          "listen": "Compare com BWV 93/7.",
+          "de": "Sing, bet und get auf Gottes Wegen,\nVerricht das Deine nur getreu\nUnd trau des Himmels reichem Segen,\nSo wird er bei dir werden neu;\nDenn welcher seine Zuversicht\nAuf Gott setzt, den verlässt er nicht.",
+          "pt": "Canta, ora e anda nos caminhos de Deus,\ncumpre fielmente o que te cabe\ne confia na abundante bênção do céu;\nassim ela se renovará em ti;\npois aquele que põe sua confiança\nem Deus, ele não abandona.",
+          "en": "Sing, pray and walk in God's ways,\nfaithfully fulfil what is yours to do,\nand trust in heaven's abundant blessing;\nthen it will be renewed in you;\nfor whoever places their confidence\nin God, he does not forsake."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de concerto e comentário; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-88-siehe-ich-will-viel-fischer-aussenden-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/88.html"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/bwv-88-siehe-ich-will-viel-fischer-aussenden-3/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 93,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/93.html"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/bwv-93-wer-nur-den-lieben-gott-laesst-walten-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Quem apenas deixa o amado Deus governar · Leipzig, 1724",
+      "facts": [
+        [
+          "Primeira execução",
+          "09/07/1724"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Georg Neumark; paráfrases anônimas"
+        ],
+        [
+          "Ocasião",
+          "5º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Confiança em Deus sem abandonar a responsabilidade humana.",
+      "overview": [
+        "As sete estrofes do hino de Neumark estruturam a obra, alternando texto preservado, paráfrases e interpolação de recitativos.",
+        "O dueto central conserva a melodia do hino nas cordas; seu material foi adaptado para órgão no coral BWV 647."
+      ],
+      "highlight": "Acompanhe as reaparições do hino nos recitativos e na linha instrumental do dueto; compare o movimento central com BWV 647.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 9 de julho de 1724, no ciclo coral. O hino de Neumark, composto em 1641 e publicado em 1657, sustenta o percurso musical."
+        ],
+        [
+          "Bíblia",
+          "Lucas 5:1–11; Mateus 7:24–27; 2 Reis 4:38–41. O recitativo quinto alude expressamente à pesca de Pedro."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Coral e recitativo, Ária, Dueto com coral instrumental, Coral e recitativo, Ária, Coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "SATB, quatro solistas, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Acompanhe as reaparições do hino nos recitativos e na linha instrumental do dueto; compare o movimento central com BWV 647."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Wer nur den lieben Gott lässt walten",
+          "form": "Fantasia coral",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A melodia coral emerge de passagens figurativas e respostas do conjunto.",
+          "listen": "Identifique as frases do hino nas diferentes texturas.",
+          "de": "Wer nur den lieben Gott lässt walten\nUnd hoffet auf ihn allezeit,\nDen wird er wunderlich erhalten\nIn allem Kreuz und Traurigkeit.\nWer Gott, dem Allerhöchsten, traut,\nDer hat auf keinen Sand gebaut.",
+          "pt": "Quem apenas deixa o amado Deus governar\ne nele espera a todo tempo,\nele sustentará maravilhosamente\nem toda cruz e tristeza.\nQuem confia em Deus, o Altíssimo,\nnão edificou sobre areia alguma.",
+          "en": "Whoever lets dear God govern\nand hopes in him at all times,\nhe will wonderfully sustain\namid every cross and sorrow.\nWhoever trusts in God, the Most High,\nhas not built upon sand."
+        },
+        {
+          "title": "Was helfen uns die schweren Sorgen?",
+          "form": "Coral e recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "Fragmentos do hino alternam com comentários declamados, como uma meditação sobre as preocupações.",
+          "listen": "Distinga os trechos melódicos do coral das interpolações.",
+          "de": "Was helfen uns die schweren Sorgen?\nSie drücken nur das Herz\nMit Zentnerpein, mit tausend Angst und Schmerz.\nWas hilft uns unser Weh und Ach?\nEs bringt nur bittres Ungemach.\nWas hilft es, dass wir alle Morgen\nmit Seufzen von dem Schlaf aufstehn\nUnd mit beträntem Angesicht des Nachts zu Bette gehn?\nWir machen unser Kreuz und Leid\nDurch bange Traurigkeit nur größer.\nDrum tut ein Christ viel besser,\nEr trägt sein Kreuz mit christlicher Gelassenheit.",
+          "pt": "De que nos servem as pesadas preocupações?\nApenas oprimem o coração\ncom tormento enorme, mil angústias e dores.\nDe que nos servem nossas dores e lamentos?\nSó trazem amarga adversidade.\nDe que serve que todas as manhãs\nnos levantemos do sono com suspiros\ne à noite nos deitemos com o rosto banhado em lágrimas?\nTornamos nossa cruz e sofrimento\nmaiores pela tristeza angustiada.\nPor isso o cristão faz muito melhor\nquando carrega sua cruz com serenidade cristã.",
+          "en": "What use are our heavy cares?\nThey merely oppress the heart\nwith crushing torment, a thousand fears and pains.\nWhat use are our woes and laments?\nThey bring only bitter adversity.\nWhat use is it that every morning\nwe rise from sleep with sighs\nand at night go to bed with tearful faces?\nWe make our cross and suffering\nonly greater through anxious sorrow.\nTherefore a Christian does far better\nto bear the cross with Christian composure."
+        },
+        {
+          "title": "Man halte nur ein wenig stille",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "O ritmo de caráter dançante dá expressão à espera confiante.",
+          "listen": "Ouça a relação do motivo vocal com a melodia do hino.",
+          "de": "Man halte nur ein wenig stille,\nWenn sich die Kreuzesstunde naht,\nDenn unsres Gottes Gnadenwille\nVerlässt uns nie mit Rat und Tat.\nGott, der die Auserwählten kennt,\nGott, der sich uns ein Vater nennt,\nWird endlich allen Kummer wenden\nUnd seinen Kindern Hilfe senden.",
+          "pt": "Permaneça-se apenas um pouco em quietude,\nquando se aproxima a hora da cruz,\npois a vontade misericordiosa de nosso Deus\njamais nos abandona em conselho e ação.\nDeus, que conhece os escolhidos,\nDeus, que se chama nosso Pai,\nao fim afastará toda aflição\ne enviará auxílio a seus filhos.",
+          "en": "Let one remain quiet for a little while\nwhen the hour of the cross approaches,\nfor the gracious will of our God\nnever forsakes us in counsel or deed.\nGod, who knows the chosen,\nGod, who calls himself our Father,\nwill finally turn away all distress\nand send help to his children."
+        },
+        {
+          "title": "Er kennt die rechten Freudesstunden",
+          "form": "Dueto com coral instrumental",
+          "voices": "Soprano, contralto, cordas e contínuo",
+          "analysis": "As vozes dialogam enquanto a melodia do hino soa nas cordas. A peça é a base do coral para órgão BWV 647.",
+          "listen": "Siga o cantus firmus instrumental separadamente das vozes.",
+          "de": "Er kennt die rechten Freudesstunden,\nEr weiß wohl, wenn es nützlich sei;\nWenn er uns nur hat treu erfunden\nUnd merket keine Heuchelei,\nSo kömmt Gott, eh wir uns versehn,\nUnd lässet uns viel Guts geschehn.",
+          "pt": "Ele conhece as horas certas de alegria,\nsabe bem quando ela é proveitosa;\nse nos encontrou fiéis\ne não percebe hipocrisia,\nentão Deus vem, antes que o percebamos,\ne permite que muito bem nos aconteça.",
+          "en": "He knows the proper hours of joy,\nhe knows well when it is beneficial;\nif he has found us faithful\nand perceives no hypocrisy,\nthen God comes before we realise it\nand lets much good befall us."
+        },
+        {
+          "title": "Denk nicht in deiner Drangsalhitze",
+          "form": "Coral e recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A alternância entre coral e recitativo liga as imagens de tempestade e pobreza ao episódio da pesca milagrosa.",
+          "listen": "Observe a mudança na referência a Pedro e à palavra de Jesus.",
+          "de": "Denk nicht in deiner Drangsalhitze,\nWenn Blitz und Donner kracht\nUnd dir ein schwüles Wetter bange macht,\nDass du von Gott verlassen seist.\nGott bleibt auch in der größten Not,\nJa gar bis in den Tod\nMit seiner Gnade bei den Seinen.\nDu darfst nicht meinen,\nDass dieser Gott im Schoße sitze,\nDer täglich wie der reiche Mann,\nIn Lust und Freuden leben kann.\nDer sich mit stetem Glücke speist,\nBei lauter guten Tagen,\nMuss oft zuletzt,\nNachdem er sich an eitler Lust ergötzt,\n\"Der Tod in Töpfen\" sagen.\nDie Folgezeit verändert viel!\nHat Petrus gleich die ganze Nacht\nMit leerer Arbeit zugebracht\nUnd nichts gefangen:\nAuf Jesu Wort kann er noch einen Zug erlangen.\nDrum traue nur in Armut, Kreuz und Pein\nAuf deines Jesu Güte\nMit gläubigem Gemüte;\nNach Regen gibt er Sonnenschein\nUnd setzet jeglichem sein Ziel.",
+          "pt": "Não penses, no ardor de tua tribulação,\nquando relâmpagos e trovões estrondam\ne uma tempestade sufocante te angustia,\nque foste abandonado por Deus.\nDeus permanece mesmo na maior aflição,\nsim, até a morte,\ncom sua graça junto dos seus.\nNão deves imaginar\nque está no regaço de Deus\nquem diariamente, como o rico,\npode viver em prazeres e alegrias.\nQuem se alimenta de constante felicidade,\nem dias sempre bons,\nmuitas vezes deve ao fim,\ndepois de deleitar-se em prazeres vãos,\ndizer: «Há morte na panela».\nO tempo que vem muda muitas coisas!\nAinda que Pedro tenha passado toda a noite\nem trabalho infrutífero\ne nada tenha pescado,\npela palavra de Jesus ainda pode obter uma pesca.\nPor isso, em pobreza, cruz e sofrimento,\nconfia na bondade de teu Jesus\ncom coração crente;\ndepois da chuva ele concede o brilho do sol\ne determina a cada um seu termo.",
+          "en": "Do not think in the heat of your tribulation,\nwhen lightning and thunder crash\nand oppressive weather makes you anxious,\nthat you have been forsaken by God.\nGod remains even in the greatest distress,\nindeed even unto death,\nwith his grace beside his own.\nYou must not imagine\nthat the one sits in God's bosom\nwho daily, like the rich man,\ncan live in pleasure and joy.\nWhoever feeds on constant happiness,\namid nothing but good days,\nmust often in the end,\nafter delighting in vain pleasures,\nsay: 'There is death in the pot.'\nThe coming time changes much!\nThough Peter spent the whole night\nin fruitless labour\nand caught nothing,\nat Jesus' word he can still obtain a catch.\nTherefore amid poverty, cross and pain\ntrust in the goodness of your Jesus\nwith a believing heart;\nafter rain he gives sunshine\nand appoints each one their end."
+        },
+        {
+          "title": "Ich will auf den Herren schaun",
+          "form": "Ária",
+          "voices": "Soprano, oboé e contínuo",
+          "analysis": "O diálogo com o oboé acompanha a confiança na capacidade divina de inverter as condições humanas.",
+          "listen": "Escute a figuração do oboé entre as frases.",
+          "de": "Ich will auf den Herren schaun\nUnd stets meinem Gott vertraun.\nEr ist der rechte Wundermann.\nDer die Reichen arm und bloß\nUnd die Armen reich und groß\nNach seinem Willen machen kann.",
+          "pt": "Quero olhar para o Senhor\ne confiar sempre em meu Deus.\nEle é o verdadeiro realizador de maravilhas,\nque pode tornar os ricos pobres e despojados\ne os pobres ricos e grandes,\nsegundo sua vontade.",
+          "en": "I will look upon the Lord\nand always trust my God.\nHe is the true worker of wonders,\nwho can make the rich poor and destitute\nand the poor rich and great\naccording to his will."
+        },
+        {
+          "title": "Sing, bet und geh auf Gottes Wegen",
+          "form": "Coral",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A estrofe final une oração, ação e confiança.",
+          "listen": "Compare a harmonização com o coral final da BWV 88.",
+          "de": "Sing, bet und geh auf Gottes Wegen,\nVerricht das Deine nur getreu\nUnd trau des Himmels reichem Segen,\nSo wird er bei dir werden neu;\nDenn welcher seine Zuversicht\nAuf Gott setzt, den verlässt er nicht.",
+          "pt": "Canta, ora e anda nos caminhos de Deus,\ncumpre fielmente o que te cabe\ne confia na abundante bênção do céu;\nassim ela se renovará em ti;\npois aquele que põe sua confiança\nem Deus, ele não abandona.",
+          "en": "Sing, pray and walk in God's ways,\nfaithfully fulfil what is yours to do,\nand trust in heaven's abundant blessing;\nthen it will be renewed in you;\nfor whoever places their confidence\nin God, he does not forsake."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de concerto e comentário; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-93-wer-nur-den-lieben-gott-laesst-walten-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/93.html"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/bwv-93-wer-nur-den-lieben-gott-laesst-walten-3/"
+        }
+      ]
+    }
+  }
+]
