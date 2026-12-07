@@ -1,0 +1,144 @@
+[
+  {
+    "id": 152,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/152.html"
+      },
+      {
+        "title": "Bach Cantatas Website — discografia",
+        "url": "https://bach-cantatas.com/BWV152.htm"
+      }
+    ],
+    "study": {
+      "subtitle": "Entra no caminho da fé",
+      "facts": [
+        [
+          "Primeira execução",
+          "30/12/1714, Weimar"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Salomo Franck, publicado em 1715"
+        ],
+        [
+          "Ocasião",
+          "Domingo após o Natal"
+        ]
+      ],
+      "overview_title": "A pedra angular e o caminho da fé",
+      "overview": [
+        "A cantata foi escrita para a corte de Weimar, com uma formação de câmara de timbres pouco usuais. Não utiliza coro nem coral congregacional.",
+        "A profecia de Simeão orienta o libreto. As imagens da pedra e do caminho culminam no diálogo da alma com Jesus."
+      ],
+      "highlight": "Compare a sinfonia instrumental e o dueto conclusivo, observando como os instrumentos assumem papéis distintos.",
+      "sections": [
+        [
+          "História",
+          "Weimar, 30 de dezembro de 1714; libreto de Salomo Franck."
+        ],
+        [
+          "Bíblia",
+          "Lucas 2:33–40; Isaías 28:16; 1 Pedro 2:6–8; 1 Coríntios 1:18–25; Mateus 16:24."
+        ],
+        [
+          "Forma",
+          "Sinfonia, ária, recitativo, ária, recitativo e dueto."
+        ],
+        [
+          "Instrumentação",
+          "Soprano e baixo, flauta doce, oboé, viola d'amore, viola da gamba e contínuo."
+        ],
+        [
+          "Escuta",
+          "Observe a escala camerística e o contraste entre as árias individuais e o diálogo conclusivo."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental",
+          "voices": "Flauta doce, oboé, viola d'amore, viola da gamba e contínuo",
+          "analysis": "A introdução alterna gestos ornamentais e escrita imitativa. A combinação de instrumentos de timbres distintos é característica da escala camerística da obra.",
+          "listen": "Distinga as entradas imitativas e a cor particular de cada instrumento.",
+          "de": "Instrumental — kein gesungener Text.",
+          "pt": "Instrumental — sem texto cantado.",
+          "en": "Instrumental — no sung text."
+        },
+        {
+          "title": "Tritt auf die Glaubensbahn",
+          "form": "Ária",
+          "voices": "Baixo, oboé e contínuo",
+          "analysis": "A metáfora da caminhada de fé é desenvolvida em diálogo entre baixo e oboé. O texto contrapõe a firmeza da pedra à possibilidade de tropeçar.",
+          "listen": "Escute as retomadas do motivo inicial e a declamação de Stein.",
+          "de": "Tritt auf die Glaubensbahn,\nGott hat den Stein geleget,\nDer Zion hält und träget,\nMensch, stoße dich nicht dran!\nTritt auf die Glaubensbahn!",
+          "pt": "Entra no caminho da fé,\nDeus colocou a pedra\nque sustenta e ampara Sião;\nó ser humano, não tropeces nela!\nEntra no caminho da fé!",
+          "en": "Enter upon the path of faith,\nGod has laid the stone\nthat holds and supports Zion;\nO mortal, do not stumble over it!\nEnter upon the path of faith!"
+        },
+        {
+          "title": "Der Heiland ist gesetzt",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A profecia de Simeão apresenta Cristo como ocasião de queda e levantamento. A conclusão volta à imagem da pedra angular como fundamento da confiança.",
+          "listen": "Observe a passagem da advertência à bem-aventurança.",
+          "de": "Der Heiland ist gesetzt\nIn Israel zum Fall und Auferstehen.\nDer edle Stein ist sonder Schuld,\nWenn sich die böse Welt\nSo hart an ihm verletzt,\nJa, über ihn zur Höllen fällt,\nWeil sie boshaftig an ihn rennet\nUnd Gottes Huld\nUnd Gnade nicht erkennet!\nDoch selig ist\nEin auserwählter Christ,\nDer seinen Glaubensgrund auf diesen Eckstein leget,\nWeil er dadurch Heil und Erlösung findet.",
+          "pt": "O Salvador foi estabelecido\nem Israel para queda e levantamento.\nA nobre pedra não tem culpa\nquando o mundo perverso\nnela se fere tão gravemente,\nsim, por ela cai no inferno,\nporque contra ela investe com malícia\ne não reconhece o favor\ne a graça de Deus!\nMas bem-aventurado é\no cristão eleito\nque assenta o fundamento de sua fé nessa pedra angular,\npois assim encontra salvação e redenção.",
+          "en": "The Saviour is appointed\nin Israel for falling and rising.\nThe noble stone is without blame\nwhen the wicked world\ninjures itself so grievously against it,\nindeed falls over it into hell,\nbecause it rushes against it maliciously\nand fails to recognise God's favour\nand grace!\nYet blessed is\nthe chosen Christian\nwho lays the foundation of faith on this cornerstone,\nfor thereby salvation and redemption are found."
+        },
+        {
+          "title": "Stein, der über alle Schätze",
+          "form": "Ária",
+          "voices": "Soprano, flauta doce, viola d'amore e contínuo",
+          "analysis": "A instrumentação delicada acompanha a oração pessoal. A imagem da pedra é agora afirmativa: fundamento de salvação e objeto de confiança.",
+          "listen": "Acompanhe a interação da flauta doce e da viola d'amore com a soprano.",
+          "de": "Stein, der über alle Schätze,\nHilf, dass ich zu aller Zeit\nDurch den Glauben auf dich setze\nMeinen Grund der Seligkeit\nUnd mich nicht an dir verletze,\nStein, der über alle Schätze!",
+          "pt": "Pedra superior a todos os tesouros,\najuda-me a todo tempo\na colocar sobre ti, pela fé,\no fundamento de minha salvação\ne a não me ferir contra ti,\npedra superior a todos os tesouros!",
+          "en": "Stone surpassing all treasures,\nhelp me at all times\nthrough faith to place upon you\nthe foundation of my salvation\nand not to injure myself against you,\nstone surpassing all treasures!"
+        },
+        {
+          "title": "Es ärgre sich die kluge Welt",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O texto apresenta o paradoxo da encarnação, contrapondo a sabedoria humana ao conselho divino. A última imagem remete à figura bíblica do guia cego.",
+          "listen": "Observe a oposição entre Weisheit e Torheit.",
+          "de": "Es ärgre sich die kluge Welt,\nDass Gottes Sohn\nVerlässt den hohen Ehrenthron,\nDass er in Fleisch und Blut sich kleidet\nUnd in der Menschheit leidet.\nDie größte Weisheit dieser Erden\nMuss vor des Höchsten Rat\nZur größten Torheit werden.\nWas Gott beschlossen hat,\nKann die Vernunft doch nicht ergründen;\nDie blinde Leiterin verführt die geistlich Blinden.",
+          "pt": "Escandalize-se o mundo sábio\nporque o Filho de Deus\ndeixa o elevado trono de honra,\nreveste-se de carne e sangue\ne sofre na condição humana.\nA maior sabedoria desta terra\nperante o conselho do Altíssimo\ndeve tornar-se a maior loucura.\nO que Deus decidiu\na razão não pode sondar;\na guia cega desencaminha os espiritualmente cegos.",
+          "en": "Let the clever world take offence\nthat the Son of God\nleaves the lofty throne of honour,\nclothes himself in flesh and blood\nand suffers in human nature.\nThe greatest wisdom of this earth\nbefore the counsel of the Most High\nmust become the greatest folly.\nWhat God has decreed\nreason cannot fathom;\nthe blind guide misleads the spiritually blind."
+        },
+        {
+          "title": "Wie soll ich dich, Liebster der Seelen, umfassen?",
+          "form": "Dueto",
+          "voices": "Soprano (alma), baixo (Jesus), instrumentos em uníssono e contínuo",
+          "analysis": "As perguntas da alma e as respostas de Jesus constituem um diálogo de discipulado. A unidade instrumental e a pulsação de dança dão coesão às intervenções vocais.",
+          "listen": "Identifique cada pergunta e sua resposta musical.",
+          "de": "Wie soll ich dich, Liebster der Seelen, umfassen?\nDu musst dich verleugnen und alles verlassen!\nWie soll ich erkennen das ewige Licht?\nErkenne mich gläubig und ärgre dich nicht!\nKomm, lehre mich, Heiland, die Erde verschmähen!\nKomm, Seele, durch Leiden zur Freude zu gehen!\nAch, ziehe mich, Liebster, so folg ich dir nach!\nDir schenk ich die Krone nach Trübsal und Schmach.",
+          "pt": "Como devo abraçar-te, amado das almas?\nDeves negar a ti mesma e abandonar tudo!\nComo reconhecerei a luz eterna?\nReconhece-me pela fé e não te escandalizes!\nVem, Salvador, ensina-me a desprezar a terra!\nVem, alma, passar pelo sofrimento rumo à alegria!\nAh, atrai-me, amado, e eu te seguirei!\nConcedo-te a coroa após tribulação e afronta.",
+          "en": "How shall I embrace you, beloved of souls?\nYou must deny yourself and leave everything!\nHow shall I recognise the eternal light?\nRecognise me in faith and take no offence!\nCome, Saviour, teach me to disdain the earth!\nCome, soul, pass through suffering into joy!\nAh, draw me, beloved, and I shall follow you!\nI grant you the crown after tribulation and disgrace."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Nikolaus Harnoncourt — Concentus Musicus Wien",
+          "description": "Gravação de 1985 documentada na discografia; referência bibliográfica, sem reprodução incorporada confirmada.",
+          "url": "https://bach-cantatas.com/BWV152.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/152.html"
+        },
+        {
+          "title": "Bach Cantatas Website — discografia",
+          "url": "https://bach-cantatas.com/BWV152.htm"
+        }
+      ]
+    }
+  }
+]
