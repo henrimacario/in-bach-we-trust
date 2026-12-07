@@ -1,0 +1,302 @@
+[
+  {
+    "id": 104,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/104.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-104"
+      },
+      {
+        "title": "Netherlands Bach Society — vídeo integral oficial",
+        "url": "https://www.youtube.com/watch?v=eZaL8XakQLo"
+      }
+    ],
+    "study": {
+      "subtitle": "Pastor de Israel, ouve · Leipzig, 1724",
+      "facts": [
+        [
+          "Primeira execução",
+          "23/04/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Salmo 80:2 na numeração alemã; Cornelius Becker"
+        ],
+        [
+          "Ocasião",
+          "Misericordias Domini — segundo domingo após a Páscoa"
+        ]
+      ],
+      "overview_title": "A confiança no pastor que conduz à vida.",
+      "overview": [
+        "A invocação ao pastor de Israel, inspirada no Salmo 80, inicia um percurso entre a inquietação da ovelha e o consolo da Palavra.",
+        "A combinação de oboés e ritmos de caráter pastoral aproxima as imagens do rebanho de uma experiência musical de confiança."
+      ],
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 23 de abril de 1724."
+        ],
+        [
+          "Bíblia",
+          "Salmo 80:1 na numeração de muitas Bíblias portuguesas; João 10:11–16 e 1 Pedro 2:25. A bondade renovada a cada manhã lembra Lamentações 3:22–23; o clamor Abba remete a Romanos 8:15."
+        ],
+        [
+          "Forma",
+          "Coro, recitativo, ária, recitativo, ária e coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "Tenor, baixo, SATB, dois oboés, taille, oboés d’amore, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a súplica coletiva com o caráter pastoral da ária de baixo. O mesmo texto de Becker reaparece na BWV 85."
+        ]
+      ],
+      "highlight": "Ouça as mudanças de caráter entre a ansiedade do tenor e o repouso da ária de baixo.",
+      "movements": [
+        {
+          "title": "Du Hirte Israel, höre",
+          "form": "Coro",
+          "voices": "SATB, dois oboés, taille, cordas e contínuo",
+          "analysis": "A invocação pastoral se desenvolve em linhas imitativas, contrastando com a afirmação coletiva.",
+          "listen": "Siga o motivo inicial e a palavra erscheine.",
+          "de": "Du Hirte Israel, höre, der du Joseph hütest wie der Schafe, erscheine, der du sitzest über Cherubim.",
+          "pt": "Pastor de Israel, ouve, tu que guardas José como um rebanho; manifesta-te, tu que estás entronizado sobre os querubins.",
+          "en": "Shepherd of Israel, hear, you who tend Joseph like a flock; appear, you who sit enthroned above the cherubim."
+        },
+        {
+          "title": "Der höchste Hirte sorgt vor mich",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A pergunta sobre a utilidade das preocupações dá lugar à afirmação de fidelidade divina.",
+          "listen": "Escute o encerramento Gott ist getreu.",
+          "de": "Der höchste Hirte sorgt vor mich,\nWas nützen meine Sorgen?\nEs wird ja alle Morgen\nDes Hirten Güte neu.\nMein Herz, so fasse dich,\nGott ist getreu.",
+          "pt": "O supremo pastor cuida de mim,\nque proveito têm minhas preocupações?\nA cada manhã se renova\na bondade do pastor.\nMeu coração, toma coragem,\nDeus é fiel.",
+          "en": "The highest shepherd cares for me,\nwhat use are my worries?\nEvery morning\nhis goodness is renewed.\nMy heart, take courage,\nGod is faithful."
+        },
+        {
+          "title": "Verbirgt mein Hirte sich zu lange",
+          "form": "Ária",
+          "voices": "Tenor, dois oboés d’amore e contínuo",
+          "analysis": "A textura de câmara expressa a persistência da busca apesar da sensação de abandono.",
+          "listen": "Observe o contraste entre a angústia do deserto e o clamor Abba.",
+          "de": "Verbirgt mein Hirte sich zu lange,\nMacht mir die Wüste allzu bange,\nMein schwacher Schritt eilt dennoch fort.\nMein Mund schreit nach dir,\nUnd du, mein Hirte, wirkst in mir\nEin gläubig Abba durch dein Wort.",
+          "pt": "Se meu pastor se oculta por muito tempo,\nse o deserto me causa demasiada angústia,\nmeu passo fraco ainda assim prossegue apressado.\nMinha boca clama por ti,\ne tu, meu pastor, operas em mim\num Abba cheio de fé por tua Palavra.",
+          "en": "If my shepherd hides himself too long,\nif the wilderness fills me with excessive fear,\nmy weak step nevertheless hastens onward.\nMy mouth cries out for you,\nand you, my shepherd, work in me\nan Abba of faith through your word."
+        },
+        {
+          "title": "Ja, dieses Wort ist meiner Seelen Speise",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A Palavra é apresentada como alimento; a oração se amplia para incluir os que se desviaram.",
+          "listen": "Perceba a passagem do singular ao plural.",
+          "de": "Ja, dieses Wort ist meiner Seelen Speise,\nEin Labsal meiner Brust,\nDie Weide, die ich meine Lust,\nDes Himmels Vorschmack, ja mein alles heiße.\nAch! sammle nur, o guter Hirte,\nUns Arme und Verirrte;\nAch lass den Weg nur bald geendet sein\nUnd führe uns in deinen Schafstall ein!",
+          "pt": "Sim, esta Palavra é alimento de minha alma,\nrefrigério de meu peito,\no pasto que chamo de minha alegria,\nantegosto do céu, sim, meu tudo.\nAh, reúne-nos, ó bom pastor,\na nós, pobres e desviados;\nah, permite que logo termine o caminho\ne conduze-nos ao teu aprisco!",
+          "en": "Yes, this word is food for my soul,\nrefreshment for my breast,\nthe pasture I call my delight,\na foretaste of heaven, indeed my all.\nAh, gather us, O good shepherd,\npoor and straying ones;\nah, let the road soon come to an end\nand lead us into your sheepfold!"
+        },
+        {
+          "title": "Beglückte Herde, Jesu Schafe",
+          "form": "Ária",
+          "voices": "Baixo, oboé d’amore, cordas e contínuo",
+          "analysis": "A pulsação pastoral sugere o repouso do rebanho e a esperança da vida futura.",
+          "listen": "Ouça o balanço das cordas e a linha do oboé.",
+          "de": "Beglückte Herde, Jesu Schafe,\nDie Welt ist euch ein Himmelreich.\nHier schmeckt ihr Jesu Güte schon\nUnd hoffet noch des Glaubens Lohn\nNach einem sanften Todesschlafe.",
+          "pt": "Feliz rebanho, ovelhas de Jesus,\no mundo é para vós um reino celestial.\nAqui já experimentais a bondade de Jesus\ne ainda esperais a recompensa da fé\napós um suave sono da morte.",
+          "en": "Blessed flock, sheep of Jesus,\nthe world is a heavenly kingdom to you.\nHere you already taste Jesus' goodness\nand still await the reward of faith\nafter a gentle sleep of death."
+        },
+        {
+          "title": "Der Herr ist mein getreuer Hirt",
+          "form": "Coral",
+          "voices": "SATB, oboés, taille, cordas e contínuo",
+          "analysis": "A paráfrase de Becker encerra a obra com confiança na Palavra da graça.",
+          "listen": "Compare o texto com o terceiro movimento da BWV 85.",
+          "de": "Der Herr ist mein getreuer Hirt,\nDem ich mich ganz vertraue,\nZu Weid er mich, sein Schäflein, führt,\nAuf schöner grünen Aue,\nZum frischen Wasser leit' er mich,\nMein Seel zu laben kräftliglich\nDurchs selig Wort der Gnaden.",
+          "pt": "O Senhor é meu fiel pastor,\na quem inteiramente me confio;\nconduz-me, sua ovelhinha, ao pasto,\nem belo prado verde;\nguia-me às águas frescas,\npara revigorar poderosamente minha alma\npela bem-aventurada palavra da graça.",
+          "en": "The Lord is my faithful shepherd,\nto whom I wholly entrust myself;\nhe leads me, his little sheep, to pasture\nin a lovely green meadow;\nhe guides me to fresh water,\nto refresh my soul powerfully\nthrough the blessed word of grace."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Concerto integral na página oficial; reprodução no site ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-104"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/104.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-104"
+        },
+        {
+          "title": "Netherlands Bach Society — vídeo integral oficial",
+          "url": "https://www.youtube.com/watch?v=eZaL8XakQLo"
+        }
+      ]
+    },
+    "video": [
+      "eZaL8XakQLo",
+      "Netherlands Bach Society — Jos van Veldhoven"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=eZaL8XakQLo"
+  },
+  {
+    "id": 112,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/112.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — Rudolf Lutz — concerto e contexto",
+        "url": "https://bachipedia.org/werke/bwv-112-der-herr-ist-mein-getreuer-hirt/"
+      },
+      {
+        "title": "Vídeo integral oficial",
+        "url": "https://www.youtube.com/watch?v=isg1wg0XvDM"
+      }
+    ],
+    "video": [
+      "isg1wg0XvDM",
+      "J. S. Bach-Stiftung — Rudolf Lutz"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=isg1wg0XvDM",
+    "study": {
+      "subtitle": "O Senhor é meu fiel pastor · Leipzig, 1731",
+      "facts": [
+        [
+          "Primeira execução",
+          "08/04/1731"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Hino anônimo de 1531, paráfrase do Salmo 23"
+        ],
+        [
+          "Ocasião",
+          "Misericordias Domini — segundo domingo após a Páscoa"
+        ]
+      ],
+      "overview_title": "O Salmo 23 em cinco estrofes musicais.",
+      "overview": [
+        "Bach emprega as cinco estrofes de uma paráfrase do Salmo 23, sem inserir poesia livre entre elas. Cada uma recebe um tratamento musical próprio.",
+        "O percurso vai do cuidado do pastor ao vale escuro, à mesa preparada e à permanência junto de Cristo."
+      ],
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 8 de abril de 1731; obra coral posterior ao ciclo de 1724–25."
+        ],
+        [
+          "Bíblia",
+          "Salmo 23 e João 10:11–16. A paráfrase identifica as águas com o Espírito e o alimento com a Palavra."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, ária, recitativo acompanhado de caráter arioso, dueto e coral final. O texto estrófico é preservado; traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "SATB, duas trompas, dois oboés d’amore, cordas e contínuo; quatro solistas."
+        ],
+        [
+          "Escuta",
+          "Compare o caráter festivo das trompas na abertura, o oboé d’amore da segunda peça e a declamação do vale escuro. Distinga este hino da paráfrase de Becker utilizada em BWV 85 e 104."
+        ]
+      ],
+      "highlight": "Siga as cinco estrofes do Salmo 23 e as mudanças de textura.",
+      "movements": [
+        {
+          "title": "Der Herr ist mein getreuer Hirt",
+          "form": "Coro",
+          "voices": "SATB, duas trompas, dois oboés d’amore, cordas e contínuo",
+          "analysis": "A melodia do coral sustenta a fantasia de abertura enquanto as trompas contribuem para seu caráter festivo.",
+          "listen": "Identifique o cantus firmus no soprano.",
+          "de": "Der Herr ist mein getreuer Hirt,\nHält mich in seiner Hute,\nDarin mir gar nichts mangeln wird\nIrgend an einem Gute,\nEr weidet mich ohn Unterlass,\nDarauf wächst das wohlschmeckend Gras\nSeines heilsamen Wortes.",
+          "pt": "O Senhor é meu fiel pastor,\nconserva-me sob sua proteção,\nna qual não me faltará absolutamente\nbem algum;\nele me apascenta sem cessar,\nonde cresce a saborosa erva\nde sua Palavra salvadora.",
+          "en": "The Lord is my faithful shepherd,\nhe keeps me in his care,\nwhere I shall lack nothing\nof any good thing;\nhe pastures me without ceasing,\nwhere grows the pleasant-tasting grass\nof his healing word."
+        },
+        {
+          "title": "Zum reinen Wasser er mich weist",
+          "form": "Ária",
+          "voices": "Contralto, oboé d’amore solo e contínuo",
+          "analysis": "O diálogo do contralto com o oboé sugere a serenidade das águas e o fortalecimento pelo Espírito.",
+          "listen": "Escute a continuidade fluida da linha instrumental.",
+          "de": "Zum reinen Wasser er mich weist,\nDas mich erquicken tue.\nDas ist sein fronheiliger Geist,\nDer macht mich wohlgemute.\nEr führet mich auf rechter Straß\nSeiner Geboten ohn Ablass\nVon wegen seines Namens willen.",
+          "pt": "Ele me guia às águas puras,\nque me revigoram.\nÉ seu Espírito santíssimo,\nque me enche de ânimo.\nEle me conduz pelo caminho reto\nde seus mandamentos, sem cessar,\npor amor de seu nome.",
+          "en": "He leads me to pure water,\nwhich refreshes me.\nThat is his most holy Spirit,\nwho makes me of good cheer.\nHe leads me on the right path\nof his commandments without ceasing,\nfor the sake of his name."
+        },
+        {
+          "title": "Und ob ich wandelt im finstern Tal",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A textura acompanhada dá relevo ao vale escuro e à afirmação de que Deus está presente.",
+          "listen": "Observe a passagem da ameaça ao consolo.",
+          "de": "Und ob ich wandelt im finstern Tal,\nFürcht ich kein Ungelücke\nIn Verfolgung, Leiden, Trübsal\nUnd dieser Welte Tücke,\nDenn du bist bei mir stetiglich,\nDein Stab und Stecken trösten mich,\nAuf dein Wort ich mich lasse.",
+          "pt": "Ainda que eu caminhe pelo vale escuro,\nnão temo desgraça alguma,\nna perseguição, sofrimento, tribulação\ne perfídia deste mundo,\npois estás continuamente comigo;\nteu bordão e teu cajado me consolam,\nem tua Palavra me entrego.",
+          "en": "Even if I walk in the dark valley,\nI fear no calamity\nin persecution, suffering, tribulation\nand the treachery of this world,\nfor you are continually with me;\nyour rod and staff comfort me,\nI entrust myself to your word."
+        },
+        {
+          "title": "Du bereitest für mir einen Tisch",
+          "form": "Dueto",
+          "voices": "Soprano, tenor, cordas e contínuo",
+          "analysis": "O ritmo animado acompanha as imagens da mesa, da unção e da alegria espiritual.",
+          "listen": "Perceba como as vozes compartilham o motivo musical.",
+          "de": "Du bereitest für mir einen Tisch\nVor mein' Feinden allenthalben,\nMachst mein Herze unverzagt und frisch,\nMein Haupt tust du mir salben\nMit deinem Geist, der Freuden Öl,\nUnd schenkest voll ein meiner Seel\nDeiner geistlichen Freuden.",
+          "pt": "Preparas diante de mim uma mesa,\nna presença de meus inimigos por toda parte;\ntornas meu coração destemido e renovado,\nunges minha cabeça\ncom teu Espírito, o óleo da alegria,\ne enches plenamente minha alma\nde tuas alegrias espirituais.",
+          "en": "You prepare a table before me\nin the presence of my enemies all around;\nyou make my heart undaunted and refreshed,\nyou anoint my head\nwith your Spirit, the oil of joy,\nand pour into my soul in abundance\nyour spiritual joys."
+        },
+        {
+          "title": "Gutes und die Barmherzigkeit",
+          "form": "Coral",
+          "voices": "SATB, trompas, oboés d’amore, cordas e contínuo",
+          "analysis": "A estrofe conclusiva retorna à voz comunitária e à esperança de habitar com Cristo.",
+          "listen": "Compare a melodia do coral com a fantasia inicial.",
+          "de": "Gutes und die Barmherzigkeit\nFolgen mir nach im Leben,\nUnd ich werd bleiben allezeit\nIm Haus des Herren eben,\nAuf Erd in christlicher Gemein\nUnd nach dem Tod da werd ich sein\nBei Christo meinem Herren.",
+          "pt": "Bondade e misericórdia\nme acompanham pela vida,\ne permanecerei para sempre\nna própria casa do Senhor,\nna terra, na comunidade cristã,\ne depois da morte estarei\njunto de Cristo, meu Senhor.",
+          "en": "Goodness and mercy\nfollow me throughout life,\nand I shall remain at all times\nin the very house of the Lord,\non earth in the Christian congregation,\nand after death I shall be\nwith Christ my Lord."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
+          "description": "Concerto integral na página oficial; reprodução no site ainda não testada.",
+          "url": "https://bachipedia.org/werke/bwv-112-der-herr-ist-mein-getreuer-hirt/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/112.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — Rudolf Lutz — concerto e contexto",
+          "url": "https://bachipedia.org/werke/bwv-112-der-herr-ist-mein-getreuer-hirt/"
+        },
+        {
+          "title": "Vídeo integral oficial",
+          "url": "https://www.youtube.com/watch?v=isg1wg0XvDM"
+        }
+      ]
+    }
+  }
+]

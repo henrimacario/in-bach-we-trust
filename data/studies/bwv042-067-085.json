@@ -1,0 +1,487 @@
+[
+  {
+    "id": 42,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/42.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-42"
+      },
+      {
+        "title": "Netherlands Bach Society — vídeo integral oficial",
+        "url": "https://www.youtube.com/watch?v=LgH-ICiUCH0"
+      }
+    ],
+    "study": {
+      "subtitle": "Na tarde daquele mesmo sábado · Leipzig, 1725",
+      "facts": [
+        [
+          "Primeira execução",
+          "08/04/1725"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Anônimo; João 20:19; Jacob Fabricius; Martin Luther e tradição litúrgica"
+        ],
+        [
+          "Ocasião",
+          "Quasimodogeniti — primeiro domingo após a Páscoa"
+        ]
+      ],
+      "overview_title": "Cristo presente na comunidade reunida.",
+      "overview": [
+        "A aparição do Ressuscitado aos discípulos reunidos dá lugar à promessa da presença de Jesus onde dois ou três se congregam em seu nome.",
+        "A sinfonia extensa estabelece uma atmosfera festiva; as peças vocais alternam medo, proteção e oração pela paz."
+      ],
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 8 de abril de 1725. A abertura é instrumental, não um coro."
+        ],
+        [
+          "Bíblia",
+          "João 20:19 e Mateus 18:20 estruturam a obra; o final evoca 1 Timóteo 2:1–2. A expressão histórica Jüden pertence ao texto joanino transmitido no libreto; não justifica atribuir culpa coletiva ao povo judeu."
+        ],
+        [
+          "Forma",
+          "Sinfonia, recitativo, ária, dueto, recitativo, ária e coral com oração conclusiva. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "Oboés, fagote, cordas, violoncelo e contínuo; solistas SATB e coro SATB."
+        ],
+        [
+          "Escuta",
+          "Observe os contrastes entre os grupos instrumentais da sinfonia e a textura reduzida do dueto. Compare a saudação de paz com BWV 67."
+        ]
+      ],
+      "highlight": "Compare a ampla sinfonia com a intimidade da oração final.",
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental",
+          "voices": "Dois oboés, fagote, cordas e contínuo",
+          "analysis": "O contraste dos grupos instrumentais constrói um discurso de caráter concertante.",
+          "listen": "Distinga as respostas dos sopros e das cordas.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Am Abend aber desselbigen Sabbats",
+          "form": "Recitativo",
+          "voices": "Tenor, fagote e contínuo",
+          "analysis": "O relato evangélico introduz a situação de medo e a chegada de Jesus.",
+          "listen": "Ouça a tensão da declamação antes de Cristo entrar.",
+          "de": "Am Abend aber desselbigen Sabbats, da die Jünger versammlet und die Türen verschlossen waren aus Furcht für den Jüden, kam Jesus und trat mitten ein.",
+          "pt": "Na tarde daquele mesmo sábado, estando os discípulos reunidos e as portas fechadas por medo dos judeus, veio Jesus e colocou-se no meio deles.",
+          "en": "On the evening of that same Sabbath, when the disciples were gathered and the doors were shut for fear of the Jews, Jesus came and stood among them."
+        },
+        {
+          "title": "Wo zwei und drei versammlet sind",
+          "form": "Ária",
+          "voices": "Contralto, oboés, fagote, cordas e contínuo",
+          "analysis": "A promessa bíblica é desenvolvida numa ampla meditação de caráter sereno.",
+          "listen": "Observe a mudança expressiva entre a promessa e a reflexão sobre amor e necessidade.",
+          "de": "Wo zwei und drei versammlet sind\nIn Jesu teurem Namen,\nDa stellt sich Jesus mitten ein\nUnd spricht darzu das Amen.\nDenn was aus Lieb und Not geschicht,\nDas bricht des Höchsten Ordnung nicht.",
+          "pt": "Onde dois e três estão reunidos\nno precioso nome de Jesus,\nali Jesus se coloca em meio a eles\ne pronuncia o amém.\nPois aquilo que acontece por amor e necessidade\nnão transgride a ordem do Altíssimo.",
+          "en": "Where two and three are gathered\nin Jesus' precious name,\nthere Jesus stands in their midst\nand speaks the amen.\nFor what happens out of love and need\ndoes not break the order of the Most High."
+        },
+        {
+          "title": "Verzage nicht, o Häuflein klein",
+          "form": "Dueto",
+          "voices": "Soprano, tenor, fagote, violoncelo e contínuo",
+          "analysis": "A estrofe de Fabricius é tratada como diálogo de duas vozes sobre o baixo.",
+          "listen": "Escute a interação entre soprano e tenor.",
+          "de": "Verzage nicht, o Häuflein klein,\nObschon die Feinde willens sein,\nDich gänzlich zu verstören,\nUnd suchen deinen Untergang,\nDavon dir wird recht angst und bang:\nEs wird nicht lange währen.",
+          "pt": "Não desanimes, ó pequeno rebanho,\nainda que os inimigos queiram\ndestruir-te completamente\ne busquem tua ruína,\ncausando-te angústia e temor:\nisso não durará muito.",
+          "en": "Do not despair, O little flock,\neven though the enemies intend\nto destroy you completely\nand seek your downfall,\ncausing you anguish and fear:\nit will not last long."
+        },
+        {
+          "title": "Man kann hiervon ein schön Exempel sehen",
+          "form": "Recitativo",
+          "voices": "Baixo, fagote e contínuo",
+          "analysis": "O episódio de Jerusalém é aplicado à proteção da comunidade cristã.",
+          "listen": "Observe a passagem da narração à exortação.",
+          "de": "Man kann hiervon ein schön Exempel sehen\nAn dem, was zu Jerusalem geschehen;\nDenn da die Jünger sich versammlet hatten\nIm finstern Schatten,\nAus Furcht für denen Jüden,\nSo trat mein Heiland mitten ein,\nZum Zeugnis, dass er seiner Kirche Schutz will sein.\nDrum lasst die Feinde wüten!",
+          "pt": "Podemos ver disso um belo exemplo\nnaquilo que aconteceu em Jerusalém;\npois quando os discípulos se reuniram\nna sombra escura,\npor medo dos judeus,\nmeu Salvador colocou-se no meio deles,\ncomo testemunho de que quer proteger sua Igreja.\nPor isso, deixai que os inimigos se enfureçam!",
+          "en": "We can see a fine example of this\nin what happened in Jerusalem;\nfor when the disciples had gathered\nin the dark shadow,\nfor fear of the Jews,\nmy Saviour stood among them,\nas testimony that he wishes to protect his church.\nTherefore let the enemies rage!"
+        },
+        {
+          "title": "Jesus ist ein Schild der Seinen",
+          "form": "Ária",
+          "voices": "Baixo, violino, fagote e contínuo",
+          "analysis": "A imagem do escudo associa a firmeza da voz à confiança na proteção de Cristo.",
+          "listen": "Perceba o retorno da declaração inicial.",
+          "de": "Jesus ist ein Schild der Seinen,\nWenn sie die Verfolgung trifft.\nIhnen muss die Sonne scheinen\nMit der güldnen Überschrift:\nJesus ist ein Schild der Seinen,\nWenn sie die Verfolgung trifft.",
+          "pt": "Jesus é um escudo para os seus\nquando a perseguição os atinge.\nPara eles há de brilhar o sol\ncom a inscrição dourada:\nJesus é um escudo para os seus\nquando a perseguição os atinge.",
+          "en": "Jesus is a shield for his own\nwhen persecution strikes them.\nFor them the sun must shine\nwith the golden inscription:\nJesus is a shield for his own\nwhen persecution strikes them."
+        },
+        {
+          "title": "Verleih uns Frieden gnädiglich",
+          "form": "Coral",
+          "voices": "SATB, oboés, cordas, fagote e contínuo",
+          "analysis": "A oração de Luther pela paz é seguida por uma súplica pelo bom governo e pela vida tranquila.",
+          "listen": "Distinga as duas partes do coral e o amém.",
+          "de": "Verleih uns Frieden gnädiglich,\nHerr Gott, zu unsern Zeiten;\nEs ist doch ja kein andrer nicht,\nDer für uns könnte streiten,\nDenn du, unsr Gott, alleine.\nGib unsern Fürsten und all'r Obrigkeit\nFried und gut Regiment,\nDass wir unter ihnen\nEin geruhig und stilles Leben führen mögen\nIn aller Gottseligkeit und Ehrbarkeit.\nAmen.",
+          "pt": "Concede-nos benignamente a paz,\nSenhor Deus, em nossos tempos;\npois não há outro\nque possa combater por nós,\nsenão tu, nosso Deus, somente.\nDá a nossos príncipes e a todas as autoridades\npaz e bom governo,\npara que sob eles\npossamos levar uma vida tranquila e sossegada,\nem toda piedade e dignidade.\nAmém.",
+          "en": "Graciously grant us peace,\nLord God, in our times;\nfor there is no other\nwho could fight for us\nbut you alone, our God.\nGive our princes and all authorities\npeace and good government,\nthat under them\nwe may lead a quiet and peaceful life\nin all godliness and dignity.\nAmen."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Concerto integral na página oficial; reprodução no site ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-42"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/42.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-42"
+        },
+        {
+          "title": "Netherlands Bach Society — vídeo integral oficial",
+          "url": "https://www.youtube.com/watch?v=LgH-ICiUCH0"
+        }
+      ]
+    },
+    "video": [
+      "LgH-ICiUCH0",
+      "Netherlands Bach Society — Jos van Veldhoven"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=LgH-ICiUCH0"
+  },
+  {
+    "id": 67,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/67.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-67"
+      },
+      {
+        "title": "Netherlands Bach Society — vídeo integral oficial",
+        "url": "https://www.youtube.com/watch?v=-61ml-Qz8aU"
+      }
+    ],
+    "study": {
+      "subtitle": "Conserva na memória Jesus Cristo · Leipzig, 1724",
+      "facts": [
+        [
+          "Primeira execução",
+          "16/04/1724"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Anônimo; 2 Timóteo 2:8; Nikolaus Herman; Jakob Ebert"
+        ],
+        [
+          "Ocasião",
+          "Quasimodogeniti — primeiro domingo após a Páscoa"
+        ]
+      ],
+      "overview_title": "Da inquietação à paz do Ressuscitado.",
+      "overview": [
+        "A lembrança da ressurreição não elimina imediatamente o medo; a cantata dramatiza a tensão entre fé e experiência.",
+        "A saudação de paz de Cristo interrompe a agitação das outras vozes, oferecendo o centro expressivo do sexto movimento."
+      ],
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 16 de abril de 1724, no primeiro ciclo anual."
+        ],
+        [
+          "Bíblia",
+          "2 Timóteo 2:8; João 20:19–31; Oseias 13:14 na imagem da derrota da morte."
+        ],
+        [
+          "Forma",
+          "Coro, ária, recitativo, coral, recitativo, ária com coro e coral. Traduções próprias."
+        ],
+        [
+          "Instrumentação",
+          "Corno da tirarsi, flauta traversa, dois oboés d’amore, cordas e contínuo; contralto, tenor, baixo e SATB."
+        ],
+        [
+          "Escuta",
+          "Compare a firmeza da abertura com a insegurança da ária de tenor e o contraste de texturas no sexto movimento."
+        ]
+      ],
+      "highlight": "Escute a resposta de Cristo às vozes inquietas no sexto movimento.",
+      "movements": [
+        {
+          "title": "Halt im Gedächtnis Jesum Christ",
+          "form": "Coro",
+          "voices": "SATB, flauta traversa, oboés d’amore, cordas e contínuo",
+          "analysis": "A repetição do mandamento bíblico reforça a memória da ressurreição.",
+          "listen": "Siga o motivo vocal nas entradas sucessivas.",
+          "de": "Halt im Gedächtnis Jesum Christ, der auferstanden ist von den Toten.",
+          "pt": "Conserva na memória Jesus Cristo, que ressuscitou dentre os mortos.",
+          "en": "Keep in remembrance Jesus Christ, who has risen from the dead."
+        },
+        {
+          "title": "Mein Jesus ist erstanden",
+          "form": "Ária",
+          "voices": "Tenor, oboé d’amore, cordas e contínuo",
+          "analysis": "A afirmação da ressurreição é contraposta à inquietação subjetiva.",
+          "listen": "Ouça o contraste entre a primeira frase e a pergunta.",
+          "de": "Mein Jesus ist erstanden,\nAllein, was schreckt mich noch?\nMein Glaube kennt des Heilands Sieg,\nDoch fühlt mein Herze Streit und Krieg,\nMein Heil, erscheine doch!",
+          "pt": "Meu Jesus ressuscitou,\nmas o que ainda me assusta?\nMinha fé conhece a vitória do Salvador,\ncontudo meu coração sente luta e guerra;\nminha salvação, aparece!",
+          "en": "My Jesus has risen,\nyet what still frightens me?\nMy faith knows the Saviour's victory,\nbut my heart feels strife and war;\nmy salvation, appear!"
+        },
+        {
+          "title": "Mein Jesu, heißest du des Todes Gift",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A pergunta dirigida a Jesus introduz o cântico de vitória.",
+          "listen": "Observe a passagem do medo ao louvor.",
+          "de": "Mein Jesu, heißest du des Todes Gift\nUnd eine Pestilenz der Hölle:\nAch, dass mich noch Gefahr und Schrecken trifft!\nDu legtest selbst auf unsre Zungen\nEin Loblied, welches wir gesungen:",
+          "pt": "Meu Jesus, tu és chamado veneno da morte\ne peste do inferno;\nah, que ainda me atinjam perigo e terror!\nTu mesmo puseste em nossas línguas\num cântico de louvor que cantamos:",
+          "en": "My Jesus, you are called the poison of death\nand a plague of hell;\nah, that danger and terror still strike me!\nYou yourself placed upon our tongues\na song of praise which we sang:"
+        },
+        {
+          "title": "Erschienen ist der herrlich Tag",
+          "form": "Coral",
+          "voices": "SATB, corno da tirarsi, flauta, oboés, cordas e contínuo",
+          "analysis": "O hino de Nikolaus Herman insere uma afirmação coletiva de vitória.",
+          "listen": "Escute o aleluia conclusivo.",
+          "de": "Erschienen ist der herrlich Tag,\nDran sich niemand gnug freuen mag:\nChrist, unser Herr, heut triumphiert,\nAll sein Feind er gefangen führt.\nAlleluja!",
+          "pt": "Surgiu o dia glorioso,\ncom o qual ninguém pode alegrar-se suficientemente:\nCristo, nosso Senhor, hoje triunfa,\nleva cativos todos os seus inimigos.\nAleluia!",
+          "en": "The glorious day has appeared,\nin which no one can rejoice enough:\nChrist our Lord triumphs today,\nleading all his enemies captive.\nHallelujah!"
+        },
+        {
+          "title": "Doch scheinet fast",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "O conflito retorna, mas a oração se encaminha para a confiança na promessa.",
+          "listen": "Observe a mudança em Ja, ja.",
+          "de": "Doch scheinet fast,\nDass mich der Feinde Rest,\nDen ich zu groß und allzu schrecklich finde,\nNicht ruhig bleiben lässt.\nDoch, wenn du mir den Sieg erworben hast,\nSo streite selbst mit mir, mit deinem Kinde.\nJa, ja, wir spüren schon im Glauben,\nDass du, o Friedefürst,\nDein Wort und Werk an uns erfüllen wirst.",
+          "pt": "Mas quase parece\nque o restante dos inimigos,\nque considero demasiado grande e terrível,\nnão me deixa permanecer em paz.\nMas, se conquistaste para mim a vitória,\ncombate tu mesmo comigo, com teu filho.\nSim, sim, já sentimos pela fé\nque tu, ó Príncipe da Paz,\ncumprirás em nós tua palavra e tua obra.",
+          "en": "Yet it almost seems\nthat the remaining enemies,\nwhom I find too great and terrifying,\nwill not let me remain at peace.\nBut if you have won the victory for me,\nthen fight yourself alongside me, your child.\nYes, yes, we already sense in faith\nthat you, O Prince of Peace,\nwill fulfil your word and work in us."
+        },
+        {
+          "title": "Friede sei mit euch!",
+          "form": "Ária e coro",
+          "voices": "Baixo (Cristo), soprano, contralto, tenor, flauta, oboés d’amore, cordas e contínuo",
+          "analysis": "A serenidade da saudação do baixo contrasta com o movimento agitado das vozes superiores.",
+          "listen": "Distinga cada uma das quatro saudações de paz.",
+          "de": "[Bass] Friede sei mit euch!\n[SAT] Wohl uns! Jesus hilft uns kämpfen\nUnd die Wut der Feinde dämpfen,\nHölle, Satan, weich!\n[Bass] Friede sei mit euch!\n[SAT] Jesus holet uns zum Frieden\nUnd erquicket in uns Müden\nGeist und Leib zugleich.\n[Bass] Friede sei mit euch!\n[SAT] O Herr, hilf und lass gelingen,\nDurch den Tod hindurchzudringen\nIn dein Ehrenreich!\n[Bass] Friede sei mit euch!",
+          "pt": "[Baixo] A paz seja convosco!\n[SAT] Felizes de nós! Jesus nos ajuda a combater\ne a conter a fúria dos inimigos;\ninferno, Satanás, retirai-vos!\n[Baixo] A paz seja convosco!\n[SAT] Jesus nos conduz à paz\ne revigora em nós, cansados,\nespírito e corpo ao mesmo tempo.\n[Baixo] A paz seja convosco!\n[SAT] Ó Senhor, ajuda-nos a conseguir\natravessar a morte\naté teu reino de glória!\n[Baixo] A paz seja convosco!",
+          "en": "[Bass] Peace be with you!\n[SAT] Blessed are we! Jesus helps us fight\nand subdue the fury of enemies;\nhell, Satan, depart!\n[Bass] Peace be with you!\n[SAT] Jesus brings us to peace\nand refreshes in us weary ones\nspirit and body together.\n[Bass] Peace be with you!\n[SAT] O Lord, help us and grant success\nin passing through death\ninto your kingdom of glory!\n[Bass] Peace be with you!"
+        },
+        {
+          "title": "Du Friedefürst, Herr Jesu Christ",
+          "form": "Coral",
+          "voices": "SATB, corno da tirarsi, flauta, oboés, cordas e contínuo",
+          "analysis": "O hino de Jakob Ebert converte a saudação em oração coletiva.",
+          "listen": "Compare a palavra Frieden com a peça anterior.",
+          "de": "Du Friedefürst, Herr Jesu Christ,\nWahr' Mensch und wahrer Gott,\nEin starker Nothelfer du bist\nIm Leben und im Tod:\nDrum wir allein\nIm Namen dein\nZu deinem Vater schreien.",
+          "pt": "Tu, Príncipe da Paz, Senhor Jesus Cristo,\nverdadeiro homem e verdadeiro Deus,\nés poderoso socorro na aflição,\nna vida e na morte;\npor isso somente\nem teu nome\nclamamos a teu Pai.",
+          "en": "You Prince of Peace, Lord Jesus Christ,\ntrue man and true God,\nyou are a mighty helper in distress\nin life and in death;\ntherefore solely\nin your name\nwe cry to your Father."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Concerto integral na página oficial; reprodução no site ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-67"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/67.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-67"
+        },
+        {
+          "title": "Netherlands Bach Society — vídeo integral oficial",
+          "url": "https://www.youtube.com/watch?v=-61ml-Qz8aU"
+        }
+      ]
+    },
+    "video": [
+      "-61ml-Qz8aU",
+      "Netherlands Bach Society — Jos van Veldhoven"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=-61ml-Qz8aU"
+  },
+  {
+    "id": 85,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/85.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — Rudolf Lutz — concerto e contexto",
+        "url": "https://bachipedia.org/werke/bwv-85-ich-bin-ein-guter-hirt/"
+      },
+      {
+        "title": "Vídeo integral oficial",
+        "url": "https://www.youtube.com/watch?v=y8zOnjH5RZY"
+      }
+    ],
+    "video": [
+      "y8zOnjH5RZY",
+      "J. S. Bach-Stiftung — Rudolf Lutz"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=y8zOnjH5RZY",
+    "study": {
+      "subtitle": "Eu sou o bom pastor · Leipzig, 1725",
+      "facts": [
+        [
+          "Primeira execução",
+          "15/04/1725"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Anônimo; João 10:11; Cornelius Becker; Ernst Christoph Homburg"
+        ],
+        [
+          "Ocasião",
+          "Misericordias Domini — segundo domingo após a Páscoa"
+        ]
+      ],
+      "overview_title": "O pastor que dá a vida por suas ovelhas.",
+      "overview": [
+        "A palavra de Cristo abre a cantata sem coro inicial. Os movimentos seguintes desdobram a entrega do pastor, sua vigilância e a confiança do fiel.",
+        "As imagens pastorais são articuladas por texturas de câmara, com destaque para o violoncelo piccolo."
+      ],
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 15 de abril de 1725."
+        ],
+        [
+          "Bíblia",
+          "João 10:11–16 fundamenta a obra; o Salmo 23 aparece na paráfrase de Becker. A cruz é evocada na ária de tenor."
+        ],
+        [
+          "Forma",
+          "Duas árias, coral solista, recitativo acompanhado, ária e coral. Traduções próprias."
+        ],
+        [
+          "Instrumentação",
+          "Oboés, cordas, violoncelo piccolo, contínuo; solistas e coro SATB."
+        ],
+        [
+          "Escuta",
+          "Compare a voz de Cristo no início com a meditação do contralto e o balanço pastoral da ária de tenor."
+        ]
+      ],
+      "highlight": "Observe o violoncelo piccolo na segunda ária.",
+      "movements": [
+        {
+          "title": "Ich bin ein guter Hirt",
+          "form": "Ária",
+          "voices": "Baixo, oboé, cordas e contínuo",
+          "analysis": "A voz grave representa Cristo e apresenta a palavra evangélica.",
+          "listen": "Siga a relação do oboé com a frase vocal.",
+          "de": "Ich bin ein guter Hirt, ein guter Hirt lässt sein Leben für die Schafe.",
+          "pt": "Eu sou o bom pastor; o bom pastor dá sua vida pelas ovelhas.",
+          "en": "I am a good shepherd; a good shepherd lays down his life for the sheep."
+        },
+        {
+          "title": "Jesus ist ein guter Hirt",
+          "form": "Ária",
+          "voices": "Contralto, violoncelo piccolo e contínuo",
+          "analysis": "A declaração de Cristo torna-se confissão pessoal; o instrumento solista amplia a linha melódica.",
+          "listen": "Ouça o diálogo entre violoncelo piccolo e contralto.",
+          "de": "Jesus ist ein guter Hirt;\nDenn er hat bereits sein Leben\nFür die Schafe hingegeben,\nDie ihm niemand rauben wird.\nJesus ist ein guter Hirt.",
+          "pt": "Jesus é o bom pastor,\npois já entregou sua vida\npelas ovelhas,\nque ninguém lhe arrebatará.\nJesus é o bom pastor.",
+          "en": "Jesus is a good shepherd,\nfor he has already given his life\nfor the sheep,\nwhich no one will snatch from him.\nJesus is a good shepherd."
+        },
+        {
+          "title": "Der Herr ist mein getreuer Hirt",
+          "form": "Coral solista",
+          "voices": "Soprano, dois oboés e contínuo",
+          "analysis": "A estrofe de Becker transforma o Salmo 23 em afirmação de confiança.",
+          "listen": "Distinga a melodia do hino das linhas dos oboés.",
+          "de": "Der Herr ist mein getreuer Hirt,\nDem ich mich ganz vertraue,\nZur Weid er mich, sein Schäflein, führt\nAuf schöner grünen Aue,\nZum frischen Wasser leit er mich,\nMein Seel zu laben kräftiglich\nDurch selig Wort der Gnaden.",
+          "pt": "O Senhor é meu fiel pastor,\na quem inteiramente me confio;\nconduz-me, sua ovelhinha, ao pasto,\nem belo prado verde;\nguia-me às águas frescas,\npara revigorar poderosamente minha alma\npela bem-aventurada palavra da graça.",
+          "en": "The Lord is my faithful shepherd,\nto whom I wholly entrust myself;\nhe leads me, his little sheep, to pasture\nin a lovely green meadow;\nhe guides me to fresh water,\nto refresh my soul powerfully\nthrough the blessed word of grace."
+        },
+        {
+          "title": "Wenn die Mietlinge schlafen",
+          "form": "Recitativo",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A vigilância do pastor é contrastada com o abandono dos mercenários e a ameaça do lobo.",
+          "listen": "Observe o contraste entre repouso e perigo.",
+          "de": "Wenn die Mietlinge schlafen,\nDa wachtet dieser Hirt bei seinen Schafen,\nSo dass ein jedes in gewünschter Ruh\nDie Trift und Weide kann genießen,\nIn welcher Lebensströme fließen.\nDenn sucht der Höllenwolf gleich einzudringen,\nDie Schafe zu verschlingen,\nSo hält ihm dieser Hirt doch seinen Rachen zu.",
+          "pt": "Quando os mercenários dormem,\neste pastor vela por suas ovelhas,\npara que cada uma, no repouso desejado,\npossa desfrutar do campo e do pasto,\nonde correm rios de vida.\nPois ainda que o lobo infernal procure entrar\npara devorar as ovelhas,\neste pastor lhe fecha a boca.",
+          "en": "When the hired hands sleep,\nthis shepherd watches over his sheep,\nso that each in desired rest\nmay enjoy the range and pasture\nwhere streams of life flow.\nFor even if the wolf of hell seeks to break in\nto devour the sheep,\nthis shepherd shuts its jaws."
+        },
+        {
+          "title": "Seht, was die Liebe tut",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "O caráter pastoral acompanha a reflexão sobre o amor manifestado na cruz.",
+          "listen": "Perceba a pulsação suave e a menção ao sangue de Cristo.",
+          "de": "Seht, was die Liebe tut.\nMein Jesus hält in guter Hut\nDie Seinen feste eingeschlossen\nUnd hat am Kreuzesstamm vergossen\nFür sie sein teures Blut.",
+          "pt": "Vede o que faz o amor.\nMeu Jesus guarda sob boa proteção\nos seus, firmemente abrigados,\ne no madeiro da cruz derramou\npor eles seu precioso sangue.",
+          "en": "See what love does.\nMy Jesus keeps in good care\nhis own, securely sheltered,\nand on the wood of the cross shed\nfor them his precious blood."
+        },
+        {
+          "title": "Ist Gott mein Schutz und treuer Hirt",
+          "form": "Coral",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A estrofe de Homburg encerra a obra com afirmação comunitária de confiança.",
+          "listen": "Compare a harmonização com o coral solista anterior.",
+          "de": "Ist Gott mein Schutz und treuer Hirt,\nKein Unglück mich berühren wird:\nWeicht, alle meine Feinde,\nDie ihr mir stiftet Angst und Pein,\nEs wird zu eurem Schaden sein,\nIch habe Gott zum Freunde.",
+          "pt": "Se Deus é minha proteção e fiel pastor,\nnenhuma desgraça me tocará;\nretirai-vos, todos os meus inimigos,\nque me causais angústia e dor;\nisso será para vosso próprio dano,\ntenho Deus por amigo.",
+          "en": "If God is my protection and faithful shepherd,\nno calamity will touch me;\ndepart, all my enemies,\nwho cause me anguish and pain;\nit will be to your own harm,\nI have God as my friend."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
+          "description": "Concerto integral na página oficial; reprodução no site ainda não testada.",
+          "url": "https://bachipedia.org/werke/bwv-85-ich-bin-ein-guter-hirt/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/85.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — Rudolf Lutz — concerto e contexto",
+          "url": "https://bachipedia.org/werke/bwv-85-ich-bin-ein-guter-hirt/"
+        },
+        {
+          "title": "Vídeo integral oficial",
+          "url": "https://www.youtube.com/watch?v=y8zOnjH5RZY"
+        }
+      ]
+    }
+  }
+]
