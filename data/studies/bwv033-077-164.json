@@ -1,0 +1,462 @@
+[
+  {
+    "id": 33,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/33.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-33-allein-zu-dir-herr-jesu-christ-4/"
+      },
+      {
+        "title": "Eduard van Hengel — data de 1724 e análise",
+        "url": "https://www.eduardvanhengel.nl/werken/BWV_33"
+      }
+    ],
+    "study": {
+      "subtitle": "Somente em ti, Senhor Jesus Cristo · Leipzig, 1724",
+      "facts": [
+        [
+          "Primeira execução",
+          "03/09/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Konrad Hubert (1540); paráfrases anônimas"
+        ],
+        [
+          "Ocasião",
+          "13º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "O amor de Deus e do próximo.",
+      "overview": [
+        "A cantata coral passa da esperança em Cristo à fé que se manifesta no amor. A ária de contralto dá expressão musical à hesitação da consciência, enquanto o dueto pede amor a Deus e ao próximo.",
+        "A data de 1724 é sustentada por Bischof e Van Hengel; o comentário da Bachipedia menciona 1723, divergência que não se adota nesta ficha."
+      ],
+      "highlight": "Compare o violino com surdina e os passos hesitantes da ária de contralto com o dueto de tenor e baixo.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 03/09/1724; 13º domingo após a Trindade."
+        ],
+        [
+          "Bíblia",
+          "Lucas 10:23–37; Jó 9:3; Gálatas 5:6."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Recitativo, Ária, Recitativo, Dueto, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB, contralto, tenor e baixo, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare o violino com surdina e os passos hesitantes da ária de contralto com o dueto de tenor e baixo."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Allein zu dir, Herr Jesu Christ",
+          "form": "Fantasia coral",
+          "voices": "SATB, dois oboés, cordas e contínuo",
+          "analysis": "A melodia do hino é sustentada pelo tecido instrumental concertante.",
+          "listen": "Siga as frases longas do soprano.",
+          "de": "Allein zu dir, Herr Jesu Christ,\nMein Hoffnung steht auf Erden;\nIch weiß, dass du mein Tröster bist,\nKein Trost mag mir sonst werden.\nVon Anbeginn ist nichts erkorn,\nAuf Erden war kein Mensch geborn,\nDer mir aus Nöten helfen kann.\nIch ruf dich an,\nZu dem ich mein Vertrauen hab.",
+          "pt": "Somente em ti, Senhor Jesus Cristo,\nestá minha esperança na terra;\nsei que és meu consolador,\nnenhum outro consolo pode vir a mim.\nDesde o princípio nada foi escolhido,\nna terra não nasceu homem algum\nque possa socorrer-me nas aflições.\nClamo a ti,\nem quem deposito minha confiança.",
+          "en": "In you alone, Lord Jesus Christ,\nmy hope stands on earth;\nI know that you are my comforter,\nno other comfort can come to me.\nFrom the beginning nothing was chosen,\nno person was born on earth\nwho can help me out of distress.\nI call upon you,\nin whom I place my trust."
+        },
+        {
+          "title": "Mein Gott und Richter",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A reflexão sobre a lei conduz à esperança na palavra de perdão.",
+          "listen": "Observe a virada no termo Doch.",
+          "de": "Mein Gott und Richter, willt du mich aus dem Gesetze fragen,\nSo kann ich nicht,\nWeil mein Gewissen widerspricht,\nAuf tausend eines sagen.\nAn Seelenkräften arm und an der Liebe bloß,\nUnd meine Sünd ist schwer und übergroß;\nDoch weil sie mich von Herzen reuen,\nWirst du, mein Gott und Hort,\nDurch ein Vergebungswort\nMich wiederum erfreuen.",
+          "pt": "Meu Deus e juiz, se queres interrogar-me segundo a lei,\nnão posso,\npois minha consciência me contradiz,\nresponder uma só vez a mil perguntas.\nPobre em forças da alma e desprovido de amor,\nmeu pecado é grave e imenso;\nmas, porque dele me arrependo de coração,\ntu, meu Deus e refúgio,\npor uma palavra de perdão,\nnovamente me alegrarás.",
+          "en": "My God and judge, if you would question me according to the law,\nI cannot,\nfor my conscience contradicts me,\nanswer one question in a thousand.\nPoor in strength of soul and devoid of love,\nmy sin is grave and exceedingly great;\nyet because I repent of it from my heart,\nyou, my God and refuge,\nthrough a word of forgiveness\nwill gladden me again."
+        },
+        {
+          "title": "Wie furchtsam wankten meine Schritte",
+          "form": "Ária",
+          "voices": "Contralto, violino I com surdina, demais cordas e contínuo",
+          "analysis": "A sonoridade abafada do violino e a pulsação das cordas acompanham a imagem dos passos vacilantes.",
+          "listen": "Escute a oposição entre a linha superior e a base rítmica.",
+          "de": "Wie furchtsam wankten meine Schritte,\nDoch Jesus hört auf meine Bitte\nUnd zeigt mich seinem Vater an.\nMich drückten Sündenlasten nieder,\nDoch hilft mir Jesu Trostwort wieder,\nDass er für mich genung getan.",
+          "pt": "Quão temerosamente vacilavam meus passos,\nmas Jesus ouve minha súplica\ne me apresenta a seu Pai.\nO peso dos pecados me oprimia,\nmas novamente me socorre a palavra consoladora de Jesus,\nde que ele fez o suficiente por mim.",
+          "en": "How fearfully my steps faltered,\nyet Jesus hears my pleading\nand presents me to his Father.\nBurdens of sin pressed me down,\nyet Jesus' comforting word helps me again,\nthat he has done enough for me."
+        },
+        {
+          "title": "Mein Gott, verwirf mich nicht",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A oração pede uma fé verdadeira que produza bons frutos e atue por amor.",
+          "listen": "Observe o encadeamento das duas linhas finais.",
+          "de": "Mein Gott, verwirf mich nicht,\nWiewohl ich dein Gebot noch täglich übertrete,\nVon deinem Angesicht!\nDas kleinste ist mir schon zu halten viel zu schwer;\nDoch, wenn ich um nichts mehr\nAls Jesu Beistand bete,\nSo wird mich kein Gewissensstreit\nDer Zuversicht berauben;\nGib mir nur aus Barmherzigkeit\nDen wahren Christenglauben!\nSo stellt er sich mit guten Früchten ein\nUnd wird durch Liebe tätig sein.",
+          "pt": "Meu Deus, não me rejeites\nde diante de tua face,\nainda que diariamente transgrida teu mandamento!\nAté o menor é demasiado difícil para mim cumprir;\nmas, se não peço nada mais\nsenão o auxílio de Jesus,\nnenhum conflito da consciência\nme privará da confiança;\nconcede-me somente por misericórdia\na verdadeira fé cristã!\nAssim ela se manifestará com bons frutos\ne atuará pelo amor.",
+          "en": "My God, do not cast me away\nfrom your countenance,\nalthough I still transgress your commandment daily!\nEven the smallest is too hard for me to keep;\nyet if I pray for nothing more\nthan Jesus' aid,\nno conflict of conscience\nwill rob me of confidence;\ngrant me only out of mercy\ntrue Christian faith!\nThen it will manifest itself with good fruits\nand will be active through love."
+        },
+        {
+          "title": "Gott, der du die Liebe heißt",
+          "form": "Dueto",
+          "voices": "Tenor, baixo, dois oboés e contínuo",
+          "analysis": "As duas vozes e os sopros entrelaçam a oração pelo amor em sua dimensão divina e humana.",
+          "listen": "Distinga as entradas imitativas das duas vozes.",
+          "de": "Gott, der du die Liebe heißt,\nAch, entzünde meinen Geist,\nLass zu dir vor allen Dingen\nMeine Liebe kräftig dringen!\nGib, dass ich aus reinem Triebe\nAls mich selbst den Nächsten liebe;\nStören Feinde meine Ruh,\nSende du mir Hülfe zu!",
+          "pt": "Deus, que és chamado amor,\nah, inflama meu espírito,\nfaze que acima de tudo\nmeu amor chegue poderosamente a ti!\nConcede que, por puro impulso,\name o próximo como a mim mesmo;\nse inimigos perturbarem meu repouso,\nenvia-me auxílio!",
+          "en": "God, who are called love,\nah, kindle my spirit,\nlet my love above all things\npress mightily towards you!\nGrant that from a pure impulse\nI may love my neighbour as myself;\nif enemies disturb my rest,\nsend me help!"
+        },
+        {
+          "title": "Ehr sei Gott in dem höchsten Thron",
+          "form": "Coral",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A doxologia final transforma a súplica em louvor trinitário.",
+          "listen": "Compare a melodia com a abertura.",
+          "de": "Ehr sei Gott in dem höchsten Thron,\nDem Vater aller Güte,\nUnd Jesu Christ, sein'm liebsten Sohn,\nDer uns allzeit behüte,\nUnd Gott dem Heiligen Geiste,\nDer uns sein Hülf allzeit leiste,\nDamit wir ihm gefällig sein,\nHier in dieser Zeit\nUnd folgends in der Ewigkeit.",
+          "pt": "Glória seja a Deus no mais alto trono,\nao Pai de toda bondade,\ne a Jesus Cristo, seu Filho amado,\nque nos guarde a todo tempo,\ne a Deus, o Espírito Santo,\nque sempre nos conceda auxílio,\npara que lhe sejamos agradáveis,\naqui neste tempo\ne depois na eternidade.",
+          "en": "Glory be to God on the highest throne,\nthe Father of all goodness,\nand to Jesus Christ, his beloved Son,\nwho may preserve us at all times,\nand to God the Holy Spirit,\nwho may grant us help at all times,\nthat we may be pleasing to him,\nhere in this time\nand thereafter in eternity."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência oficial de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-33-allein-zu-dir-herr-jesu-christ-4/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/33.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-33-allein-zu-dir-herr-jesu-christ-4/"
+        },
+        {
+          "title": "Eduard van Hengel — data de 1724 e análise",
+          "url": "https://www.eduardvanhengel.nl/werken/BWV_33"
+        }
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/77.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-77-du-sollt-gott-deinen-herren-lieben-2/"
+      },
+      {
+        "title": "Vídeo oficial",
+        "url": "https://www.youtube.com/watch?v=5674HbEJQaQ"
+      }
+    ],
+    "video": [
+      "5674HbEJQaQ",
+      "J. S. Bach-Stiftung"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=5674HbEJQaQ",
+    "study": {
+      "subtitle": "Amarás a Deus, teu Senhor · Leipzig, 1723",
+      "facts": [
+        [
+          "Primeira execução",
+          "22/08/1723"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Johann Oswald (?) Knauer; Lucas 10:27; David Denicke"
+        ],
+        [
+          "Ocasião",
+          "13º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "O amor de Deus e do próximo.",
+      "overview": [
+        "O mandamento duplo do amor é apresentado no coro inicial. A melodia instrumental do hino Dies sind die heilgen zehn Gebot relaciona o texto evangélico à lei.",
+        "O recitativo do bom samaritano conduz à confissão da insuficiência humana e à oração por uma fé ativa no amor. A fonte de Bischof registra a instrumentação do último coral como não transmitida."
+      ],
+      "highlight": "Siga a melodia do hino nos extremos da textura do primeiro coro; compare os dois oboés da ária de soprano com o trompete da ária de contralto.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 22/08/1723; 13º domingo após a Trindade."
+        ],
+        [
+          "Bíblia",
+          "Lucas 10:23–37; Deuteronômio 6:5; Levítico 19:18; Gálatas 5:6."
+        ],
+        [
+          "Forma",
+          "Coro, Recitativo, Ária, Recitativo acompanhado, Ária, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, tromba, tromba da tirarsi, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Siga a melodia do hino nos extremos da textura do primeiro coro; compare os dois oboés da ária de soprano com o trompete da ária de contralto."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Du sollt Gott, deinen Herren, lieben",
+          "form": "Coro",
+          "voices": "SATB, tromba da tirarsi, cordas e contínuo",
+          "analysis": "A declaração evangélica é combinada com a referência instrumental ao hino dos Dez Mandamentos.",
+          "listen": "Escute as notas do instrumento de metal e o baixo em relação às vozes.",
+          "de": "Du sollt Gott, deinen Herren, lieben von ganzem Herzen, von ganzer Seele, von allen Kräften und von ganzem Gemüte und deinen Nächsten als dich selbst.",
+          "pt": "Amarás a Deus, teu Senhor, de todo o teu coração, de toda a tua alma, de todas as tuas forças e de todo o teu entendimento, e ao teu próximo como a ti mesmo.",
+          "en": "You shall love God, your Lord, with all your heart, with all your soul, with all your strength and with all your mind, and your neighbour as yourself."
+        },
+        {
+          "title": "So muss es sein!",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A declamação reflete sobre a entrega do coração e a ação do Espírito.",
+          "listen": "Observe a passagem da afirmação inicial à confiança final.",
+          "de": "So muss es sein!\nGott will das Herz vor sich alleine haben.\nMan muss den Herrn von ganzer Seelen\nZu seiner Lust erwählen\nUnd sich nicht mehr erfreun,\nAls wenn er das Gemüte\nDurch seinen Geist entzündt,\nWeil wir nur seiner Huld und Güte\nAlsdenn erst recht versichert sind.",
+          "pt": "Assim deve ser!\nDeus quer o coração somente para si.\nDe toda a alma se deve escolher o Senhor\ncomo seu deleite\ne não se alegrar mais\nsenão quando ele inflama o coração\npor meio de seu Espírito,\npois somente então estamos verdadeiramente certos\nde seu favor e bondade.",
+          "en": "So it must be!\nGod wants the heart for himself alone.\nOne must choose the Lord with one's whole soul\nas one's delight,\nand rejoice in nothing more\nthan when he kindles the heart\nthrough his Spirit,\nfor only then are we truly assured\nof his favour and goodness."
+        },
+        {
+          "title": "Mein Gott, ich liebe dich von Herzen",
+          "form": "Ária",
+          "voices": "Soprano, dois oboés e contínuo",
+          "analysis": "Os oboés envolvem a declaração de amor em textura de câmara.",
+          "listen": "Observe a cooperação dos dois sopros e da voz.",
+          "de": "Mein Gott, ich liebe dich von Herzen,\nMein ganzes Leben hangt dir an.\nLass mich doch dein Gebot erkennen\nUnd in Liebe so entbrennen,\nDass ich dich ewig lieben kann.",
+          "pt": "Meu Deus, amo-te de coração,\ntoda a minha vida está ligada a ti.\nPermite-me conhecer teu mandamento\ne arder de tal modo em amor\nque possa amar-te eternamente.",
+          "en": "My God, I love you from my heart,\nmy whole life clings to you.\nLet me recognise your commandment\nand burn so ardently with love\nthat I may love you forever."
+        },
+        {
+          "title": "Gib mir dabei, mein Gott! ein Samariterherz",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "O pedido por um coração samaritano concretiza o amor na atenção ao sofrimento alheio.",
+          "listen": "Acompanhe a passagem da compaixão à renúncia do egoísmo.",
+          "de": "Gib mir dabei, mein Gott! ein Samariterherz,\nDass ich zugleich den Nächsten liebe\nUnd mich bei seinem Schmerz\nAuch über ihn betrübe,\nDamit ich nicht bei ihm vorübergeh\nUnd ihn in seiner Not nicht lasse.\nGib, dass ich Eigenliebe hasse,\nSo wirst du mir dereinst das Freudenleben\nNach meinem Wunsch, jedoch aus Gnaden geben",
+          "pt": "Concede-me também, meu Deus, um coração samaritano,\npara que ame igualmente o próximo\ne, diante de sua dor,\ntambém me entristeça por ele,\npara que não passe por ele\nnem o abandone em sua aflição.\nConcede que eu rejeite o egoísmo;\nassim um dia me darás a vida de alegria\nsegundo meu desejo, mas por graça.",
+          "en": "Grant me also, my God, a Samaritan heart,\nthat I may likewise love my neighbour\nand at his pain\nalso grieve for him,\nso that I do not pass him by\nor leave him in his distress.\nGrant that I may reject selfishness;\nthen one day you will give me a life of joy\naccording to my desire, yet through grace."
+        },
+        {
+          "title": "Ach, es bleibt in meiner Liebe",
+          "form": "Ária",
+          "voices": "Contralto, tromba e contínuo",
+          "analysis": "A escrita exposta de voz e trompete realça o contraste entre o desejo de cumprir o mandamento e a imperfeição confessada.",
+          "listen": "Escute os intervalos e as frases do trompete em diálogo com o contralto.",
+          "de": "Ach, es bleibt in meiner Liebe\nLauter Unvollkommenheit!\nHab ich oftmals gleich den Willen,\nWas Gott saget, zu erfüllen,\nFehlt mir's doch an Möglichkeit.",
+          "pt": "Ah, em meu amor permanece\nsomente imperfeição!\nAinda que muitas vezes tenha a vontade\nde cumprir o que Deus diz,\nfalta-me, contudo, a capacidade.",
+          "en": "Ah, there remains in my love\nnothing but imperfection!\nThough I often have the will\nto fulfil what God says,\nyet I lack the ability."
+        },
+        {
+          "title": "Herr, durch den Glauben wohn in mir",
+          "form": "Coral",
+          "voices": "SATB; instrumentação não transmitida na fonte consultada",
+          "analysis": "A estrofe final associa fé, boas obras e serviço ao próximo. A tradição textual deve ser conferida com a edição utilizada na gravação.",
+          "listen": "Observe o fechamento em oração comunitária.",
+          "de": "Herr, durch den Glauben wohn in mir,\nLass ihn sich immer stärken,\nDass er sei fruchtbar für und für\nUnd reich in guten Werken;\nDass er sei tätig durch die Lieb,\nMit Freuden und Geduld sich üb,\nDem Nächsten fort zu dienen.",
+          "pt": "Senhor, pela fé habita em mim,\ndeixa-a fortalecer-se sempre,\npara que seja continuamente frutífera\ne rica em boas obras;\npara que atue pelo amor,\nexercitando-se com alegria e paciência\nem servir continuamente ao próximo.",
+          "en": "Lord, dwell in me through faith,\nlet it ever grow stronger,\nthat it may continually be fruitful\nand rich in good works;\nthat it may be active through love,\npractising with joy and patience\nto serve the neighbour continually."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência oficial de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-77-du-sollt-gott-deinen-herren-lieben-2/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/77.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-77-du-sollt-gott-deinen-herren-lieben-2/"
+        },
+        {
+          "title": "Vídeo oficial",
+          "url": "https://www.youtube.com/watch?v=5674HbEJQaQ"
+        }
+      ]
+    }
+  },
+  {
+    "id": 164,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/164.html"
+      },
+      {
+        "title": "Netherlands Bach Society — John Butt — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-164"
+      },
+      {
+        "title": "Vídeo oficial",
+        "url": "https://www.youtube.com/watch?v=EjzvkC0FuMY"
+      }
+    ],
+    "video": [
+      "EjzvkC0FuMY",
+      "Netherlands Bach Society — John Butt"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=EjzvkC0FuMY",
+    "study": {
+      "subtitle": "Vós que vos chamais pelo nome de Cristo · Leipzig, 1725",
+      "facts": [
+        [
+          "Primeira execução",
+          "26/08/1725"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Salomo Franck (1715); Elisabeth Creuziger"
+        ],
+        [
+          "Ocasião",
+          "13º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "O amor de Deus e do próximo.",
+      "overview": [
+        "A parábola do bom samaritano orienta uma crítica à indiferença dos próprios cristãos. O texto pede que a compaixão alcance qualquer pessoa, independentemente de sua origem ou religião.",
+        "A obra emprega um libreto anterior de Franck, em seis movimentos, com predomínio de texturas de câmara. O coro completo aparece somente na conclusão."
+      ],
+      "highlight": "Observe os motivos descendentes das flautas na ária de contralto e a alternância imitativa do dueto de soprano e baixo.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 26/08/1725; 13º domingo após a Trindade."
+        ],
+        [
+          "Bíblia",
+          "Lucas 10:23–37; Mateus 5:7; Efésios 4:22–24."
+        ],
+        [
+          "Forma",
+          "Ária, Recitativo, Ária, Recitativo acompanhado, Dueto, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, duas flautas traversas, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Observe os motivos descendentes das flautas na ária de contralto e a alternância imitativa do dueto de soprano e baixo."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ihr, die ihr euch von Christo nennet",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A pergunta central contrapõe a identidade cristã à dureza do coração.",
+          "listen": "Ouça a insistência da pergunta sobre a misericórdia.",
+          "de": "Ihr, die ihr euch von Christo nennet,\nWo bleibet die Barmherzigkeit,\nDaran man Christi Glieder kennet?\nSie ist von euch, ach, allzu weit.\nDie Herzen sollten liebreich sein,\nSo sind sie härter als ein Stein.",
+          "pt": "Vós que vos chamais pelo nome de Cristo,\nonde está a misericórdia\npela qual se reconhecem os membros de Cristo?\nAh, ela está demasiado longe de vós.\nOs corações deveriam ser amorosos,\nmas são mais duros que uma pedra.",
+          "en": "You who call yourselves by Christ's name,\nwhere is the mercy\nby which Christ's members are recognised?\nAh, it is all too far from you.\nHearts should be full of love,\nyet they are harder than a stone."
+        },
+        {
+          "title": "Wir hören zwar, was selbst die Liebe spricht",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O sacerdote e o levita da narrativa são apresentados como imagens da indiferença, aplicadas à própria comunidade cristã.",
+          "listen": "Acompanhe as imagens da porta, das lágrimas e do óleo e vinho.",
+          "de": "Wir hören zwar, was selbst die Liebe spricht:\nDie mit Barmherzigkeit den Nächsten hier umfangen\nDie sollen vor Gericht\nBarmherzigkeit erlangen.\nJedoch, wir achten solches nicht!\nWir hören noch des Nächsten Seufzer an!\nEr klopft an unser Herz; doch wirds nicht aufgetan!\nWir sehen zwar sein Händeringen,\nSein Auge, das von Tränen fleußt;\nDoch lässt das Herz sich nicht zur Liebe zwingen.\nDer Priester und Levit,\nDer hier zur Seite tritt,\nSind ja ein Bild liebloser Christen;\nSie tun, als wenn sie nichts von fremdem Elend wüssten,\nSie gießen weder Öl noch Wein\nIns Nächsten Wunden ein.",
+          "pt": "Ouvimos, de fato, o que o próprio amor diz:\naqueles que aqui acolhem o próximo com misericórdia\nhão de alcançar misericórdia\nperante o juízo.\nContudo, não atentamos para isso!\nOuvimos até os suspiros do próximo!\nEle bate à porta de nosso coração, mas ela não se abre!\nVemos suas mãos torcidas de aflição,\nseu olho banhado de lágrimas;\ncontudo, o coração não se deixa constranger ao amor.\nO sacerdote e o levita,\nque aqui passam ao largo,\nsão uma imagem de cristãos sem amor;\nfazem como se nada soubessem da miséria alheia,\nnão derramam óleo nem vinho\nnas feridas do próximo.",
+          "en": "We indeed hear what love itself says:\nthose who here embrace their neighbour with mercy\nshall obtain mercy\nbefore judgment.\nYet we pay no heed to this!\nWe even hear our neighbour's sighs!\nHe knocks at our heart, yet it is not opened!\nWe see him wringing his hands,\nhis eye flowing with tears;\nyet the heart will not be compelled to love.\nThe priest and Levite,\nwho pass by here,\nare indeed an image of unloving Christians;\nthey act as though they knew nothing of another's misery,\nthey pour neither oil nor wine\ninto their neighbour's wounds."
+        },
+        {
+          "title": "Nur durch Lieb und durch Erbarmen",
+          "form": "Ária",
+          "voices": "Contralto, duas flautas traversas e contínuo",
+          "analysis": "Os motivos das flautas acompanham a expressão de compaixão e a imagem do coração samaritano.",
+          "listen": "Escute os movimentos descendentes dos sopros.",
+          "de": "Nur durch Lieb und durch Erbarmen\nWerden wir Gott selber gleich.\nSamaritergleiche Herzen\nLassen fremden Schmerz sich schmerzen\nUnd sind an Erbarmung reich.",
+          "pt": "Somente pelo amor e pela misericórdia\nnos tornamos semelhantes ao próprio Deus.\nCorações semelhantes ao do samaritano\nsentem como sua a dor alheia\ne são ricos em misericórdia.",
+          "en": "Only through love and mercy\ndo we become like God himself.\nHearts like the Samaritan's\nfeel another's pain as their own\nand are rich in mercy."
+        },
+        {
+          "title": "Ach, schmelze doch durch deinen Liebesstrahl",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A imagem do coração frio que deve derreter conduz à oração por compaixão universal.",
+          "listen": "Observe a enumeração de amigo, inimigo, gentio e cristão.",
+          "de": "Ach, schmelze doch durch deinen Liebesstrahl\nDes kalten Herzens Stahl,\nDass ich die wahre Christenliebe,\nMein Heiland, täglich übe,\nDass meines Nächsten Wehe,\nEr sei auch, wer er ist,\nFreund oder Feind, Heid oder Christ,\nMir als mein eignes Leid zu Herzen allzeit gehe!\nMein Herz sei liebreich, sanft und mild,\nSo wird in mir verklärt dein Ebenbild.",
+          "pt": "Ah, derrete pelo raio de teu amor\no aço do coração frio,\npara que pratique diariamente, meu Salvador,\no verdadeiro amor cristão,\npara que a dor de meu próximo,\nseja ele quem for,\namigo ou inimigo, gentio ou cristão,\nsempre me toque o coração como minha própria dor!\nQue meu coração seja amoroso, manso e bondoso;\nassim tua imagem resplandecerá em mim.",
+          "en": "Ah, melt with the ray of your love\nthe steel of my cold heart,\nthat I may practise true Christian love,\nmy Saviour, daily,\nthat my neighbour's pain,\nwhoever he may be,\nfriend or enemy, Gentile or Christian,\nmay always touch my heart like my own suffering!\nMay my heart be loving, gentle and kind;\nthen your image will shine in me."
+        },
+        {
+          "title": "Händen, die sich nicht verschließen",
+          "form": "Dueto",
+          "voices": "Soprano, baixo, flautas, oboés, violinos e contínuo",
+          "analysis": "A escrita imitativa reúne a imagem das mãos abertas, dos olhos compassivos e dos corações amorosos.",
+          "listen": "Acompanhe a alternância de motivos entre as vozes e o conjunto.",
+          "de": "Händen, die sich nicht verschließen,\nWird der Himmel aufgetan.\nAugen, die mitleidend fließen,\nSieht der Heiland gnädig an.\nHerzen, die nach Liebe streben,\nWill Gott selbst sein Herze geben.",
+          "pt": "Às mãos que não se fecham\no céu será aberto.\nAos olhos que derramam lágrimas de compaixão\no Salvador contempla com graça.\nAos corações que buscam o amor\no próprio Deus quer dar seu coração.",
+          "en": "To hands that do not close themselves,\nheaven will be opened.\nEyes that flow with compassion\nthe Saviour looks upon graciously.\nTo hearts that strive for love,\nGod himself wishes to give his heart."
+        },
+        {
+          "title": "Ertöt uns durch dein Güte",
+          "form": "Coral",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A estrofe final pede a renovação do ser humano pela graça.",
+          "listen": "Observe a reunião das quatro vozes e a conclusão coletiva.",
+          "de": "Ertöt uns durch dein Güte,\nErweck uns durch dein Gnad!\nDen alten Menschen kränke,\nDass der neu' leben mag\nWohl hier auf dieser Erden,\nDen Sinn und all Begehrden\nUnd Gdanken habn zu dir.",
+          "pt": "Mortifica-nos por tua bondade,\ndesperta-nos por tua graça!\nEnfraquece o velho homem,\npara que o novo possa viver\nbem aqui nesta terra,\nvoltando a mente, todos os desejos\ne pensamentos para ti.",
+          "en": "Mortify us through your goodness,\nawaken us through your grace!\nWeaken the old self,\nthat the new may live\nwell here on this earth,\nwith mind and all desires\nand thoughts turned towards you."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — John Butt",
+          "description": "Referência oficial de concerto; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-164"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/164.html"
+        },
+        {
+          "title": "Netherlands Bach Society — John Butt — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-164"
+        },
+        {
+          "title": "Vídeo oficial",
+          "url": "https://www.youtube.com/watch?v=EjzvkC0FuMY"
+        }
+      ]
+    }
+  }
+]
