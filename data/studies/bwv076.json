@@ -1,0 +1,224 @@
+[
+  {
+    "id": 76,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/76.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contextualização",
+        "url": "https://bachipedia.org/werke/bwv-76-die-himmel-erzaehlen-die-ehre-gottes/"
+      }
+    ],
+    "study": {
+      "subtitle": "Os céus proclamam a glória de Deus · Leipzig, 1723",
+      "facts": [
+        [
+          "Primeira execução",
+          "06/06/1723"
+        ],
+        [
+          "Movimentos",
+          "14 (7 + 7)"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Salmo 19:2,4 (numeração alemã); Martin Luther"
+        ],
+        [
+          "Ocasião",
+          "2º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Da proclamação da criação ao amor vivido.",
+      "overview": [
+        "A segunda cantata dominical de Bach em Leipzig apresenta a glória de Deus na criação e o convite à comunidade. A segunda parte concentra-se na fidelidade e no amor fraternal.",
+        "A sinfonia de oboé d’amore e viola da gamba reaparece, reelaborada, na sonata para órgão BWV 528."
+      ],
+      "highlight": "Compare a abertura coral com a sinfonia da segunda parte e os dois corais sobre a melodia do hino de Luther.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 6 de junho de 1723. A divisão em duas partes corresponde à organização em torno da pregação."
+        ],
+        [
+          "Bíblia",
+          "Salmo 19:1,3 em muitas Bíblias portuguesas; Lucas 14:16–24; 1 João 3:16–18; Salmo 67 no hino de Luther. A referência ao Salmo 12 na ficha de Bischof parece ser lapso, pois o texto inicial corresponde ao Salmo 19 e Bachipedia confirma essa identificação."
+        ],
+        [
+          "Forma",
+          "Parte I: coro, recitativo, ária, recitativo, ária, recitativo, coral. Parte II: sinfonia, recitativo, ária, recitativo, ária, recitativo, coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, trompete, oboés, oboé d’amore, violino solo, cordas, viola da gamba e contínuo."
+        ],
+        [
+          "Escuta",
+          "Observe a ampliação do coro inicial e o contraste com os timbres íntimos do oboé d’amore e da viola da gamba. Compare os dois corais e BWV 528/1."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Die Himmel erzählen die Ehre Gottes",
+          "form": "Coro — parte I",
+          "voices": "SATB, trompete, oboés, cordas e contínuo",
+          "analysis": "O texto do salmo é desenvolvido com escrita coral e contraponto festivo.",
+          "listen": "Observe o motivo vocal e a participação do trompete.",
+          "de": "Die Himmel erzählen die Ehre Gottes, und die Feste verkündiget seiner Hände Werk.\nEs ist keine Sprache noch Rede, da man nicht ihre Stimme höre.",
+          "pt": "Os céus proclamam a glória de Deus, e o firmamento anuncia a obra de suas mãos.\nNão há língua nem discurso em que não se ouça sua voz.",
+          "en": "The heavens proclaim the glory of God, and the firmament announces the work of his hands.\nThere is no language or speech in which their voice is not heard."
+        },
+        {
+          "title": "So lässt sich Gott nicht unbezeuget",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A criação é interpretada como testemunho divino que culmina no convite ao banquete.",
+          "listen": "Escute a transição para Auf, kommt.",
+          "de": "So lässt sich Gott nicht unbezeuget!\nNatur und Gnade redt alle Menschen an:\nDies alles hat ja Gott getan,\nDass sich die Himmel regen\nUnd Geist und Körper sich bewegen.\nGott selbst hat sich zu euch geneiget\nUnd ruft durch Boten ohne Zahl:\nAuf, kommt zu meinem Liebesmahl!",
+          "pt": "Assim Deus não se deixa sem testemunho!\nNatureza e graça falam a todos os homens:\nDeus fez tudo isto,\npara que os céus se movam\ne espírito e corpo se movimentem.\nO próprio Deus se inclinou para vós\ne chama por incontáveis mensageiros:\nerguei-vos, vinde ao meu banquete de amor!",
+          "en": "Thus God does not leave himself without witness!\nNature and grace address all people:\nGod has done all this,\nso that the heavens move\nand spirit and body stir.\nGod himself has inclined towards you\nand calls through countless messengers:\nrise, come to my feast of love!"
+        },
+        {
+          "title": "Hört, ihr Völker, Gottes Stimme",
+          "form": "Ária",
+          "voices": "Soprano, violino solo e contínuo",
+          "analysis": "A linha solista acompanha o convite universal à escuta.",
+          "listen": "Siga o diálogo da voz e do violino.",
+          "de": "Hört, ihr Völker, Gottes Stimme,\nEilt zu seinem Gnadenthron!\nAller Dinge Grund und Ende\nIst sein eingeborner Sohn:\nDass sich alles zu ihm wende.",
+          "pt": "Ouvi, povos, a voz de Deus,\napressai-vos ao seu trono de graça!\nPrincípio e fim de todas as coisas\né seu Filho unigênito:\nque tudo se volte para ele.",
+          "en": "Hear, you peoples, God's voice,\nhasten to his throne of grace!\nThe ground and end of all things\nis his only-begotten Son:\nlet all things turn towards him."
+        },
+        {
+          "title": "Wer aber hört",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A pergunta inicial contrasta a universalidade do convite com a recusa humana.",
+          "listen": "Observe a crítica dirigida também aos cristãos.",
+          "de": "Wer aber hört,\nDa sich der größte Haufen\nZu andern Göttern kehrt?\nDer ältste Götze eigner Lust\nBeherrscht der Menschen Brust.\nDie Weisen brüten Torheit aus,\nUnd Belial sitzt wohl in Gottes Haus,\nWeil auch die Christen selbst von Christo laufen.",
+          "pt": "Mas quem ouve,\nquando a maior multidão\nse volta para outros deuses?\nO mais antigo ídolo do próprio prazer\ndomina o peito humano.\nOs sábios engendram insensatez,\ne Belial chega a sentar-se na casa de Deus,\npois os próprios cristãos fogem de Cristo.",
+          "en": "But who listens,\nwhen the greater multitude\nturns to other gods?\nThe oldest idol of selfish pleasure\nrules the human breast.\nThe wise hatch folly,\nand Belial even sits in God's house,\nsince Christians themselves flee from Christ."
+        },
+        {
+          "title": "Fahr hin, abgöttische Zunft!",
+          "form": "Ária",
+          "voices": "Baixo, trompete, cordas e contínuo",
+          "analysis": "O trompete reforça a resolução da voz. A rejeição da idolatria pertence ao horizonte confessional do libreto.",
+          "listen": "Perceba o contraste entre a palavra de rejeição e a afirmação de Cristo.",
+          "de": "Fahr hin, abgöttische Zunft!\nSollt sich die Welt gleich verkehren,\nWill ich doch Christum verehren,\nEr ist das Licht der Vernunft.",
+          "pt": "Vai-te, companhia idólatra!\nAinda que o mundo se desvie,\nquero, porém, venerar Cristo;\nele é a luz da razão.",
+          "en": "Away, idolatrous company!\nEven if the world turns astray,\nI will still honour Christ;\nhe is the light of reason."
+        },
+        {
+          "title": "Du hast uns, Herr, von allen Straßen",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A oração recorda o chamado e a iluminação recebida.",
+          "listen": "Observe a preparação do coral.",
+          "de": "Du hast uns, Herr, von allen Straßen\nZu dir geruft\nAls wir im Finsternis der Heiden saßen,\nUnd, wie das Licht die Luft\nBelebet und erquickt,\nUns auch erleuchtet und belebet,\nJa mit dir selbst gespeiset und getränket\nUnd deinen Geist geschenket,\nDer stets in unserm Geiste schwebet.\nDrum sei dir dies Gebet demütigst zugeschickt:",
+          "pt": "Tu nos chamaste, Senhor, de todos os caminhos\npara junto de ti,\nquando estávamos nas trevas dos gentios,\ne, assim como a luz\nvivifica e revigora o ar,\ntambém nos iluminaste e vivificaste,\nsim, alimentaste-nos e deste-nos de beber de ti mesmo,\ne concedeste teu Espírito,\nque sempre paira em nosso espírito.\nPor isso esta oração te seja humildemente enviada:",
+          "en": "You called us, Lord, from every road\nto yourself,\nwhen we sat in the darkness of the Gentiles,\nand, as light\nenlivens and refreshes the air,\nyou also illuminated and enlivened us,\nindeed fed us and gave us drink of yourself,\nand granted your Spirit,\nwho always hovers within our spirit.\nTherefore may this prayer be humbly sent to you:"
+        },
+        {
+          "title": "Es woll uns Gott genädig sein",
+          "form": "Coral elaborado",
+          "voices": "SATB, trompete, cordas e contínuo",
+          "analysis": "O hino de Luther encerra a primeira parte em oração pela bênção.",
+          "listen": "Reconheça a melodia que retornará no final.",
+          "de": "Es woll uns Gott genädig sein\nUnd seinen Segen geben;\nSein Antlitz uns mit hellem Schein\nErleucht zum ewgen Leben,\nDass wir erkennen seine Werk,\nUnd was ihm lieb auf Erden,\nUnd Jesus Christus' Heil und Stärk\nBekannt den Heiden werden\nUnd sie zu Gott bekehren!",
+          "pt": "Que Deus nos seja misericordioso\ne nos conceda sua bênção;\nsua face nos ilumine com claro esplendor\npara a vida eterna,\npara que reconheçamos suas obras\ne o que lhe é amado na terra,\ne que a salvação e força de Jesus Cristo\nse tornem conhecidas dos gentios\ne os convertam a Deus!",
+          "en": "May God be gracious to us\nand grant us his blessing;\nmay his face illuminate us with bright radiance\nfor eternal life,\nthat we may recognise his works\nand what is dear to him on earth,\nand that Jesus Christ's salvation and strength\nmay become known to the Gentiles\nand turn them towards God!"
+        },
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental — parte II",
+          "voices": "Oboé d’amore, viola da gamba e contínuo",
+          "analysis": "A escrita em trio combina dois timbres contrastantes; o material foi reelaborado em BWV 528/1.",
+          "listen": "Compare as duas linhas e as mudanças de andamento.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Gott segne noch die treue Schar",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, cordas, viola da gamba e contínuo",
+          "analysis": "A oração pela comunidade relaciona fé, amor e santidade.",
+          "listen": "Observe o contraste da bênção com o conflito.",
+          "de": "Gott segne noch die treue Schar,\nDamit sie seine Ehre\nDurch Glauben, Liebe, Heiligkeit\nErweise und vermehre.\nSie ist der Himmel auf der Erden\nUnd muss durch steten Streit\nMit Hass und mit Gefahr\nIn dieser Welt gereinigt werden.",
+          "pt": "Que Deus ainda abençoe a multidão fiel,\npara que ela manifeste e aumente sua honra\npela fé, pelo amor e pela santidade.\nEla é o céu na terra\ne deve, por luta constante,\ncom ódio e perigo,\nser purificada neste mundo.",
+          "en": "May God still bless the faithful company,\nso that it may show and increase his honour\nthrough faith, love and holiness.\nIt is heaven upon earth\nand must through constant struggle,\namid hatred and danger,\nbe purified in this world."
+        },
+        {
+          "title": "Hasse nur, hasse mich recht",
+          "form": "Ária",
+          "voices": "Tenor, viola da gamba e contínuo",
+          "analysis": "A resolução do fiel diante da hostilidade recebe uma textura de câmara.",
+          "listen": "Escute a relação rítmica da gamba e da voz.",
+          "de": "Hasse nur, hasse mich recht,\nFeindlichs Geschlecht!\nChristum gläubig zu umfassen,\nWill ich alle Freude lassen.",
+          "pt": "Odeia-me, odeia-me quanto quiseres,\ngeração hostil!\nPara abraçar Cristo com fé,\nquero abandonar toda alegria.",
+          "en": "Hate me, hate me thoroughly,\nhostile generation!\nTo embrace Christ in faith,\nI will relinquish every joy."
+        },
+        {
+          "title": "Ich fühle schon im Geist",
+          "form": "Recitativo",
+          "voices": "Contralto, viola da gamba e contínuo",
+          "analysis": "A experiência do amor de Cristo prepara o chamado ao amor fraternal.",
+          "listen": "Observe a passagem do eu para o nós.",
+          "de": "Ich fühle schon im Geist,\nWie Christus mir\nDer Liebe Süßigkeit erweist\nUnd mich mit Manna speist,\nDamit sich unter uns allhier\nDie brüderliche Treue\nStets stärke und verneue.",
+          "pt": "Já sinto em espírito\ncomo Cristo me manifesta\na doçura do amor\ne me alimenta com maná,\npara que entre nós, aqui,\na fidelidade fraternal\nsempre se fortaleça e renove.",
+          "en": "I already feel in spirit\nhow Christ shows me\nthe sweetness of love\nand feeds me with manna,\nso that among us here\nbrotherly faithfulness\nmay always strengthen and renew itself."
+        },
+        {
+          "title": "Liebt, ihr Christen, in der Tat!",
+          "form": "Ária",
+          "voices": "Contralto, oboé d’amore, viola da gamba e contínuo",
+          "analysis": "O trio instrumental acompanha o imperativo de amar por ações.",
+          "listen": "Reconheça os timbres da sinfonia.",
+          "de": "Liebt, ihr Christen, in der Tat!\nJesus stirbet für die Brüder,\nUnd sie sterben für sich wieder,\nWeil er sich verbunden hat.",
+          "pt": "Amai, cristãos, por meio de ações!\nJesus morre pelos irmãos,\ne eles, por sua vez, morrem uns pelos outros,\npois ele se uniu a eles.",
+          "en": "Love in deed, you Christians!\nJesus dies for the brethren,\nand they in turn die for one another,\nbecause he has bound himself to them."
+        },
+        {
+          "title": "So soll die Christenheit",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A comunidade é chamada a manifestar o amor que louva.",
+          "listen": "Observe a retomada da imagem dos céus.",
+          "de": "So soll die Christenheit\nDie Liebe Gottes preisen\nUnd sie an sich erweisen:\nBis in die Ewigkeit\nDie Himmel frommer Seelen\nGott und sein Lob erzählen.",
+          "pt": "Assim a cristandade deve\nlouvar o amor de Deus\ne manifestá-lo em si:\npara que até a eternidade\nos céus das almas piedosas\nproclamem Deus e seu louvor.",
+          "en": "Thus Christendom shall\npraise God's love\nand show it in itself:\nso that into eternity\nthe heavens of devout souls\nproclaim God and his praise."
+        },
+        {
+          "title": "Es danke, Gott, und lobe dich",
+          "form": "Coral elaborado",
+          "voices": "SATB, trompete, cordas e contínuo",
+          "analysis": "A música do primeiro coral retorna com a estrofe de louvor e bênção trinitária.",
+          "listen": "Compare as duas conclusões.",
+          "de": "Es danke, Gott, und lobe dich\nDas Volk in guten Taten;\nDas Land bringt Frucht und bessert sich,\nDein Wort ist wohlgeraten.\nUns segne Vater und der Sohn,\nUns segne Gott, der Heilge Geist,\nDem alle Welt die Ehre tu,\nFür ihm sich fürchte allermeist\nUnd sprech von Herzen: Amen.",
+          "pt": "Que o povo, ó Deus, te agradeça e louve\ncom boas ações;\na terra produz fruto e melhora,\ntua Palavra prospera.\nAbençoem-nos o Pai e o Filho,\nabençoe-nos Deus, o Espírito Santo,\na quem todo o mundo renda honra,\ntema acima de tudo\ne diga de coração: amém.",
+          "en": "May the people, O God, thank and praise you\nin good deeds;\nthe land bears fruit and improves,\nyour word has prospered.\nMay the Father and Son bless us,\nmay God the Holy Spirit bless us,\nwhom all the world shall honour,\nfear above all,\nand say from the heart: Amen."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung — Renate Steinmann e Lea Scherer",
+          "description": "Concerto integral de 24/05/2024, Trogen; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-76-die-himmel-erzaehlen-die-ehre-gottes/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/76.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contextualização",
+          "url": "https://bachipedia.org/werke/bwv-76-die-himmel-erzaehlen-die-ehre-gottes/"
+        }
+      ]
+    }
+  }
+]
