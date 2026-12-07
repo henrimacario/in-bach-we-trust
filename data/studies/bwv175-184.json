@@ -1,0 +1,296 @@
+[
+  {
+    "id": 175,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/175.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-175-er-rufet-seinen-schafen-mit-namen-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Ele chama suas ovelhas pelo nome · Leipzig, 1725",
+      "facts": [
+        [
+          "Primeira execução",
+          "22/05/1725"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Christiane Mariane von Ziegler; João 10:3,6; Johann Rist"
+        ],
+        [
+          "Ocasião",
+          "Terceiro dia de Pentecostes"
+        ]
+      ],
+      "overview_title": "Reconhecer a voz do Pastor.",
+      "overview": [
+        "A cantata organiza a relação entre ouvir, reconhecer e seguir Cristo. O recitativo inicial apresenta a palavra evangélica, e a imagem pastoral é reforçada por três flautas doces.",
+        "A variedade tímbrica é decisiva: flautas doces na primeira ária, violoncelo piccolo na quarta peça e dois trompetes na sexta. O coro aparece apenas no coral conclusivo."
+      ],
+      "sections": [
+        [
+          "1. História",
+          "Executada em Leipzig em 22 de maio de 1725, terceiro dia de Pentecostes. Integra as cantatas de Ziegler; a ária de tenor reutiliza música da BWV 173a."
+        ],
+        [
+          "2. Bíblia",
+          "João 10:3 e 6 são citados diretamente. A imagem dos pastos verdes evoca o Salmo 23, e a estrela da manhã relaciona a Palavra à orientação espiritual."
+        ],
+        [
+          "3. Forma",
+          "Recitativo, ária, recitativo, ária, recitativo em duas vozes, ária e coral. Traduções editoriais próprias do texto histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "Contralto, tenor, baixo, SATB, dois trompetes, três flautas doces, cordas, violoncelo piccolo e contínuo."
+        ],
+        [
+          "5. Escuta",
+          "Compare a suavidade das flautas doces com a energia dos trompetes e a escrita solista do violoncelo piccolo. Observe o contraste entre ouvir e não compreender."
+        ]
+      ],
+      "highlight": "Acompanhe a transformação tímbrica das flautas doces aos trompetes e a oração final ao Espírito.",
+      "movements": [
+        {
+          "title": "Er rufet seinen Schafen mit Namen",
+          "form": "Recitativo",
+          "voices": "Tenor, três flautas doces e contínuo",
+          "analysis": "A citação evangélica recebe acompanhamento pastoral, introduzindo o tema do chamado pessoal.",
+          "listen": "Ouça o conjunto de três flautas doces.",
+          "de": "Er rufet seinen Schafen mit Namen und führet sie hinaus.",
+          "pt": "Ele chama suas ovelhas pelo nome e as conduz para fora.",
+          "en": "He calls his sheep by name and leads them out."
+        },
+        {
+          "title": "Komm, leite mich",
+          "form": "Ária",
+          "voices": "Contralto, três flautas doces e contínuo",
+          "analysis": "As flautas estabelecem o ambiente pastoral da súplica por direção, enquanto a voz manifesta saudade do pastor.",
+          "listen": "Siga o entrelaçamento das flautas e as frases curtas do contralto.",
+          "de": "Komm, leite mich,\nEs sehnet sich\nMein Geist auf grüner Weide!\nMein Herze schmacht,\nÄchzt Tag und Nacht,\nMein Hirte, meine Freude.",
+          "pt": "Vem, guia-me,\nmeu espírito anseia\npor pastos verdes!\nMeu coração desfalece,\ngeme dia e noite,\nmeu pastor, minha alegria.",
+          "en": "Come, guide me,\nmy spirit longs\nfor green pasture!\nMy heart languishes,\ngroans day and night,\nmy shepherd, my joy."
+        },
+        {
+          "title": "Wo find ich dich?",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "As perguntas e exclamações expressam a busca pelo pastor ausente.",
+          "listen": "Observe a passagem da pergunta à imagem da manhã desejada.",
+          "de": "Wo find ich dich?\nAch, wo bist du verborgen?\nO! Zeige dich mir bald!\nIch sehne mich.\nBrich an, erwünschter Morgen!",
+          "pt": "Onde te encontro?\nAh, onde estás oculto?\nOh, mostra-te logo a mim!\nEstou cheio de saudade.\nRai, manhã desejada!",
+          "en": "Where do I find you?\nAh, where are you hidden?\nO show yourself to me soon!\nI long for you.\nDawn, long-desired morning!"
+        },
+        {
+          "title": "Es dünket mich, ich seh dich kommen",
+          "form": "Ária",
+          "voices": "Tenor, violoncelo piccolo solo e contínuo",
+          "analysis": "O instrumento solista dialoga com a voz no reconhecimento do pastor; a peça adapta material da BWV 173a.",
+          "listen": "Escute a mobilidade do violoncelo piccolo e a afirmação de reconhecimento da voz.",
+          "de": "Es dünket mich, ich seh dich kommen,\nDu gehst zur rechten Türe ein.\nDu wirst im Glauben aufgenommen\nUnd musst der wahre Hirte sein.\nIch kenne deine holde Stimme,\nDie voller Lieb und Sanftmut ist,\nDass ich im Geist darob ergrimme,\nWer zweifelt, dass du Heiland seist.",
+          "pt": "Parece-me que te vejo chegar,\nentras pela porta certa.\nÉs recebido na fé\ne deves ser o verdadeiro pastor.\nConheço tua voz amável,\ncheia de amor e mansidão,\nde modo que em meu espírito me indigno\ncom quem duvida de que sejas o Salvador.",
+          "en": "It seems to me that I see you coming,\nyou enter by the proper door.\nYou are received in faith\nand must be the true shepherd.\nI know your gracious voice,\nwhich is full of love and gentleness,\nso that in spirit I am indignant\nat whoever doubts that you are the Saviour."
+        },
+        {
+          "title": "Sie vernahmen aber nicht",
+          "form": "Recitativo",
+          "voices": "Contralto, baixo, cordas e contínuo",
+          "analysis": "O contralto apresenta a incompreensão narrada no evangelho; o baixo aplica a advertência à capacidade humana de escutar.",
+          "listen": "Distinga a citação bíblica da reflexão acompanhada.",
+          "de": "[Alt]\nSie vernahmen aber nicht, was es war, das er zu ihnen gesaget hatte.\n[Bass]\nAch ja! Wir Menschen sind oftmals den Tauben zu vergleichen:\nWenn die verblendete Vernunft nicht weiß, was er gesaget hatte.\nO! Törin, merke doch, wenn Jesus mit dir spricht,\nDass es zu deinem Heil geschicht.",
+          "pt": "[Contralto]\nEles, porém, não compreenderam o que ele lhes havia dito.\n[Baixo]\nAh, sim! Nós, seres humanos, muitas vezes nos assemelhamos aos surdos:\nquando a razão cegada não sabe o que ele havia dito.\nÓ insensata, atenta quando Jesus te fala,\npois isso acontece para tua salvação.",
+          "en": "[Alto]\nBut they did not understand what it was that he had said to them.\n[Bass]\nAh yes! We human beings can often be compared to the deaf:\nwhen blinded reason does not know what he had said.\nO foolish one, take heed when Jesus speaks to you,\nfor it happens for your salvation."
+        },
+        {
+          "title": "Öffnet euch, ihr beiden Ohren",
+          "form": "Ária",
+          "voices": "Baixo, dois trompetes e contínuo",
+          "analysis": "O brilho dos trompetes destaca o chamado à escuta e a proclamação da vitória de Cristo.",
+          "listen": "Observe o contraste de timbre com as primeiras peças pastorais.",
+          "de": "Öffnet euch, ihr beiden Ohren,\nJesus hat euch zugeschworen,\nDass er Teufel, Tod erlegt.\nGnade, Gnüge, volles Leben\nWill er allen Christen geben,\nWer ihm folgt, sein Kreuz nachträgt.",
+          "pt": "Abri-vos, ambos os ouvidos,\nJesus vos jurou\nque abateu o diabo e a morte.\nGraça, contentamento, plenitude de vida\nquer conceder a todos os cristãos,\na quem o segue e leva sua cruz após ele.",
+          "en": "Open, you two ears,\nJesus has sworn to you\nthat he has laid low the devil and death.\nGrace, sufficiency, fullness of life\nhe wishes to grant to all Christians,\nto whoever follows him and bears his cross after him."
+        },
+        {
+          "title": "Nun, werter Geist, ich folg dir",
+          "form": "Coral",
+          "voices": "SATB, três flautas doces, cordas e contínuo",
+          "analysis": "A estrofe de Rist torna comunitária a oração por uma vida orientada pelo Espírito; a volta das flautas estabelece relação com o início.",
+          "listen": "Ouça o retorno das flautas doces e os dois aleluias.",
+          "de": "Nun, werter Geist, ich folg dir;\nHilf, dass ich suche für und für\nNach deinem Wort ein ander Leben,\nDas du mir willt aus Gnaden geben.\nDein Wort ist ja der Morgenstern,\nDer herrlich leuchtet nah und fern.\nDrum will ich, die mich anders lehren,\nIn Ewigkeit, mein Gott, nicht hören.\nAlleluja, alleluja!",
+          "pt": "Agora, precioso Espírito, eu te sigo;\najuda-me a buscar continuamente,\nsegundo tua Palavra, outra vida,\nque por graça me queres conceder.\nTua Palavra é a estrela da manhã,\nque brilha gloriosamente perto e longe.\nPor isso não quero, meu Deus, por toda a eternidade,\nouvir aqueles que me ensinam de outro modo.\nAleluia, aleluia!",
+          "en": "Now, dear Spirit, I follow you;\nhelp me to seek continually,\naccording to your word, another life,\nwhich you wish to grant me out of grace.\nYour word is the morning star,\nwhich shines gloriously near and far.\nTherefore, my God, I will never\nlisten to those who teach me otherwise.\nHallelujah, hallelujah!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Concerto e contextualização na página oficial Bachipedia; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-175-er-rufet-seinen-schafen-mit-namen-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/175.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-175-er-rufet-seinen-schafen-mit-namen-3/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 184,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://webdocs.cs.ualberta.ca/~wfb/cantatas/184.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-184-erwuenschtes-freudenlicht-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Desejada luz da alegria · Leipzig, 1724",
+      "facts": [
+        [
+          "Primeira execução",
+          "30/05/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Anarg von Widerfels"
+        ],
+        [
+          "Ocasião",
+          "Terceiro dia de Pentecostes"
+        ]
+      ],
+      "overview_title": "A alegria do rebanho conduzido pelo Bom Pastor.",
+      "overview": [
+        "A figura do pastor associa a celebração de Pentecostes à presença de Cristo, à Palavra e à proteção do rebanho. A cantata adapta música de uma obra de homenagem do período de Köthen, cujo modelo não se preservou integralmente.",
+        "As flautas da abertura e o caráter de dança do dueto ajudam a construir a imagem pastoral. O coro final transforma a alegria em oração comunitária."
+      ],
+      "sections": [
+        [
+          "1. História",
+          "Executada em Leipzig em 30 de maio de 1724. A reutilização de música secular de Köthen explica parte de sua linguagem de dança; o movimento final também foi reaproveitado na BWV 213, em 1733."
+        ],
+        [
+          "2. Bíblia",
+          "João 10:1–10 é o evangelho da ocasião. O vale escuro e o cajado remetem ao Salmo 23. As figuras de Judá e Davi evocam a tradição messiânica."
+        ],
+        [
+          "3. Forma",
+          "Recitativo acompanhado, dueto, recitativo, ária, coral e coro. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "Soprano, contralto, tenor, coro SATB, duas flautas traversas, cordas e contínuo; violino solo na quarta peça."
+        ],
+        [
+          "5. Escuta",
+          "Acompanhe a passagem da longa proclamação inicial ao dueto. Compare a imagem do pastor com a BWV 175 e a música final com BWV 213."
+        ]
+      ],
+      "highlight": "Escute as flautas no primeiro recitativo e o caráter de dança do dueto e do coro final.",
+      "movements": [
+        {
+          "title": "Erwünschtes Freudenlicht",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, duas flautas traversas e contínuo",
+          "analysis": "A declamação extensa é iluminada por figuras das flautas, que associam a nova aliança à imagem da luz e do pastor.",
+          "listen": "Perceba a continuidade instrumental em torno das mudanças de imagem do texto.",
+          "de": "Erwünschtes Freudenlicht,\nDas mit dem neuen Bund anbricht\nDurch Jesum, unsern Hirten!\nWir, die wir sonst in Todes Tälern irrten,\nEmpfinden reichlich nun,\nWie Gott zu uns den längst erwünschten Hirten sendet,\nDer unsre Seele speist\nUnd unsern Gang durch Wort und Geist\nZum rechten Wege wendet.\nWir, sein erwähltes Volk, empfinden seine Kraft;\nIn seiner Hand allein ist, was uns Labsal schafft,\nWas unser Herze kräftig stärket.\nEr liebt uns, seine Herde,\nDie seinen Trost und Beistand merket.\nEr ziehet sie vom Eitlen, von der Erde,\nAuf ihn zu schauen\nUnd jederzeit auf seine Huld zu trauen.\nO Hirte, so sich vor die Herde gibt,\nDer bis ins Grab und bis in Tod sie liebt!\nSein Arm kann denen Feinden wehren,\nSein Sorgen kann uns Schafe geistlich nähren,\nJa, kömmt die Zeit, durchs finstre Tal zu gehen,\nSo hilft und tröstet uns sein sanfter Stab.\nDrum folgen wir mit Freuden bis ins Grab.\nAuf! Eilt zu ihm, verklärt vor ihm zu stehen.",
+          "pt": "Desejada luz da alegria,\nque irrompe com a nova aliança\npor Jesus, nosso pastor!\nNós, que antes errávamos nos vales da morte,\nsentimos agora abundantemente\ncomo Deus nos envia o pastor há tanto desejado,\nque alimenta nossa alma\ne dirige nossos passos, pela Palavra e pelo Espírito,\npara o caminho reto.\nNós, seu povo escolhido, sentimos seu poder;\nsomente em sua mão está o que nos proporciona refrigério,\no que fortalece poderosamente nosso coração.\nEle nos ama, seu rebanho,\nque reconhece seu consolo e amparo.\nEle o afasta da vaidade e da terra,\npara contemplá-lo\ne confiar a todo tempo em seu favor.\nÓ pastor que se entrega pelo rebanho,\nque o ama até o sepulcro e a morte!\nSeu braço pode repelir os inimigos,\nseu cuidado pode nutrir espiritualmente a nós, ovelhas;\nsim, quando vier o tempo de atravessar o vale escuro,\nseu suave cajado nos socorrerá e consolará.\nPor isso o seguimos com alegria até o sepulcro.\nErguei-vos! Apressai-vos a ele, para diante dele estardes glorificados.",
+          "en": "Longed-for light of joy,\nwhich dawns with the new covenant\nthrough Jesus, our shepherd!\nWe who formerly wandered in valleys of death\nnow experience abundantly\nhow God sends us the long-desired shepherd,\nwho nourishes our soul\nand directs our steps through word and Spirit\nonto the right path.\nWe, his chosen people, experience his power;\nin his hand alone is what brings us refreshment,\nwhat powerfully strengthens our heart.\nHe loves us, his flock,\nwhich recognises his comfort and support.\nHe draws it away from vanity and earth,\nto look upon him\nand trust at all times in his favour.\nO shepherd who gives himself for the flock,\nwho loves it even unto the grave and death!\nHis arm can repel the enemies,\nhis care can nourish us sheep spiritually;\nindeed, when the time comes to pass through the dark valley,\nhis gentle staff will help and comfort us.\nTherefore we follow him joyfully to the grave.\nRise! Hasten to him, to stand glorified before him."
+        },
+        {
+          "title": "Gesegnete Christen, glückselige Herde",
+          "form": "Dueto",
+          "voices": "Soprano, contralto, duas flautas traversas, cordas e contínuo",
+          "analysis": "O caráter dançante da música sustenta o convite à gratidão; as duas vozes compartilham a expressão do rebanho feliz.",
+          "listen": "Siga os motivos partilhados entre as vozes.",
+          "de": "Gesegnete Christen, glückselige Herde,\nKommt, stellt euch bei Jesu mit Dankbarkeit ein!\nVerachtet das Locken der schmeichlenden Erde,\nDass euer Vergnügen vollkommen kann sein!",
+          "pt": "Cristãos abençoados, rebanho bem-aventurado,\nvinde, apresentai-vos diante de Jesus com gratidão!\nDesprezai a sedução da terra lisonjeira,\npara que vossa alegria possa ser perfeita!",
+          "en": "Blessed Christians, happy flock,\ncome, appear before Jesus with gratitude!\nDespise the enticements of the flattering earth,\nso that your delight may be complete!"
+        },
+        {
+          "title": "So freuet euch, ihr auserwählten Seelen!",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A alegria é fundamentada na vitória de Cristo, figurada pelo herói de Judá e por Davi.",
+          "listen": "Observe o percurso das imagens de combate à esperança da alegria celestial.",
+          "de": "So freuet euch, ihr auserwählten Seelen!\nDie Freude gründet sich in Jesu Herz.\nDies Labsal kann kein Mensch erzählen.\nDie Freude steigt auch unterwärts\nZu denen, die in Sündenbanden lagen,\nDie hat der Held aus Juda schon zuschlagen.\nEin David steht uns bei.\nEin Heldenarm macht uns von Feinden frei.\nWenn Gott mit Kraft die Herde schützt,\nWenn er im Zorn auf ihre Feinde blitzt,\nWenn er den bittern Kreuzestod\nVor sie nicht scheuet,\nSo trifft sie ferner keine Not,\nSo lebet sie in ihrem Gott erfreuet.\nHier schmecket sie die edle Weide\nUnd hoffet dort vollkommne Himmelsfreude.",
+          "pt": "Alegrai-vos, pois, almas escolhidas!\nA alegria tem seu fundamento no coração de Jesus.\nNenhum homem pode descrever esse refrigério.\nA alegria desce também\nàqueles que jaziam nas cadeias do pecado,\nque o herói de Judá já despedaçou.\nUm Davi está ao nosso lado.\nUm braço heroico nos livra dos inimigos.\nQuando Deus protege o rebanho com poder,\nquando em sua ira fulmina seus inimigos,\nquando não receia por ele\na amarga morte de cruz,\nentão nenhuma outra aflição o atingirá,\ne assim vive alegre em seu Deus.\nAqui experimenta o nobre pasto\ne lá espera a perfeita alegria celestial.",
+          "en": "Rejoice, then, you chosen souls!\nJoy is founded in Jesus' heart.\nNo human can describe this refreshment.\nJoy also descends\nupon those who lay in bonds of sin,\nwhich the hero of Judah has already broken.\nA David stands beside us.\nA heroic arm frees us from enemies.\nWhen God protects the flock with power,\nwhen in anger he flashes against its enemies,\nwhen he does not shrink for its sake\nfrom the bitter death of the cross,\nthen no further distress will strike it,\nand thus it lives rejoicing in its God.\nHere it tastes the noble pasture\nand hopes there for perfect heavenly joy."
+        },
+        {
+          "title": "Glück und Segen sind bereit",
+          "form": "Ária",
+          "voices": "Tenor, violino solo e contínuo",
+          "analysis": "A textura de câmara traduz a expectativa da bênção destinada à comunidade consagrada.",
+          "listen": "Escute a linha independente do violino.",
+          "de": "Glück und Segen sind bereit,\nDie geweihte Schar zu krönen.\nJesus bringt die güldne Zeit,\nWelche sich zu ihm gewöhnen.",
+          "pt": "Felicidade e bênção estão preparadas\npara coroar a multidão consagrada.\nJesus traz o tempo de ouro\npara aqueles que se achegam a ele.",
+          "en": "Happiness and blessing stand ready\nto crown the consecrated company.\nJesus brings the golden age\nto those who accustom themselves to him."
+        },
+        {
+          "title": "Herr, ich hoff je, du werdest die",
+          "form": "Coral",
+          "voices": "SATB, flautas, cordas e contínuo",
+          "analysis": "A estrofe de Widerfels formula a confiança dos que acolhem a Palavra e encerra com uma oração diante da morte.",
+          "listen": "Observe a simplicidade da harmonização antes do coro final.",
+          "de": "Herr, ich hoff je, du werdest die\nIn keiner Not verlassen,\nDie dein Wort recht als treue Knecht\nIm Herzn und Glauben fassen;\nGibst ihn' bereit die Seligkeit\nUnd lässt sie nicht verderben.\nO Herr, durch dich bitt ich, lass mich\nFröhlich und willig sterben.",
+          "pt": "Senhor, espero sempre que não abandones\nem aflição alguma\naqueles que, como servos fiéis,\nacolhem tua Palavra no coração e na fé;\nconcedes-lhes prontamente a salvação\ne não permites que pereçam.\nÓ Senhor, por ti rogo: permite-me\nmorrer alegre e voluntariamente.",
+          "en": "Lord, I always hope you will not abandon\nin any distress\nthose who, as faithful servants,\nembrace your word in heart and faith;\nyou readily grant them salvation\nand do not let them perish.\nO Lord, through you I pray: let me\ndie joyfully and willingly."
+        },
+        {
+          "title": "Guter Hirte, Trost der Deinen",
+          "form": "Coro",
+          "voices": "SATB, duas flautas traversas, cordas e contínuo",
+          "analysis": "A conclusão de caráter dançante converte a alegria em oração pela Palavra e pelo amparo divino.",
+          "listen": "Compare o movimento rítmico com o dueto da segunda peça.",
+          "de": "Guter Hirte, Trost der Deinen,\nLass uns nur dein heilig Wort!\nLass dein gnädig Antlitz scheinen,\nBleibe unser Gott und Hort,\nDer durch allmachtsvolle Hände\nUnsern Gang zum Leben wende!",
+          "pt": "Bom pastor, consolo dos teus,\nconserva-nos somente tua santa Palavra!\nFaze brilhar tua face misericordiosa,\npermanece nosso Deus e refúgio,\nque com mãos onipotentes\nconduz nossos passos à vida!",
+          "en": "Good shepherd, comfort of your own,\nlet us retain your holy word!\nLet your gracious countenance shine,\nremain our God and refuge,\nwho with almighty hands\nturns our steps towards life!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Concerto e contextualização na página oficial Bachipedia; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-184-erwuenschtes-freudenlicht-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://webdocs.cs.ualberta.ca/~wfb/cantatas/184.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-184-erwuenschtes-freudenlicht-3/"
+        }
+      ]
+    }
+  }
+]
