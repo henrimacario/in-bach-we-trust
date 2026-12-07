@@ -1,0 +1,138 @@
+[
+  {
+    "id": 131,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/131.html"
+      },
+      {
+        "title": "All of Bach — contexto e concerto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-131"
+      }
+    ],
+    "study": {
+      "subtitle": "Das profundezas clamo a ti, Senhor",
+      "facts": [
+        [
+          "Datação",
+          "1707–1708, Mühlhausen; estreia não documentada"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Salmo 130 e duas estrofes de Bartholomäus Ringwaldt (1588)"
+        ],
+        [
+          "Ocasião",
+          "Desconhecida; possível culto penitencial"
+        ]
+      ],
+      "overview_title": "Da súplica à esperança da redenção",
+      "overview": [
+        "A obra pertence ao período inicial da produção vocal de Bach. Seus cinco movimentos encadeados, sem recitativos, alternam coros e peças solísticas com coral.",
+        "O autógrafo registra a solicitação de Georg Christian Eilmar. Uma possível relação com o incêndio de Mühlhausen é hipótese, não fato estabelecido."
+      ],
+      "highlight": "Observe a simetria de três coros e duas peças solísticas com coral, em torno da espera expressa no terceiro movimento.",
+      "sections": [
+        [
+          "História",
+          "Composta em Mühlhausen por solicitação de Eilmar. Datação aproximada de 1707–1708."
+        ],
+        [
+          "Bíblia",
+          "Salmo 130:1–8; o coral menciona Davi e Manassés, associados à penitência."
+        ],
+        [
+          "Forma",
+          "Coro, arioso e coral, coro, ária e coral, coro."
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, oboé, fagote, violino, duas violas e contínuo; a realização instrumental pode variar conforme a edição e a interpretação."
+        ],
+        [
+          "Relações musicais",
+          "A fuga final relaciona-se à peça organística BWV 131a/Anh. II 42, cuja autoria e datação permanecem incertas."
+        ],
+        [
+          "Escuta",
+          "Compare a súplica inicial, o centro de esperança e a conclusão fugal."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Aus der Tiefen rufe ich, Herr, zu dir",
+          "form": "Coro",
+          "voices": "SATB, oboé, fagote, violino, duas violas e contínuo",
+          "analysis": "A descida melódica associada às profundezas estabelece a súplica penitencial. O movimento passa da abertura lenta para uma seção de maior atividade contrapontística.",
+          "listen": "Observe o desenho descendente e o contraste entre as seções.",
+          "de": "Aus der Tiefen rufe ich, Herr, zu dir.\nHerr, höre meine Stimme, lass deine Ohren merken auf die Stimme meines Flehens!",
+          "pt": "Das profundezas clamo a ti, Senhor.\nSenhor, ouve minha voz; estejam teus ouvidos atentos à voz de minha súplica!",
+          "en": "From the depths I cry to you, Lord.\nLord, hear my voice; let your ears attend to the sound of my pleading!"
+        },
+        {
+          "title": "So du willst, Herr, Sünde zurechnen",
+          "form": "Arioso e coral",
+          "voices": "Baixo, soprano, oboé e contínuo",
+          "analysis": "O baixo apresenta os versículos do salmo, enquanto a soprano canta a estrofe penitencial de Ringwaldt. O coral oferece uma interpretação cristológica do perdão.",
+          "listen": "Escute alternadamente a declamação do baixo, a melodia coral e o oboé.",
+          "de": "So du willst, Herr, Sünde zurechnen, Herr, wer wird bestehen?\nErbarm dich mein in solcher Last,\nNimm sie aus meinem Herzen,\nDieweil du sie gebüßet hast\nAm Holz mit Todesschmerzen,\nDenn bei dir ist die Vergebung, dass man dich fürchte.\nAuf dass ich nicht mit großem Weh\nIn meinen Sünden untergeh,\nNoch ewiglich verzage.",
+          "pt": "Se quiseres, Senhor, levar em conta o pecado, Senhor, quem subsistirá?\nCompadece-te de mim sob tamanho fardo,\nretira-o de meu coração,\npois tu o expiaste\nno madeiro, com dores de morte.\nPois contigo está o perdão, para que sejas temido.\nPara que eu não pereça, em grande aflição,\nem meus pecados,\nnem desespere eternamente.",
+          "en": "If you, Lord, take account of sin, Lord, who shall stand?\nHave mercy on me beneath such a burden,\nremove it from my heart,\nfor you have atoned for it\non the tree in the pains of death.\nFor with you is forgiveness, so that you may be feared.\nSo that I may not perish in great sorrow\nin my sins,\nnor despair eternally."
+        },
+        {
+          "title": "Ich harre des Herrn",
+          "form": "Coro",
+          "voices": "SATB, oboé, fagote, violino, duas violas e contínuo",
+          "analysis": "O centro formal da obra desloca a atenção do pecado para a esperança na palavra divina. A insistência do texto de espera encontra desenvolvimento contrapontístico.",
+          "listen": "Observe a repetição das declarações de esperança e sua expansão pelas vozes.",
+          "de": "Ich harre des Herrn, meine Seele harret, und ich hoffe auf sein Wort.",
+          "pt": "Espero pelo Senhor, minha alma espera, e confio em sua palavra.",
+          "en": "I await the Lord, my soul waits, and I place my hope in his word."
+        },
+        {
+          "title": "Meine Seele wartet auf den Herrn",
+          "form": "Ária e coral",
+          "voices": "Tenor, contralto e contínuo",
+          "analysis": "A espera do tenor é prolongada musicalmente; o contralto apresenta outra estrofe de Ringwaldt, na qual o penitente pede purificação. As duas perspectivas são simultâneas.",
+          "listen": "Siga a extensão da palavra wartet e a linha do coral.",
+          "de": "Meine Seele wartet auf den Herrn von einer Morgenwache bis zu der andern.\nUnd weil ich denn in meinem Sinn,\nWie ich zuvor geklaget,\nAuch ein betrübter Sünder bin,\nDen sein Gewissen naget,\nUnd wollte gern im Blute dein\nVon Sünden abgewaschen sein\nWie David und Manasse.",
+          "pt": "Minha alma espera pelo Senhor, de uma vigília da manhã à outra.\nE porque em meu íntimo,\ncomo antes lamentei,\ntambém sou um pecador aflito,\na quem a consciência atormenta,\ne de bom grado desejaria, em teu sangue,\nser lavado dos pecados,\ncomo Davi e Manassés.",
+          "en": "My soul awaits the Lord from one morning watch to the next.\nAnd since in my heart,\nas I lamented before,\nI too am an afflicted sinner,\nwhose conscience gnaws at him,\nand would gladly in your blood\nbe washed of sins,\nlike David and Manasseh."
+        },
+        {
+          "title": "Israel hoffe auf den Herrn",
+          "form": "Coro",
+          "voices": "SATB, oboé, fagote, violino, duas violas e contínuo",
+          "analysis": "A súplica individual converte-se em exortação coletiva. A fuga conclusiva desenvolve a promessa de redenção do salmo.",
+          "listen": "Distinga as entradas do tema fugal sobre a promessa de libertação.",
+          "de": "Israel hoffe auf den Herrn; denn bei dem Herrn ist die Gnade und viel Erlösung bei ihm.\nUnd er wird Israel erlösen aus allen seinen Sünden.",
+          "pt": "Israel espere pelo Senhor, pois junto do Senhor há graça e abundante redenção.\nE ele redimirá Israel de todos os seus pecados.",
+          "en": "Let Israel hope in the Lord, for with the Lord there is grace and abundant redemption.\nAnd he shall redeem Israel from all its sins."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Oostkerk, Middelburg, 16/05/2015; publicação 03/06/2016. Reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-131"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/131.html"
+        },
+        {
+          "title": "All of Bach — contexto e concerto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-131"
+        }
+      ]
+    }
+  }
+]
