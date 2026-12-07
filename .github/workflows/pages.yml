@@ -17,7 +17,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validar compilação e importação editorial
-        run: python3 -m unittest discover -s tests -p test_editorial.py -v
+        run: |
+          python3 -m unittest discover -s tests -p test_editorial.py -v
+          python3 -m unittest test_audit_libretti -v
       - name: Restaurar gravação original
         run: cat media/original-part-* > media/bwv140-1.ogg
       - name: Preparar site e verificar mídias
