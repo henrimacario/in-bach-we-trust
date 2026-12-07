@@ -1,0 +1,183 @@
+[
+  {
+    "id": 182,
+    "status": "draft",
+    "mood": "Acolhimento e seguimento",
+    "video": [
+      "dc8nT_dHCjk",
+      "J. S. Bach-Stiftung"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=dc8nT_dHCjk",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e formação",
+        "url": "https://webdocs.cs.ualberta.ca/~wfb/cantatas/182.html"
+      },
+      {
+        "title": "All of Bach — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-182"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — vídeo integral",
+        "url": "https://www.youtube.com/watch?v=dc8nT_dHCjk"
+      }
+    ],
+    "study": {
+      "subtitle": "Rei celestial, sê bem-vindo · Weimar, 1714",
+      "facts": [
+        [
+          "Primeira execução",
+          "25/03/1714"
+        ],
+        [
+          "Movimentos",
+          "8"
+        ],
+        [
+          "Libreto",
+          "Provavelmente Salomo Franck; Salmo 40; Paul Stockmann"
+        ],
+        [
+          "Ocasião",
+          "Domingo de Ramos"
+        ]
+      ],
+      "overview_title": "O Rei entra em Jerusalém e é acolhido pelo coração.",
+      "overview": [
+        "A entrada de Jesus em Jerusalém é transposta para a interioridade do cristão: acolher Cristo significa segui-lo também no sofrimento.",
+        "A sonata inicial introduz uma procissão de caráter delicado. A sequência de três árias explora o amor de Cristo, a entrega do fiel e a perseverança, antes do coral e do coro final."
+      ],
+      "highlight": "Compare a entrada instrumental com o convite coletivo do último coro.",
+      "sections": [
+        [
+          "1. História",
+          "Executada em Weimar em 25 de março de 1714, Domingo de Ramos, no início do período de Bach como Konzertmeister. A obra foi retomada em Leipzig com adaptações."
+        ],
+        [
+          "2. Bíblia",
+          "Mateus 21:1–9 fornece a imagem da entrada em Jerusalém; Salmo 40:7–8 na numeração corrente (40:8–9 na alemã) fundamenta o recitativo; Hebreus 10:5–10 associa o salmo ao sacrifício de Cristo."
+        ],
+        [
+          "3. Forma",
+          "Sonata, coro, recitativo, três árias, coral e coro. A sonata é instrumental; os sete movimentos vocais recebem traduções editoriais próprias."
+        ],
+        [
+          "4. Instrumentação",
+          "Flauta doce, violino concertante e cordas, incluindo duas violas, violoncelo e contínuo na formação de Weimar; contralto, tenor, baixo e SATB. A formação varia nas revisões."
+        ],
+        [
+          "5. Escuta",
+          "Observe a alternância de texturas delicadas e mais plenas, a flauta doce na ária de contralto e a escrita coral do penúltimo movimento. Compare a BWV 159, que utiliza o mesmo hino de Stockmann."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sonata",
+          "form": "Sonata instrumental",
+          "voices": "Flauta doce, violino concertante, violino ripieno, duas violas, violoncelo e contínuo",
+          "analysis": "A combinação do ritmo pontuado com os instrumentos solistas sugere uma entrada cerimonial íntima.",
+          "listen": "Escute o diálogo entre flauta e violino sobre o acompanhamento.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Himmelskönig, sei willkommen",
+          "form": "Coro",
+          "voices": "SATB, flauta doce, violino, duas violas, violoncelo e contínuo",
+          "analysis": "O acolhimento do Rei é construído por entradas imitativas e contrastes entre as frases.",
+          "listen": "Perceba a repetição do convite Komm herein.",
+          "de": "Himmelskönig, sei willkommen,\nLass auch uns dein Zion sein!\nKomm herein,\nDu hast uns das Herz genommen.",
+          "pt": "Rei celestial, sê bem-vindo,\npermite que também sejamos tua Sião!\nEntra,\nconquistaste nosso coração.",
+          "en": "King of heaven, welcome,\nlet us too be your Zion!\nCome in,\nyou have won our hearts."
+        },
+        {
+          "title": "Siehe, ich komme",
+          "form": "Recitativo",
+          "voices": "Baixo, violoncelo e contínuo",
+          "analysis": "A voz de baixo apresenta a disposição de Cristo para cumprir a vontade divina mediante a citação do salmo.",
+          "listen": "Distinga o caráter declamatório da passagem.",
+          "de": "Siehe, ich komme, im Buch ist von mir geschrieben; deinen Willen, mein Gott, tu ich gerne.",
+          "pt": "Eis que venho; no livro está escrito a meu respeito; tua vontade, meu Deus, cumpro de boa vontade.",
+          "en": "Behold, I come; in the book it is written of me; I gladly do your will, my God."
+        },
+        {
+          "title": "Starkes Lieben",
+          "form": "Ária",
+          "voices": "Baixo, violino, duas violas e contínuo",
+          "analysis": "A força do amor é vinculada à decisão de oferecer-se em sacrifício; a escrita de cordas dá amplitude à linha do baixo.",
+          "listen": "Observe a insistência da ideia inicial e a menção ao sangue.",
+          "de": "Starkes Lieben,\nDas dich, großer Gottessohn,\nVon dem Thron\nDeiner Herrlichkeit getrieben,\nDass du dich zum Heil der Welt\nAls ein Opfer vorgestellt,\nDass du dich mit Blut verschrieben.",
+          "pt": "Amor poderoso,\nque a ti, grande Filho de Deus,\ndo trono\nde tua glória impulsionou,\npara que, pela salvação do mundo,\nte apresentasses como sacrifício,\nassumindo o compromisso com teu sangue.",
+          "en": "Mighty love,\nwhich drove you, great Son of God,\nfrom the throne\nof your glory,\nso that for the salvation of the world\nyou offered yourself as a sacrifice,\npledging yourself with blood."
+        },
+        {
+          "title": "Leget euch dem Heiland unter",
+          "form": "Ária",
+          "voices": "Contralto, flauta doce solo e contínuo",
+          "analysis": "O diálogo entre voz e flauta doce acompanha a imagem de acolher o Salvador com o coração purificado.",
+          "listen": "Siga os desenhos da flauta em relação à voz.",
+          "de": "Leget euch dem Heiland unter,\nHerzen, die ihr christlich seid!\nTragt ein unbeflecktes Kleid\nEures Glaubens ihm entgegen,\nLeib und Leben und Vermögen\nSei dem König itzt geweiht.",
+          "pt": "Submetei-vos ao Salvador,\ncorações que sois cristãos!\nLevai ao seu encontro a veste imaculada\nde vossa fé;\ncorpo, vida e bens\nsejam agora consagrados ao Rei.",
+          "en": "Submit yourselves to the Saviour,\nyou hearts that are Christian!\nBring to meet him the spotless garment\nof your faith;\nbody, life and possessions\nbe consecrated now to the King."
+        },
+        {
+          "title": "Jesu, lass durch Wohl und Weh",
+          "form": "Ária",
+          "voices": "Tenor, violoncelo e contínuo",
+          "analysis": "A textura reduzida torna pessoal a decisão de acompanhar Cristo mesmo quando o mundo exige sua crucificação.",
+          "listen": "Observe o contraste entre a súplica e a palavra Kreuzige.",
+          "de": "Jesu, lass durch Wohl und Weh\nMich auch mit dir ziehen!\nSchreit die Welt nur \"Kreuzige!\",\nSo lass mich nicht fliehen,\nHerr, von deinem Kreuzpanier;\nKron und Palmen find ich hier.",
+          "pt": "Jesus, permite que, na alegria e na dor,\neu também caminhe contigo!\nAinda que o mundo grite: «Crucifica-o!»,\nnão me deixes fugir,\nSenhor, do estandarte de tua cruz;\naqui encontro coroa e palmas.",
+          "en": "Jesus, let me through joy and sorrow\ntravel with you too!\nThough the world cry, \"Crucify!\",\ndo not let me flee,\nLord, from the banner of your cross;\nhere I find crown and palms."
+        },
+        {
+          "title": "Jesu, deine Passion",
+          "form": "Coral",
+          "voices": "SATB, flauta doce, violino, duas violas, violoncelo e contínuo",
+          "analysis": "A elaboração contrapontística do hino permite que as frases do coral recebam preparação nas demais vozes.",
+          "listen": "Siga as frases da melodia coral e as entradas que as antecedem.",
+          "de": "Jesu, deine Passion\nIst mir lauter Freude,\nDeine Wunden, Kron und Hohn\nMeines Herzens Weide;\nMeine Seel auf Rosen geht,\nWenn ich dran gedenke,\nIn dem Himmel eine Stätt\nUns deswegen schenke.",
+          "pt": "Jesus, tua paixão\né para mim pura alegria;\ntuas feridas, coroa e escárnio\nsão alimento de meu coração;\nminha alma caminha sobre rosas\nquando me recordo disso;\nconcede-nos, por essa razão,\num lugar no céu.",
+          "en": "Jesus, your passion\nis pure joy to me;\nyour wounds, crown and mockery\nare nourishment for my heart;\nmy soul walks upon roses\nwhen I remember them;\nfor this reason grant us\na place in heaven."
+        },
+        {
+          "title": "So lasset uns gehen in Salem der Freuden",
+          "form": "Coro",
+          "voices": "SATB, flauta doce, violino, duas violas, violoncelo e contínuo",
+          "analysis": "A conclusão retoma o caráter de movimento e acolhimento da abertura, agora como convite coletivo para acompanhar o Rei.",
+          "listen": "Compare a pulsação e as entradas vocais com o segundo movimento.",
+          "de": "So lasset uns gehen in Salem der Freuden,\nBegleitet den König in Lieben und Leiden.\nEr gehet voran\nUnd öffnet die Bahn.",
+          "pt": "Vamos, pois, à Salém das alegrias,\nacompanhai o Rei no amor e no sofrimento.\nEle vai adiante\ne abre o caminho.",
+          "en": "Let us then go to the Salem of joys,\naccompany the King in love and suffering.\nHe goes before us\nand opens the way."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Vídeo integral oficial; reprodução incorporada ainda não testada.",
+          "url": "https://www.youtube.com/watch?v=dc8nT_dHCjk"
+        },
+        {
+          "performer": "Netherlands Bach Society — Johanna Soller",
+          "description": "Concerto e contexto na página oficial.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-182"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e formação",
+          "url": "https://webdocs.cs.ualberta.ca/~wfb/cantatas/182.html"
+        },
+        {
+          "title": "All of Bach — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-182"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — vídeo integral",
+          "url": "https://www.youtube.com/watch?v=dc8nT_dHCjk"
+        }
+      ]
+    }
+  }
+]
