@@ -1,0 +1,144 @@
+[
+  {
+    "id": 130,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/130.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/werke/bwv-130-herr-gott-dich-loben-alle-wir/"
+      }
+    ],
+    "study": {
+      "subtitle": "Senhor Deus, todos te louvamos",
+      "facts": [
+        [
+          "Primeira execução",
+          "29/09/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Paul Eber; paráfrases anônimas"
+        ],
+        [
+          "Ocasião",
+          "São Miguel e todos os anjos"
+        ]
+      ],
+      "overview_title": "Louvor e proteção divina",
+      "overview": [
+        "A cantata coral de 1724 apresenta o hino de Eber em uma formação festiva.",
+        "As duas árias contrastam pela instrumentação: metais e tímpanos na terceira peça, flauta na quinta."
+      ],
+      "highlight": "Compare as formações das duas árias e o retorno dos metais na conclusão.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 29 de setembro de 1724."
+        ],
+        [
+          "Bíblia",
+          "Apocalipse 12:7–12; Daniel 3 e 6; 2 Reis 2:11."
+        ],
+        [
+          "Forma",
+          "Seis movimentos, com duas estrofes do hino no coral final."
+        ],
+        [
+          "Instrumentação",
+          "SATB, quatro solistas, três trompetes, tímpanos, flauta traversa, três oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare as árias de baixo e tenor."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Herr Gott, dich loben alle wir",
+          "form": "Fantasia coral",
+          "voices": "SATB, três trompetes, tímpanos, três oboés, cordas e contínuo",
+          "analysis": "O hino de Paul Eber é tratado em contexto festivo.",
+          "listen": "Siga o coral no soprano e as intervenções dos metais.",
+          "de": "Herr Gott, dich loben alle wir\nUnd sollen billig danken dir\nFür dein Geschöpf der Engel schon,\nDie um dich schwebn um deinen Thron.",
+          "pt": "Senhor Deus, todos te louvamos\ne com razão devemos agradecer-te\npela criação dos anjos,\nque pairam ao redor de teu trono.",
+          "en": "Lord God, we all praise you\nand rightly should thank you\nfor your creation of the angels,\nwho hover around your throne."
+        },
+        {
+          "title": "Ihr heller Glanz und hohe Weisheit zeigt",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A reflexão apresenta os anjos como servidores e guardiões.",
+          "listen": "Observe a pergunta final.",
+          "de": "Ihr heller Glanz und hohe Weisheit zeigt,\nWie Gott sich zu uns Menschen neigt,\nDer solche Helden, solche Waffen\nVor uns geschaffen.\nSie ruhen ihm zu Ehren nicht;\nIhr ganzer Fleiß ist nur dahin gericht',\nDass sie, Herr Christe, um dich sein\nUnd um dein armes Häufelein:\nWie nötig ist doch diese Wacht\nBei Satans Grimm und Macht?",
+          "pt": "Seu claro esplendor e elevada sabedoria mostram\ncomo Deus se inclina para nós, homens,\ne criou para nós tais heróis e armas.\nNão repousam no serviço de sua honra;\ntodo seu empenho se dirige\na permanecer, Senhor Cristo, ao teu redor\ne ao redor de teu pequeno rebanho:\nquão necessária é essa guarda\ndiante da fúria e do poder de Satanás!",
+          "en": "Their bright splendour and lofty wisdom show\nhow God inclines towards us humans,\nwho created such heroes, such weapons\nfor us.\nThey do not rest in honouring him;\nall their diligence is directed\n towards surrounding you, Lord Christ,\nand your poor little flock:\nhow necessary is this watch\nin the face of Satan's fury and power!"
+        },
+        {
+          "title": "Der alte Drache brennt vor Neid",
+          "form": "Ária",
+          "voices": "Baixo, três trompetes, tímpanos e contínuo",
+          "analysis": "A formação incomum de metais e percussão distingue a ária.",
+          "listen": "Escute o contraste entre voz grave e trompetes.",
+          "de": "Der alte Drache brennt vor Neid\nUnd dichtet stets auf neues Leid,\nDass er das kleine Häuflein trennet.\nEr tilgte gern, was Gottes ist,\nBald braucht er List,\nWeil er nicht Rast noch Ruhe kennet.",
+          "pt": "O velho dragão arde de inveja\ne trama sempre nova aflição,\npara separar o pequeno rebanho.\nDe bom grado destruiria o que é de Deus,\nlogo emprega astúcia,\npois não conhece descanso nem repouso.",
+          "en": "The old dragon burns with envy\nand continually devises new suffering,\nthat he may divide the little flock.\nHe would gladly destroy what belongs to God,\nsoon he employs cunning,\nfor he knows neither rest nor repose."
+        },
+        {
+          "title": "Wohl aber uns, dass Tag und Nacht",
+          "form": "Recitativo em dueto",
+          "voices": "Soprano, tenor, cordas e contínuo",
+          "analysis": "As referências a Daniel e à fornalha de Babilônia ilustram a proteção divina.",
+          "listen": "Ouça a alternância das vozes.",
+          "de": "Wohl aber uns, dass Tag und Nacht\nDie Schar der Engel wacht,\nDes Satans Anschlag zu zerstören!\nEin Daniel, so unter Löwen sitzt,\nErfährt, wie ihn die Hand des Engels schützt.\nWenn dort die Glut\nIn Babels Ofen keinen Schaden tut,\nSo lassen Gläubige ein Danklied hören,\nSo stellt sich in Gefahr\nNoch itzt der Engel Hülfe dar.",
+          "pt": "Felizes nós, pois dia e noite\na multidão dos anjos vigia\npara destruir a trama de Satanás!\nDaniel, sentado entre leões,\nexperimenta como a mão do anjo o protege.\nQuando o fogo\nna fornalha de Babilônia não causa dano,\nos fiéis fazem ouvir um cântico de gratidão;\nassim, no perigo,\nainda hoje se manifesta o auxílio dos anjos.",
+          "en": "Blessed are we, for day and night\nthe host of angels watches\nto destroy Satan's scheme!\nDaniel, sitting among lions,\nexperiences how the angel's hand protects him.\nWhen the blaze\nin Babylon's furnace does no harm,\nthe faithful let a song of thanks be heard;\nthus in danger\nthe angels' aid appears even now."
+        },
+        {
+          "title": "Lass, o Fürst der Cherubinen",
+          "form": "Ária",
+          "voices": "Tenor, flauta traversa e contínuo",
+          "analysis": "A formação de câmara contrasta com os metais da ária anterior.",
+          "listen": "Distinga a linha da flauta da voz.",
+          "de": "Lass, o Fürst der Cherubinen,\nDieser Helden hohe Schar Immerdar\nDeine Gläubigen bedienen;\nDass sie auf Elias Wagen\nSie zu dir gen Himmel tragen.",
+          "pt": "Permite, ó Príncipe dos querubins,\nque a elevada multidão desses heróis\nsirva sempre teus fiéis;\npara que, no carro de Elias,\nos conduzam a ti, ao céu.",
+          "en": "Grant, O Prince of the cherubim,\nthat the lofty host of these heroes\nmay always serve your faithful;\nthat on Elijah's chariot\nthey may carry them to you in heaven."
+        },
+        {
+          "title": "Darum wir billig loben dich",
+          "form": "Coral",
+          "voices": "SATB, trompetes, tímpanos, oboés, cordas e contínuo",
+          "analysis": "Duas estrofes concluem o louvor com pedido de proteção.",
+          "listen": "Observe a volta da formação festiva.",
+          "de": "Darum wir billig loben dich\nUnd danken dir, Gott, ewiglich,\nWie auch der lieben Engel Schar\nDich preisen heut und immerdar.\nUnd bitten dich, wollst allezeit\nDieselben heißen sein bereit,\nZu schützen deine kleine Herd,\nSo hält dein göttlichs Wort in Wert.",
+          "pt": "Por isso com razão te louvamos\ne te agradecemos, Deus, eternamente,\nassim como a multidão dos queridos anjos\nte exalta hoje e sempre.\nE pedimos-te que a todo tempo\nlhes ordenes estar preparados\npara proteger teu pequeno rebanho,\nque estima tua Palavra divina.",
+          "en": "Therefore we rightly praise you\nand thank you, God, eternally,\nas also the host of dear angels\npraises you today and evermore.\nAnd we ask you that at all times\nyou bid them stand ready\nto protect your little flock,\nwhich holds your divine word dear."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página de concerto localizada; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-130-herr-gott-dich-loben-alle-wir/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/130.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/werke/bwv-130-herr-gott-dich-loben-alle-wir/"
+        }
+      ]
+    }
+  }
+]
