@@ -1,0 +1,144 @@
+[
+  {
+    "id": 28,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/28.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-28-gottlob-nun-geht-das-jahr-zu-ende-2/"
+      }
+    ],
+    "study": {
+      "subtitle": "Graças a Deus! O ano chega ao fim",
+      "facts": [
+        [
+          "Primeira execução",
+          "30/12/1725, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Erdmann Neumeister; Johann Gramann; Jeremias 32:41; Paul Eber"
+        ],
+        [
+          "Ocasião",
+          "Domingo após o Natal"
+        ]
+      ],
+      "overview_title": "Gratidão pelo passado, esperança pelo futuro",
+      "overview": [
+        "A cantata alterna reflexão pessoal e louvor comunitário ao término do ano. Sua abertura solística é incomum em comparação com muitas cantatas festivas.",
+        "A escrita de moteto do segundo movimento cria um contraste deliberado com a abertura concertante; os metais reforçam as partes vocais."
+      ],
+      "highlight": "Compare a ária inicial, o moteto coral e a oração final por um ano de paz.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 30 de dezembro de 1725."
+        ],
+        [
+          "Bíblia",
+          "Salmo 103; Jeremias 32:41; Lucas 2:33–40."
+        ],
+        [
+          "Forma",
+          "Ária, coro, recitativo e arioso, recitativo acompanhado, dueto e coral."
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, corneto, três trombones, dois oboés, taille, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Observe a alternância entre texturas solísticas e corais."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Gottlob! nun geht das Jahr zu Ende",
+          "form": "Ária",
+          "voices": "Soprano, dois oboés, taille, cordas e contínuo",
+          "analysis": "A abertura em ritmo ternário e o diálogo entre sopros e cordas convidam à gratidão retrospectiva.",
+          "listen": "Escute as respostas entre os grupos instrumentais.",
+          "de": "Gottlob! nun geht das Jahr zu Ende,\nDas neue rücket schon heran.\nGedenke, meine Seele, dran,\nWieviel dir deines Gottes Hände\nIm alten Jahre Guts getan!\nStimm ihm ein frohes Danklied an;\nSo wird er ferner dein gedenken\nUnd mehr zum neuen Jahre schenken.",
+          "pt": "Graças a Deus! O ano chega ao fim,\no novo já se aproxima.\nLembra-te, minha alma,\nde quanto bem as mãos de teu Deus\nte fizeram no ano que passou!\nEntoa-lhe um alegre canto de gratidão;\nassim ele continuará a lembrar-se de ti\ne concederá mais no novo ano.",
+          "en": "Praise God! The year is drawing to its close,\nthe new one is already approaching.\nRemember, my soul,\nhow much good the hands of your God\nhave done you in the past year!\nRaise to him a joyful song of thanks;\nthus he will continue to remember you\nand grant more in the new year."
+        },
+        {
+          "title": "Nun lob, mein Seel, den Herren",
+          "form": "Coro — moteto coral",
+          "voices": "SATB, corneto, três trombones, oboés, taille, cordas e contínuo",
+          "analysis": "O hino de Johann Gramann é tratado em contraponto de feição antiga, com instrumentos reforçando as vozes. Contrasta com a linguagem concertante da ária inicial.",
+          "listen": "Siga as frases do coral na soprano e as imitações das outras vozes.",
+          "de": "Nun lob, mein Seel, den Herren,\nWas in mir ist, den Namen sein!\nSein Wohltat tut er mehren,\nVergiß es nicht, o Herze mein!\nHat dir dein Sünd vergeben\nUnd heilt dein Schwachheit groß,\nErrett' dein armes Leben,\nNimmt dich in seinen Schoß.\nMit reichem Trost beschüttet,\nVerjüngt, dem Adler gleich.\nDer Kön'g schafft Recht, behütet,\nDie leid'n in seinem Reich.",
+          "pt": "Louva agora, minha alma, ao Senhor,\ne tudo em mim, ao seu nome!\nEle multiplica seus benefícios;\nnão os esqueças, meu coração!\nPerdoou teu pecado\ne cura tua grande fraqueza,\nsalva tua pobre vida,\nacolhe-te em seu seio.\nCobre-te de rico consolo,\nrejuvenesce-te como a águia.\nO Rei faz justiça e protege\nos que sofrem em seu reino.",
+          "en": "Now praise the Lord, my soul,\nand all within me, his name!\nHe multiplies his benefits;\ndo not forget them, my heart!\nHe has forgiven your sin\nand heals your great weakness,\nsaves your poor life,\ntakes you into his bosom.\nHe showers you with rich comfort,\nrenews your youth like the eagle's.\nThe King brings justice and protects\nthose who suffer in his kingdom."
+        },
+        {
+          "title": "So spricht der Herr",
+          "form": "Recitativo e arioso",
+          "voices": "Baixo e contínuo",
+          "analysis": "O baixo apresenta a promessa de Jeremias como palavra divina; o tratamento arioso destaca a solicitude de Deus.",
+          "listen": "Perceba a passagem da declamação à linha cantável.",
+          "de": "So spricht der Herr: Es soll mir eine Lust sein, dass ich ihnen Gutes tun soll, und ich will sie in diesem Lande pflanzen treulich, von ganzem Herzen und von ganzer Seele.",
+          "pt": "Assim diz o Senhor: será minha alegria fazer-lhes o bem, e eu os plantarei fielmente nesta terra, de todo o coração e de toda a alma.",
+          "en": "Thus says the Lord: it shall be my delight to do them good, and I shall plant them faithfully in this land, with all my heart and all my soul."
+        },
+        {
+          "title": "Gott ist ein Quell",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A repetição da expressão Gott ist organiza uma sucessão de imagens de bondade e graça. O acompanhamento de cordas amplia o caráter contemplativo.",
+          "listen": "Observe a estrutura paralela das primeiras quatro frases.",
+          "de": "Gott ist ein Quell, wo lauter Güte fleußt;\nGott ist ein Licht, wo lauter Gnade scheinet;\nGott ist ein Schatz, der lauter Segen heißt;\nGott ist ein Herr, der's treu und herzlich meinet.\nWer ihn im Glauben liebt, in Liebe kindlich ehrt,\nSein Wort von Herzen hört\nUnd sich von bösen Wegen kehrt,\nDem gibt er sich mit allen Gaben.\nWer Gott hat, der muss alles haben.",
+          "pt": "Deus é uma fonte de onde flui pura bondade;\nDeus é uma luz em que brilha pura graça;\nDeus é um tesouro que se chama pura bênção;\nDeus é um Senhor fiel e sincero.\nA quem o ama na fé e o honra com amor filial,\nouve sua palavra de coração\ne se afasta dos maus caminhos,\nele se dá com todos os seus dons.\nQuem tem Deus possui tudo.",
+          "en": "God is a spring from which pure goodness flows;\nGod is a light in which pure grace shines;\nGod is a treasure called pure blessing;\nGod is a Lord who is faithful and sincere.\nTo whoever loves him in faith and honours him with filial love,\nhears his word from the heart\nand turns from evil ways,\nhe gives himself with all his gifts.\nWhoever has God must have everything."
+        },
+        {
+          "title": "Gott hat uns im heurigen Jahre gesegnet",
+          "form": "Ária — dueto",
+          "voices": "Contralto, tenor e contínuo",
+          "analysis": "O diálogo entre as duas vozes une a memória das bênçãos à oração pelo ano vindouro. O contínuo oferece a base para a escrita imitativa.",
+          "listen": "Escute as entradas alternadas e as passagens em que as vozes se unem.",
+          "de": "Gott hat uns im heurigen Jahre gesegnet,\nDass Wohltun und Wohlsein einander begegnet.\nWir loben ihn herzlich und bitten darneben,\nEr woll auch ein glückliches neues Jahr geben.\nWir hoffens von seiner beharrlichen Güte\nUnd preisens im voraus mit dankbarm Gemüte.",
+          "pt": "Deus nos abençoou neste ano,\nde modo que benefícios e bem-estar se encontraram.\nNós o louvamos de coração e também pedimos\nque conceda um novo ano feliz.\nEsperamos isso de sua bondade constante\ne antecipadamente o louvamos com gratidão.",
+          "en": "God has blessed us in this year,\nso that beneficence and well-being have met.\nWe praise him heartily and also ask\nthat he grant a happy new year.\nWe hope for this from his steadfast goodness\nand praise him in advance with grateful hearts."
+        },
+        {
+          "title": "All solch dein Güt wir preisen",
+          "form": "Coral",
+          "voices": "SATB, corneto, três trombones, oboés, taille, cordas e contínuo",
+          "analysis": "A estrofe de Paul Eber conclui a cantata com uma oração coletiva por paz, proteção e sustento.",
+          "listen": "Compare a harmonização final com a textura elaborada do segundo movimento.",
+          "de": "All solch dein Güt wir preisen,\nVater ins Himmels Thron,\nDie du uns tust beweisen\nDurch Christum, deinen Sohn,\nUnd bitten ferner dich:\nGib uns ein friedsam Jahre,\nFür allem Leid bewahre\nUnd nähr uns mildiglich.",
+          "pt": "Louvamos toda essa tua bondade,\nPai no trono celestial,\nque nos demonstras\npor Cristo, teu Filho,\ne ainda te pedimos:\nconcede-nos um ano de paz,\nguarda-nos de todo sofrimento\ne sustenta-nos benignamente.",
+          "en": "We praise all this goodness of yours,\nFather on heaven's throne,\nwhich you show us\nthrough Christ, your Son,\nand we ask you further:\ngrant us a peaceful year,\npreserve us from all sorrow\nand sustain us graciously."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
+          "description": "Página oficial de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-28-gottlob-nun-geht-das-jahr-zu-ende-2/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/28.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-28-gottlob-nun-geht-das-jahr-zu-ende-2/"
+        }
+      ]
+    }
+  }
+]
