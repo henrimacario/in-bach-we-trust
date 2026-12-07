@@ -1,0 +1,168 @@
+[
+  {
+    "id": 106,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/106.html"
+      },
+      {
+        "title": "All of Bach — história, texto e concerto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-106"
+      }
+    ],
+    "study": {
+      "subtitle": "O tempo de Deus é o melhor de todos — Actus Tragicus",
+      "facts": [
+        [
+          "Datação",
+          "Provavelmente 1707–1708, Mühlhausen; estreia desconhecida"
+        ],
+        [
+          "Movimentos",
+          "Quatro grupos formais, aqui subdivididos em oito faixas"
+        ],
+        [
+          "Libreto",
+          "Compilador desconhecido; Bíblia, Martinho Lutero e Adam Reusner"
+        ],
+        [
+          "Ocasião",
+          "Culto fúnebre; destinatário não confirmado"
+        ]
+      ],
+      "overview_title": "Da mortalidade à esperança cristã",
+      "overview": [
+        "Uma das cantatas mais antigas preservadas de Bach, construída com citações bíblicas e estrofes de hinos. Sua formação instrumental distingue-se pelo uso de duas flautas doces e duas violas da gamba.",
+        "A estrutura põe em relação a inevitabilidade da morte e a promessa de Cristo. O título Actus Tragicus foi transmitido em cópia posterior à morte do compositor."
+      ],
+      "highlight": "Escute a sobreposição entre o coro sobre a mortalidade e a súplica da soprano, seguida pela promessa do paraíso.",
+      "sections": [
+        [
+          "História",
+          "Bischof indica 14/08/1707. A associação ao funeral de Tobias Lämmerhirt nessa data é hipotética; All of Bach mantém a primeira execução desconhecida."
+        ],
+        [
+          "Bíblia",
+          "Atos 17:28; Salmo 90:12; Isaías 38:1; Eclesiástico 14:18; Apocalipse 22:20; Salmo 31:5 (31:6 na numeração alemã); Lucas 23:43 e 46."
+        ],
+        [
+          "Forma",
+          "Sonatina; grupo 2a–2d; grupo 3a–3b; coro final. Oito subdivisões conforme a apresentação do concerto All of Bach."
+        ],
+        [
+          "Instrumentação",
+          "Soli SATB e coro SATB, duas flautas doces, duas violas da gamba e contínuo."
+        ],
+        [
+          "Texto",
+          "Segue a transcrição histórica de Bischof; a página All of Bach apresenta pequenas variantes textuais, por exemplo na conclusão da súplica da soprano."
+        ],
+        [
+          "Escuta",
+          "Compare os contrastes de formação, andamento e textura entre os grupos de movimentos."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sonatina",
+          "form": "Sonatina instrumental",
+          "voices": "Duas flautas doces, duas violas da gamba e contínuo",
+          "analysis": "A ausência de violinos e a combinação de flautas doces com gambas criam uma sonoridade intimista. Pequenas dissonâncias e resoluções dão à abertura um caráter contemplativo.",
+          "listen": "Escute os pequenos atritos entre as flautas e o movimento tranquilo das gambas.",
+          "de": "Instrumental — kein gesungener Text.",
+          "pt": "Instrumental — sem texto cantado.",
+          "en": "Instrumental — no sung text."
+        },
+        {
+          "title": "Gottes Zeit ist die allerbeste Zeit",
+          "form": "Coro",
+          "voices": "SATB, duas flautas doces, duas violas da gamba e contínuo",
+          "analysis": "A afirmação inicial sobre o tempo divino abre uma reflexão sobre a existência humana. As seções dedicadas à vida e à morte contrastam na pulsação e na textura.",
+          "listen": "Perceba a mudança de caráter quando o texto passa da vida à morte.",
+          "de": "Gottes Zeit ist die allerbeste Zeit.\nIn ihm leben, weben und sind wir, solange er will.\nIn ihm sterben wir zur rechten Zeit, wenn er will.",
+          "pt": "O tempo de Deus é o melhor de todos.\nNele vivemos, nos movemos e existimos enquanto ele quer.\nNele morremos no tempo certo, quando ele quer.",
+          "en": "God's time is the best of all.\nIn him we live, move and exist for as long as he wills.\nIn him we die at the appointed time, when he wills."
+        },
+        {
+          "title": "Ach, Herr, lehre uns bedenken",
+          "form": "Arioso",
+          "voices": "Tenor, duas flautas doces, duas violas da gamba e contínuo",
+          "analysis": "A oração do Salmo 90 transforma a certeza da mortalidade em pedido de sabedoria. O tenor introduz uma perspectiva individual.",
+          "listen": "Observe como a frase vocal se desenvolve sobre a sonoridade instrumental.",
+          "de": "Ach, Herr, lehre uns bedenken, dass wir sterben müssen, auf dass wir klug werden.",
+          "pt": "Ah, Senhor, ensina-nos a considerar que devemos morrer, para que adquiramos sabedoria.",
+          "en": "Ah, Lord, teach us to reflect that we must die, so that we may gain wisdom."
+        },
+        {
+          "title": "Bestelle dein Haus",
+          "form": "Ária",
+          "voices": "Baixo, duas flautas doces, duas violas da gamba e contínuo",
+          "analysis": "A advertência de Isaías é apresentada pela voz grave. A energia da escrita torna urgente a necessidade de preparar a própria casa.",
+          "listen": "Escute a articulação do baixo e o movimento dos instrumentos.",
+          "de": "Bestelle dein Haus; denn du wirst sterben und nicht lebendig bleiben.",
+          "pt": "Põe tua casa em ordem, pois morrerás e não continuarás vivo.",
+          "en": "Set your house in order, for you shall die and shall not remain alive."
+        },
+        {
+          "title": "Es ist der alte Bund",
+          "form": "Coro e arioso",
+          "voices": "SATB, soprano solista, duas flautas doces, duas violas da gamba e contínuo",
+          "analysis": "A sentença sobre a morte encontra a súplica pela vinda de Cristo. A sobreposição dos textos constitui a articulação central entre a mortalidade e a esperança da obra.",
+          "listen": "Distinga o contraponto coletivo da linha de soprano; escute especialmente o encerramento.",
+          "de": "Es ist der alte Bund: Mensch, du musst sterben!\nJa, komm, Herr Jesu, komm!",
+          "pt": "É a antiga aliança: ser humano, deves morrer!\nSim, vem, Senhor Jesus, vem!",
+          "en": "It is the old covenant: mortal, you must die!\nYes, come, Lord Jesus, come!"
+        },
+        {
+          "title": "In deine Hände",
+          "form": "Ária",
+          "voices": "Contralto, duas violas da gamba e contínuo",
+          "analysis": "A ausência das flautas concentra a escuta na oração do contralto. O Salmo 31, também retomado em Lucas 23:46, conduz à entrega confiante do espírito.",
+          "listen": "Acompanhe as linhas das gambas sob a voz.",
+          "de": "In deine Hände befehl ich meinen Geist; du hast mich erlöset, Herr, du getreuer Gott.",
+          "pt": "Em tuas mãos entrego meu espírito; tu me redimiste, Senhor, Deus fiel.",
+          "en": "Into your hands I entrust my spirit; you have redeemed me, Lord, faithful God."
+        },
+        {
+          "title": "Heute wirst du mit mir im Paradies sein",
+          "form": "Arioso e coral",
+          "voices": "Baixo, contralto, duas violas da gamba e contínuo",
+          "analysis": "A promessa de Cristo ao crucificado é cantada pelo baixo em contraponto com o coral de Lutero no contralto. A morte é interpretada à luz da promessa de vida.",
+          "listen": "Siga primeiro a promessa do baixo e depois a melodia coral do contralto.",
+          "de": "Heute wirst du mit mir im Paradies sein.\nMit Fried und Freud ich fahr dahin\nIn Gottes Willen,\nGetrost ist mir mein Herz und Sinn,\nSanft und stille.\nWie Gott mir verheißen hat:\nDer Tod ist mein Schlaf geworden.",
+          "pt": "Hoje estarás comigo no paraíso.\nCom paz e alegria parto\nsegundo a vontade de Deus;\nmeu coração e minha mente estão confiantes,\nserenos e tranquilos.\nComo Deus me prometeu:\na morte tornou-se meu sono.",
+          "en": "Today you shall be with me in paradise.\nWith peace and joy I depart\naccording to God's will;\nmy heart and mind are reassured,\ngentle and still.\nAs God has promised me:\ndeath has become my sleep."
+        },
+        {
+          "title": "Glorie, Lob, Ehr und Herrlichkeit",
+          "form": "Coro — coral conclusivo",
+          "voices": "SATB, duas flautas doces, duas violas da gamba e contínuo",
+          "analysis": "A estrofe de Adam Reusner encerra a obra com louvor trinitário. A expansão contrapontística final do Amém transforma a meditação fúnebre em afirmação de esperança.",
+          "listen": "Observe a retomada da formação instrumental completa e a elaboração final do Amém.",
+          "de": "Glorie, Lob, Ehr und Herrlichkeit\nSei dir, Gott Vater und Sohn bereit,\nDem heilgen Geist mit Namen!\nDie göttlich Kraft\nMach uns sieghaft\nDurch Jesum Christum, Amen.",
+          "pt": "Glória, louvor, honra e majestade\nsejam dados a ti, Deus Pai, e ao Filho,\ne ao Espírito Santo!\nQue o poder divino\nnos faça vitoriosos\npor Jesus Cristo. Amém.",
+          "en": "Glory, praise, honour and majesty\nbe offered to you, God the Father, and to the Son,\nand to the Holy Spirit!\nMay divine power\nmake us victorious\nthrough Jesus Christ. Amen."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Concerto na Oostkerk, Middelburg, gravado em 16/05/2015 e publicado em 04/03/2016. Reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-106"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/106.html"
+        },
+        {
+          "title": "All of Bach — história, texto e concerto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-106"
+        }
+      ]
+    }
+  }
+]
