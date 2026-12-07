@@ -1,0 +1,424 @@
+[
+  {
+    "id": 18,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/18.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Shunske Sato — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-18"
+      }
+    ],
+    "study": {
+      "subtitle": "Assim como a chuva e a neve descem do céu",
+      "facts": [
+        [
+          "Primeira execução",
+          "Weimar, c. 1713–1715; Leipzig, 13/02/1724"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Erdmann Neumeister (1711); Isaías 55:10–11; ladainha de tradição luterana; Lazarus Spengler (1524)"
+        ],
+        [
+          "Ocasião",
+          "Sexagésima"
+        ]
+      ],
+      "overview_title": "Assim como a chuva e a neve descem do céu",
+      "overview": [
+        "A imagem da chuva que fecunda a terra se relaciona à parábola do semeador. A peça central intercala reflexões solistas e ladainha coletiva.",
+        "Há versões de Weimar, sem flautas doces, e de Leipzig, com elas. O texto segue Bischof; a gravação de Sato utiliza a versão de Weimar. A ladainha contém linguagem polêmica contra turcos e o papado, própria de conflitos confessionais históricos, não endossada como juízo sobre comunidades atuais."
+      ],
+      "highlight": "Escute a sonoridade grave das quatro violas e a alternância entre tenor, baixo, soprano e resposta coletiva na terceira peça.",
+      "sections": [
+        [
+          "História",
+          "Há versões de Weimar, sem flautas doces, e de Leipzig, com elas. O texto segue Bischof; a gravação de Sato utiliza a versão de Weimar. A ladainha contém linguagem polêmica contra turcos e o papado, própria de conflitos confessionais históricos, não endossada como juízo sobre comunidades atuais."
+        ],
+        [
+          "Bíblia",
+          "Isaías 55:10–11; Lucas 8:4–15; Salmo 118:25."
+        ],
+        [
+          "Forma",
+          "Instrumental, Recitativo, Recitativo e ladainha, Ária, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, tenor, baixo, SATB, quatro violas, fagote, violoncelo e contínuo; duas flautas doces na versão de Leipzig."
+        ],
+        [
+          "Escuta",
+          "Escute a sonoridade grave das quatro violas e a alternância entre tenor, baixo, soprano e resposta coletiva na terceira peça."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental",
+          "voices": "Quatro violas, fagote, violoncelo e contínuo; flautas doces na versão de Leipzig",
+          "analysis": "A formação predominantemente grave caracteriza a abertura.",
+          "listen": "Distinga as linhas das violas.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Gleichwie der Regen und Schnee vom Himmel fällt",
+          "form": "Recitativo",
+          "voices": "Baixo, fagote e contínuo",
+          "analysis": "O texto de Isaías estabelece a comparação entre a Palavra e a chuva.",
+          "listen": "Observe a declamação da promessa.",
+          "de": "Gleichwie der Regen und Schnee vom Himmel fällt und nicht wieder dahin kommet, sondern feuchtet die Erde und macht sie fruchtbar und wachsend, dass sie gibt Samen zu säen und Brot zu essen: Also soll das Wort, so aus meinem Munde gehet, auch sein; es soll nicht wieder zu mir leer kommen, sondern tun, das mir gefället, und soll ihm gelingen, dazu ich's sende.",
+          "pt": "Assim como a chuva e a neve descem do céu e não voltam para lá, mas umedecem a terra e a tornam fértil e produtiva, para que dê semente ao semeador e pão para comer, assim será também a Palavra que sai de minha boca: não voltará vazia para mim, mas fará o que me agrada e prosperará naquilo para que a envio.",
+          "en": "Just as rain and snow fall from heaven and do not return there, but moisten the earth and make it fruitful and growing, so that it gives seed to sow and bread to eat, so shall the word be that goes out of my mouth: it shall not return to me empty, but do what pleases me and succeed in that for which I send it."
+        },
+        {
+          "title": "Mein Gott, hier wird mein Herze sein",
+          "form": "Recitativo e ladainha",
+          "voices": "Tenor, baixo, soprano e coro; violas, fagote e contínuo, flautas doces na versão de Leipzig",
+          "analysis": "A meditação sobre os tipos de solo é intercalada com petições e respostas da ladainha. A referência confessional do século XVI é preservada e contextualizada.",
+          "listen": "Observe as quatro respostas Erhör uns, lieber Herre Gott.",
+          "de": "[Tenor]\nMein Gott, hier wird mein Herze sein:\nIch öffne dir's in meines Jesu Namen;\nSo streue deinen Samen\nAls in ein gutes Land hinein.\nMein Gott, hier wird mein Herze sein:\nLass solches Frucht, und hundertfältig, bringen.\nO Herr, Herr, hilf! o Herr, lass wohlgelingen!\n[Litanei]\nDu wollest deinen Geist und Kraft zum Wortegeben\nErhör uns, lieber Herre Gott!\n[Bass]\nNur wehre, treuer Vater, wehre,\nDass mich und keinen Christen nicht\nDes Teufels Trug verkehre.\nSein Sinn ist ganz dahin gericht',\nUns deines Wortes zu berauben\nMit aller Seligkeit.\n[Litanei]\nDen Satan unter unsre Füße treten.\nErhör uns, lieber Herre Gott!\n[Tenor]\nAch! viel verleugnen Wort und Glauben\nUnd fallen ab wie faules Obst,\nWenn sie Verfolgung sollen leiden.\nSo stürzen sie in ewig Herzeleid,\nDa sie ein zeitlich Weh vermeiden.\n[Litanei]\nUnd uns für des Türken und des Papsts\ngrausamen Mord und Lästerungen,\nWüten und Toben väterlich behüten.\nErhör uns, lieber Herre Gott!\n[Bass]\nEin andrer sorgt nur für den Bauch;\nInzwischen wird der Seele ganz vergessen;\nDer Mammon auch\nHat vieler Herz besessen.\nSo kann das Wort zu keiner Kraft gelangen.\nUnd wieviel Seelen hält\nDie Wollust nicht gefangen?\nSo sehr verführet sie die Welt,\nDie Welt, die ihnen muss anstatt des Himmels stehen,\nDarüber sie vom Himmel irregehen.\n[Litanei]\nAlle Irrige und Verführte wiederbringen.\nErhör uns, lieber Herre Gott!",
+          "pt": "[Tenor]\nMeu Deus, aqui estará meu coração:\nabro-o a ti em nome de meu Jesus;\nespalha, pois, tua semente\ncomo em boa terra.\nMeu Deus, aqui estará meu coração:\npermite que produza fruto, e a cem por um.\nÓ Senhor, Senhor, socorre! Ó Senhor, concede prosperidade!\n[Ladainha]\nQueiras conceder teu Espírito e poder à Palavra.\nOuve-nos, amado Senhor Deus!\n[Baixo]\nImpede, Pai fiel, impede\nque a fraude do diabo\ndesvie a mim ou a qualquer cristão.\nSeu intento está inteiramente voltado\na privar-nos de tua Palavra\ne de toda bem-aventurança.\n[Ladainha]\nEsmaga Satanás debaixo de nossos pés.\nOuve-nos, amado Senhor Deus!\n[Tenor]\nAh, muitos negam a Palavra e a fé\ne caem como frutos apodrecidos\nquando devem sofrer perseguição.\nAssim precipitam-se em eterna dor,\nenquanto evitam uma aflição temporal.\n[Ladainha]\nE guarda-nos paternalmente dos cruéis assassinatos e blasfêmias,\ndo furor e da violência dos turcos e do papa.\nOuve-nos, amado Senhor Deus!\n[Baixo]\nOutro cuida somente do ventre;\nenquanto isso a alma é inteiramente esquecida;\nMamon também\npossuiu o coração de muitos.\nAssim a Palavra não consegue manifestar seu poder.\nE quantas almas\nnão mantém o prazer cativas?\nDe tal modo o mundo as seduz,\no mundo que lhes serve no lugar do céu,\npor causa do qual se desviam do céu.\n[Ladainha]\nReconduze todos os extraviados e seduzidos.\nOuve-nos, amado Senhor Deus!",
+          "en": "[Tenor]\nMy God, here shall be my heart:\nI open it to you in my Jesus' name;\nso scatter your seed\nas into good ground.\nMy God, here shall be my heart:\nlet it bear fruit, a hundredfold.\nO Lord, Lord, help! O Lord, grant success!\n[Litany]\nMay you grant your Spirit and power to the word.\nHear us, dear Lord God!\n[Bass]\nOnly prevent, faithful Father, prevent\nthe devil's deceit from leading astray\nme or any Christian.\nHis mind is entirely set\non robbing us of your word\nand all blessedness.\n[Litany]\nTread Satan beneath our feet.\nHear us, dear Lord God!\n[Tenor]\nAh, many deny the word and faith\nand fall away like rotten fruit\nwhen they must suffer persecution.\nThus they plunge into eternal heartache\nwhile avoiding temporal pain.\n[Litany]\nAnd protect us as a father from the cruel murder and blasphemies,\nraging and fury of the Turks and the pope.\nHear us, dear Lord God!\n[Bass]\nAnother cares only for the belly;\nmeanwhile the soul is entirely forgotten;\nMammon too\nhas possessed many a heart.\nThus the word cannot attain its power.\nAnd how many souls\ndoes pleasure hold captive?\nSo greatly does the world entice them,\nthe world that takes the place of heaven for them,\nthrough which they stray from heaven.\n[Litany]\nBring back all who err and are led astray.\nHear us, dear Lord God!"
+        },
+        {
+          "title": "Mein Seelenschatz ist Gottes Wort",
+          "form": "Ária",
+          "voices": "Soprano, quatro violas em uníssono e contínuo; flautas doces na versão de Leipzig",
+          "analysis": "A linha instrumental unificada acompanha a afirmação central sobre a Palavra.",
+          "listen": "Compare o uníssono com a textura da sinfonia.",
+          "de": "Mein Seelenschatz ist Gottes Wort;\nAußer dem sind alle Schätze\nSolche Netze,\nWelche Welt und Satan stricken,\nSchnöde Seelen zu berücken.\nFort mit allen, fort, nur fort!\nMein Seelenschatz ist Gottes Wort.",
+          "pt": "O tesouro de minha alma é a Palavra de Deus;\nfora dela todos os tesouros\nsão redes\nque o mundo e Satanás tecem\npara enganar almas vis.\nLonge com todos, longe, somente longe!\nO tesouro de minha alma é a Palavra de Deus.",
+          "en": "My soul's treasure is God's word;\napart from it all treasures\nare such nets\nas the world and Satan weave\nto ensnare base souls.\nAway with them all, away, only away!\nMy soul's treasure is God's word."
+        },
+        {
+          "title": "Ich bitt, o Herr, aus Herzens Grund",
+          "form": "Coral",
+          "voices": "SATB, violas, fagote, contínuo; flautas doces na versão de Leipzig",
+          "analysis": "O coral de Spengler conclui a oração pela permanência da Palavra.",
+          "listen": "Observe o encerramento comunitário após a ária solista.",
+          "de": "Ich bitt, o Herr, aus Herzens Grund,\nDu wollst nicht von mir nehmen\nDein heilges Wort aus meinem Mund;\nSo wird mich nicht beschämen\nMein Sünd und Schuld, denn in dein Huld\nSetz ich all mein Vertrauen:\nWer sich nur fest darauf verlässt,\nDer wird den Tod nicht schauen.",
+          "pt": "Rogo-te, ó Senhor, do fundo do coração,\nque não retires de mim\ntua santa Palavra de minha boca;\nassim não me envergonharão\nmeu pecado e culpa, pois em teu favor\ndeposito toda minha confiança:\nquem nele firmemente confia\nnão contemplará a morte.",
+          "en": "I pray, O Lord, from the depths of my heart,\nthat you will not take from me\nyour holy word from my mouth;\nthen my sin and guilt will not put me to shame,\nfor in your favour\nI place all my trust:\nwhoever relies firmly upon it\nshall not behold death."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Shunske Sato",
+          "description": "Página oficial de concerto identificada; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-18"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/18.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Shunske Sato — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-18"
+        }
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/84.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Fabio Bonizzoni — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-84"
+      },
+      {
+        "title": "Vídeo oficial",
+        "url": "https://www.youtube.com/watch?v=s17XQEd2VYY"
+      }
+    ],
+    "video": [
+      "s17XQEd2VYY",
+      "Netherlands Bach Society — Fabio Bonizzoni"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=s17XQEd2VYY",
+    "study": {
+      "subtitle": "Estou contente com minha sorte",
+      "facts": [
+        [
+          "Primeira execução",
+          "09/02/1727 — provável"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Texto relacionado a Picander; possível adaptação de Christoph Birkmann; Ämilie Juliane von Schwarzburg-Rudolstadt"
+        ],
+        [
+          "Ocasião",
+          "Septuagésima"
+        ]
+      ],
+      "overview_title": "Estou contente com minha sorte",
+      "overview": [
+        "A parábola dos trabalhadores da vinha inspira uma reflexão sobre gratidão, justiça e o contentamento com o que se recebe.",
+        "Cantata solista de Leipzig. A relação entre a redação de Picander e o texto cantado é discutida; a data de fevereiro de 1727 é indicada pelas fontes."
+      ],
+      "highlight": "Compare as duas árias e a mudança para recitativo acompanhado antes do coral.",
+      "sections": [
+        [
+          "História",
+          "Cantata solista de Leipzig. A relação entre a redação de Picander e o texto cantado é discutida; a data de fevereiro de 1727 é indicada pelas fontes."
+        ],
+        [
+          "Bíblia",
+          "Mateus 20:1–16; Gênesis 3:19."
+        ],
+        [
+          "Forma",
+          "Ária, Recitativo, Ária, Recitativo acompanhado, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Soprano solo, SATB no coral final, oboé, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare as duas árias e a mudança para recitativo acompanhado antes do coral."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ich bin vergnügt mit meinem Glücke",
+          "form": "Ária",
+          "voices": "Soprano, oboé, cordas e contínuo",
+          "analysis": "A voz e o oboé sustentam uma declaração de contentamento.",
+          "listen": "Ouça a recorrência da melodia inicial.",
+          "de": "Ich bin vergnügt mit meinem Glücke,\nDas mir der liebe Gott beschert.\nSoll ich nicht reiche Fülle haben,\nSo dank ich ihm vor kleine Gaben\nUnd bin auch nicht derselben wert.",
+          "pt": "Estou contente com minha sorte,\nque o amado Deus me concedeu.\nSe não devo possuir grande abundância,\nagradeço-lhe os pequenos dons,\ne nem mesmo deles sou digno.",
+          "en": "I am content with my fortune,\nwhich dear God has granted me.\nIf I am not to have great abundance,\nI thank him for small gifts,\nand am not worthy even of these."
+        },
+        {
+          "title": "Gott ist mir ja nichts schuldig",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A reflexão distingue dever humano e graça recebida.",
+          "listen": "Observe a pergunta sobre alimento e vestuário.",
+          "de": "Gott ist mir ja nichts schuldig,\nUnd wenn er mir was gibt,\nSo zeigt er mir, dass er mich liebt;\nIch kann mir nichts bei ihm verdienen,\nDenn was ich tu, ist meine Pflicht.\nJa! wenn mein Tun gleich noch so gut geschienen,\nSo hab ich doch nichts Rechtes ausgericht'.\nDoch ist der Mensch so ungeduldig,\nDass er sich oft betrübt,\nWenn ihm der liebe Gott nicht überflüssig gibt.\nHat er uns nicht so lange Zeit\nUmsonst ernähret und gekleidt\nUnd will uns einsten seliglich\nIn seine Herrlichkeit erhöhn?\nEs ist genug vor mich,\nDass ich nicht hungrig darf zu Bette gehn.",
+          "pt": "Deus nada me deve,\ne quando me dá alguma coisa,\nmostra-me que me ama;\nnada posso merecer diante dele,\npois o que faço é meu dever.\nSim, por melhor que tenha parecido minha ação,\nnada de verdadeiramente justo realizei.\nContudo o ser humano é tão impaciente\nque frequentemente se entristece\nquando o amado Deus não lhe dá em abundância.\nNão nos alimentou e vestiu gratuitamente\npor tanto tempo,\ne não quer um dia elevar-nos, bem-aventurados,\nà sua glória?\nÉ suficiente para mim\nnão ter de ir dormir com fome.",
+          "en": "God owes me nothing,\nand when he gives me something,\nhe shows me that he loves me;\nI can earn nothing from him,\nfor what I do is my duty.\nYes, however good my conduct may have appeared,\nyet I have accomplished nothing truly right.\nBut humankind is so impatient\nthat people often grieve\nwhen dear God does not give in abundance.\nHas he not for so long\nfed and clothed us freely,\nand does he not wish one day to raise us blessedly\ninto his glory?\nIt is enough for me\nthat I need not go to bed hungry."
+        },
+        {
+          "title": "Ich esse mit Freuden mein weniges Brot",
+          "form": "Ária",
+          "voices": "Soprano, oboé, violino e contínuo",
+          "analysis": "O caráter vivo da peça expressa alegria e ausência de inveja.",
+          "listen": "Distinga as duas linhas instrumentais e a voz.",
+          "de": "Ich esse mit Freuden mein weniges Brot\nUnd gönne dem Nächsten von Herzen das Seine.\nEin ruhig Gewissen, ein fröhlicher Geist,\nEin dankbares Herze, das lobet und preist,\nvermehret den Segen, verzuckert die Not.",
+          "pt": "Como com alegria meu pouco pão\ne desejo de coração que o próximo desfrute o que é seu.\nUma consciência tranquila, um espírito alegre,\num coração agradecido que louva e exalta\nmultiplicam a bênção e adoçam a aflição.",
+          "en": "I eat my little bread with joy\nand wholeheartedly wish my neighbour to enjoy what is theirs.\nA quiet conscience, a cheerful spirit,\na grateful heart that praises and extols\nmultiply the blessing and sweeten distress."
+        },
+        {
+          "title": "Im Schweiße meines Angesichts",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano, cordas e contínuo",
+          "analysis": "O denário da parábola torna-se imagem da recompensa da graça.",
+          "listen": "Observe a referência ao trabalho cotidiano e ao entardecer da vida.",
+          "de": "Im Schweiße meines Angesichts\nWill ich indes mein Brot genießen,\nUnd wenn mein Lebenslauf,\nMein Lebensabend wird beschließen,\nSo teilt mir Gott den Groschen aus,\nDa steht der Himmel drauf.\nO! wenn ich diese Gabe\nzu meinem Gnadenlohne habe,\nSo brauch ich weiter nichts.",
+          "pt": "Com o suor de meu rosto\nquero, entretanto, desfrutar meu pão,\ne quando o curso de minha vida,\nseu entardecer, chegar ao fim,\nDeus me dará o denário,\nno qual está inscrito o céu.\nÓ, se receber esse dom\ncomo recompensa da graça,\nnada mais necessito.",
+          "en": "By the sweat of my brow\nI will meanwhile enjoy my bread,\nand when the course of my life\ncomes to its evening close,\nGod will give me the penny,\non which heaven is inscribed.\nO, if I receive this gift\nas my reward of grace,\nI need nothing further."
+        },
+        {
+          "title": "Ich leb indes in dir vergnüget",
+          "form": "Coral",
+          "voices": "SATB, oboé e cordas dobrando as vozes, contínuo",
+          "analysis": "A oração coletiva conclui a reflexão sobre a confiança.",
+          "listen": "Compare a textura coral com a voz solista anterior.",
+          "de": "Ich leb indes in dir vergnüget\nUnd sterb ohn alle Kümmernis,\nMir genüget, wie es mein Gott füget,\nIch glaub und bin es ganz gewiss:\nDurch deine Gnad und Christi Blut\nMachst du's mit meinem Ende gut.",
+          "pt": "Vivo, entretanto, contente em ti\ne morro sem preocupação;\nbasta-me como meu Deus dispõe as coisas,\ncreio e tenho plena certeza:\npor tua graça e pelo sangue de Cristo,\nfazes que meu fim seja bom.",
+          "en": "Meanwhile I live contented in you\nand die without any care;\nI am content with what my God ordains,\nI believe and am entirely certain:\nthrough your grace and Christ's blood\nyou make my end good."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Fabio Bonizzoni",
+          "description": "Página oficial de concerto identificada; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-84"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/84.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Fabio Bonizzoni — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-84"
+        },
+        {
+          "title": "Vídeo oficial",
+          "url": "https://www.youtube.com/watch?v=s17XQEd2VYY"
+        }
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/90.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — Rudolf Lutz — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-90-es-reisset-euch-ein-schrecklich-ende-3/"
+      },
+      {
+        "title": "Vídeo oficial",
+        "url": "https://www.youtube.com/watch?v=7467stlckVw"
+      }
+    ],
+    "video": [
+      "7467stlckVw",
+      "J. S. Bach-Stiftung — Rudolf Lutz"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=7467stlckVw",
+    "study": {
+      "subtitle": "Um fim terrível vos arrebata",
+      "facts": [
+        [
+          "Primeira execução",
+          "14/11/1723"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Martin Moller (1584)"
+        ],
+        [
+          "Ocasião",
+          "25º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Um fim terrível vos arrebata",
+      "overview": [
+        "Duas árias intensas alternam com recitativos, e a obra termina com uma oração coletiva. A advertência do evangelho conduz à reflexão sobre ingratidão e confiança.",
+        "A data de 14 de novembro de 1723 consta de Bischof e dos dados de primeira execução da Bachipedia, embora o texto introdutório desta última mencione 1725."
+      ],
+      "highlight": "Compare as figurações das cordas na primeira ária com o trompete da terceira peça e a oração conclusiva.",
+      "sections": [
+        [
+          "História",
+          "A data de 14 de novembro de 1723 consta de Bischof e dos dados de primeira execução da Bachipedia, embora o texto introdutório desta última mencione 1725."
+        ],
+        [
+          "Bíblia",
+          "Mateus 24:15–28; Romanos 2:4; Isaías 55:10–11."
+        ],
+        [
+          "Forma",
+          "Ária, Recitativo, Ária, Recitativo, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Contralto, tenor, baixo, SATB, trompete, cordas e contínuo. Instrumentação do coral final não transmitida segundo Bischof."
+        ],
+        [
+          "Escuta",
+          "Compare as figurações das cordas na primeira ária com o trompete da terceira peça e a oração conclusiva."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Es reißet euch ein schrecklich Ende",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "As rápidas figurações instrumentais e vocais acentuam a urgência da advertência.",
+          "listen": "Escute o movimento das cordas e a repetição do texto inicial.",
+          "de": "Es reißet euch ein schrecklich Ende,\nIhr sündlichen Verächter, hin.\nDer Sünden Maß ist voll gemessen,\nDoch euer ganz verstockter Sinn\nHat seines Richters ganz vergessen.",
+          "pt": "Um fim terrível vos arrebata,\nó pecadores desdenhosos.\nA medida dos pecados está completa,\nmas vosso espírito inteiramente obstinado\nesqueceu-se por completo de seu juiz.",
+          "en": "A terrible end sweeps you away,\nyou sinful scorners.\nThe measure of sins is full,\nyet your wholly hardened mind\nhas completely forgotten its judge."
+        },
+        {
+          "title": "Des Höchsten Güte wird von Tag zu Tage neu",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A bondade renovada é contraposta à ingratidão, em imagens de alimento e cultivo.",
+          "listen": "Observe a mudança da advertência para a imagem do maná.",
+          "de": "Des Höchsten Güte wird von Tag zu Tage neu,\nDer Undank aber sündigt stets auf Gnade.\nO, ein verzweifelt böser Schade,\nSo dich in dein Verderben führt.\nAch! wird dein Herze nicht gerührt?\nDass Gottes Güte dich\nZur wahren Buße leitet?\nSein treues Herze lässet sich\nZu ungezählter Wohltat schauen:\nBald lässt er Tempel auferbauen,\nBald wird die Aue zubereitet,\nAuf die des Wortes Manna fällt,\nSo dich erhält.\nJedoch, o! Bosheit dieses Lebens,\nDie Wohltat ist an dir vergebens.",
+          "pt": "A bondade do Altíssimo renova-se dia após dia,\nmas a ingratidão continua pecando diante da graça.\nÓ dano terrível e perverso,\nque te conduz à ruína!\nAh, não se comove teu coração\npor a bondade de Deus\nconduzir-te ao verdadeiro arrependimento?\nSeu coração fiel manifesta-se\nem incontáveis benefícios:\nora manda edificar templos,\nora prepara o prado\nsobre o qual cai o maná da Palavra,\nque te sustenta.\nContudo, ó maldade desta vida,\no benefício é em vão para ti.",
+          "en": "The goodness of the Most High is renewed from day to day,\nyet ingratitude continually sins against grace.\nO desperately evil harm,\nwhich leads you to ruin!\nAh, is your heart not moved\nthat God's goodness\nleads you to true repentance?\nHis faithful heart is revealed\nin countless benefits:\nnow he has temples built,\nnow the meadow is prepared,\non which the manna of the word falls,\nwhich sustains you.\nYet, O wickedness of this life,\nthe benefit is wasted on you."
+        },
+        {
+          "title": "So löschet im Eifer der rächende Richter",
+          "form": "Ária",
+          "voices": "Baixo, trompete, cordas e contínuo",
+          "analysis": "O trompete acrescenta uma sonoridade incisiva à imagem do juízo.",
+          "listen": "Compare o instrumento de metal à linha vocal grave.",
+          "de": "So löschet im Eifer der rächende Richter\nDen Leuchter des Wortes zur Strafe doch aus.\nIhr müsset, o Sünder, durch euer Verschulden\nDen Greuel an heiliger Stätte erdulden,\nIhr machet aus Tempeln ein mörderisch Haus.",
+          "pt": "Assim, em seu zelo, o juiz vingador\napaga, como castigo, o candelabro da Palavra.\nPor vossa culpa, ó pecadores,\ndeveis suportar a abominação no lugar santo,\nfazeis dos templos uma casa de morte.",
+          "en": "Thus in his zeal the avenging judge\nextinguishes the lamp of the word as punishment.\nThrough your own fault, O sinners,\nyou must endure the abomination in the holy place;\nyou make temples into a murderous house."
+        },
+        {
+          "title": "Doch Gottes Auge sieht auf uns",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A perspectiva muda do juízo para a proteção e a força da Palavra.",
+          "listen": "Observe o contraste com a ária precedente.",
+          "de": "Doch Gottes Auge sieht auf uns als Auserwählte:\nUnd wenn kein Mensch der Feinde Menge zählte,\nSo schützt uns doch der Held in Israel,\nEs hemmt sein Arm der Feinde Lauf\nUnd hilft uns auf;\nDes Wortes Kraft wird in Gefahr\nUm so viel mehr erkannt und offenbar.",
+          "pt": "Mas o olhar de Deus repousa sobre nós como escolhidos;\ne ainda que ninguém pudesse contar a multidão de inimigos,\no herói de Israel nos protege,\nseu braço detém o avanço dos inimigos\ne nos ergue;\no poder da Palavra, no perigo,\ntorna-se tanto mais conhecido e manifesto.",
+          "en": "Yet God's eye looks upon us as chosen ones;\nand though no one could count the multitude of enemies,\nthe hero in Israel nevertheless protects us,\nhis arm halts the enemies' advance\nand raises us up;\nthe power of the word in danger\nbecomes all the more known and manifest."
+        },
+        {
+          "title": "Leit uns mit deiner rechten Hand",
+          "form": "Coral",
+          "voices": "SATB; instrumentação não transmitida",
+          "analysis": "A oração de Moller pede proteção, bênção e perseverança.",
+          "listen": "Compare com a mesma estrofe no final da BWV 101.",
+          "de": "Leit uns mit deiner rechten Hand\nUnd segne unser Stadt und Land;\nGib uns allzeit dein heilges Wort,\nBehüt für's Teufels List und Mord;\nVerleih ein selges Stündelein,\nAuf dass wir ewig bei dir sein!",
+          "pt": "Guia-nos com tua mão direita\ne abençoa nossa cidade e terra;\ndá-nos sempre tua santa Palavra,\nguarda-nos da astúcia e violência do diabo;\nconcede-nos uma hora bem-aventurada,\npara que eternamente estejamos contigo!",
+          "en": "Guide us with your right hand\nand bless our city and land;\ngive us always your holy word,\nprotect us from the devil's cunning and murder;\ngrant us a blessed final hour,\nthat we may be with you forever!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
+          "description": "Página oficial de concerto identificada; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-90-es-reisset-euch-ein-schrecklich-ende-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/90.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — Rudolf Lutz — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-90-es-reisset-euch-ein-schrecklich-ende-3/"
+        },
+        {
+          "title": "Vídeo oficial",
+          "url": "https://www.youtube.com/watch?v=7467stlckVw"
+        }
+      ]
+    }
+  }
+]
