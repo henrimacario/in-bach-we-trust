@@ -1,0 +1,173 @@
+[
+  {
+    "id": 179,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/179.html"
+      },
+      {
+        "title": "Bachipedia — contexto e registro de concerto ainda não publicado",
+        "url": "https://bachipedia.org/en/werke/bwv-179-siehe-zu-dass-deine-gottesfurcht-nicht-heuchelei-sei/"
+      },
+      {
+        "title": "Universal Music — edição fonográfica Gardiner",
+        "url": "https://www.universalmusic.it/musica-classica/album/j-s-bach-cantatas-for-the-11th-sunday-after-trinity_20012660325/"
+      },
+      {
+        "title": "Bachipedia — Missa em sol maior BWV 236",
+        "url": "https://bachipedia.org/werke/messe-g-dur/"
+      },
+      {
+        "title": "Bach Cantatas Website — relação entre cantatas e missas",
+        "url": "https://www.bach-cantatas.com/Books/B0226-2.htm"
+      }
+    ],
+    "study": {
+      "subtitle": "Cuida para que teu temor de Deus não seja hipocrisia · Leipzig, 1723",
+      "facts": [
+        [
+          "Primeira execução",
+          "08/08/1723"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Eclesiástico 1:34 (numeração de Luther); Christoph Tietze"
+        ],
+        [
+          "Ocasião",
+          "11º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "A sinceridade interior e a humildade.",
+      "overview": [
+        "A parábola do fariseu e do publicano orienta a reflexão sobre a diferença entre a aparência religiosa e a disposição interior. A crítica do libreto dirige-se aos próprios cristãos; o fariseu é uma personagem da narrativa, não um juízo coletivo sobre o judaísmo.",
+        "A fuga inicial foi reelaborada no Kyrie da Missa BWV 236; a ária de soprano serviu de modelo ao Qui tollis da BWV 234."
+      ],
+      "highlight": "Compare a fuga de abertura com BWV 236/1 e a ária de soprano com BWV 234/4. Observe como a denúncia inicial se transforma em oração pessoal.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 8 de agosto de 1723, durante o primeiro ciclo anual. Bach reutilizou material da obra em suas missas breves."
+        ],
+        [
+          "Bíblia",
+          "Eclesiástico (Sirácida) 1:34 na numeração da Bíblia de Luther; Lucas 18:9–14; Apocalipse 3:15–16; Isaías 58:5; Salmo 38:3; Salmo 69:2. A numeração do Eclesiástico varia entre edições."
+        ],
+        [
+          "Forma",
+          "Coro, recitativo, ária, recitativo, ária e coral. Traduções editoriais próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, tenor, baixo, coro SATB, dois oboés, dois oboés da caccia, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Observe o contraponto vocal da abertura, a textura dos oboés da caccia na quinta peça e a súplica do coral. Compare com as missas BWV 234 e 236."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Siehe zu, dass deine Gottesfurcht nicht Heuchelei sei",
+          "form": "Coro",
+          "voices": "SATB, cordas dobrando as vozes e contínuo",
+          "analysis": "A escrita fugada em estilo motetístico desenvolve a advertência do Eclesiástico.",
+          "listen": "Acompanhe as entradas sucessivas e compare com o Kyrie da BWV 236.",
+          "de": "Siehe zu, dass deine Gottesfurcht nicht Heuchelei sei, und diene Gott nicht mit falschem Herzen!",
+          "pt": "Cuida para que teu temor de Deus não seja hipocrisia e não sirvas a Deus com coração falso!",
+          "en": "Take care that your fear of God is not hypocrisy, and do not serve God with a false heart!"
+        },
+        {
+          "title": "Das heutge Christentum",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A declamação confronta o cumprimento exterior dos deveres com a soberba interior.",
+          "listen": "Observe a pergunta final e sua resposta negativa.",
+          "de": "Das heutge Christentum\nIst leider schlecht bestellt:\nDie meisten Christen in der Welt\nSind laulichte Laodicäer\nUnd aufgeblasne Pharisäer,\nDie sich von außen fromm bezeigen\nUnd wie ein Schilf den Kopf zur Erde beugen,\nIm Herzen aber steckt ein stolzer Eigenruhm;\nSie gehen zwar in Gottes Haus\nUnd tun daselbst die äußerlichen Pflichten,\nMacht aber dies wohl einen Christen aus?\nNein, Heuchler könnens auch verrichten.",
+          "pt": "A cristandade de hoje,\ninfelizmente, está em má situação:\na maioria dos cristãos no mundo\nsão laodicenses mornos\ne fariseus presunçosos,\nque exteriormente se mostram piedosos\ne, como um junco, inclinam a cabeça para a terra,\nmas no coração escondem uma soberba vanglória;\nembora vão à casa de Deus\ne ali cumpram os deveres exteriores,\nacaso isso faz de alguém um cristão?\nNão, os hipócritas também podem cumpri-los.",
+          "en": "Christianity today\nis unfortunately in a poor state:\nmost Christians in the world\nare lukewarm Laodiceans\nand puffed-up Pharisees,\nwho outwardly show themselves devout\nand like a reed bow their heads to the earth,\nyet proud self-glory lurks in their hearts;\nthey indeed go to God's house\nand there perform the outward duties,\nbut does this really make a Christian?\nNo, hypocrites can perform them too."
+        },
+        {
+          "title": "Falscher Heuchler Ebenbild",
+          "form": "Ária",
+          "voices": "Tenor, dois oboés, cordas e contínuo",
+          "analysis": "O texto usa a imagem das maçãs de Sodoma, belas por fora e corrompidas por dentro.",
+          "listen": "Escute o motivo instrumental e a insistência da advertência.",
+          "de": "Falscher Heuchler Ebenbild\nKönnen Sodomsäpfel heißen,\nDie mit Unflat angefüllt\nUnd von außen herrlich gleißen.\nHeuchler, die von außen schön,\nKönnen nicht vor Gott bestehn.",
+          "pt": "Imagem dos falsos hipócritas\npodem ser chamadas as maçãs de Sodoma,\ncheias de imundície\nmas exteriormente resplandecentes.\nHipócritas, belos por fora,\nnão podem subsistir diante de Deus.",
+          "en": "The likeness of false hypocrites\nmay be called Sodom's apples,\nfilled with filth\nyet splendidly gleaming on the outside.\nHypocrites who are outwardly beautiful\ncannot stand before God."
+        },
+        {
+          "title": "Wer so von innen wie von außen ist",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O publicano é apresentado como exemplo de humildade e reconhecimento da própria culpa.",
+          "listen": "Observe a passagem do exemplo bíblico à interpelação do ouvinte.",
+          "de": "Wer so von innen wie von außen ist,\nDer heißt ein wahrer Christ.\nSo war der Zöllner in dem Tempel,\nDer schlug in Demut an die Brust,\nEr legte sich nicht selbst ein heilig Wesen bei;\nUnd diesen stelle dir,\nO Mensch, zum rühmlichen Exempel\nIn deiner Buße für;\nBist du kein Räuber, Ehebrecher,\nKein ungerechter Ehrenschwächer,\nAch bilde dir doch ja nicht ein,\nDu seist deswegen engelrein!\nBekenne Gott in Demut deine Sünden,\nSo kannst du Gnad und Hilfe finden!",
+          "pt": "Quem é por dentro como é por fora\né chamado verdadeiro cristão.\nAssim era o publicano no templo,\nque humildemente batia no peito;\nnão atribuía a si mesmo uma natureza santa.\nE toma-o,\nó homem, por exemplo digno de louvor\nem teu arrependimento;\nse não és ladrão, adúltero,\nnem injusto difamador,\nah, não imagines por isso\nque és puro como um anjo!\nConfessa humildemente a Deus teus pecados,\nassim poderás encontrar graça e auxílio!",
+          "en": "Whoever is inwardly as they are outwardly\nis called a true Christian.\nSo was the tax collector in the temple,\nwho humbly struck his breast;\nhe attributed no holy nature to himself.\nAnd set him before yourself,\nO human being, as a praiseworthy example\nin your repentance;\nif you are no robber, adulterer,\nno unjust defamer,\nah, do not imagine\nthat you are therefore pure as an angel!\nConfess your sins to God in humility,\nthen you may find grace and help!"
+        },
+        {
+          "title": "Liebster Gott, erbarme dich",
+          "form": "Ária",
+          "voices": "Soprano, dois oboés da caccia e contínuo",
+          "analysis": "Os dois sopros de registro grave enquadram uma oração de grande intimidade.",
+          "listen": "Ouça os timbres dos oboés e compare a melodia com o Qui tollis da BWV 234.",
+          "de": "Liebster Gott, erbarme dich,\nLass mir Trost und Gnad erscheinen!\nMeine Sünden kränken mich\nAls ein Eiter in Gebeinen,\nHilf mir, Jesu, Gottes Lamm,\nIch versink im tiefen Schlamm!",
+          "pt": "Amadíssimo Deus, tem misericórdia,\nfaze aparecer-me consolo e graça!\nMeus pecados me afligem\ncomo pus nos ossos;\nsocorre-me, Jesus, Cordeiro de Deus,\nafundo no lodo profundo!",
+          "en": "Dearest God, have mercy,\nlet comfort and grace appear to me!\nMy sins afflict me\nlike pus in my bones;\nhelp me, Jesus, Lamb of God,\nI sink in deep mire!"
+        },
+        {
+          "title": "Ich armer Mensch, ich armer Sünder",
+          "form": "Coral",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A estrofe de Tietze encerra a obra na primeira pessoa, convertendo a crítica à hipocrisia em confissão coletiva.",
+          "listen": "Perceba a repetição de Erbarme dich na súplica final.",
+          "de": "Ich armer Mensch, ich armer Sünder\nSteh hier vor Gottes Angesicht.\nAch Gott, ach Gott, verfahr gelinder\nUnd geh nicht mit mir ins Gericht!\nErbarme dich, erbarme dich,\nGott, mein Erbarmer, über mich!",
+          "pt": "Eu, pobre homem, pobre pecador,\nestou aqui diante da face de Deus.\nAh Deus, ah Deus, procede com clemência\ne não entres em juízo comigo!\nTem misericórdia, tem misericórdia,\nDeus, meu compassivo, de mim!",
+          "en": "I, poor human being, poor sinner,\nstand here before God's countenance.\nAh God, ah God, deal gently\nand do not enter into judgment with me!\nHave mercy, have mercy,\nGod, my merciful one, upon me!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Monteverdi Choir / English Baroque Soloists — John Eliot Gardiner",
+          "description": "Edição fonográfica oficial para o 11º domingo após a Trindade; acesso gratuito e reprodução incorporada não confirmados.",
+          "url": "https://www.universalmusic.it/musica-classica/album/j-s-bach-cantatas-for-the-11th-sunday-after-trinity_20012660325/"
+        },
+        {
+          "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
+          "description": "Registro de concerto de 25/09/2026; a página informa que os vídeos ainda serão publicados.",
+          "url": "https://bachipedia.org/en/werke/bwv-179-siehe-zu-dass-deine-gottesfurcht-nicht-heuchelei-sei/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/179.html"
+        },
+        {
+          "title": "Bachipedia — contexto e registro de concerto ainda não publicado",
+          "url": "https://bachipedia.org/en/werke/bwv-179-siehe-zu-dass-deine-gottesfurcht-nicht-heuchelei-sei/"
+        },
+        {
+          "title": "Universal Music — edição fonográfica Gardiner",
+          "url": "https://www.universalmusic.it/musica-classica/album/j-s-bach-cantatas-for-the-11th-sunday-after-trinity_20012660325/"
+        },
+        {
+          "title": "Bachipedia — Missa em sol maior BWV 236",
+          "url": "https://bachipedia.org/werke/messe-g-dur/"
+        },
+        {
+          "title": "Bach Cantatas Website — relação entre cantatas e missas",
+          "url": "https://www.bach-cantatas.com/Books/B0226-2.htm"
+        }
+      ]
+    }
+  }
+]

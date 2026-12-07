@@ -1,0 +1,175 @@
+[
+  {
+    "id": 145,
+    "status": "draft",
+    "video": [
+      "KG3Uxla6hXU",
+      "J. S. Bach-Stiftung — Rudolf Lutz"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=KG3Uxla6hXU",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/145.html"
+      },
+      {
+        "title": "Bachipedia — concerto e transmissão",
+        "url": "https://bachipedia.org/en/werke/bwv-145-ich-lebe-mein-herze-zu-deinem-ergoetzen-2/"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — vídeo integral",
+        "url": "https://www.youtube.com/watch?v=KG3Uxla6hXU"
+      },
+      {
+        "title": "Bach Cantatas Website — proveniência",
+        "url": "https://www.bach-cantatas.com/Ref/BWV145-Ref.htm"
+      }
+    ],
+    "study": {
+      "subtitle": "Eu vivo, meu coração, para tua alegria · Leipzig, data provável 1729",
+      "facts": [
+        [
+          "Primeira execução",
+          "Possivelmente 19/04/1729"
+        ],
+        [
+          "Movimentos",
+          "7 na versão transmitida (2 introdutórios e 5 do núcleo)"
+        ],
+        [
+          "Libreto",
+          "Picander; corais; Romanos 10:9"
+        ],
+        [
+          "Ocasião",
+          "Terceiro dia de Páscoa"
+        ]
+      ],
+      "overview_title": "A vida do Ressuscitado como fundamento da fé.",
+      "overview": [
+        "O diálogo entre Jesus e a alma apresenta a ressurreição como fundamento do perdão, da paz e da esperança.",
+        "A transmissão é complexa: antes dos cinco movimentos do libreto de Picander aparecem um coral e um coro de Telemann. A autoria e a configuração original da obra não são inteiramente seguras."
+      ],
+      "highlight": "Distinga os dois movimentos introdutórios do dueto que inicia o núcleo do libreto de Picander.",
+      "sections": [
+        [
+          "História",
+          "A data de 19 de abril de 1729 é uma hipótese baseada no ciclo de libretos de Picander. A versão de sete movimentos é transmitida sob o título So du mit deinem Munde bekennest Jesum; o segundo movimento é de Georg Philipp Telemann. A numeração a/b e 1–5 segue Bischof."
+        ],
+        [
+          "Bíblia",
+          "Romanos 10:9 fornece o texto do coro introdutório; Colossenses 2:14 fundamenta a imagem do escrito de dívida rasgado; Romanos 5:1 ilumina a paz com Deus."
+        ],
+        [
+          "Forma",
+          "Dois movimentos introdutórios, dueto, recitativo, ária, recitativo e coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, tenor, baixo, SATB, trompete, flauta traversa, dois oboés d’amore, cordas e contínuo. O material transmitido apresenta particularidades de autoria e formação."
+        ],
+        [
+          "Escuta",
+          "Compare o dueto íntimo com a ária de baixo, de caráter afirmativo. A gravação escolhida deve ser entendida à luz da versão adotada pelo intérprete."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Auf, mein Herz, des Herren Tag",
+          "form": "Coral introdutório (a)",
+          "voices": "SATB e contínuo",
+          "analysis": "A harmonização apresenta a alegria pascal antes do núcleo da cantata.",
+          "listen": "Escute a passagem da noite do medo à afirmação de redenção.",
+          "de": "Auf, mein Herz, des Herren Tag\nHat die Nacht der Furcht vertrieben:\nChristus, der im Grabe lag,\nIst im Tode nicht geblieben.\nNunmehr bin ich recht getröst,\nJesus hat die Welt erlöst.",
+          "pt": "Levanta-te, meu coração, o dia do Senhor\nexpulsou a noite do medo:\nCristo, que jazia no sepulcro,\nnão permaneceu na morte.\nAgora estou verdadeiramente consolado,\nJesus redimiu o mundo.",
+          "en": "Rise, my heart, the Lord's day\nhas driven away the night of fear:\nChrist, who lay in the grave,\nhas not remained in death.\nNow I am truly comforted,\nJesus has redeemed the world."
+        },
+        {
+          "title": "So du mit deinem Munde bekennest Jesum",
+          "form": "Coro introdutório (b) — Telemann",
+          "voices": "SATB, trompete, cordas e contínuo",
+          "analysis": "O texto bíblico proclama a relação entre confissão, fé e salvação. O movimento não é apresentado como composição original de Bach.",
+          "listen": "Siga as afirmações do versículo nas diferentes vozes.",
+          "de": "So du mit deinem Munde bekennest Jesum, dass er der Herr sei, und gläubest in deinem Herzen, dass ihn Gott von den Toten auferwecket hat, so wirst du selig.",
+          "pt": "Se confessares com tua boca que Jesus é o Senhor e creres em teu coração que Deus o ressuscitou dentre os mortos, serás salvo.",
+          "en": "If you confess with your mouth that Jesus is Lord and believe in your heart that God has raised him from the dead, you will be saved."
+        },
+        {
+          "title": "Ich lebe, mein Herze, zu deinem Ergötzen",
+          "form": "Dueto (1)",
+          "voices": "Tenor (Jesus), soprano (alma), violino e contínuo",
+          "analysis": "As duas vozes partilham o material melódico, transformando a promessa de Cristo em resposta da alma.",
+          "listen": "Distinga os pronomes alternados e a passagem ao canto conjunto.",
+          "de": "[Tenor] Ich lebe, mein Herze, zu deinem Ergötzen,\n[Sopran] Du lebest, mein Jesu, zu meinem Ergötzen,\n[Tenor] Mein Leben erhebet dein Leben empor.\n[Sopran] Dein Leben erhebet mein Leben empor.\n[Beide] Die klagende Handschrift ist völlig zerrissen,\nDer Friede verschafft ein ruhig Gewissen\nUnd öffnet den Sündern das himmlische Tor.",
+          "pt": "[Tenor] Eu vivo, meu coração, para tua alegria,\n[Soprano] Tu vives, meu Jesus, para minha alegria,\n[Tenor] Minha vida eleva tua vida.\n[Soprano] Tua vida eleva minha vida.\n[Ambos] O escrito acusador foi inteiramente rasgado,\na paz proporciona uma consciência tranquila\ne abre aos pecadores a porta do céu.",
+          "en": "[Tenor] I live, my heart, for your delight,\n[Soprano] You live, my Jesus, for my delight,\n[Tenor] My life lifts up your life.\n[Soprano] Your life lifts up my life.\n[Both] The accusing written bond is utterly torn,\npeace grants a quiet conscience\nand opens heaven's gate to sinners."
+        },
+        {
+          "title": "Nun fordre, Moses, wie du willt",
+          "form": "Recitativo (2)",
+          "voices": "Tenor e contínuo",
+          "analysis": "A metáfora jurídica do recibo transforma a ameaça da lei em segurança de perdão.",
+          "listen": "Observe a mudança para a declaração Ich bin erlöst.",
+          "de": "Nun fordre, Moses, wie du willt,\nDas dräuende Gesetz zu üben,\nIch habe meine Quittung hier\nMit Jesu Blut und Wunden unterschrieben.\nDieselbe gilt,\nIch bin erlöst, ich bin befreit\nUnd lebe nun mit Gott in Fried und Einigkeit,\nDer Kläger wird an mir zuschanden,\nDenn Gott ist auferstanden.\nMein Herz, das merke dir!",
+          "pt": "Exige agora, Moisés, como quiseres,\no cumprimento da lei ameaçadora;\ntenho aqui meu recibo,\nassinado com o sangue e as feridas de Jesus.\nEle é válido;\nestou redimido, estou libertado\ne vivo agora com Deus em paz e união;\no acusador será envergonhado por minha causa,\npois Deus ressuscitou.\nMeu coração, guarda isso!",
+          "en": "Now demand, Moses, as you will,\nthat the threatening law be observed;\nI have my receipt here,\nsigned with Jesus' blood and wounds.\nIt is valid;\nI am redeemed, I am set free\nand now live with God in peace and unity;\nthe accuser will be put to shame over me,\nfor God has risen.\nMy heart, remember this!"
+        },
+        {
+          "title": "Merke, mein Herze, beständig nur dies",
+          "form": "Ária (3)",
+          "voices": "Baixo, trompete, flauta traversa, dois oboés d’amore, violinos e contínuo",
+          "analysis": "A instrumentação festiva dá força à exortação para recordar a vida do Salvador.",
+          "listen": "Ouça o diálogo entre o baixo e os instrumentos.",
+          "de": "Merke, mein Herze, beständig nur dies,\nWenn du alles sonst vergisst,\nDass dein Heiland lebend ist;\nLasse dieses deinem Gläuben\nEinen Grund und Feste bleiben,\nAuf solche besteht er gewiss.\nMerke, mein Herze, nur dies.",
+          "pt": "Guarda, meu coração, sempre somente isto,\nmesmo que esqueças tudo o mais:\nque teu Salvador está vivo.\nDeixa que isso permaneça para tua fé\ncomo fundamento e fortaleza,\nsobre os quais ela certamente subsiste.\nGuarda, meu coração, somente isto.",
+          "en": "Remember, my heart, always only this,\neven if you forget all else:\nthat your Saviour is alive.\nLet this remain for your faith\na foundation and stronghold,\non which it surely stands.\nRemember, my heart, only this."
+        },
+        {
+          "title": "Mein Jesus lebt",
+          "form": "Recitativo (4)",
+          "voices": "Soprano e contínuo",
+          "analysis": "A confissão da ressurreição torna-se esperança pessoal diante da morte.",
+          "listen": "Siga o retorno de Mein Jesus lebt.",
+          "de": "Mein Jesus lebt,\nDas soll mir niemand nehmen,\nDrum sterb ich sonder Grämen.\nIch bin gewiss\nUnd habe das Vertrauen,\nDass mich des Grabes Finsternis\nZur Himmelsherrlichkeit erhebt;\nMein Jesus lebt,\nIch habe nun genug,\nMein Herz und Sinn\nWill heute noch zum Himmel hin,\nSelbst den Erlöser anzuschauen.",
+          "pt": "Meu Jesus vive,\nninguém me tirará isso;\npor isso morro sem tristeza.\nEstou certo\ne tenho a confiança\nde que as trevas do sepulcro\nme elevarão à glória celestial;\nmeu Jesus vive,\nagora tenho o suficiente,\nmeu coração e meu entendimento\nquerem ainda hoje ir ao céu,\npara contemplar o próprio Redentor.",
+          "en": "My Jesus lives,\nno one shall take this from me;\ntherefore I die without sorrow.\nI am certain\nand have the confidence\nthat the darkness of the grave\nwill lift me to heavenly glory;\nmy Jesus lives,\nnow I have enough,\nmy heart and mind\nwish this very day to go to heaven,\nto behold the Redeemer himself."
+        },
+        {
+          "title": "Drum wir auch billig fröhlich sein",
+          "form": "Coral (5)",
+          "voices": "SATB e contínuo",
+          "analysis": "O coral de Nikolaus Herman encerra a obra com louvor coletivo ao Ressuscitado.",
+          "listen": "Escute a aclamação final.",
+          "de": "Drum wir auch billig fröhlich sein,\nSingen das Halleluja fein\nUnd loben dich, Herr Jesu Christ;\nZu Trost du uns erstanden bist.\nHalleluja!",
+          "pt": "Por isso é justo que também nos alegremos,\ncantemos belamente o aleluia\ne te louvemos, Senhor Jesus Cristo;\npara nosso consolo ressuscitaste.\nAleluia!",
+          "en": "Therefore it is fitting that we rejoice,\nsing the hallelujah beautifully\nand praise you, Lord Jesus Christ;\nfor our consolation you have risen.\nHallelujah!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
+          "description": "Concerto oficial e contexto; reprodução incorporada e numeração da versão ainda não testadas.",
+          "url": "https://bachipedia.org/en/werke/bwv-145-ich-lebe-mein-herze-zu-deinem-ergoetzen-2/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/145.html"
+        },
+        {
+          "title": "Bachipedia — concerto e transmissão",
+          "url": "https://bachipedia.org/en/werke/bwv-145-ich-lebe-mein-herze-zu-deinem-ergoetzen-2/"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — vídeo integral",
+          "url": "https://www.youtube.com/watch?v=KG3Uxla6hXU"
+        },
+        {
+          "title": "Bach Cantatas Website — proveniência",
+          "url": "https://www.bach-cantatas.com/Ref/BWV145-Ref.htm"
+        }
+      ]
+    }
+  }
+]
