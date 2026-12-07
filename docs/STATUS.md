@@ -56,3 +56,5 @@ Base `24b7a17`. O lote modular de dez fichas incorpora contextos, transcrições
 ## Integração técnica do lote consolidado
 
 O [PR #13](https://github.com/henrimacario/in-bach-we-trust/pull/13) foi publicado em `2ef8461`. O [deploy](https://github.com/henrimacario/in-bach-we-trust/actions/runs/47893375731) confirmou 37 estudos preliminares e 232 movimentos. O lote consolidado recompila sobre essa base com 157 estudos preliminares, 1.014 movimentos e 50 registros na fila. Esse resultado é de integração local. A publicação do lote depende da saída do rascunho e da validação do commit final.
+
+- Lote 26 (primeira parte): BWV 10 e 50, 8 movimentos. Libretos históricos e páginas oficiais All of Bach consultados. BWV 50: autoria, datação e natureza da obra discutidas; único movimento transmitido. Base consolidada anterior: 157 estudos, 1014 movimentos; previsão após inclusão: 159 estudos, 1022 movimentos, 48 entradas na fila. CI atualizado, revisão especializada e reprodução incorporada pendentes. Próximas: BWV 147, 19, 130 e 149. Sem publicação ou mudança de layout.

@@ -1,0 +1,267 @@
+[
+  {
+    "id": 10,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/10.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Marcus Creed — concerto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-10"
+      }
+    ],
+    "study": {
+      "subtitle": "Minha alma engrandece o Senhor",
+      "facts": [
+        [
+          "Primeira execução",
+          "02/07/1724"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Lucas 1:46–55; paráfrases anônimas; doxologia"
+        ],
+        [
+          "Ocasião",
+          "Visitação de Maria"
+        ]
+      ],
+      "overview_title": "Minha alma engrandece o Senhor",
+      "overview": [
+        "O Magnificat alemão emprega a fórmula melódica do tonus peregrinus. O texto passa do louvor de Maria à reversão das hierarquias humanas e à fidelidade de Deus.",
+        "Executada em Leipzig em 2 de julho de 1724. O dueto do quinto movimento foi adaptado para órgão como BWV 648."
+      ],
+      "highlight": "Identifique a fórmula do Magnificat na abertura e no dueto; compare este último com BWV 648.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 2 de julho de 1724. O dueto do quinto movimento foi adaptado para órgão como BWV 648."
+        ],
+        [
+          "Bíblia",
+          "Lucas 1:39–56; Gênesis 22:17; Lamentações 3:22–23."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Ária, Recitativo, Ária, Dueto e coral instrumental, Recitativo acompanhado, Coral. Traduções editoriais próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB, quatro solistas, trompete, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Identifique a fórmula do Magnificat na abertura e no dueto; compare este último com BWV 648."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Meine Seel erhebt den Herren",
+          "form": "Fantasia coral",
+          "voices": "SATB, trompete, oboés, cordas e contínuo",
+          "analysis": "A fórmula salmódica organiza as entradas corais.",
+          "listen": "Siga as notas longas da melodia litúrgica.",
+          "de": "Meine Seel erhebt den Herren,\nUnd mein Geist freuet sich Gottes, meines Heilandes;\nDenn er hat seine elende Magd angesehen.\nSiehe, von nun an werden mich selig preisen alle Kindeskind.",
+          "pt": "Minha alma engrandece o Senhor,\ne meu espírito se alegra em Deus, meu Salvador;\npois atentou para a humilde condição de sua serva.\nEis que, desde agora, todas as gerações me chamarão bem-aventurada.",
+          "en": "My soul magnifies the Lord,\nand my spirit rejoices in God my Saviour;\nfor he has looked upon his lowly servant.\nBehold, from now on all generations will call me blessed."
+        },
+        {
+          "title": "Herr, der du stark und mächtig bist",
+          "form": "Ária",
+          "voices": "Soprano, oboés em uníssono, cordas e contínuo",
+          "analysis": "A vivacidade vocal acompanha a admiração pelas obras divinas.",
+          "listen": "Observe os saltos e a pulsação.",
+          "de": "Herr, der du stark und mächtig bist,\nGott, dessen Name heilig ist,\nWie wunderbar sind deine Werke!\nDu siehest mich Elenden an,\nDu hast an mir so viel getan,\nDass ich nicht alles zähl und merke.",
+          "pt": "Senhor, tu que és forte e poderoso,\nDeus, cujo nome é santo,\nquão maravilhosas são tuas obras!\nTu atentas para mim em minha humildade,\nfizeste tanto por mim\nque não consigo enumerar nem perceber tudo.",
+          "en": "Lord, you who are strong and mighty,\nGod, whose name is holy,\nhow wonderful are your works!\nYou look upon me in my lowliness,\nyou have done so much for me\nthat I cannot count or comprehend it all."
+        },
+        {
+          "title": "Des Höchsten Güt und Treu",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A bondade renovada contrasta com a dispersão dos orgulhosos.",
+          "listen": "Observe a passagem da misericórdia à advertência.",
+          "de": "Des Höchsten Güt und Treu\nWird alle Morgen neu\nUnd währet immer für und für\nBei denen, die allhier\nAuf seine Hilfe schaun\nUnd ihm in wahrer Furcht vertraun.\nHingegen übt er auch Gewalt\nMit seinem Arm\nAn denen, welche weder kalt\nNoch warm\nIm Glauben und im Lieben sein;\nDie nacket, bloß und blind,\nDie voller Stolz und Hoffart sind,\nWill seine Hand wie Spreu zerstreun.",
+          "pt": "A bondade e fidelidade do Altíssimo\nrenovam-se a cada manhã\ne permanecem continuamente\nnaqueles que aqui\nesperam seu auxílio\ne nele confiam com verdadeiro temor.\nPor outro lado, exerce também poder\ncom seu braço\nsobre aqueles que não são frios\nnem quentes\nna fé e no amor;\naqueles que estão nus, despojados e cegos,\ncheios de orgulho e soberba,\nsua mão quer dispersar como palha.",
+          "en": "The Most High's goodness and faithfulness\nare renewed every morning\nand endure continually\nwith those who here\nlook to his help\nand trust him in true reverence.\nConversely he also exercises power\nwith his arm\nover those who are neither cold\nnor warm\nin faith and love;\nthose who are naked, bare and blind,\nfull of pride and arrogance,\nhis hand will scatter like chaff."
+        },
+        {
+          "title": "Gewaltige stößt Gott vom Stuhl",
+          "form": "Ária",
+          "voices": "Baixo e contínuo",
+          "analysis": "As figuras descendentes dão forma à queda dos poderosos.",
+          "listen": "Escute o contraste entre queda e elevação.",
+          "de": "Gewaltige stößt Gott vom Stuhl\nHinunter in den Schwefelpfuhl;\nDie Niedern pflegt Gott zu erhöhen,\nDass sie wie Stern am Himmel stehen.\nDie Reichen lässt Gott bloß und leer,\nDie Hungrigen füllt er mit Gaben,\nDass sie auf seinem Gnadenmeer\nStets Reichtum und die Fülle haben.",
+          "pt": "Deus derruba os poderosos de seus tronos\npara baixo, no lago de enxofre;\nDeus costuma elevar os humildes,\npara que estejam como estrelas no céu.\nDeus deixa os ricos despojados e vazios,\naos famintos enche de dons,\npara que no mar de sua graça\ntenham sempre riqueza e plenitude.",
+          "en": "God casts the mighty from their thrones\ndown into the pool of brimstone;\nGod raises up the lowly,\nthat they may stand like stars in heaven.\nGod leaves the rich bare and empty,\nhe fills the hungry with gifts,\nthat upon his sea of grace\nthey may always have riches and fullness."
+        },
+        {
+          "title": "Er denket der Barmherzigkeit",
+          "form": "Dueto e coral instrumental",
+          "voices": "Contralto, tenor, trompete, oboés e contínuo",
+          "analysis": "O dueto desenvolve a misericórdia em torno da fórmula do Magnificat.",
+          "listen": "Compare a melodia instrumental com BWV 648.",
+          "de": "Er denket der Barmherzigkeit\nUnd hilft seinem Diener Israel auf.",
+          "pt": "Ele se lembra da misericórdia\ne socorre Israel, seu servo.",
+          "en": "He remembers mercy\nand raises up Israel, his servant."
+        },
+        {
+          "title": "Was Gott den Vätern alter Zeiten",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A promessa a Abraão é interpretada cristologicamente.",
+          "listen": "Observe a passagem da promessa à encarnação.",
+          "de": "Was Gott den Vätern alter Zeiten\nGeredet und verheißen hat,\nErfüllt er auch im Werk und in der Tat.\nWas Gott dem Abraham,\nAls er zu ihm in seine Hütten kam,\nVersprochen und geschworen,\nIst, da die Zeit erfüllet war, geschehen.\nSein Same musste sich so sehr\nWie Sand am Meer\nUnd Stern am Firmament ausbreiten,\nDer Heiland ward geboren,\nDas ewge Wort ließ sich im Fleische sehen,\nDas menschliche Geschlecht von Tod und allem Bösen\nUnd von des Satans Sklaverei\nAus lauter Liebe zu erlösen;\nDrum bleibt's darbei,\nDass Gottes Wort voll Gnad und Wahrheit sei.",
+          "pt": "O que Deus aos pais dos tempos antigos\nfalou e prometeu,\ncumpre também em obra e ação.\nO que Deus a Abraão,\nquando veio a ele em suas tendas,\nprometeu e jurou,\naconteceu quando se cumpriu o tempo.\nSua descendência haveria de multiplicar-se\ncomo a areia do mar\ne as estrelas do firmamento;\nnasceu o Salvador,\na Palavra eterna manifestou-se na carne,\npara redimir a humanidade da morte e de todo mal\ne da escravidão de Satanás,\npor puro amor;\npermanece, portanto, a certeza\nde que a Palavra de Deus é plena de graça e verdade.",
+          "en": "What God to the fathers of old\nspoke and promised,\nhe also fulfils in work and deed.\nWhat God to Abraham,\nwhen he came to him in his tents,\npromised and swore,\nhappened when the time was fulfilled.\nHis offspring was to spread as greatly\nas sand upon the sea\nand stars in the firmament;\nthe Saviour was born,\nthe eternal Word appeared in the flesh,\nto redeem humankind from death and all evil\nand from Satan's slavery\nout of pure love;\ntherefore it remains true\nthat God's word is full of grace and truth."
+        },
+        {
+          "title": "Lob und Preis sei Gott dem Vater",
+          "form": "Coral",
+          "voices": "SATB, trompete, oboés, cordas e contínuo",
+          "analysis": "A doxologia encerra o Magnificat com louvor trinitário.",
+          "listen": "Compare a fórmula litúrgica com a abertura.",
+          "de": "Lob und Preis sei Gott dem Vater und dem Sohn\nUnd dem Heiligen Geiste,\nWie es war im Anfang, itzt und immerdar\nUnd von Ewigkeit zu Ewigkeit. Amen.",
+          "pt": "Louvor e exaltação sejam a Deus Pai e ao Filho\ne ao Espírito Santo,\ncomo era no princípio, agora e sempre,\ne de eternidade em eternidade. Amém.",
+          "en": "Praise and glory be to God the Father and the Son\nand the Holy Spirit,\nas it was in the beginning, now and always,\nand from eternity to eternity. Amen."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Marcus Creed",
+          "description": "Página de concerto consultada; reprodução incorporada ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-10"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/10.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Marcus Creed — concerto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-10"
+        }
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/50.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Jos van Veldhoven — concerto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-50"
+      },
+      {
+        "title": "Bach-Jahrbuch — estudos sobre a história da obra",
+        "url": "https://bjb.publia.org/bjb/article/view/1953"
+      },
+      {
+        "title": "Vídeo oficial All of Bach",
+        "url": "https://www.youtube.com/watch?v=d6xz3xr3Sek"
+      }
+    ],
+    "video": [
+      "d6xz3xr3Sek",
+      "Netherlands Bach Society — Jos van Veldhoven"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=d6xz3xr3Sek",
+    "study": {
+      "subtitle": "Agora vieram a salvação e a força",
+      "facts": [
+        [
+          "Primeira execução",
+          "Desconhecida"
+        ],
+        [
+          "Movimentos",
+          "1"
+        ],
+        [
+          "Libreto",
+          "Apocalipse 12:10"
+        ],
+        [
+          "Ocasião",
+          "São Miguel e todos os anjos — atribuição litúrgica tradicional"
+        ]
+      ],
+      "overview_title": "Agora vieram a salvação e a força",
+      "overview": [
+        "Sobrevive um único movimento para coro duplo e orquestra. A proclamação da vitória divina é tratada em contraponto de grande escala.",
+        "A transmissão por cópias não autógrafas deixa dúvidas sobre autoria, forma original e eventual pertencimento a uma cantata. Não se deve apresentar como comprovada a existência de movimentos perdidos."
+      ],
+      "highlight": "Acompanhe o tema imitativo, a expansão para dois coros e os reforços instrumentais.",
+      "sections": [
+        [
+          "História",
+          "A transmissão por cópias não autógrafas deixa dúvidas sobre autoria, forma original e eventual pertencimento a uma cantata. Não se deve apresentar como comprovada a existência de movimentos perdidos."
+        ],
+        [
+          "Bíblia",
+          "Apocalipse 12:7–12."
+        ],
+        [
+          "Forma",
+          "Coro duplo — único movimento transmitido. Traduções editoriais próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Dois coros SATB, três trompetes, tímpanos, três oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Acompanhe o tema imitativo, a expansão para dois coros e os reforços instrumentais."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Nun ist das Heil und die Kraft",
+          "form": "Coro duplo — único movimento transmitido",
+          "voices": "SATB/SATB, três trompetes, tímpanos, três oboés, cordas e contínuo",
+          "analysis": "A proclamação é desenvolvida por entradas imitativas e pela oposição e reunião dos dois coros.",
+          "listen": "Observe a transformação do tema entre os grupos vocais.",
+          "de": "Nun ist das Heil und die Kraft und das Reich und die Macht unsers Gottes seines Christus worden, weil der verworfen ist, der sie verklagete Tag und Nacht vor Gott.",
+          "pt": "Agora a salvação, a força, o reino e o poder de nosso Deus passaram a seu Cristo, pois foi lançado fora aquele que os acusava dia e noite diante de Deus.",
+          "en": "Now salvation and strength and the kingdom and the power of our God have become his Christ's, because he who accused them day and night before God has been cast out."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Página de concerto consultada; reprodução incorporada ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-50"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/50.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Jos van Veldhoven — concerto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-50"
+        },
+        {
+          "title": "Bach-Jahrbuch — estudos sobre a história da obra",
+          "url": "https://bjb.publia.org/bjb/article/view/1953"
+        },
+        {
+          "title": "Vídeo oficial All of Bach",
+          "url": "https://www.youtube.com/watch?v=d6xz3xr3Sek"
+        }
+      ]
+    }
+  }
+]
