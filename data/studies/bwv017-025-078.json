@@ -1,0 +1,472 @@
+[
+  {
+    "id": 17,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/17.html"
+      },
+      {
+        "title": "Netherlands Bach Society — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-17"
+      },
+      {
+        "title": "Bachipedia — contexto e concerto",
+        "url": "https://bachipedia.org/en/werke/wer-dank-opfert-der-preiset-mich/"
+      },
+      {
+        "title": "Bachipedia — Missa em sol maior BWV 236",
+        "url": "https://bachipedia.org/werke/messe-g-dur/"
+      }
+    ],
+    "study": {
+      "subtitle": "Quem oferece gratidão, esse me louva · Leipzig, 1726",
+      "facts": [
+        [
+          "Primeira execução",
+          "22/09/1726"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Salmo 50:23; Lucas 17:15–16; Johann Gramann (1530)"
+        ],
+        [
+          "Ocasião",
+          "14º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "A gratidão como resposta à graça.",
+      "overview": [
+        "A primeira parte contempla a criação e a bondade divina. A segunda retoma a narrativa do samaritano que voltou para agradecer a Jesus.",
+        "O coro inicial foi posteriormente reelaborado no Cum Sancto Spiritu da Missa em sol maior BWV 236. A divisão em duas partes segue o tipo de cantata de Meiningen, usado em 1726."
+      ],
+      "highlight": "Compare o contraponto do coro inicial com BWV 236; acompanhe a narrativa bíblica do tenor no início da segunda parte e o coral conclusivo.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 22 de setembro de 1726, com três movimentos na primeira parte e quatro na segunda."
+        ],
+        [
+          "Bíblia",
+          "Salmo 50:23; Lucas 17:11–19; Salmo 36:5; Salmo 103:13–16."
+        ],
+        [
+          "Forma",
+          "Coro — parte I, Recitativo, Ária, Recitativo — parte II, Ária, Recitativo, Coral. Traduções editoriais próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB, quatro solistas, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare o contraponto do coro inicial com BWV 236; acompanhe a narrativa bíblica do tenor no início da segunda parte e o coral conclusivo."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Wer Dank opfert, der preiset mich",
+          "form": "Coro — parte I",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A passagem do salmo é desenvolvida em uma construção contrapontística de caráter celebrativo.",
+          "listen": "Escute as entradas das vozes e compare o tema com o Cum Sancto Spiritu da BWV 236.",
+          "de": "Wer Dank opfert, der preiset mich, und das ist der Weg, dass ich ihm zeige das Heil Gottes.",
+          "pt": "Quem oferece gratidão, esse me louva; e esse é o caminho pelo qual lhe mostro a salvação de Deus.",
+          "en": "Whoever offers thanksgiving praises me, and this is the way by which I show that person the salvation of God."
+        },
+        {
+          "title": "Es muss die ganze Welt ein stummer Zeuge werden",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A ordem da natureza é interpretada como testemunho da majestade divina.",
+          "listen": "Observe a passagem dos elementos da criação àqueles que possuem alento.",
+          "de": "Es muss die ganze Welt ein stummer Zeuge werden\nVon Gottes hoher Majestät,\nLuft, Wasser, Firmament und Erden,\nWenn ihre Ordnung als in Schnuren geht;\nIhn preiset die Natur mit ungezählten Gaben,\nDie er ihr in den Schoß gelegt,\nUnd was den Odem hegt,\nWill noch mehr Anteil an ihm haben,\nWenn es zu seinem Ruhm so Zung als Fittich regt.",
+          "pt": "O mundo inteiro deve tornar-se testemunha silenciosa\nda elevada majestade de Deus,\nar, água, firmamento e terra,\nquando sua ordem segue como por linhas traçadas;\na natureza o louva com incontáveis dons,\nque ele colocou em seu seio,\ne tudo o que possui alento\nquer ter parte ainda maior nele,\nquando move língua e asas para sua glória.",
+          "en": "The whole world must become a silent witness\nto God's lofty majesty,\nair, water, firmament and earth,\nwhen their order proceeds as if along drawn lines;\nnature praises him with countless gifts\nthat he has placed within her bosom,\nand all that possesses breath\nwishes to have still greater part in him,\nwhen it moves tongue and wings to his glory."
+        },
+        {
+          "title": "Herr, deine Güte reicht, so weit der Himmel ist",
+          "form": "Ária",
+          "voices": "Soprano, dois violinos e contínuo",
+          "analysis": "As linhas dos violinos sustentam o louvor inspirado pelo Salmo 36.",
+          "listen": "Observe a expansão das frases vocais na imagem dos céus e das nuvens.",
+          "de": "Herr, deine Güte reicht, so weit der Himmel ist,\nUnd deine Wahrheit langt, so weit die Wolken gehen.\nWüßt ich gleich sonsten nicht, wie herrlich groß du bist,\nSo könnt ich es gar leicht aus deinen Werken sehen.\nWie sollt man dich mit Dank davor nicht stetig preisen?\nDa du uns willt den Weg des Heils hingegen weisen.",
+          "pt": "Senhor, tua bondade alcança até onde estão os céus,\ne tua verdade chega até onde vão as nuvens.\nAinda que eu não soubesse de outro modo quão gloriosamente grande és,\npoderia facilmente vê-lo em tuas obras.\nComo não haveríamos de louvar-te continuamente com gratidão,\npois queres mostrar-nos o caminho da salvação?",
+          "en": "Lord, your goodness reaches as far as heaven extends,\nand your truth reaches as far as the clouds go.\nEven if I otherwise did not know how gloriously great you are,\nI could easily see it in your works.\nHow should we not continually praise you with thanks for this,\nsince you wish to show us the way of salvation?"
+        },
+        {
+          "title": "Einer aber unter ihnen",
+          "form": "Recitativo — parte II",
+          "voices": "Tenor e contínuo",
+          "analysis": "A narração de Lucas apresenta o samaritano que retorna para agradecer.",
+          "listen": "Ouça a declamação narrativa e a identificação final do samaritano.",
+          "de": "Einer aber unter ihnen, da er sahe, dass er gesund worden war, kehrete um und preisete Gott mit lauter Stimme und fiel auf sein Angesicht zu seinen Füßen und dankte ihm, und das war ein Samariter.",
+          "pt": "Mas um dentre eles, vendo que havia sido curado, voltou e louvou a Deus em alta voz, caiu com o rosto aos seus pés e lhe agradeceu; e esse era um samaritano.",
+          "en": "But one among them, when he saw that he had been healed, turned back and praised God with a loud voice, fell on his face at his feet and thanked him; and he was a Samaritan."
+        },
+        {
+          "title": "Welch Übermaß der Güte",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "O caráter dançante acompanha a alegria e a pergunta sobre como retribuir a bondade recebida.",
+          "listen": "Observe a diferença entre a afirmação inicial e a pergunta central.",
+          "de": "Welch Übermaß der Güte\nSchenkst du mir!\nDoch was gibt mein Gemüte\nDir dafür?\nHerr, ich weiß sonst nichts zu bringen,\nAls dir Dank und Lob zu singen.",
+          "pt": "Que abundância de bondade\nme concedes!\nMas que te oferece minha alma\nem troca?\nSenhor, nada mais sei trazer\nsenão cantar-te gratidão e louvor.",
+          "en": "What an abundance of goodness\nyou bestow upon me!\nYet what does my soul give\nyou in return?\nLord, I know nothing else to bring\nbut to sing thanks and praise to you."
+        },
+        {
+          "title": "Sieh meinen Willen an",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A enumeração dos bens corporais e espirituais conduz à esperança de cura plena.",
+          "listen": "Observe a passagem dos dons presentes à expectativa futura.",
+          "de": "Sieh meinen Willen an, ich kenne, was ich bin:\nLeib, Leben und Verstand, Gesundheit, Kraft und Sinn,\nDer du mich lässt mit frohem Mund genießen,\nSind Ströme deiner Gnad, die du auf mich lässt fließen.\nLieb, Fried, Gerechtigkeit und Freud in deinem Geist\nSind Schätz, dadurch du mir schon hier ein Vorbild weist,\nWas Gutes du gedenkst mir dorten zuzuteilen\nUnd mich an Leib und Seel vollkommentlich zu heilen.",
+          "pt": "Contempla minha vontade, reconheço o que sou:\ncorpo, vida e entendimento, saúde, força e mente,\nque me permites desfrutar com alegria,\nsão torrentes de tua graça que fazes correr sobre mim.\nAmor, paz, justiça e alegria em teu Espírito\nsão tesouros pelos quais já aqui me mostras uma imagem\ndo bem que pretendes conceder-me lá,\ne de como hás de curar-me plenamente em corpo e alma.",
+          "en": "Look upon my will, I know what I am:\nbody, life and understanding, health, strength and mind,\nwhich you let me enjoy with joyful mouth,\nare streams of your grace that you let flow over me.\nLove, peace, righteousness and joy in your Spirit\nare treasures through which you already show me here a foretaste\nof the good you intend to grant me there,\nand of healing me completely in body and soul."
+        },
+        {
+          "title": "Wie sich ein Vatr erbarmet",
+          "form": "Coral",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A estrofe de Gramann parafraseia o Salmo 103 e reúne compaixão paterna e fragilidade humana.",
+          "listen": "Perceba a mudança textual da misericórdia à transitoriedade da vida.",
+          "de": "Wie sich ein Vatr erbarmet\nÜb'r seine junge Kindlein klein:\nSo tut der Herr uns Armen,\nSo wir ihn kindlich fürchten rein.\nEr kennt das arme Gemächte,\nGott weiß, wir sind nur Staub.\nGleichwie das Gras vom Rechen,\nEin Blum und fallendes Laub,\nDer Wind nur drüber wehet,\nSo ist es nimmer da:\nAlso der Mensch vergehet,\nSein End, das ist ihm nah.",
+          "pt": "Assim como um pai se compadece\nde seus pequeninos filhos,\nassim faz o Senhor conosco, pobres,\nquando o tememos com pureza filial.\nEle conhece a pobre criatura,\nDeus sabe que somos apenas pó.\nComo a erva recolhida pelo ancinho,\numa flor e folhas que caem,\nbasta o vento soprar sobre elas\ne já não estão ali:\nassim passa o ser humano,\nseu fim está próximo.",
+          "en": "As a father has mercy\nupon his little children,\nso the Lord does to us poor ones,\nwhen we fear him with pure filial reverence.\nHe knows the poor creature,\nGod knows we are only dust.\nLike grass gathered by the rake,\na flower and falling leaves,\nwhen the wind merely blows over them,\nthey are no longer there:\nthus the human being passes away,\nthe end is near."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society",
+          "description": "Página oficial de referência de concerto; reprodução incorporada ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-17"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/17.html"
+        },
+        {
+          "title": "Netherlands Bach Society — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-17"
+        },
+        {
+          "title": "Bachipedia — contexto e concerto",
+          "url": "https://bachipedia.org/en/werke/wer-dank-opfert-der-preiset-mich/"
+        },
+        {
+          "title": "Bachipedia — Missa em sol maior BWV 236",
+          "url": "https://bachipedia.org/werke/messe-g-dur/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/25.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-25-es-ist-nichts-gesundes-an-meinem-leibe-4/"
+      },
+      {
+        "title": "Catálogo cronológico — data de 29 de agosto",
+        "url": "https://en.wikipedia.org/wiki/List_of_Bach_cantatas"
+      }
+    ],
+    "study": {
+      "subtitle": "Nada há de são em meu corpo · Leipzig, 1723",
+      "facts": [
+        [
+          "Primeira execução",
+          "29/08/1723"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Salmo 38:4 (numeração alemã); Johann Heermann"
+        ],
+        [
+          "Ocasião",
+          "14º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Da enfermidade espiritual à gratidão.",
+      "overview": [
+        "A imagem da doença, extraída do salmo e relacionada à narrativa dos dez leprosos, é desenvolvida como metáfora da condição espiritual humana.",
+        "O conjunto de três flautas doces, corneta e três trombones cria uma camada tímbrica singular no coro inicial. A conclusão transforma o pedido de cura em ação de graças."
+      ],
+      "highlight": "Distinga a melodia coral instrumental da abertura das linhas vocais; compare a ária de baixo com contínuo à formação ampliada da ária de soprano.",
+      "sections": [
+        [
+          "História",
+          "Bischof indica 29/08/1723, data também registrada no catálogo cronológico de cantatas; a introdução inglesa da Bachipedia menciona 22/08/1723. Adota-se a primeira, correspondente ao 14º domingo após a Trindade daquele ano."
+        ],
+        [
+          "Bíblia",
+          "Salmo 38:3 em muitas Bíblias portuguesas; Lucas 17:11–19; Jeremias 8:22 (bálsamo de Gileade). As imagens de enfermidade são metáforas religiosas históricas, não juízos sobre pessoas doentes."
+        ],
+        [
+          "Forma",
+          "Coro, Recitativo, Ária, Recitativo, Ária, Coral. Traduções editoriais próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, tenor, baixo, SATB, três flautas doces, corneta, três trombones, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Distinga a melodia coral instrumental da abertura das linhas vocais; compare a ária de baixo com contínuo à formação ampliada da ária de soprano."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Es ist nichts Gesundes an meinem Leibe",
+          "form": "Coro",
+          "voices": "SATB, três flautas doces, corneta, três trombones, oboés, cordas e contínuo",
+          "analysis": "A escrita vocal em contraponto exprime a aflição, enquanto o coral instrumental forma uma camada independente.",
+          "listen": "Escute o contraste entre a declamação do salmo e a melodia coral nos sopros.",
+          "de": "Es ist nichts Gesundes an meinem Leibe vor deinem Dräuen und ist kein Friede in meinen Gebeinen vor meiner Sünde.",
+          "pt": "Nada há de são em meu corpo diante de tua ameaça, e não há paz em meus ossos por causa de meu pecado.",
+          "en": "There is nothing sound in my body before your threatening, and there is no peace in my bones because of my sin."
+        },
+        {
+          "title": "Die ganze Welt ist nur ein Hospital",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A longa metáfora do hospital apresenta diferentes vícios como enfermidades e conduz à procura de auxílio.",
+          "listen": "Observe a passagem da enumeração dos males à pergunta pessoal do final.",
+          "de": "Die ganze Welt ist nur ein Hospital,\nWo Menschen von unzählbar großer Zahl\nUnd auch die Kinder in der Wiegen\nAn Krankheit hart darniederliegen.\nDen einen quälet in der Brust\nEin hitzges Fieber böser Lust;\nDer andre lieget krank\nAn eigner Ehre hässlichem Gestank;\nDen dritten zehrt die Geldsucht ab\nUnd stürzt ihn vor der Zeit ins Grab.\nDer erste Fall hat jedermann beflecket\nUnd mit dem Sündenaussatz angestecket.\nAch! dieses Gift durchwühlt auch meine Glieder.\nWo find ich Armer Arzenei?\nWer stehet mir in meinem Elend bei?\nWer ist mein Arzt, wer hilft mir wieder?",
+          "pt": "O mundo inteiro é apenas um hospital,\nonde incontáveis pessoas,\ne até crianças nos berços,\njazem gravemente enfermas.\nA um atormenta no peito\numa febre ardente de maus desejos;\noutro jaz enfermo\npelo fétido odor da vanglória;\no terceiro é consumido pela avareza,\nque o precipita antes do tempo na sepultura.\nA primeira queda manchou a todos\ne os contaminou com a lepra do pecado.\nAh! Esse veneno também devassa meus membros.\nOnde encontrarei, pobre de mim, remédio?\nQuem me amparará em minha miséria?\nQuem é meu médico, quem me socorrerá?",
+          "en": "The whole world is nothing but a hospital,\nwhere innumerable people,\nand even children in their cradles,\nlie grievously ill.\nOne is tormented in the breast\nby a burning fever of evil desire;\nanother lies sick\nwith the foul stench of self-glory;\na third is consumed by avarice,\nwhich casts him into the grave before his time.\nThe first fall has stained everyone\nand infected them with the leprosy of sin.\nAh! This poison also ravages my limbs.\nWhere shall I, poor one, find medicine?\nWho will stand by me in my misery?\nWho is my physician, who will help me again?"
+        },
+        {
+          "title": "Ach, wo hol ich Armer Rat?",
+          "form": "Ária",
+          "voices": "Baixo e contínuo",
+          "analysis": "A textura reduzida concentra a atenção no pedido de cura e na imagem bíblica de Gileade.",
+          "listen": "Observe a linha do baixo e a passagem da pergunta à invocação de Jesus.",
+          "de": "Ach, wo hol ich Armer Rat?\nMeinen Aussatz, meine Beulen\nKann kein Kraut noch Pflaster heilen\nAls die Salb aus Gilead.\nDu, mein Arzt, Herr Jesu, nur\nWeißt die beste Seelenkur.",
+          "pt": "Ah, onde encontrarei, pobre de mim, conselho?\nMinha lepra, minhas feridas,\nnenhuma erva nem emplastro pode curar,\nsenão o bálsamo de Gileade.\nTu somente, meu médico, Senhor Jesus,\nconheces o melhor remédio para a alma.",
+          "en": "Ah, where shall I, poor one, find counsel?\nMy leprosy, my sores,\nno herb or plaster can heal\nbut the balm of Gilead.\nYou alone, my physician, Lord Jesus,\nknow the best cure for the soul."
+        },
+        {
+          "title": "O Jesu, lieber Meister",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A súplica pessoal culmina na promessa de dedicar o coração a Deus.",
+          "listen": "Observe como o pedido de auxílio se transforma em gratidão.",
+          "de": "O Jesu, lieber Meister,\nZu dir flieh ich;\nAch, stärke die geschwächten Lebensgeister!\nErbarme dich,\nDu Arzt und Helfer aller Kranken,\nVerstoß mich nicht\nVon deinem Angesicht!\nMein Heiland, mache mich von Sündenaussatz rein,\nSo will ich dir\nMein ganzes Herz dafür\nZum steten Opfer weihn\nUnd lebenslang vor deine Hülfe danken.",
+          "pt": "Ó Jesus, amado Mestre,\na ti recorro;\nah, fortalece as forças vitais debilitadas!\nTem misericórdia,\ntu, médico e auxílio de todos os enfermos,\nnão me rejeites\nde diante de tua face!\nMeu Salvador, purifica-me da lepra do pecado;\nassim quero consagrar-te\nem troca todo meu coração\ncomo oferta constante\ne agradecer-te por teu auxílio durante toda a vida.",
+          "en": "O Jesus, beloved Master,\nto you I flee;\nah, strengthen my weakened vital spirits!\nHave mercy,\nyou physician and helper of all the sick;\ndo not cast me away\nfrom your countenance!\nMy Saviour, cleanse me of the leprosy of sin;\nthen I will dedicate to you\nmy whole heart in return\nas a continual offering\nand thank you for your aid all my life."
+        },
+        {
+          "title": "Öffne meinen schlechten Liedern",
+          "form": "Ária",
+          "voices": "Soprano, três flautas doces, oboés, cordas e contínuo",
+          "analysis": "A sonoridade luminosa dos sopros acompanha a expectativa de cantar com os anjos.",
+          "listen": "Compare a formação instrumental com a ária de baixo.",
+          "de": "Öffne meinen schlechten Liedern,\nJesu, dein Genadenohr!\nWenn ich dort im höhern Chor\nWerde mit den Engeln singen,\nSoll mein Danklied besser klingen.",
+          "pt": "Abre aos meus humildes cânticos,\nJesus, teu ouvido misericordioso!\nQuando lá, no coro celestial,\neu cantar com os anjos,\nmeu cântico de gratidão há de soar melhor.",
+          "en": "Open to my humble songs,\nJesus, your gracious ear!\nWhen there in the higher choir\nI shall sing with the angels,\nmy song of thanks shall sound better."
+        },
+        {
+          "title": "Ich will alle meine Tage",
+          "form": "Coral",
+          "voices": "SATB, flautas doces, corneta, trombones, oboés, cordas e contínuo",
+          "analysis": "A estrofe de Heermann encerra a obra com a promessa de louvor permanente.",
+          "listen": "Perceba a reunião das vozes e dos sopros da abertura.",
+          "de": "Ich will alle meine Tage\nRühmen deine starke Hand,\nDass du meine Plag und Klage\nHast so herzlich abgewandt.\nNicht nur in der Sterblichkeit\nSoll dein Ruhm sein ausgebreit':\nIch wills auch hernach erweisen\nUnd dort ewiglich dich preisen.",
+          "pt": "Quero todos os meus dias\nlouvar tua mão poderosa,\npois tão bondosamente afastaste\nminha aflição e meu lamento.\nNão somente nesta vida mortal\nhá de espalhar-se tua glória:\nquero também depois proclamá-la\ne lá eternamente louvar-te.",
+          "en": "All my days I wish\nto praise your mighty hand,\nfor you have so tenderly turned away\nmy suffering and lament.\nNot only in mortality\nshall your glory spread:\nI wish to proclaim it afterward too\nand praise you there forever."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de referência de concerto; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-25-es-ist-nichts-gesundes-an-meinem-leibe-4/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/25.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-25-es-ist-nichts-gesundes-an-meinem-leibe-4/"
+        },
+        {
+          "title": "Catálogo cronológico — data de 29 de agosto",
+          "url": "https://en.wikipedia.org/wiki/List_of_Bach_cantatas"
+        }
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/78.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-78-jesu-der-du-meine-seele-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Jesus, que minha alma resgataste · Leipzig, 1724",
+      "facts": [
+        [
+          "Primeira execução",
+          "10/09/1724"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Johann Rist (1641); paráfrases anônimas"
+        ],
+        [
+          "Ocasião",
+          "14º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Da aflição à confiança no Redentor.",
+      "overview": [
+        "O hino de Rist estrutura uma cantata que passa da memória da redenção à certeza do perdão. O coro inicial tem caráter de passacaglia, com recorrência de um desenho cromático descendente.",
+        "O célebre dueto de soprano e contralto contrasta com a gravidade inicial por meio de uma escrita vocal leve e de um baixo ágil."
+      ],
+      "highlight": "Compare a gravidade cromática da abertura com o dueto de soprano e contralto; ouça o diálogo da flauta com o tenor e o retorno da melodia coral no final.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 10 de setembro de 1724, no ciclo coral. O hino de Rist aparece integralmente nas estrofes inicial e final; as demais são reelaboradas."
+        ],
+        [
+          "Bíblia",
+          "Lucas 17:11–19; Romanos 7:24; Colossenses 2:14; Marcos 9:24; João 10:28."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Dueto, Recitativo, Ária, Recitativo acompanhado, Ária, Coral. Traduções editoriais próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, trompa, flauta traversa, dois oboés, cordas, violoncelo, violone, órgão e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a gravidade cromática da abertura com o dueto de soprano e contralto; ouça o diálogo da flauta com o tenor e o retorno da melodia coral no final."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Jesu, der du meine Seele",
+          "form": "Fantasia coral",
+          "voices": "SATB, trompa, flauta traversa, oboés, cordas e contínuo",
+          "analysis": "A melodia do hino no soprano é combinada com o desenho cromático recorrente e o contraponto das demais vozes.",
+          "listen": "Reconheça a figura descendente do baixo e sua reaparição em diferentes registros.",
+          "de": "Jesu, der du meine Seele\nHast durch deinen bittern Tod\nAus des Teufels finstern Höhle\nUnd der schweren Seelennot\nKräftiglich herausgerissen\nUnd mich solches lassen wissen\nDurch dein angenehmes Wort,\nSei doch itzt, o Gott, mein Hort!",
+          "pt": "Jesus, tu que minha alma,\npor tua amarga morte,\nda sombria caverna do diabo\ne da grave aflição da alma\narrancaste poderosamente,\ne me fizeste saber disso\npor tua agradável Palavra,\nsê agora, ó Deus, meu refúgio!",
+          "en": "Jesus, you who through your bitter death\nhave mightily torn my soul\nfrom the devil's dark cave\nand from grievous distress of soul,\nand have made this known to me\nthrough your gracious word,\nbe now, O God, my refuge!"
+        },
+        {
+          "title": "Wir eilen mit schwachen, doch emsigen Schritten",
+          "form": "Dueto",
+          "voices": "Soprano, contralto, violoncelo, órgão e violone",
+          "analysis": "As imitações vocais e o baixo móvel representam a imagem dos passos diligentes.",
+          "listen": "Escute a alternância das entradas vocais e o impulso do violoncelo.",
+          "de": "Wir eilen mit schwachen, doch emsigen Schritten,\nO Jesu, o Meister, zu helfen zu dir.\nDu suchest die Kranken und Irrenden treulich.\nAch höre, wie wir\nDie Stimmen erheben, um Hülfe zu bitten!\nEs sei uns dein gnädiges Antlitz erfreulich!",
+          "pt": "Apressamo-nos com passos fracos, mas diligentes,\nó Jesus, ó Mestre, para junto de ti em busca de auxílio.\nProcuras fielmente os enfermos e os extraviados.\nAh, ouve como\nelevamos as vozes para pedir socorro!\nQue tua face misericordiosa seja nossa alegria!",
+          "en": "We hasten with weak yet diligent steps,\nO Jesus, O Master, to you for help.\nYou faithfully seek the sick and the straying.\nAh, hear how we\nraise our voices to ask for help!\nMay your gracious countenance delight us!"
+        },
+        {
+          "title": "Ach! ich bin ein Kind der Sünden",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "O reconhecimento das próprias faltas conduz à entrega do fardo a Cristo.",
+          "listen": "Observe a intensificação da declamação e as linhas finais derivadas do coral.",
+          "de": "Ach! ich bin ein Kind der Sünden,\nAch! ich irre weit und breit.\nDer Sünden Aussatz, so an mir zu finden,\nVerlässt mich nicht in dieser Sterblichkeit.\nMein Wille trachtet nur nach Bösen.\nDer Geist zwar spricht: ach! wer wird mich erlösen?\nAber Fleisch und Blut zu zwingen\nUnd das Gute zu vollbringen,\nIst über alle meine Kraft.\nWill ich den Schaden nicht verhehlen,\nSo kann ich nicht, wie oft ich fehle, zählen.\nDrum nehm ich nun der Sünden Schmerz und Pein\nUnd meiner Sorgen Bürde,\nSo mir sonst unerträglich würde,\nIch liefre sie dir, Jesu, seufzend ein.\nRechne nicht die Missetat,\nDie dich, Herr, erzürnet hat!",
+          "pt": "Ah, sou filho dos pecados,\nah, erro por toda parte.\nA lepra do pecado que em mim se encontra\nnão me abandona nesta vida mortal.\nMinha vontade busca somente o mal.\nO espírito, porém, diz: ah, quem me libertará?\nMas dominar carne e sangue\ne realizar o bem\nexcede todas as minhas forças.\nSe não quero ocultar o dano,\nnão posso contar quantas vezes falho.\nPor isso tomo agora a dor e o tormento dos pecados\ne o fardo de minhas preocupações,\nque de outro modo me seria insuportável,\ne os entrego a ti, Jesus, suspirando.\nNão imputes a iniquidade\nque te irou, Senhor!",
+          "en": "Ah, I am a child of sins,\nah, I stray far and wide.\nThe leprosy of sin found in me\ndoes not leave me in this mortal life.\nMy will seeks only evil.\nThe spirit indeed says: ah, who will redeem me?\nYet to subdue flesh and blood\nand to accomplish good\nis beyond all my strength.\nIf I will not conceal the harm,\nI cannot count how often I fail.\nTherefore I now take the pain and anguish of sins\nand the burden of my cares,\nwhich otherwise would be unbearable to me,\nand surrender them to you, Jesus, sighing.\nDo not reckon the misdeed\nthat has angered you, Lord!"
+        },
+        {
+          "title": "Das Blut, so meine Schuld durchstreicht",
+          "form": "Ária",
+          "voices": "Tenor, flauta traversa e contínuo",
+          "analysis": "A linha da flauta dá leveza à imagem da culpa cancelada.",
+          "listen": "Escute a figuração do sopro e a afirmação de coragem na voz.",
+          "de": "Das Blut, so meine Schuld durchstreicht,\nMacht mir das Herze wieder leicht\nUnd spricht mich frei.\nRuft mich der Höllen Heer zum Streite,\nSo stehet Jesus mir zur Seite,\nDass ich beherzt und sieghaft sei.",
+          "pt": "O sangue que risca minha culpa\ntorna novamente leve meu coração\ne me declara livre.\nSe o exército do inferno me chama ao combate,\nJesus está ao meu lado,\npara que eu seja corajoso e vitorioso.",
+          "en": "The blood that crosses out my guilt\nmakes my heart light again\nand declares me free.\nIf the host of hell calls me to battle,\nJesus stands beside me,\nthat I may be courageous and victorious."
+        },
+        {
+          "title": "Die Wunden, Nägel, Kron und Grab",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "Os sinais da paixão são reinterpretados como sinais de vitória. A declamação culmina em entrega pessoal.",
+          "listen": "Observe as mudanças do acompanhamento e a inflexão das frases do hino.",
+          "de": "Die Wunden, Nägel, Kron und Grab,\nDie Schläge, so man dort dem Heiland gab,\nSind ihm nunmehro Siegeszeichen\nUnd können mir verneute Kräfte reichen.\nWenn ein erschreckliches Gericht\nDen Fluch vor die Verdammten spricht,\nSo kehrst du ihn in Segen.\nMich kann kein Schmerz und keine Pein bewegen,\nWeil sie mein Heiland kennt;\nUnd da dein Herz vor mich in Liebe brennt,\nSo lege ich hinwieder\nDas meine vor dich nieder.\nDies mein Herz, mit Leid vermenget,\nSo dein teures Blut besprenget,\nSo am Kreuz vergossen ist,\nGeb ich dir, Herr Jesu Christ.",
+          "pt": "As feridas, os cravos, a coroa e o sepulcro,\nos golpes que ali deram ao Salvador,\nsão-lhe agora sinais de vitória\ne podem conceder-me forças renovadas.\nQuando um juízo terrível\npronuncia maldição contra os condenados,\ntu a transformas em bênção.\nNenhuma dor nem tormento pode abalar-me,\npois meu Salvador os conhece;\ne como teu coração arde de amor por mim,\npor minha vez deposito\no meu diante de ti.\nEste meu coração, mesclado de sofrimento,\nque teu precioso sangue asperge,\nderramado na cruz,\nentrego-te, Senhor Jesus Cristo.",
+          "en": "The wounds, nails, crown and grave,\nthe blows inflicted there upon the Saviour,\nare now signs of victory for him\nand can grant me renewed strength.\nWhen a terrifying judgment\npronounces the curse upon the condemned,\nyou turn it into blessing.\nNo pain or anguish can shake me,\nfor my Saviour knows them;\nand since your heart burns with love for me,\nin return I lay\nmine before you.\nThis heart of mine, mingled with suffering,\nwhich your precious blood sprinkles,\nshed upon the cross,\nI give to you, Lord Jesus Christ."
+        },
+        {
+          "title": "Nun du wirst mein Gewissen stillen",
+          "form": "Ária",
+          "voices": "Baixo, oboé, cordas e contínuo",
+          "analysis": "O conjunto instrumental acompanha a afirmação de que a consciência encontrará repouso.",
+          "listen": "Observe a relação entre a voz grave e o oboé.",
+          "de": "Nun du wirst mein Gewissen stillen,\nSo wider mich um Rache schreit,\nJa, deine Treue wird's erfüllen,\nWeil mir dein Wort die Hoffnung beut.\nWenn Christen an dich glauben,\nWird sie kein Feind in Ewigkeit\nAus deinen Händen rauben.",
+          "pt": "Agora acalmarás minha consciência,\nque clama vingança contra mim;\nsim, tua fidelidade o cumprirá,\npois tua Palavra me oferece esperança.\nQuando os cristãos creem em ti,\nnenhum inimigo eternamente\nos arrebatará de tuas mãos.",
+          "en": "Now you will quiet my conscience,\nwhich cries for vengeance against me;\nyes, your faithfulness will fulfil it,\nfor your word offers me hope.\nWhen Christians believe in you,\nno enemy will ever\nsnatch them from your hands."
+        },
+        {
+          "title": "Herr, ich glaube, hilf mir Schwachen",
+          "form": "Coral",
+          "voices": "SATB, flauta traversa, trompa, oboés, cordas e contínuo",
+          "analysis": "A última estrofe liga fé e reconhecimento da fraqueza, encerrando a cantata com esperança.",
+          "listen": "Compare a apresentação direta do hino com a complexidade da abertura.",
+          "de": "Herr, ich glaube, hilf mir Schwachen,\nLass mich ja verzagen nicht;\nDu, du kannst mich stärker machen,\nWenn mich Sünd und Tod anficht.\nDeiner Güte will ich trauen,\nBis ich fröhlich werde schauen\nDich, Herr Jesu, nach dem Streit\nIn der süßen Ewigkeit.",
+          "pt": "Senhor, eu creio, socorre-me, fraco que sou,\nnão me deixes desanimar;\ntu, tu podes tornar-me mais forte,\nquando pecado e morte me acometem.\nEm tua bondade quero confiar,\naté que alegremente contemple\na ti, Senhor Jesus, após o combate,\nna doce eternidade.",
+          "en": "Lord, I believe, help me in my weakness,\ndo not let me despair;\nyou, you can make me stronger\nwhen sin and death assail me.\nI will trust in your goodness,\nuntil I joyfully behold\nyou, Lord Jesus, after the struggle,\nin sweet eternity."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de referência de concerto; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-78-jesu-der-du-meine-seele-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/78.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-78-jesu-der-du-meine-seele-3/"
+        }
+      ]
+    }
+  }
+]
