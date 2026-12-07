@@ -1,0 +1,153 @@
+[
+  {
+    "id": 158,
+    "status": "draft",
+    "video": [
+      "HVoFRILw8os",
+      "Netherlands Bach Society — Hans-Christoph Rademann"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=HVoFRILw8os",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/158.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Hans-Christoph Rademann — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-158"
+      },
+      {
+        "title": "Netherlands Bach Society — Hans-Christoph Rademann — vídeo integral",
+        "url": "https://www.youtube.com/watch?v=HVoFRILw8os"
+      },
+      {
+        "title": "University of Illinois — Schulze: contexto da transmissão",
+        "url": "https://iopn.library.illinois.edu/scalar/bachcantatas/bwv158bca61"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/bwv-158-der-friede-sei-mit-dir-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "A paz seja contigo",
+      "facts": [
+        [
+          "Primeira execução",
+          "Desconhecida"
+        ],
+        [
+          "Movimentos",
+          "4"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Johann Georg Albinus e Martin Luther"
+        ],
+        [
+          "Ocasião",
+          "Terceiro dia de Páscoa / Purificação de Maria (discutida)"
+        ]
+      ],
+      "overview_title": "A paz diante da morte.",
+      "overview": [
+        "O texto reúne a saudação do Ressuscitado, a esperança da contemplação de Deus e a despedida de Simeão.",
+        "A transmissão não permite estabelecer com segurança a ocasião original; é possível que o núcleo da obra tenha sido destinado à Purificação."
+      ],
+      "highlight": "Escute a alternância entre a ária do baixo e o coral de soprano, e o retorno de frases da ária no recitativo.",
+      "sections": [
+        [
+          "História",
+          "A obra chegou por cópias, sem autógrafo conhecido. Data e gênese não são determinadas; a hipótese de combinação de materiais para duas ocasiões permanece em discussão."
+        ],
+        [
+          "Bíblia",
+          "Lucas 24:36 fundamenta a saudação de paz; Lucas 2:29–32 ilumina a despedida de Simeão; Colossenses 2:14 e Êxodo 12 fornecem imagens de perdão e proteção."
+        ],
+        [
+          "Forma",
+          "Recitativo, ária com coral, recitativo com arioso e coral final. Traduções editoriais próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Baixo solista, soprano no coral integrado, coro SATB, oboé, violino solo e contínuo; a instrumentação do coral final não está preservada."
+        ],
+        [
+          "Escuta",
+          "Compare a palavra da paz na abertura com o caráter de despedida da ária. Observe as duas linhas textuais independentes do segundo movimento."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Der Friede sei mit dir",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A frase de paz em arioso enquadra a reflexão sobre a consciência e o perdão.",
+          "listen": "Reconheça os três retornos da saudação.",
+          "de": "Der Friede sei mit dir,\nDu ängstliches Gewissen!\nDein Mittler stehet hier,\nDer hat dein Schuldenbuch\nUnd des Gesetzes Fluch\nVerglichen und zerrissen.\nDer Friede sei mit dir,\nDer Fürste dieser Welt,\nDer deiner Seele nachgestellt,\nIst durch des Lammes Blut bezwungen und gefällt.\nMein Herz, was bist du so betrübt,\nDa dich doch Gott durch Christum liebt!\nEr selber spricht zu mir:\nDer Friede sei mit dir!",
+          "pt": "A paz seja contigo,\nconsciência angustiada!\nTeu mediador está aqui,\nele quitou e rasgou\no registro de tuas dívidas\ne a maldição da lei.\nA paz seja contigo;\no príncipe deste mundo,\nque perseguia tua alma,\nfoi vencido e abatido pelo sangue do Cordeiro.\nMeu coração, por que estás tão triste,\nse Deus te ama por meio de Cristo?\nEle mesmo me diz:\nA paz seja contigo!",
+          "en": "Peace be with you,\nyou anxious conscience!\nYour mediator stands here;\nhe has settled and torn up\nthe record of your debts\nand the curse of the law.\nPeace be with you;\nthe prince of this world,\nwho pursued your soul,\nis conquered and cast down by the Lamb's blood.\nMy heart, why are you so sad,\nwhen God loves you through Christ?\nHe himself says to me:\nPeace be with you!"
+        },
+        {
+          "title": "Welt, ade, ich bin dein müde",
+          "form": "Ária e coral",
+          "voices": "Baixo, soprano, violino solo, oboé e contínuo",
+          "analysis": "O baixo e o coral de soprano expressam paralelamente o desejo de paz; o violino obbligato estabelece uma linha independente.",
+          "listen": "Siga separadamente cada texto; as entradas se entrelaçam.",
+          "de": "[Bass]\nWelt, ade, ich bin dein müde,\nSalems Hütten stehn mir an,\nWo ich Gott in Ruh und Friede\nEwig selig schauen kann.\nDa bleib ich, da hab ich Vergnügen zu wohnen,\nDa prang ich gezieret mit himmlischen Kronen.\n[Sopran]\nWelt, ade, ich bin dein müde,\nIch will nach dem Himmel zu,\nDa wird sein der rechte Friede\nUnd die ewig stolze Ruh.\nWelt, bei dir ist Krieg und Streit,\nNichts denn lauter Eitelkeit;\nIn dem Himmel allezeit\nFriede, Freud und Seligkeit.",
+          "pt": "[Baixo]\nAdeus, mundo, estou cansado de ti;\ndesejo as moradas de Salém,\nonde em repouso e paz\nposso contemplar Deus eternamente, bem-aventurado.\nAli permaneço, ali tenho prazer em habitar,\nali resplandeço adornado de coroas celestes.\n[Soprano]\nAdeus, mundo, estou cansado de ti;\nquero ir para o céu,\nonde haverá a verdadeira paz\ne o eterno repouso glorioso.\nMundo, em ti há guerra e contenda,\nnada senão vaidade;\nno céu há para sempre\npaz, alegria e bem-aventurança.",
+          "en": "[Bass]\nFarewell, world, I am weary of you;\nI desire the dwellings of Salem,\nwhere in rest and peace\nI may behold God eternally in bliss.\nThere I remain, there I delight to dwell,\nthere I shine adorned with heavenly crowns.\n[Soprano]\nFarewell, world, I am weary of you;\nI wish to go to heaven,\nwhere true peace shall be\nand eternal glorious rest.\nWorld, in you are war and strife,\nnothing but vanity;\nin heaven there is always\npeace, joy and blessedness."
+        },
+        {
+          "title": "Nun, Herr, regiere meinen Sinn",
+          "form": "Recitativo e arioso",
+          "voices": "Baixo e contínuo",
+          "analysis": "A oração por uma vida pacífica desemboca na alusão a Simeão; o arioso recupera o texto anterior.",
+          "listen": "Identifique as duas linhas retomadas da ária.",
+          "de": "Nun, Herr, regiere meinen Sinn,\nDamit ich auf der Welt,\nSo lang es dir, mich hier zu lassen, noch gefällt,\nEin Kind des Friedens bin,\nUnd lass mich zu dir aus meinen Leiden\nWie Simeon in Frieden scheiden!\nDa bleib ich, da hab ich Vergnügen zu wohnen,\nDa prang ich gezieret mit himmlischen Kronen.",
+          "pt": "Agora, Senhor, governa meu entendimento,\npara que neste mundo,\nenquanto te aprouver deixar-me aqui,\neu seja um filho da paz;\ne permite-me partir de meus sofrimentos para ti,\ncomo Simeão, em paz!\nAli permaneço, ali tenho prazer em habitar,\nali resplandeço adornado de coroas celestes.",
+          "en": "Now, Lord, govern my mind,\nso that in this world,\nas long as it pleases you to leave me here,\nI may be a child of peace;\nand let me depart from my sufferings to you,\nlike Simeon, in peace!\nThere I remain, there I delight to dwell,\nthere I shine adorned with heavenly crowns."
+        },
+        {
+          "title": "Hier ist das rechte Osterlamm",
+          "form": "Coral",
+          "voices": "SATB; instrumentação não preservada",
+          "analysis": "A estrofe de Luther vincula o cordeiro pascal ao sacrifício de Cristo.",
+          "listen": "Reconheça o coral também empregado na BWV 4.",
+          "de": "Hier ist das rechte Osterlamm,\nDavon Gott hat geboten;\nDas ist hoch an des Kreuzes Stamm\nIn heißer Lieb gebraten.\nDes Blut zeichnet unsre Tür,\nDas hält der Glaub dem Tode für;\nDer Würger kann uns nicht rühren.\nAlleluja!",
+          "pt": "Aqui está o verdadeiro cordeiro pascal,\nque Deus ordenou;\nno alto do madeiro da cruz\nfoi assado em ardente amor.\nSeu sangue marca nossa porta,\na fé o apresenta diante da morte;\no destruidor não pode tocar-nos.\nAleluia!",
+          "en": "Here is the true Paschal Lamb,\nwhich God commanded;\nhigh upon the wood of the cross\nit was roasted in burning love.\nIts blood marks our door,\nfaith holds it before death;\nthe destroyer cannot touch us.\nAlleluia!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Hans-Christoph Rademann",
+          "description": "Gravação integral oficial identificada; reprodução incorporada ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-158"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/158.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Hans-Christoph Rademann — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-158"
+        },
+        {
+          "title": "Netherlands Bach Society — Hans-Christoph Rademann — vídeo integral",
+          "url": "https://www.youtube.com/watch?v=HVoFRILw8os"
+        },
+        {
+          "title": "University of Illinois — Schulze: contexto da transmissão",
+          "url": "https://iopn.library.illinois.edu/scalar/bachcantatas/bwv158bca61"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/bwv-158-der-friede-sei-mit-dir-3/"
+        }
+      ]
+    }
+  }
+]
