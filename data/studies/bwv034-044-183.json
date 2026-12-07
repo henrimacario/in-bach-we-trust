@@ -1,0 +1,431 @@
+[
+  {
+    "id": 34,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/34.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-34"
+      },
+      {
+        "title": "Vídeo oficial da Netherlands Bach Society",
+        "url": "https://www.youtube.com/watch?v=-QA-Tc8Vw80"
+      }
+    ],
+    "study": {
+      "subtitle": "Ó fogo eterno, ó fonte do amor · Leipzig, 1727",
+      "facts": [
+        [
+          "Primeira execução",
+          "01/06/1727 (versão de Pentecostes documentada)"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Salmo 128:6"
+        ],
+        [
+          "Ocasião",
+          "Pentecostes — primeiro dia"
+        ]
+      ],
+      "overview_title": "O coração como templo de Deus.",
+      "overview": [
+        "A imagem do fogo do amor da cantata de casamento BWV 34a é ressignificada no contexto de Pentecostes.",
+        "A ária central de contralto, com flautas e cordas com surdina, contrasta com os coros festivos. Não há coral final."
+      ],
+      "highlight": "Compare o caráter pastoral da ária central com a expansão festiva do coro final.",
+      "sections": [
+        [
+          "1. História",
+          "Cantata destinada a Pentecostes — primeiro dia. 01/06/1727 (versão de Pentecostes documentada). A versão de Pentecostes adapta a cantata nupcial BWV 34a. Um libreto impresso confirma execução em 1727; o manuscrito tardio documenta uma fase posterior."
+        ],
+        [
+          "2. Bíblia",
+          "Atos 2:1–4; João 14:23; Salmo 128:6 fundamenta a bênção de paz."
+        ],
+        [
+          "3. Forma",
+          "Coro, Recitativo, Ária, Recitativo, Coro. Traduções editoriais próprias do texto alemão histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "SATB, contralto, tenor, baixo, três trompetes, tímpanos, duas flautas traversas, dois oboés, cordas e contínuo."
+        ],
+        [
+          "5. Escuta",
+          "Compare o caráter pastoral da ária central com a expansão festiva do coro final."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "O ewiges Feuer, o Ursprung der Liebe",
+          "form": "Coro",
+          "voices": "SATB, trompetes, tímpanos, oboés, cordas e contínuo",
+          "analysis": "O movimento incessante das linhas instrumentais e vocais sugere o fogo que anima os corações.",
+          "listen": "Escute as figuras rápidas e as notas sustentadas associadas ao fogo eterno.",
+          "de": "O ewiges Feuer, o Ursprung der Liebe,\nEntzünde die Herzen und weihe sie ein.\nLass himmlische Flammen durchdringen und wallen,\nWir wünschen, o Höchster, dein Tempel zu sein,\nAch, lass dir die Seelen im Glauben gefallen.",
+          "pt": "Ó fogo eterno, ó fonte do amor,\nacende os corações e consagra-os.\nDeixa que as chamas celestiais os penetrem e se elevem;\ndesejamos, ó Altíssimo, ser teu templo;\nah, que nossas almas te agradem na fé.",
+          "en": "O eternal fire, O source of love,\nkindle the hearts and consecrate them.\nLet heavenly flames penetrate and surge;\nwe desire, O Most High, to be your temple;\nah, may the souls please you in faith."
+        },
+        {
+          "title": "Herr, unsre Herzen halten dir",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "O texto converte a promessa divina em convite pessoal à habitação no coração.",
+          "listen": "Observe a passagem da afirmação para a súplica.",
+          "de": "Herr, unsre Herzen halten dir\nDein Wort der Wahrheit für:\nDu willst bei Menschen gerne sein,\nDrum sei das Herze dein;\nHerr, ziehe gnädig ein.\nEin solch erwähltes Heiligtum\nHat selbst den größten Ruhm.",
+          "pt": "Senhor, nossos corações apresentam-te\ntua palavra da verdade:\ndesejas estar junto dos homens,\npor isso seja teu o coração;\nSenhor, entra benignamente.\nUm santuário assim escolhido\npossui a maior glória.",
+          "en": "Lord, our hearts present before you\nyour word of truth:\nyou gladly wish to dwell among humankind,\ntherefore let the heart be yours;\nLord, graciously enter.\nSuch a chosen sanctuary\nhas the greatest honour."
+        },
+        {
+          "title": "Wohl euch, ihr auserwählten Seelen",
+          "form": "Ária",
+          "voices": "Contralto, duas flautas traversas, cordas com surdina e contínuo",
+          "analysis": "A instrumentação suave dá expressão ao repouso das almas escolhidas como morada divina.",
+          "listen": "Distinga as flautas e a sonoridade amortecida das cordas.",
+          "de": "Wohl euch, ihr auserwählten Seelen,\nDie Gott zur Wohnung ausersehn.\nWer kann ein größer Heil erwählen?\nWer kann des Segens Menge zählen?\nUnd dieses ist vom Herrn geschehn.",
+          "pt": "Felizes de vós, almas escolhidas,\nque Deus elegeu como sua morada.\nQuem pode escolher maior salvação?\nQuem pode contar a abundância da bênção?\nE isto foi realizado pelo Senhor.",
+          "en": "Blessed are you, chosen souls,\nwhom God has selected as his dwelling.\nWho can choose a greater blessing?\nWho can number the abundance of grace?\nAnd this has been done by the Lord."
+        },
+        {
+          "title": "Erwählt sich Gott die heilgen Hütten",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A imagem do templo conduz diretamente à proclamação da bênção.",
+          "listen": "Observe a expectativa criada pela última frase.",
+          "de": "Erwählt sich Gott die heilgen Hütten,\nDie er mit Heil bewohnt,\nSo muss er auch den Segen auf sie schütten,\nSo wird der Sitz des Heiligtums belohnt.\nDer Herr ruft über sein geweihtes Haus\nDas Wort des Segens aus:",
+          "pt": "Se Deus escolhe as moradas santas,\nque habita com salvação,\nentão também derrama sobre elas a bênção;\nassim é recompensado o lugar do santuário.\nO Senhor proclama sobre sua casa consagrada\na palavra da bênção:",
+          "en": "If God chooses the holy dwellings\nwhich he inhabits with salvation,\nthen he must also pour his blessing upon them;\nthus the seat of the sanctuary is rewarded.\nThe Lord proclaims over his consecrated house\nthe word of blessing:"
+        },
+        {
+          "title": "Friede über Israel",
+          "form": "Coro",
+          "voices": "SATB, trompetes, tímpanos, oboés, cordas e contínuo",
+          "analysis": "A bênção inicial se amplia em ação de graças festiva.",
+          "listen": "Compare a proclamação de paz com as seções mais animadas.",
+          "de": "Friede über Israel.\nDankt den höchsten Wunderhänden,\nDankt, Gott hat an euch gedacht.\nJa, sein Segen wirkt mit Macht,\nFriede über Israel,\nFriede über euch zu senden.",
+          "pt": "Paz sobre Israel.\nAgradecei às mãos maravilhosas do Altíssimo,\nagradecei: Deus se lembrou de vós.\nSim, sua bênção opera com poder,\npara enviar paz sobre Israel,\npaz sobre vós.",
+          "en": "Peace upon Israel.\nGive thanks to the wondrous hands of the Most High,\ngive thanks: God has remembered you.\nYes, his blessing works with power,\nto send peace upon Israel,\npeace upon you."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Página oficial de referência; reprodução incorporada ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-34"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/34.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-34"
+        },
+        {
+          "title": "Vídeo oficial da Netherlands Bach Society",
+          "url": "https://www.youtube.com/watch?v=-QA-Tc8Vw80"
+        }
+      ]
+    },
+    "video": [
+      "-QA-Tc8Vw80",
+      "Netherlands Bach Society — Jos van Veldhoven"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=-QA-Tc8Vw80"
+  },
+  {
+    "id": 44,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/44.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-44"
+      }
+    ],
+    "study": {
+      "subtitle": "Eles vos excluirão das sinagogas · Leipzig, 1724",
+      "facts": [
+        [
+          "Primeira execução",
+          "21/05/1724"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Anônimo; João 16:2; Martin Moller; Paul Fleming"
+        ],
+        [
+          "Ocasião",
+          "Exaudi"
+        ]
+      ],
+      "overview_title": "A fidelidade diante da perseguição.",
+      "overview": [
+        "A advertência de Jesus é apresentada primeiro pelas duas vozes solistas e depois pelo coro. A obra confronta a perseguição religiosa sem legitimar violência contra qualquer comunidade.",
+        "O fagote acompanha todas as peças. A segunda metade passa das imagens de adversidade à confiança na proteção divina."
+      ],
+      "highlight": "Observe o cânone de abertura, a intervenção do coro e o contraste com a ária de soprano.",
+      "sections": [
+        [
+          "1. História",
+          "Cantata destinada a Exaudi. 21/05/1724. "
+        ],
+        [
+          "2. Bíblia",
+          "João 16:2; Mateus 7:14; o texto do quinto movimento usa imagens confessionais de sua época, não uma identificação de grupos contemporâneos como inimigos."
+        ],
+        [
+          "3. Forma",
+          "Dueto, Coro, Ária, Coral solista, Recitativo, Ária, Coral. Traduções editoriais próprias do texto alemão histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "SATB, quatro solistas, dois oboés, fagote, cordas e contínuo."
+        ],
+        [
+          "5. Escuta",
+          "Observe o cânone de abertura, a intervenção do coro e o contraste com a ária de soprano."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sie werden euch in den Bann tun",
+          "form": "Dueto",
+          "voices": "Tenor, baixo, dois oboés, fagote e contínuo",
+          "analysis": "As entradas canônicas realçam o caráter insistente da advertência.",
+          "listen": "Identifique as imitações entre as vozes.",
+          "de": "Sie werden euch in den Bann tun.",
+          "pt": "Eles vos excluirão das sinagogas.",
+          "en": "They will put you out of the synagogues."
+        },
+        {
+          "title": "Es kömmt aber die Zeit",
+          "form": "Coro",
+          "voices": "SATB, dois oboés, cordas, fagote e contínuo",
+          "analysis": "A intervenção coral amplia dramaticamente a advertência de Jesus.",
+          "listen": "Escute a mudança súbita de textura.",
+          "de": "Es kömmt aber die Zeit, dass, wer euch tötet, wird meinen, er tue Gott einen Dienst daran.",
+          "pt": "Mas vem a hora em que aquele que vos matar pensará estar prestando serviço a Deus.",
+          "en": "But the hour is coming when whoever kills you will think that he is rendering service to God."
+        },
+        {
+          "title": "Christen müssen auf der Erden",
+          "form": "Ária",
+          "voices": "Contralto, oboé, fagote e contínuo",
+          "analysis": "A textura de câmara contrasta com a agitação coral, tornando pessoal a reflexão sobre a perseverança.",
+          "listen": "Siga o diálogo do oboé com o contralto.",
+          "de": "Christen müssen auf der Erden\nChristi wahre Jünger sein.\nAuf sie warten alle Stunden,\nBis sie selig überwunden,\nMarter, Bann und schwere Pein.",
+          "pt": "Os cristãos devem ser na terra\nverdadeiros discípulos de Cristo.\nA cada hora os aguardam,\naté que vençam bem-aventurados,\ntormento, exclusão e grave sofrimento.",
+          "en": "Christians on earth must be\ntrue disciples of Christ.\nAt every hour there await them,\nuntil they have overcome in blessedness,\ntorment, banishment and grievous pain."
+        },
+        {
+          "title": "Ach Gott, wie manches Herzeleid",
+          "form": "Coral solista",
+          "voices": "Tenor, fagote e contínuo",
+          "analysis": "A melodia do hino de Moller enquadra a imagem do caminho estreito.",
+          "listen": "Compare a linha sustentada do tenor com o movimento do baixo.",
+          "de": "Ach Gott, wie manches Herzeleid\nBegegnet mir zu dieser Zeit.\nDer schmale Weg ist trübsalvoll,\nDen ich zum Himmel wandern soll.",
+          "pt": "Ah, Deus, quanta aflição do coração\nme sobrevém neste tempo.\nO caminho estreito é cheio de tribulações,\npelo qual devo peregrinar ao céu.",
+          "en": "Ah God, how much heartache\nbefalls me at this time.\nThe narrow road is full of tribulation,\non which I must journey to heaven."
+        },
+        {
+          "title": "Es sucht der Antichrist",
+          "form": "Recitativo",
+          "voices": "Baixo, fagote e contínuo",
+          "analysis": "O contraste entre perseguição e crescimento dos ramos de palmeira prepara a mudança para a esperança.",
+          "listen": "Observe a passagem da acusação à imagem da palmeira.",
+          "de": "Es sucht der Antichrist,\nDas große Ungeheuer,\nMit Schwert und Feuer\nDie Glieder Christi zu verfolgen,\nWeil ihre Lehre ihm zuwider ist.\nEr bildet sich dabei wohl ein,\nEs müsse sein Tun Gott gefällig sein.\nAllein, es gleichen Christen denen Palmenzweigen,\nDie durch die Last nur desto höher steigen.",
+          "pt": "O anticristo,\no grande monstro,\nprocura perseguir com espada e fogo\nos membros de Cristo,\nporque sua doutrina lhe é contrária.\nImagina, então,\nque sua ação deve agradar a Deus.\nEntretanto os cristãos assemelham-se aos ramos da palmeira,\nque sob o peso se elevam ainda mais.",
+          "en": "The Antichrist,\nthe great monster,\nseeks with sword and fire\nto persecute the members of Christ,\nbecause their teaching is contrary to him.\nHe imagines thereby\nthat his conduct must please God.\nYet Christians resemble palm branches,\nwhich rise all the higher under their burden."
+        },
+        {
+          "title": "Es ist und bleibt der Christen Trost",
+          "form": "Ária",
+          "voices": "Soprano, dois oboés, cordas, fagote e contínuo",
+          "analysis": "O conjunto acompanha a mudança da tormenta à imagem luminosa da alegria.",
+          "listen": "Perceba o contraste entre as imagens da tempestade e do sol.",
+          "de": "Es ist und bleibt der Christen Trost,\nDass Gott vor seine Kirche wacht.\nDenn wenn sich gleich die Wetter türmen,\nSo hat doch nach den Trübsalstürmen\nDie Freudensonne bald gelacht.",
+          "pt": "É e permanece o consolo dos cristãos\nque Deus vela por sua Igreja.\nPois, ainda que as tempestades se amontoem,\napós as tormentas da tribulação\nlogo sorri o sol da alegria.",
+          "en": "It is and remains the comfort of Christians\nthat God watches over his church.\nFor even though storms pile up,\nafter the tempests of tribulation\nthe sun of joy soon smiles."
+        },
+        {
+          "title": "So sei nun, Seele, deine",
+          "form": "Coral",
+          "voices": "SATB, oboés, cordas, fagote e contínuo",
+          "analysis": "A estrofe de Fleming encerra a cantata com confiança no Criador.",
+          "listen": "Compare a serenidade coletiva com o início dramático.",
+          "de": "So sei nun, Seele, deine\nUnd traue dem alleine,\nDer dich erschaffen hat.\nEs gehe, wie es gehe,\nDein Vater in der Höhe,\nDer weiß zu allen Sachen Rat.",
+          "pt": "Sê, pois, senhora de ti, ó alma,\ne confia somente naquele\nque te criou.\nAconteça o que acontecer,\nteu Pai nas alturas\nsabe o remédio para todas as coisas.",
+          "en": "Be yourself, then, O soul,\nand trust in him alone\nwho created you.\nWhatever may happen,\nyour Father on high\nknows counsel for all things."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Página oficial de referência; reprodução incorporada ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-44"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/44.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-44"
+        }
+      ]
+    }
+  },
+  {
+    "id": 183,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/183.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-183-sie-werden-euch-in-den-bann-tun-en/"
+      }
+    ],
+    "study": {
+      "subtitle": "Eles vos excluirão das sinagogas · Leipzig, 1725",
+      "facts": [
+        [
+          "Primeira execução",
+          "13/05/1725"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Christiane Mariane von Ziegler; João 16:2; Paul Gerhardt"
+        ],
+        [
+          "Ocasião",
+          "Exaudi"
+        ]
+      ],
+      "overview_title": "A coragem e a oração pelo Espírito.",
+      "overview": [
+        "A mesma advertência evangélica da BWV 44 é aqui tratada numa composição diferente, centrada na disposição interior do fiel.",
+        "O violoncelo piccolo caracteriza a ária de tenor; o conjunto de oboés dá identidade própria aos recitativos e à oração ao Consolador."
+      ],
+      "highlight": "Compare a advertência inicial com a oração ao Espírito no quarto movimento e o coral de Gerhardt.",
+      "sections": [
+        [
+          "1. História",
+          "Cantata destinada a Exaudi. 13/05/1725. "
+        ],
+        [
+          "2. Bíblia",
+          "João 16:2 e Romanos 8:26; a obra condena a ideia de que matar alguém seja serviço a Deus, sem autorizar retaliação."
+        ],
+        [
+          "3. Forma",
+          "Recitativo, Ária, Recitativo acompanhado, Ária, Coral. Traduções editoriais próprias do texto alemão histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "Soprano, contralto, tenor e baixo, coro SATB, dois oboés d’amore, dois oboés da caccia, cordas, violoncelo piccolo e contínuo."
+        ],
+        [
+          "5. Escuta",
+          "Compare a advertência inicial com a oração ao Espírito no quarto movimento e o coral de Gerhardt."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sie werden euch in den Bann tun",
+          "form": "Recitativo",
+          "voices": "Baixo, dois oboés d’amore, dois oboés da caccia e contínuo",
+          "analysis": "A voz de Cristo enuncia a advertência em textura incomum de quatro sopros.",
+          "listen": "Escute a cor grave do conjunto de oboés.",
+          "de": "Sie werden euch in den Bann tun, es kömmt aber die Zeit, dass, wer euch tötet, wird meinen, er tue Gott einen Dienst daran.",
+          "pt": "Eles vos excluirão das sinagogas; mas vem a hora em que aquele que vos matar pensará estar prestando serviço a Deus.",
+          "en": "They will put you out of the synagogues; but the hour is coming when whoever kills you will think that he is rendering service to God."
+        },
+        {
+          "title": "Ich fürchte nicht des Todes Schrecken",
+          "form": "Ária",
+          "voices": "Tenor, violoncelo piccolo e contínuo",
+          "analysis": "A linha instrumental móvel acompanha a declaração de coragem; a linguagem histórica da resposta ao perseguidor não constitui instrução contemporânea de ação.",
+          "listen": "Siga a independência melódica do violoncelo piccolo.",
+          "de": "Ich fürchte nicht des Todes Schrecken,\nIch scheue ganz kein Ungemach.\nDenn Jesus' Schutzarm wird mich decken,\nIch folge gern und willig nach;\nWollt ihr nicht meines Lebens schonen\nUnd glaubt, Gott einen Dienst zu tun,\nEr soll euch selber noch belohnen,\nWohlan, es mag dabei beruhn.",
+          "pt": "Não temo os terrores da morte,\nnão receio adversidade alguma.\nPois o braço protetor de Jesus me guardará,\neu o sigo de boa vontade;\nse não quereis poupar minha vida\ne pensais prestar serviço a Deus,\nque ele mesmo ainda vos recompense;\npois bem, que assim fique.",
+          "en": "I do not fear the terrors of death,\nI shrink from no adversity.\nFor Jesus' protecting arm will shelter me,\nI follow gladly and willingly;\nif you will not spare my life\nand believe you serve God,\nmay he himself yet reward you;\nwell then, let it rest at that."
+        },
+        {
+          "title": "Ich bin bereit",
+          "form": "Recitativo acompanhado",
+          "voices": "Contralto, quatro oboés, cordas e contínuo",
+          "analysis": "A declaração de entrega converge para a confiança na assistência do Espírito.",
+          "listen": "Observe a presença dos sopros e das cordas.",
+          "de": "Ich bin bereit, mein Blut und armes Leben\nVor dich, mein Heiland, hinzugeben,\nMein ganzer Mensch soll dir gewidmet sein;\nIch tröste mich, dein Geist wird bei mir stehen,\nGesetzt, es sollte mir vielleicht zuviel geschehen.",
+          "pt": "Estou pronto a entregar meu sangue e minha pobre vida\npor ti, meu Salvador;\ntodo o meu ser te seja consagrado.\nConsolo-me: teu Espírito estará comigo,\nainda que talvez me sobrevenha mais do que posso suportar.",
+          "en": "I am ready to give my blood and poor life\nfor you, my Saviour;\nmy whole being shall be devoted to you.\nI take comfort that your Spirit will stand beside me,\neven if perhaps too much should befall me."
+        },
+        {
+          "title": "Höchster Tröster, Heilger Geist",
+          "form": "Ária",
+          "voices": "Soprano, dois oboés da caccia, cordas e contínuo",
+          "analysis": "A oração ao Consolador ocupa o centro de repouso da segunda metade.",
+          "listen": "Ouça o timbre dos oboés da caccia e o caráter de súplica.",
+          "de": "Höchster Tröster, Heilger Geist,\nDer du mir die Wege weist,\nDarauf ich wandeln soll,\nHilf meine Schwachheit mit vertreten,\nDenn von mir selbst kann ich nicht beten,\nIch weiß, du sorgest vor mein Wohl!",
+          "pt": "Supremo Consolador, Espírito Santo,\nque me mostras os caminhos\npelos quais devo andar,\najuda-me, intercedendo em minha fraqueza,\npois por mim mesmo não sei orar;\nsei que cuidas do meu bem!",
+          "en": "Highest Comforter, Holy Spirit,\nwho shows me the paths\non which I should walk,\nhelp by interceding in my weakness,\nfor of myself I cannot pray;\nI know you care for my welfare!"
+        },
+        {
+          "title": "Du bist ein Geist, der lehret",
+          "form": "Coral",
+          "voices": "SATB, quatro oboés, cordas e contínuo",
+          "analysis": "A estrofe de Gerhardt transforma a oração solista numa confissão comunitária.",
+          "listen": "Siga a ideia ascendente da oração que chega ao céu.",
+          "de": "Du bist ein Geist, der lehret,\nWie man recht beten soll;\nDein Beten wird erhöret,\nDein Singen klinget wohl.\nEs steigt zum Himmel an,\nEs steigt und lässt nicht abe,\nBis der geholfen habe,\nDer allein helfen kann.",
+          "pt": "Tu és um Espírito que ensina\ncomo se deve orar corretamente;\ntua oração é ouvida,\nteu canto ressoa bem.\nEle sobe ao céu,\nsobe e não cessa,\naté que tenha socorrido\naquele que somente pode socorrer.",
+          "en": "You are a Spirit who teaches\nhow one ought to pray aright;\nyour prayer is heard,\nyour singing sounds well.\nIt rises to heaven,\nit rises and does not cease,\nuntil he has given help\nwho alone can help."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung — Bachipedia",
+          "description": "Página oficial com realização em formato de um músico, Rudolf Lutz; não equivale a uma gravação orquestral integral. Reprodução no site não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-183-sie-werden-euch-in-den-bann-tun-en/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/183.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-183-sie-werden-euch-in-den-bann-tun-en/"
+        }
+      ]
+    }
+  }
+]
