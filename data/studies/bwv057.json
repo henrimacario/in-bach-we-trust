@@ -1,0 +1,168 @@
+[
+  {
+    "id": 57,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/57.html"
+      },
+      {
+        "title": "All of Bach — concerto, contexto e créditos",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-57"
+      }
+    ],
+    "study": {
+      "subtitle": "Bem-aventurado o homem",
+      "facts": [
+        [
+          "Primeira execução",
+          "26/12/1725, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "8"
+        ],
+        [
+          "Libreto",
+          "Georg Christian Lehms (1711); Tiago 1:12; Ahasverus Fritsch (1668)"
+        ],
+        [
+          "Ocasião",
+          "Segundo dia de Natal — festa de Santo Estêvão"
+        ]
+      ],
+      "overview_title": "A perseverança e o diálogo da alma com Cristo",
+      "overview": [
+        "A cantata é apresentada como Concerto in dialogo, com a soprano representando a alma e o baixo representando Jesus. A celebração de Estêvão explica a temática do martírio no calendário natalino de Leipzig.",
+        "A esperança da vida eterna orienta as imagens de sofrimento e consolação do libreto barroco. O texto deve ser compreendido em sua tradição histórica e litúrgica."
+      ],
+      "highlight": "Compare as duas árias da soprano e observe como o coral responde à pergunta final.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 26 de dezembro de 1725."
+        ],
+        [
+          "Bíblia",
+          "Tiago 1:12; Atos 6–7; Gênesis 4; Mateus 10:16."
+        ],
+        [
+          "Forma",
+          "Quatro árias, três recitativos (dois em diálogo) e coral final."
+        ],
+        [
+          "Instrumentação",
+          "Soprano e baixo solistas, coro SATB no coral, dois oboés, taille/oboé da caccia, cordas, órgão e contínuo."
+        ],
+        [
+          "Texto",
+          "Segue a transcrição histórica de Bischof; a versão All of Bach apresenta variantes ortográficas e textuais, especialmente no sexto movimento."
+        ],
+        [
+          "Escuta",
+          "Acompanhe as mudanças de personagem e os contrastes entre as formações instrumentais."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Selig ist der Mann",
+          "form": "Ária",
+          "voices": "Baixo, dois oboés, taille, cordas e contínuo",
+          "analysis": "O baixo enuncia a promessa de Tiago 1:12 como voz de Jesus. A escrita instrumental e vocal desenvolve a ideia de perseverança até a promessa da coroa da vida.",
+          "listen": "Acompanhe a expansão das frases vocais e o retorno do ritornello.",
+          "de": "Selig ist der Mann, der die Anfechtung erduldet; denn, nachdem er bewähret ist, wird er die Krone des Lebens empfahen.",
+          "pt": "Bem-aventurado o homem que suporta a provação; pois, depois de aprovado, receberá a coroa da vida.",
+          "en": "Blessed is the man who endures trial; for, after he has been proven, he shall receive the crown of life."
+        },
+        {
+          "title": "Ach! dieser süße Trost",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A alma responde à promessa com imagens de vulnerabilidade e perseguição. As alusões a Abel e ao cordeiro preparam a reflexão sobre o martírio.",
+          "listen": "Observe as mudanças expressivas entre consolo, lamento e súplica.",
+          "de": "Ach! dieser süße Trost\nErquickt auch mir mein Herz,\nDas sonst in Ach und Schmerz\nSein ewig Leiden findet\nUnd sich als wie ein Wurm in seinem Blute windet.\nIch muss als wie ein Schaf\nBei tausend rauhen Wölfen leben;\nIch bin ein recht verlassnes Lamm,\nUnd muss mich ihrer Wut\nUnd Grausamkeit ergeben.\nWas Abeln dort betraf,\nErpresset mir auch diese Tränenflut.\nAch! Jesu, wüsst ich hier\nNicht Trost von dir,\nSo müßte Mut und Herze brechen,\nUnd voller Trauren sprechen:",
+          "pt": "Ah! Este doce consolo\ntambém reconforta meu coração,\nque de outro modo, em lamento e dor,\nencontra sofrimento incessante\ne se contorce como verme em seu sangue.\nDevo viver como ovelha\nentre mil lobos ferozes;\nsou um cordeiro verdadeiramente abandonado\ne devo entregar-me à sua fúria\ne crueldade.\nO que sucedeu a Abel\narranca de mim também este caudal de lágrimas.\nAh, Jesus, se aqui não conhecesse\nteu consolo,\nminha coragem e meu coração se quebrariam,\ne diria, cheio de tristeza:",
+          "en": "Ah! This sweet consolation\nrefreshes my heart as well,\nwhich otherwise in lament and pain\nfinds unending suffering\nand writhes like a worm in its blood.\nI must live like a sheep\namong a thousand fierce wolves;\nI am a truly forsaken lamb\nand must yield to their fury\nand cruelty.\nWhat once befell Abel\nalso wrings this flood of tears from me.\nAh, Jesus, if here I knew\nno consolation from you,\nmy courage and heart would break,\nand in sorrow I would say:"
+        },
+        {
+          "title": "Ich wünschte mir den Tod",
+          "form": "Ária",
+          "voices": "Soprano, cordas, órgão e contínuo",
+          "analysis": "A ária exprime, na linguagem devocional barroca, a angústia da alma diante da hipótese de perder o amor de Cristo. As frases prolongadas e as tensões harmônicas aprofundam o caráter de lamento.",
+          "listen": "Escute a relação entre a intensidade das palavras e as suspensões das cordas.",
+          "de": "Ich wünschte mir den Tod, den Tod,\nWenn du, mein Jesu, mich nicht liebtest.\nJa wenn du mich annoch betrübtest,\nSo hätt ich mehr als Höllennot.",
+          "pt": "Eu desejaria a morte, a morte,\nse tu, meu Jesus, não me amasses.\nSim, se ainda me entristecesses,\nteria aflição maior que a do inferno.",
+          "en": "I would wish for death, for death,\nif you, my Jesus, did not love me.\nIndeed, if you still grieved me,\nI would have anguish greater than hell's."
+        },
+        {
+          "title": "Ich reiche dir die Hand",
+          "form": "Recitativo — diálogo",
+          "voices": "Baixo e soprano, contínuo",
+          "analysis": "O breve diálogo constitui uma virada: Jesus oferece a mão e o coração, e a alma reconhece a possibilidade de superar a aflição.",
+          "listen": "Distinga as intervenções das duas personagens.",
+          "de": "Ich reiche dir die Hand\nUnd auch damit das Herze.\nAch! süßes Liebespfand,\nDu kannst die Feinde stürzen\nUnd ihren Grimm verkürzen.",
+          "pt": "Estendo-te a mão\ne com ela também o coração.\nAh! Doce penhor de amor,\npodes derrubar os inimigos\ne abreviar sua fúria.",
+          "en": "I extend my hand to you\nand with it my heart as well.\nAh! Sweet pledge of love,\nyou can overthrow the enemies\nand curtail their fury."
+        },
+        {
+          "title": "Ja, ja, ich kann die Feinde schlagen",
+          "form": "Ária",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A resposta de Jesus apresenta uma escrita vigorosa das cordas, em contraste com o lamento da soprano. A segunda parte utiliza a imagem da luz após as nuvens de tristeza.",
+          "listen": "Compare o gesto inicial afirmativo com a imagem consoladora das últimas frases.",
+          "de": "Ja, ja, ich kann die Feinde schlagen,\nDie dich nur stets bei mir verklagen,\nDrum fasse dich, bedrängter Geist.\nBedrängter Geist, hör auf zu weinen,\nDie Sonne wird noch helle scheinen,\nDie dir itzt Kummerwolken weist.",
+          "pt": "Sim, sim, posso vencer os inimigos\nque continuamente te acusam diante de mim;\npor isso, recobra o ânimo, espírito aflito.\nEspírito aflito, deixa de chorar,\no sol ainda brilhará intensamente,\ne agora te mostra nuvens de tristeza.",
+          "en": "Yes, yes, I can defeat the enemies\nwho continually accuse you before me;\ntherefore take heart, afflicted spirit.\nAfflicted spirit, cease your weeping,\nthe sun will yet shine brightly,\nwhich now shows you clouds of sorrow."
+        },
+        {
+          "title": "In meiner Schoß liegt Ruh und Leben",
+          "form": "Recitativo — diálogo",
+          "voices": "Baixo e soprano, contínuo",
+          "analysis": "A promessa de repouso e vida introduz a resposta da alma, que evoca a visão celestial de Estêvão. O libreto reflete a esperança escatológica associada ao dia do mártir, não uma orientação de conduta contemporânea.",
+          "listen": "Perceba a mudança de voz após a promessa inicial e a ampliação da súplica.",
+          "de": "In meiner Schoß liegt Ruh und Leben,\nDies will ich dir einst ewig geben.\nAch! Jesu, wär ich schon bei dir,\nAch striche mir\nDer Wind schon über Gruft und Grab,\nSo könnt ich alle Not besiegen.\nWohl denen, die im Sarge liegen\nUnd auf den Schall der Engel hofften!\nAch! Jesu, mache mir doch nur,\nWie Stephano, den Himmel offen!\nMein Herz ist schon bereit,\nZu dir hinaufzusteigen.\nKomm, komm, vergnügte Zeit!\nDu magst mir Gruft und Grab\nUnd meinen Jesum zeigen.",
+          "pt": "Em meu seio há repouso e vida,\nisso te concederei um dia para sempre.\nAh, Jesus, estivesse eu já contigo,\nah, se o vento\njá passasse sobre minha sepultura e túmulo,\nentão poderia superar toda aflição.\nFelizes os que repousam no caixão\ne esperaram o som dos anjos!\nAh, Jesus, abre para mim,\ncomo para Estêvão, o céu!\nMeu coração já está preparado\npara subir até ti.\nVem, vem, tempo feliz!\nPodes mostrar-me a sepultura e o túmulo\ne o meu Jesus.",
+          "en": "In my bosom are rest and life,\nthese I shall one day give you for ever.\nAh, Jesus, were I already with you,\nah, were the wind\nalready passing over my tomb and grave,\nthen I could overcome all distress.\nBlessed are those who lie in the coffin\nand hoped for the sound of angels!\nAh, Jesus, open heaven for me,\nas you did for Stephen!\nMy heart is already prepared\nto rise up to you.\nCome, come, joyful time!\nYou may show me tomb and grave\nand my Jesus."
+        },
+        {
+          "title": "Ich ende behände mein irdisches Leben",
+          "form": "Ária",
+          "voices": "Soprano, violino solo e contínuo",
+          "analysis": "A mobilidade do violino contrasta com a ária de lamento anterior. A pergunta final é deixada para a resposta do coral.",
+          "listen": "Escute a vivacidade do violino e a interrupção retórica da pergunta final.",
+          "de": "Ich ende behände mein irdisches Leben,\nMit Freuden zu scheiden verlang ich itzt eben.\nMein Heiland, ich sterbe mit höchster Begier,\nHier hast du die Seele, was schenkest du mir?",
+          "pt": "Encerro prontamente minha vida terrena,\ncom alegria desejo agora partir.\nMeu Salvador, morro com intenso anseio;\naqui tens a alma, que me concedes?",
+          "en": "I swiftly end my earthly life,\nI now long to depart with joy.\nMy Saviour, I die with intense longing;\nhere is the soul, what do you grant me?"
+        },
+        {
+          "title": "Richte dich, Liebste",
+          "form": "Coral",
+          "voices": "SATB, dois oboés, taille, cordas e contínuo",
+          "analysis": "A estrofe de Ahasverus Fritsch encerra a estrutura de diálogo com a promessa de amizade eterna. A resposta musical passa das duas personagens solistas à textura coral.",
+          "listen": "Observe como o coral responde à pergunta deixada pela ária precedente.",
+          "de": "Richte dich, Liebste, nach meinem Gefallen und gläube\nDass ich dein Seelenfreund immer und ewig verbleibe,\nDer dich ergötzt\nUnd in den Himmel versetzt\nAus dem gemarterten Leibe.",
+          "pt": "Orienta-te, amada, por minha vontade e crê\nque permanecerei sempre e eternamente amigo de tua alma,\naquele que te alegra\ne te transporta ao céu,\npara fora do corpo martirizado.",
+          "en": "Conduct yourself, beloved, according to my wishes and believe\nthat I shall always and eternally remain the friend of your soul,\nwho delights you\nand conveys you to heaven\nfrom your martyred body."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Fabio Bonizzoni",
+          "description": "Walloon Church, Amsterdã, 17/01/2015; publicação 10/07/2015. Reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-57"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/57.html"
+        },
+        {
+          "title": "All of Bach — concerto, contexto e créditos",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-57"
+        }
+      ]
+    }
+  }
+]
