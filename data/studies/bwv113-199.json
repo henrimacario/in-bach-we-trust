@@ -152,9 +152,14 @@
       ],
       "recordings": [
         {
-          "performer": "Gustav Leonhardt — Leonhardt-Consort, Knabenchor Hannover e Collegium Vocale Gent",
-          "description": "Gravação de novembro de 1980, Viena. O link é indicado na discografia Bach Cantatas Website (25:40); reprodução individual não testada.",
-          "url": "https://www.youtube.com/watch?v=DjLjTE0aZXc"
+          "performer": "Gustav Leonhardt — Leonhardt-Consort",
+          "url": "https://classical.music.apple.com/es/recording/johann-sebastian-bach-1685-pp779-441192866?l=en",
+          "description": "Gravação catalogada no Apple Music Classical; escuta integral pode exigir assinatura. Referência substitui vídeo indisponível."
+        },
+        {
+          "performer": "Stephan MacLeod — Gli Angeli Genève",
+          "url": "https://classical.music.apple.com/us/recording/johann-sebastian-bach-1685-pp779-1850995949?l=pt",
+          "description": "Registro ao vivo publicado em 21/11/2025, oito faixas. Prévia e reprodução dependem da plataforma."
         },
         {
           "performer": "Gli Angeli Genève",
