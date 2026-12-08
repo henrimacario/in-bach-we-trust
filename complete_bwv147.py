@@ -19,7 +19,7 @@ def assemble(research, candidate):
     if research["id"] != 147 or research["status"] != "research_only":
         raise ValueError("Pesquisa BWV 147 esperada")
     if (candidate.get("id") != 147 or candidate.get("stage") != "source_candidate_only"
-            or candidate.get("source") != SOURCE_URL):
+            or candidate.get("source") not in {SOURCE_URL, "https://sites.ualberta.ca/~wfb/cantatas/147.html"}):
         raise ValueError("Candidato com proveniência divergente")
     digest = candidate.get("sha256", "")
     if len(digest) != 64 or any(c not in "0123456789abcdef" for c in digest):
@@ -42,7 +42,7 @@ def assemble(research, candidate):
             raise ValueError(f"Pesquisa incompleta: movimento {i}")
         movements.append({**{k: edited[k] for k in FIELDS}, "de": german})
     sources = [{k: s[k] for k in ("title", "url")} for s in research["sources"][:2]]
-    sources.append({"title": "BachCantataTexts — candidato ao texto histórico; conferir variantes", "url": SOURCE_URL})
+    sources.append({"title": "Fonte histórica candidata; conferir variantes", "url": candidate["source"]})
     recording = research["recording"]
     study = {
         "subtitle": "Coração, boca, obras e vida",
