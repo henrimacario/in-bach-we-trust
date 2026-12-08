@@ -71,6 +71,10 @@
         [
           "Escuta",
           "Compare o dueto íntimo com a ária de baixo, de caráter afirmativo. A gravação escolhida deve ser entendida à luz da versão adotada pelo intérprete."
+        ],
+        [
+          "Nota sobre o libreto",
+          "No dueto, as falas simultâneas de Jesus e da Alma foram desdobradas em linhas separadas. A leitura «verschaffet» segue a transcrição de Alfred Dürr disponibilizada pela University of Illinois e o texto da Bachipedia; Bischof apresenta uma grafia divergente."
         ]
       ],
       "movements": [
@@ -100,7 +104,7 @@
           "voices": "Tenor (Jesus), soprano (alma), violino e contínuo",
           "analysis": "As duas vozes partilham o material melódico, transformando a promessa de Cristo em resposta da alma.",
           "listen": "Distinga os pronomes alternados e a passagem ao canto conjunto.",
-          "de": "[Tenor] Ich lebe, mein Herze, zu deinem Ergötzen,\n[Sopran] Du lebest, mein Jesu, zu meinem Ergötzen,\n[Tenor] Mein Leben erhebet dein Leben empor.\n[Sopran] Dein Leben erhebet mein Leben empor.\n[Beide] Die klagende Handschrift ist völlig zerrissen,\nDer Friede verschafft ein ruhig Gewissen\nUnd öffnet den Sündern das himmlische Tor.",
+          "de": "[Tenor] Ich lebe, mein Herze, zu deinem Ergötzen,\n[Sopran] Du lebest, mein Jesu, zu meinem Ergötzen,\n[Tenor] Mein Leben erhebet dein Leben empor.\n[Sopran] Dein Leben erhebet mein Leben empor.\n[Beide] Die klagende Handschrift ist völlig zerrissen,\nDer Friede verschaffet ein ruhig Gewissen\nUnd öffnet den Sündern das himmlische Tor.",
           "pt": "[Tenor] Eu vivo, meu coração, para tua alegria,\n[Soprano] Tu vives, meu Jesus, para minha alegria,\n[Tenor] Minha vida eleva tua vida.\n[Soprano] Tua vida eleva minha vida.\n[Ambos] O escrito acusador foi inteiramente rasgado,\na paz proporciona uma consciência tranquila\ne abre aos pecadores a porta do céu.",
           "en": "[Tenor] I live, my heart, for your delight,\n[Soprano] You live, my Jesus, for my delight,\n[Tenor] My life lifts up your life.\n[Soprano] Your life lifts up my life.\n[Both] The accusing written bond is utterly torn,\npeace grants a quiet conscience\nand opens heaven's gate to sinners."
         },
@@ -168,6 +172,10 @@
         {
           "title": "Bach Cantatas Website — proveniência",
           "url": "https://www.bach-cantatas.com/Ref/BWV145-Ref.htm"
+        },
+        {
+          "title": "Alfred Dürr — The Cantatas of J. S. Bach, edição digital (University of Illinois)",
+          "url": "https://iopn.library.illinois.edu/scalar/bachcantatas/bwv145bca60"
         }
       ]
     }
