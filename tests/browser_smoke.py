@@ -221,6 +221,40 @@ with sync_playwright() as p:
         page.get_by_role("tab", name="Gravações", exact=True).click()
         expect(page.locator(f"#tabContent a[href*='{host}']").first).to_be_visible()
     print("Segundo domingo após Epifania: BWV 3, 13 e 155, 17 movimentos e fontes verificadas.", flush=True)
+    # Destaque semanal: calendário, virada de domingo, obras relacionadas e rotas.
+    page.goto(BASE + "#home", wait_until="domcontentloaded")
+    expect(page.locator("#weeklyFeature")).to_be_visible()
+    for date, expected_id, mode in [
+        ([2026, 11, 8], 70, "related"),
+        ([2026, 11, 12], 70, "related"),
+        ([2026, 11, 13], 186, "related"),
+        ([2026, 11, 20], 132, "liturgical"),
+        ([2027, 0, 6], None, None),
+    ]:
+        selection = page.evaluate("""parts => {
+            const date = new Date(parts[0],parts[1],parts[2],12);
+            renderWeekly(date);
+            const selected = weeklySelection(date);
+            return {id:selected.work.id,mode:selected.mode,hasStudy:!!selected.work.study,occasion:selected.event?.title};
+        }""", date)
+        assert selection["hasStudy"], selection
+        if expected_id is not None:
+            assert selection["id"] == expected_id and selection["mode"] == mode, selection
+        expect(page.locator("#weeklyContent [data-weekly-bwv]")).to_have_count(1)
+        expect(page.locator("#weeklyContent a").first).to_have_attribute("href", f"#bwv/{selection['id']}")
+        if mode == "related":
+            expect(page.locator("#weeklyContent .weekly-extra")).to_contain_text("Weimar")
+    page.evaluate("renderWeekly(new Date(2026,11,8,12))")
+    page.locator("#weeklyContent a[href='#bwv/70']").first.click()
+    expect(page.locator("#detail")).to_be_visible()
+    expect(page.locator("#detailBody h1")).to_be_visible()
+    page.goto(BASE + "#home", wait_until="domcontentloaded")
+    expect(page.locator("#weeklyContent [data-weekly-bwv]")).to_be_visible()
+    for width in (320,390,1440):
+        page.set_viewport_size({"width":width,"height":900})
+        page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
+        expect(page.locator("#weeklyContent .weekly-card")).to_be_visible()
+    print("Cantata da Semana: seleção determinística, mudança semanal, notas históricas, links e layout aprovados.",flush=True)
     screenshots = ROOT / "test-screenshots"
     screenshots.mkdir(exist_ok=True)
     # Layout: validar diferentes dimensões e rotas, sem ocultar overflow artificialmente.
