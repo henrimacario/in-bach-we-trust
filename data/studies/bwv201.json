@@ -1,0 +1,250 @@
+[
+  {
+    "id": 201,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/201.html"
+      },
+      {
+        "title": "Bach Cantatas Website — cronologia e discografia",
+        "url": "https://www.bach-cantatas.com/BWV201.htm"
+      },
+      {
+        "title": "Bach Digital — catálogo de fontes",
+        "url": "https://www.bach-digital.de/"
+      }
+    ],
+    "study": {
+      "subtitle": "Depressa, ventos turbilhonantes — Disputa entre Febo e Pã",
+      "facts": [
+        [
+          "Datação",
+          "1729, Leipzig; apresentações posteriores com alterações textuais"
+        ],
+        [
+          "Movimentos",
+          "15"
+        ],
+        [
+          "Libreto",
+          "Picander"
+        ],
+        [
+          "Ocasião",
+          "Drama per musica; contexto exato da primeira execução incerto"
+        ]
+      ],
+      "overview_title": "Arte, gosto e julgamento na disputa musical",
+      "overview": [
+        "O concurso entre Febo e Pã, inspirado no episódio mitológico de Midas, opõe duas concepções da arte. Tmolo reconhece a elaboração de Febo; Midas prefere o canto facilmente memorizável de Pã.",
+        "A sátira de Picander ultrapassa o episódio mitológico e problematiza a competência de quem julga a música. A associação a polêmicas específicas da vida de Bach é possível, mas requer cautela cronológica."
+      ],
+      "highlight": "Compare as árias de Febo e Pã (5 e 7), depois os julgamentos de Tmolo e Midas (9 e 11).",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 1729; obra reapresentada posteriormente."
+        ],
+        [
+          "Forma",
+          "Dois coros, seis árias solistas e sete recitativos."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, contralto, dois tenores, dois baixos; três trompetes, tímpanos, flautas transversais, oboés, oboé d'amore, cordas e contínuo."
+        ],
+        [
+          "Mitologia",
+          "O concurso entre Apolo (Febo) e Pã e o castigo de Midas aparecem nas Metamorfoses de Ovídio, livro XI."
+        ],
+        [
+          "Relações musicais",
+          "A ária BWV 201/7 é modelo de BWV 212/20."
+        ],
+        [
+          "Escuta",
+          "Compare textura, extensão, ornamentação e pulsação das duas árias concorrentes, evitando reduzir o contraste a uma oposição simplista entre gêneros musicais."
+        ],
+        [
+          "Estado editorial",
+          "Original histórico recuperado de Bischof (SHA256 fd597c5d912949c94d0ff22cec4baa8f2d5f8a0890b246606de3c155ef416f2f); traduções próprias e análise preliminares. Revisão especializada e reprodução individual pendentes."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Geschwinde,",
+          "form": "Coro",
+          "voices": "Coro de seis vozes (SATTBB) e conjunto completo",
+          "analysis": "A música convoca os ventos ao silêncio, estabelecendo teatralmente o espaço acústico da competição.",
+          "listen": "Escute a figuração dos ventos e as respostas do conjunto.",
+          "de": "Geschwinde,\nIhr wirbelnden Winde,\nAuf einmal zusammen zur Höhle hinein!\nDass das Hin- und Widerschallen\nSelbst dem Echo mag gefallen\nUnd den Lüften lieblich sein.",
+          "pt": "Depressa,\nventos turbilhonantes,\ntodos juntos, de uma vez, para dentro da caverna!\nPara que a ressonância e a contrarressonância\npossam agradar ao próprio Eco\ne ser suaves para os ares.",
+          "en": "Quickly,\nyou whirling winds,\nall together into the cave at once!\nSo that the resounding and answering sound\nmay please Echo himself\nand be lovely to the air."
+        },
+        {
+          "title": "Und du bist doch so unverschämt und frei,",
+          "form": "Recitativo",
+          "voices": "Baixo I (Febo), baixo II (Pã), soprano (Momo) e contínuo",
+          "analysis": "O diálogo contrasta a pretensão de Pã, fundada na popularidade de seu canto, com a exigência artística de Febo.",
+          "listen": "Distinga as vozes e o comentário irônico de Momo.",
+          "de": "Phoebus\nUnd du bist doch so unverschämt und frei,\nMir in das Angesicht zu sagen,\nDass dein Gesang\nViel herrlicher als meiner sei?\nPan\nWie kannst du doch so lange fragen?\nDer ganze Wald bewundert meinen Klang;\nDas Nymphenchor,\nDas mein von mir erfundnes Rohr\nVon sieben wohlgesetzten Stufen\nZu tanzen öfters aufgerufen,\nWird dir von selbsten zugestehn:\nPan singt vor allen andern schön.\nPhoebus\nVor Nymphen bist du recht;\nAllein, die Götter zu vergnügen,\nIst deine Flöte viel zu schlecht.\nPan\nSobald mein Ton die Luft erfüllt,\nSo hüpfen die Berge, so tanzet das Wild,\nSo müssen sich die Zweige biegen,\nUnd unter denen Sternen\nGeht ein entzücktes Springen für:\nDie Vögel setzen sich zu mir\nUnd wollen von mir singen lernen.\nMomus\nEi! hört mir doch den Pan,\nDen großen Meistersänger, an!",
+          "pt": "Febo: E tu és tão descarado e atrevido\nque me dizes na cara\nque teu canto\né muito mais magnífico que o meu?\nPã: Como podes ainda perguntar?\nTodo o bosque admira meu som;\no coro das ninfas,\nque minha flauta por mim inventada,\nde sete tubos bem dispostos,\ntantas vezes convocou à dança,\nhá de admitir por si mesmo:\nPã canta mais belamente que todos os outros.\nFebo: Para ninfas estás bem;\nmas para deleitar os deuses,\ntua flauta é demasiado pobre.\nPã: Assim que meu som enche o ar,\nos montes saltam, a caça dança,\nos ramos têm de se curvar,\ne sob as estrelas\nhá saltos de êxtase:\nos pássaros pousam junto de mim\ne querem aprender comigo a cantar.\nMomo: Ora, ouvi Pã,\no grande mestre cantor!",
+          "en": "Phoebus: And are you so shameless and bold\nas to tell me to my face\nthat your singing\nis far more glorious than mine?\nPan: How can you still ask?\nThe whole forest admires my sound;\nthe choir of nymphs,\nwhom the pipe I invented,\nof seven well-arranged reeds,\nhas often summoned to dance,\nwill themselves admit to you:\nPan sings more beautifully than all the others.\nPhoebus: For nymphs you are quite suitable;\nbut to delight the gods,\nyour flute is far too poor.\nPan: As soon as my sound fills the air,\nthe mountains leap, the game dances,\nthe branches must bend,\nand beneath the stars\nthere is ecstatic leaping:\nthe birds settle beside me\nand wish to learn to sing from me.\nMomus: Oh, do listen to Pan,\nthe great master singer!"
+        },
+        {
+          "title": "Patron, das macht der Wind.",
+          "form": "Ária",
+          "voices": "Soprano (Momo) e conjunto instrumental",
+          "analysis": "A sátira associa a vaidade, o erro de julgamento e a fortuna cega à imagem do vento.",
+          "listen": "Observe a recorrência da frase irônica que encerra as duas seções.",
+          "de": "Patron, das macht der Wind.\nDass man prahlt und hat kein Geld,\nDass man das für Wahrheit hält,\nWas nur in die Augen fällt,\nDass die Toren weise sind,\nDass das Glücke selber blind,\nPatron, das macht der Wind.",
+          "pt": "Patrão, é o vento que faz isso.\nQue se ostente sem ter dinheiro,\nque se tome por verdade\no que apenas salta aos olhos,\nque os tolos sejam sábios,\nque a própria fortuna seja cega,\npatrão, é o vento que faz isso.",
+          "en": "Master, the wind is responsible for that.\nThat people boast and have no money,\nthat they take for truth\nwhat merely catches the eye,\nthat fools are wise,\nthat fortune itself is blind,\nmaster, the wind is responsible for that."
+        },
+        {
+          "title": "Was braucht ihr euch zu zanken?",
+          "form": "Recitativo",
+          "voices": "Contralto (Mercúrio), baixos I e II (Febo e Pã) e contínuo",
+          "analysis": "Mercúrio organiza a disputa com dois juízes, Tmolo e Midas.",
+          "listen": "Observe como a declamação estabelece as regras do concurso.",
+          "de": "Mercurius\nWas braucht ihr euch zu zanken?\nIhr weichet doch einander nicht.\nNach meinen wenigen Gedanken,\nSo wähle sich ein jeder einen Mann,\nDer zwischen euch das Urteil spricht;\nLasst sehn, wer fällt euch ein?\nPhoebus\nDer Tmolus soll mein Richter sein,\nPan\nUnd Midas sei auf meiner Seite.\nMercurius\nSo tretet her, ihr lieben Leute,\nHört alles fleißig an\nUnd merket, wer das Beste kann!",
+          "pt": "Mercúrio: Por que precisais brigar?\nNão cedeis um ao outro.\nSegundo meu modesto parecer,\nque cada qual escolha um homem\nque pronuncie o juízo entre vós;\nvejamos, em quem pensais?\nFebo: Tmolo será meu juiz.\nPã: E Midas estará do meu lado.\nMercúrio: Aproximai-vos, queridos amigos,\nouvi tudo atentamente\ne notai quem sabe fazer o melhor!",
+          "en": "Mercury: Why need you quarrel?\nNeither yields to the other.\nIn my humble opinion,\nlet each choose a man\nwho will pronounce judgment between you;\nlet us see, whom do you have in mind?\nPhoebus: Tmolus shall be my judge.\nPan: And Midas shall be on my side.\nMercury: Then come here, dear friends,\nlisten to everything attentively\nand observe who can do the best!"
+        },
+        {
+          "title": "Mit Verlangen",
+          "form": "Ária",
+          "voices": "Baixo I (Febo), flauta, oboé d'amore, cordas com surdina e contínuo",
+          "analysis": "A extensa expressão lírica do amor por Jacinto representa o estilo refinado defendido por Febo.",
+          "listen": "Acompanhe a delicadeza tímbrica e a elaboração da linha vocal.",
+          "de": "Mit Verlangen\nDrück ich deine zarten Wangen,\nHolder, schöner Hyazinth.\nUnd dein' Augen küss ich gerne,\nWeil sie meine Morgensterne\nUnd der Seele Sonne sind.",
+          "pt": "Com desejo\naperto tuas faces delicadas,\namável e belo Jacinto.\nE beijo de bom grado teus olhos,\npois são minhas estrelas da manhã\ne o sol de minha alma.",
+          "en": "With longing\nI press your tender cheeks,\nlovely, beautiful Hyacinth.\nAnd gladly I kiss your eyes,\nfor they are my morning stars\nand the sun of my soul."
+        },
+        {
+          "title": "Pan, rücke deine Kehle nun",
+          "form": "Recitativo",
+          "voices": "Soprano (Momo), baixo II (Pã) e contínuo",
+          "analysis": "Momo convoca o segundo competidor em tom teatral, ao qual Pã responde com confiança.",
+          "listen": "Escute a breve preparação da ária de Pã.",
+          "de": "Momus\nPan, rücke deine Kehle nun\nIn wohlgestimmte Falten!\nPan\nIch will mein Bestes tun\nUnd mich noch herrlicher als Phoebus halten.",
+          "pt": "Momo: Pã, põe agora tua garganta\nem disposição bem afinada!\nPã: Farei o meu melhor\ne me mostrarei ainda mais magnífico que Febo.",
+          "en": "Momus: Pan, now arrange your throat\nin well-tuned folds!\nPan: I shall do my best\nand show myself yet more glorious than Phoebus."
+        },
+        {
+          "title": "Zu Tanze, zu Sprunge, so wackelt das Herz.",
+          "form": "Ária",
+          "voices": "Baixo II (Pã), cordas e contínuo",
+          "analysis": "A dança e a simplicidade deliberada da escrita materializam o ideal musical de Pã. A música foi reaproveitada na BWV 212/20.",
+          "listen": "Compare sua pulsação com a elaboração da ária anterior.",
+          "de": "Zu Tanze, zu Sprunge, so wackelt das Herz.\nWenn der Ton zu mühsam klingt\nUnd der Mund gebunden singt,\nSo erweckt es keinen Scherz.",
+          "pt": "À dança, aos saltos, assim oscila o coração.\nQuando o som parece demasiado trabalhoso\ne a boca canta constrangida,\nisso não desperta alegria alguma.",
+          "en": "To dancing, to leaping, thus the heart sways.\nWhen the sound seems too laborious\nand the mouth sings constrained,\nit arouses no merriment."
+        },
+        {
+          "title": "Nunmehro Richter her!",
+          "form": "Recitativo",
+          "voices": "Contralto (Mercúrio), tenor I (Tmolo) e contínuo",
+          "analysis": "Tmolo distingue o prazer local das ninfas da arte de Febo, oferecendo o primeiro julgamento.",
+          "listen": "Observe a segurança da declaração de Tmolo.",
+          "de": "Mercurius\nNunmehro Richter her!\nTmolus\nDas Urteil fällt mir gar nicht schwer;\nDie Wahrheit wird es selber sagen,\nDass Phoebus hier den Preis davongetragen.\nPan singet vor dem Wald,\nDie Nymphen kann er wohl ergötzen;\nJedoch, so schön als Phoebus' Klang erschallt,\nIst seine Flöte nicht zu schätzen.",
+          "pt": "Mercúrio: Agora, venham os juízes!\nTmolo: O julgamento não me é nada difícil;\na própria verdade dirá\nque Febo aqui conquistou o prêmio.\nPã canta para o bosque,\nbem pode deleitar as ninfas;\nmas sua flauta não pode ser estimada\ntão bela quanto o som de Febo.",
+          "en": "Mercury: Now let the judges come forth!\nTmolus: The judgment is not at all difficult for me;\ntruth itself will say\nthat Phoebus has carried off the prize here.\nPan sings for the forest,\nhe can indeed delight the nymphs;\nbut his flute cannot be esteemed\nas beautiful as Phoebus's sound."
+        },
+        {
+          "title": "Phoebus, deine Melodei",
+          "form": "Ária",
+          "voices": "Tenor I (Tmolo), oboé d'amore e contínuo",
+          "analysis": "A voz e o oboé d'amore desenvolvem o elogio da graça associada ao conhecimento da arte.",
+          "listen": "Escute a relação entre o refinamento da escrita e o argumento do texto.",
+          "de": "Phoebus, deine Melodei\nHat die Anmut selbst geboren.\nAber wer die Kunst versteht,\nWie dein Ton verwundernd geht,\nWird dabei aus sich verloren.",
+          "pt": "Febo, tua melodia\nnasceu da própria graça.\nMas quem compreende a arte,\ncomo teu som maravilhosamente procede,\nficará fora de si ao ouvi-lo.",
+          "en": "Phoebus, your melody\nwas born of grace itself.\nBut whoever understands the art,\nhow wondrously your sound proceeds,\nwill be transported out of himself by it."
+        },
+        {
+          "title": "Komm, Midas, sage du nun an,",
+          "form": "Recitativo",
+          "voices": "Baixo II (Pã), tenor II (Midas) e contínuo",
+          "analysis": "Midas toma a facilidade de memorização como critério de excelência. O contraste satiriza o julgamento superficial.",
+          "listen": "Acompanhe o relato de Midas sobre aprender a melodia de imediato.",
+          "de": "Pan\nKomm, Midas, sage du nun an,\nWas ich getan!\nMydias\nAch, Pan! wie hast du mich gestärkt,\nDein Lied hat mir so wohl geklungen,\nDass ich es mir auf einmal gleich gemerkt.\nNun geh ich hier im Grünen auf und nieder\nUnd lern es denen Bäumen wieder.\nDer Phoebus macht es gar zu bunt,\nAllein, dein allerliebster Mund\nSang leicht und ungezwungen.",
+          "pt": "Pã: Vem, Midas, dize agora\no que fiz!\nMidas: Ah, Pã! Como me fortaleceste,\nteu canto soou tão bem para mim\nque o memorizei logo de uma vez.\nAgora caminho por aqui, entre o verde,\ne o ensino de novo às árvores.\nFebo torna tudo demasiado complicado,\nmas tua amabilíssima boca\ncantou fácil e espontaneamente.",
+          "en": "Pan: Come, Midas, tell me now\nwhat I have done!\nMidas: Ah, Pan! How you have strengthened me,\nyour song sounded so pleasing to me\nthat I remembered it at once.\nNow I walk up and down here in the green\nand teach it back to the trees.\nPhoebus makes things far too elaborate,\nbut your dearest mouth\nsang easily and freely."
+        },
+        {
+          "title": "Pan ist Meister, lasst ihn gehn!",
+          "form": "Ária",
+          "voices": "Tenor II (Midas), cordas e contínuo",
+          "analysis": "A escrita cômica caracteriza o juízo de Midas; a referência às orelhas antecipa seu castigo mitológico.",
+          "listen": "Observe a ênfase musical nas orelhas e na afirmação de superioridade.",
+          "de": "Pan ist Meister, lasst ihn gehn!\nPhoebus hat das Spiel verloren,\nDenn nach meinen beiden Ohren\nSingt er unvergleichlich schön.",
+          "pt": "Pã é o mestre, deixai-o seguir!\nFebo perdeu a disputa,\npois, segundo minhas duas orelhas,\nele canta incomparavelmente belo.",
+          "en": "Pan is the master, let him go on!\nPhoebus has lost the contest,\nfor according to both my ears,\nhe sings incomparably beautifully."
+        },
+        {
+          "title": "Wie, Midas, bist du toll?",
+          "form": "Recitativo",
+          "voices": "Seis personagens e contínuo",
+          "analysis": "A decisão de Midas provoca a reação dos demais. O castigo das orelhas de asno torna concreta a sátira ao mau julgamento.",
+          "listen": "Distinga as intervenções breves e a sentença de Febo.",
+          "de": "Momus\nWie, Midas, bist du toll?\nMercurius\nWer hat dir den Verstand verrückt?\nTmolus\nDas dacht ich wohl, dass du so ungeschickt!\nPhoebus\nSprich, was ich mit dir machen soll?\nVerkehr ich dich in Raben,\nSoll ich dich schinden oder schaben?\nMydias\nAch! plaget mich doch nicht so sehre,\nEs fiel mir ja\nAlso in mein Gehöre.\nPhoebus\nSieh da,\nSo sollst du Eselsohren haben!\nMercurius\nDas ist der Lohn\nDer tollen Ehrbegierigkeit.\nPan\nEi! warum hast du diesen Streit\nAuf leichte Schultern übernommen?\nMydias\nWie ist mir die Kommission\nSo schlecht bekommen!",
+          "pt": "Momo: Como, Midas, estás louco?\nMercúrio: Quem te perturbou o entendimento?\nTmolo: Bem pensei que fosses tão inepto!\nFebo: Dize, que hei de fazer contigo?\nTransformo-te em corvo,\ndeverei esfolar-te ou raspar-te?\nMidas: Ah, não me atormenteis tanto,\npois assim\nsoou aos meus ouvidos.\nFebo: Vê então,\nhás de ter orelhas de asno!\nMercúrio: Essa é a recompensa\nda louca ambição por honra.\nPã: Ora, por que assumiste esta disputa\nsobre ombros tão frágeis?\nMidas: Como me saiu mal\nesta incumbência!",
+          "en": "Momus: What, Midas, are you mad?\nMercury: Who has deranged your understanding?\nTmolus: I thought as much, that you were so inept!\nPhoebus: Tell me what I shall do with you?\nShall I turn you into a raven,\nshall I flay or scrape you?\nMidas: Ah, do not torment me so much,\nfor that is how\nit sounded to my ears.\nPhoebus: Behold then,\nyou shall have donkey's ears!\nMercury: That is the reward\nof mad ambition for honour.\nPan: Why then did you undertake this dispute\non such frail shoulders?\nMidas: How badly this commission\nhas turned out for me!"
+        },
+        {
+          "title": "Aufgeblasne Hitze,",
+          "form": "Ária",
+          "voices": "Contralto (Mercúrio), duas flautas transversais e contínuo",
+          "analysis": "A sátira à presunção sem entendimento transforma a cena mitológica em máxima geral.",
+          "listen": "Observe a aliteração do texto e a imagem do timoneiro incompetente.",
+          "de": "Aufgeblasne Hitze,\nAber wenig Grütze\nKriegt die Schellenmütze\nEndlich aufgesetzt.\nWer das Schiffen nicht versteht\nUnd doch an das Ruder geht,\nErtrinket mit Schaden und Schanden zuletzt.",
+          "pt": "Calor inflado,\nmas pouco miolo,\nacaba por receber\no gorro de guizos.\nQuem não entende de navegação\ne mesmo assim toma o leme\npor fim se afoga com prejuízo e vergonha.",
+          "en": "Puffed-up zeal,\nbut little sense,\nends by having\nthe fool's cap put on.\nWhoever does not understand navigation\nand yet takes the helm\nat last drowns in loss and disgrace."
+        },
+        {
+          "title": "Du guter Midas, geh nun hin",
+          "form": "Recitativo",
+          "voices": "Soprano (Momo) e contínuo",
+          "analysis": "Momo amplia a crítica aos julgamentos artísticos feitos sem competência. A conclusão retorna à lira de Febo.",
+          "listen": "Escute a passagem do comentário satírico à defesa da arte.",
+          "de": "Du guter Midas, geh nun hin\nUnd lege dich in deinem Walde nieder,\nDoch tröste dich in deinem Sinn,\nDu hast noch mehr dergleichen Brüder.\nDer Unverstand und Unvernunft\nWill jetzt der Weisheit Nachbar sein,\nMan urteilt in den Tag hinein,\nUnd die so tun,\nGehören all in deine Zunft.\nErgreife, Phoebus, nun\nDie Leier wieder,\nEs ist nichts lieblicher\nAls deine Lieder.",
+          "pt": "Bom Midas, vai agora\ne deita-te em teu bosque,\nmas consola-te em teu ânimo:\ntens ainda muitos irmãos semelhantes.\nA falta de entendimento e de razão\nquer agora ser vizinha da sabedoria;\njulga-se ao acaso,\ne os que assim procedem\npertencem todos à tua corporação.\nToma agora, Febo,\na lira novamente,\nnada é mais agradável\nque teus cantos.",
+          "en": "Good Midas, go now\nand lie down in your forest,\nbut take comfort in your mind:\nyou have many more brothers of that kind.\nLack of understanding and reason\nnow wishes to be wisdom's neighbour;\npeople pass judgment at random,\nand all who do so\nbelong to your guild.\nTake up now, Phoebus,\nyour lyre again;\nthere is nothing lovelier\nthan your songs."
+        },
+        {
+          "title": "Labt das Herz, ihr holden Saiten,",
+          "form": "Coro",
+          "voices": "Coro de seis vozes e conjunto completo",
+          "analysis": "O encerramento afirma arte e graça diante da crítica. A música devolve ao conjunto a autoridade que fora disputada pelos solistas.",
+          "listen": "Compare a celebração final com a preparação acústica inicial.",
+          "de": "Labt das Herz, ihr holden Saiten,\nStimmet Kunst und Anmut an!\nLasst euch meistern, lasst euch höhnen,\nSind doch euren süßen Tönen\nSelbst die Götter zugetan.",
+          "pt": "Reanimai o coração, amáveis cordas,\nfazei soar arte e graça!\nDeixai que vos corrijam, deixai que vos escarneçam,\npois a vossos doces sons\naté os deuses são afeiçoados.",
+          "en": "Refresh the heart, lovely strings,\nstrike up art and grace!\nLet yourselves be corrected, let yourselves be mocked,\nfor to your sweet sounds\neven the gods are devoted."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Discografia de interpretações integrais",
+          "description": "Referências de gravações; seleção e reprodução individual ainda pendentes.",
+          "url": "https://www.bach-cantatas.com/BWV201.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/201.html"
+        },
+        {
+          "title": "Bach Cantatas Website — cronologia e discografia",
+          "url": "https://www.bach-cantatas.com/BWV201.htm"
+        },
+        {
+          "title": "Bach Digital — catálogo de fontes",
+          "url": "https://www.bach-digital.de/"
+        }
+      ]
+    }
+  }
+]
