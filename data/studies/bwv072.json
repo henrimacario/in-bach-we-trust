@@ -124,6 +124,11 @@
       ],
       "recordings": [
         {
+          "performer": "J. S. Bach-Stiftung — Bachipedia",
+          "description": "Página institucional da obra com gravação de concerto, oficina e palestra; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-72-alles-nur-nach-gottes-willen-en/"
+        },
+        {
           "performer": "Discografia BWV 72",
           "description": "Referência discográfica; gravação para o player ainda em curadoria.",
           "url": "https://www.bach-cantatas.com/BWV72.htm"
