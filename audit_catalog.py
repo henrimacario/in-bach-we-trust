@@ -136,8 +136,16 @@ def fetch_compare(work):
             raise ValueError("Resposta demasiado grande")
         originals = parse_historical(raw,work["id"])
         result = compare_originals(work,originals)
-        if work["id"] in {66,140,145,146}:
-            print("REVIEW_SOURCE " + json.dumps({"id":work["id"],"originals":originals},ensure_ascii=False,separators=(",",":")),flush=True)
+        by_number = dict(originals)
+        for check in result.get("movements", []):
+            if check["status"] != "minor_difference":
+                continue
+            n = check["movement"]
+            source_text = by_number.get(n, "")
+            if work["id"] == 193 and n == 7:
+                source_text = by_number.get(6, "")
+            edited = work["study"]["movements"][n-1]["de"]
+            print("MINOR_DIFF " + json.dumps({"id":work["id"],"movement":n,"edited":edited,"source":source_text,"similarity":check["similarity"]},ensure_ascii=False,separators=(",",":")),flush=True)
         return result
     except Exception as exc:
         return {"id":work["id"],"status":"source_unavailable","reason":str(exc)}
