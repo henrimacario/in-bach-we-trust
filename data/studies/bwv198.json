@@ -1,0 +1,184 @@
+[
+  {
+    "id": 198,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/198.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Václav Luks",
+        "url": "https://www.youtube.com/watch?v=DTPRzSV-zZg"
+      }
+    ],
+    "study": {
+      "subtitle": "Deixa, princesa, deixa ainda um raio — Ode fúnebre",
+      "facts": [
+        [
+          "Primeira execução",
+          "17/10/1727, Paulinerkirche, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "10 em duas partes"
+        ],
+        [
+          "Libreto",
+          "Johann Christoph Gottsched"
+        ],
+        [
+          "Ocasião",
+          "Memorial de Christiane Eberhardine, eleitora da Saxônia e rainha da Polônia"
+        ]
+      ],
+      "overview_title": "Luto público e memória da rainha",
+      "overview": [
+        "A ode honra Christiane Eberhardine, lembrada por manter sua confissão luterana quando Augusto se converteu ao catolicismo. A encomenda partiu do ambiente universitário de Leipzig.",
+        "A paleta de flautas, oboés d'amore, gambas e alaúdes permite contrastar lamento público, intimidade e esperança. A divisão musical reorganiza as estrofes de Gottsched."
+      ],
+      "highlight": "Escute a evocação dos sinos no quarto movimento e as gambas e alaúdes no quinto.",
+      "sections": [
+        [
+          "História",
+          "Memorial universitário em Leipzig, 17 de outubro de 1727."
+        ],
+        [
+          "Forma",
+          "Sete movimentos antes da oração fúnebre, três depois."
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, duas flautas, dois oboés d'amore, duas gambas, dois alaúdes, cordas e contínuo."
+        ],
+        [
+          "Texto",
+          "Ode de Gottsched com imagens de Salém e do Cordeiro; tradução própria."
+        ],
+        [
+          "Escuta",
+          "Compare os coros 1, 7 e 10 e a sonoridade íntima da ária de contralto."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Lass, Fürstin, lass noch einen Strahl",
+          "form": "Coro",
+          "voices": "SATB e conjunto completo",
+          "analysis": "Ritmos pontuados e suspensões dão solenidade ao lamento. Observe as entradas vocais.",
+          "listen": "Observe as entradas vocais.",
+          "de": "Lass, Fürstin, lass noch einen Strahl\nAus Salems Sterngewölben schießen.\nUnd sieh, mit wieviel Tränengüssen\nUmringen wir dein Ehrenmal.",
+          "pt": "Deixa, princesa, deixa ainda um raio\ndescer das abóbadas estreladas de Salém.\nE vê com quantas torrentes de lágrimas\ncercamos teu monumento.",
+          "en": "Let, princess, let one more ray\nshine from Salem's starry vaults.\nAnd see with what floods of tears\nwe surround your monument."
+        },
+        {
+          "title": "Dein Sachsen, dein bestürztes Meißen",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano, cordas e contínuo",
+          "analysis": "O lamento percorre as diversas camadas da sociedade saxônica. Observe a intensificação declamatória.",
+          "listen": "Observe a intensificação declamatória.",
+          "de": "Dein Sachsen, dein bestürztes Meißen\nErstarrt bei deiner Königsgruft;\nDas Auge tränt, die Zunge ruft:\nMein Schmerz kann unbeschreiblich heißen!\nHier klagt August und Prinz und Land,\nDer Adel ächzt, der Bürger trauert,\nWie hat dich nicht das Volk bedauert,\nSobald es deinen Fall empfand!",
+          "pt": "Tua Saxônia, tua Meissen consternada\nestremece diante de teu túmulo real;\no olho chora, a língua clama:\nminha dor é indescritível!\nAqui lamentam Augusto, o príncipe e a terra,\na nobreza geme, o cidadão está de luto;\nquanto te chorou o povo\nassim que sentiu tua perda!",
+          "en": "Your Saxony, your dismayed Meissen\nfreezes before your royal tomb;\nthe eye weeps, the tongue cries:\nmy sorrow is beyond description!\nHere Augustus, prince and land lament,\nthe nobility groans, the citizen mourns;\nhow deeply the people grieved for you\nas soon as they felt your loss!"
+        },
+        {
+          "title": "Verstummt, verstummt, ihr holden Saiten!",
+          "form": "Ária",
+          "voices": "Soprano, cordas e contínuo",
+          "analysis": "O pedido de silêncio é paradoxalmente expresso pelo canto. Escute as interrupções das cordas.",
+          "listen": "Escute as interrupções das cordas.",
+          "de": "Verstummt, verstummt, ihr holden Saiten!\nKein Ton vermag der Länder Not\nBei ihrer teuren Mutter Tod,\nO Schmerzenswort! recht anzudeuten.",
+          "pt": "Calai-vos, calai-vos, doces cordas!\nNenhum som pode exprimir devidamente\na aflição das terras pela morte de sua querida mãe,\nó palavra dolorosa!",
+          "en": "Be silent, be silent, lovely strings!\nNo sound can adequately express\nthe lands' distress at their dear mother's death,\nO word of sorrow!"
+        },
+        {
+          "title": "Der Glocken bebendes Getön",
+          "form": "Recitativo acompanhado",
+          "voices": "Contralto, conjunto completo",
+          "analysis": "Os instrumentos evocam sinos fúnebres por figuras repetidas. Distinga os diferentes timbres.",
+          "listen": "Distinga os diferentes timbres.",
+          "de": "Der Glocken bebendes Getön\nSoll unsrer trüben Seelen Schrecken\nDurch ihr geschwungnes Erze wecken\nUnd uns durch Mark und Adern gehn.\nO, könnte nur dies bange Klingen,\nDavon das Ohr uns täglich gellt,\nDer ganzen Europäerwelt\nEin Zeugnis unsres Jammers bringen!",
+          "pt": "O som trêmulo dos sinos\nhá de despertar o terror de nossas almas entristecidas\npelo bronze em movimento\ne penetrar-nos a medula e as veias.\nAh, pudesse esse som angustiado,\nque diariamente ressoa em nossos ouvidos,\nlevar a toda a Europa\num testemunho de nosso sofrimento!",
+          "en": "The trembling sound of bells\nshall awaken the terror of our grieving souls\nthrough their swinging bronze\nand penetrate marrow and veins.\nO, could this anguished ringing,\nwhich daily resounds in our ears,\nbring to all Europe\na testimony of our grief!"
+        },
+        {
+          "title": "Wie starb die Heldin so vergnügt!",
+          "form": "Ária",
+          "voices": "Contralto, duas violas da gamba, dois alaúdes e contínuo",
+          "analysis": "Gambas e alaúdes criam uma sonoridade íntima para o retrato da serenidade da rainha. Escute a textura dedilhada.",
+          "listen": "Escute a textura dedilhada.",
+          "de": "Wie starb die Heldin so vergnügt!\nWie mutig hat ihr Geist gerungen,\nDa sie des Todes Arm bezwungen,\nNoch eh er ihre Brust besiegt.",
+          "pt": "Com que serenidade morreu a heroína!\nCom quanta coragem lutou seu espírito,\nvencendo o braço da morte\nantes que ele dominasse seu peito.",
+          "en": "How peacefully the heroine died!\nHow courageously her spirit struggled,\novercoming the arm of death\nbefore it conquered her breast."
+        },
+        {
+          "title": "Ihr Leben ließ die Kunst zu sterben",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, dois oboés d'amore e contínuo",
+          "analysis": "O poema evoca a tradição da ars moriendi. Observe o apoio dos sopros.",
+          "listen": "Observe o apoio dos sopros.",
+          "de": "Ihr Leben ließ die Kunst zu sterben\nIn unverrückter Übung sehn;\nUnmöglich konnt es denn geschehn,\nSich vor dem Tode zu entfärben.\nAch selig! wessen großer Geist\nSich über die Natur erhebet,\nVor Gruft und Särgen nicht erbebet,\nWenn ihn sein Schöpfer scheiden heißt.",
+          "pt": "Sua vida mostrou a arte de morrer\nem exercício constante;\nera-lhe impossível, portanto,\nempalidecer diante da morte.\nBem-aventurado aquele cujo grande espírito\nse eleva acima da natureza,\nnão treme diante de túmulos e caixões,\nquando seu Criador o chama a partir.",
+          "en": "Her life displayed the art of dying\nin steadfast practice;\nit was impossible for her, therefore,\nto turn pale before death.\nBlessed is he whose great spirit\nrises above nature,\ndoes not tremble before tombs and coffins,\nwhen his Creator bids him depart."
+        },
+        {
+          "title": "An dir, du Fürbild großer Frauen,",
+          "form": "Coro",
+          "voices": "SATB e conjunto completo",
+          "analysis": "O contraponto coral encerra a primeira parte com elogio público. Observe as entradas imitativas.",
+          "listen": "Observe as entradas imitativas.",
+          "de": "An dir, du Fürbild großer Frauen,\nAn dir, erhabne Königin,\nAn dir, du Glaubenspflegerin,\nWar dieser Großmut Bild zu schauen.",
+          "pt": "Em ti, exemplo das grandes mulheres,\nem ti, elevada rainha,\nem ti, protetora da fé,\npodia contemplar-se a imagem dessa grandeza de alma.",
+          "en": "In you, model of great women,\nin you, exalted queen,\nin you, guardian of the faith,\nthe image of this magnanimity could be seen."
+        },
+        {
+          "title": "Der Ewigkeit saphirnes Haus",
+          "form": "Ária",
+          "voices": "Tenor, flauta, oboé d'amore, gambas, violinos, alaúdes e contínuo",
+          "analysis": "A imagem da eternidade contrasta a luz celeste com a terra. Escute o entrelaçamento dos timbres.",
+          "listen": "Escute o entrelaçamento dos timbres.",
+          "de": "Der Ewigkeit saphirnes Haus\nZieht, Fürstin, deine heitern Blicke\nVon unsrer Niedrigkeit zurücke\nUnd tilgt der Erden Dreckbild aus.\nEin starker Glanz von hundert Sonnen,\nDer unsern Tag zur Mitternacht\nUnd unsre Sonne finster macht,\nHat dein verklärtes Haupt umsponnen.",
+          "pt": "A casa de safira da eternidade\nafasta, princesa, teu olhar sereno\nde nossa condição humilde\ne apaga a imagem vil da terra.\nUm intenso brilho de cem sóis,\nque transforma nosso dia em meia-noite\ne obscurece nosso sol,\nenvolveu tua cabeça transfigurada.",
+          "en": "The sapphire house of eternity\ndraws, princess, your serene gaze\naway from our lowliness\nand effaces the earthly image of dirt.\nA mighty radiance of a hundred suns,\nwhich turns our day to midnight\nand darkens our sun,\nhas enveloped your transfigured head."
+        },
+        {
+          "title": "Was Wunder ists? Du bist es wert,",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, flautas, oboés e contínuo",
+          "analysis": "A homenagem passa da coroa terrena à recompensa celeste e enumera lugares do reino. Observe as mudanças de declamação.",
+          "listen": "Observe as mudanças de declamação.",
+          "de": "Was Wunder ists? Du bist es wert,\nDu Fürbild aller Königinnen!\nDu musstest allen Schmuck gewinnen,\nDer deine Scheitel itzt verklärt.\nNun trägst du vor des Lammes Throne\nAnstatt des Purpurs Eitelkeit\nEin perlenreines Unschuldskleid\nUnd spottest der verlassnen Krone.\nSoweit der volle Weichselstrand,\nDer Niester und die Warthe fließet,\nSoweit sich Elb' und Muld' ergießet,\nErhebt dich Stadt und Land.\nDein Torgau geht im Trauerkleide,\nDein Pretzsch wird kraftlos, starr und matt;\nDenn da es dich verloren hat,\nVerliert es seiner Augen Weide.",
+          "pt": "Que admira? Tu o mereces,\nmodelo de todas as rainhas!\nDevias receber todo o adorno\nque agora transfigura tua fronte.\nAgora levas diante do trono do Cordeiro,\nem lugar da vaidade da púrpura,\numa veste de inocência pura como pérola\ne desprezas a coroa abandonada.\nPor toda a margem do caudaloso Vístula,\nonde fluem o Dniestre e o Warta,\nonde correm o Elba e o Mulde,\ncidade e terra te exaltam.\nTua Torgau veste-se de luto,\ntua Pretzsch fica sem forças, rígida e abatida;\npois, tendo-te perdido,\nperde a alegria de seus olhos.",
+          "en": "What wonder? You deserve it,\nyou model of all queens!\nYou had to gain all the adornment\nthat now transfigures your brow.\nNow before the throne of the Lamb\ninstead of purple's vanity\nyou wear a pearl-pure garment of innocence\nand disdain the crown you left behind.\nAs far as the full banks of the Vistula,\nthe Dniester and Warta flow,\nas far as the Elbe and Mulde pour forth,\ntown and land exalt you.\nYour Torgau goes in mourning clothes,\nyour Pretzsch grows powerless, rigid and weary;\nfor in losing you\nit loses the delight of its eyes."
+        },
+        {
+          "title": "Doch, Königin! du stirbest nicht,",
+          "form": "Coro",
+          "voices": "SATB e conjunto completo",
+          "analysis": "O final transforma o lamento em memória duradoura. Observe a pulsação dançante e as frases de homenagem.",
+          "listen": "Observe a pulsação dançante e as frases de homenagem.",
+          "de": "Doch, Königin! du stirbest nicht,\nMan weiß, was man an dir besessen;\nDie Nachwelt wird dich nicht vergessen,\nBis dieser Weltbau einst zerbricht.\nIhr Dichter, schreibt! wir wollens lesen:\nSie ist der Tugend Eigentum,\nDer Untertanen Lust und Ruhm,\nDer Königinnen Preis gewesen.",
+          "pt": "Contudo, rainha, não morres;\nsabemos o que possuímos em ti;\na posteridade não te esquecerá\naté que um dia este mundo se desfaça.\nPoetas, escrevei! Queremos ler:\nela pertenceu à virtude,\nfoi alegria e glória dos súditos,\nfoi o louvor das rainhas.",
+          "en": "Yet, queen, you do not die;\nwe know what we possessed in you;\nposterity will not forget you\nuntil this world one day breaks apart.\nPoets, write! We wish to read:\nshe was virtue's own,\nthe delight and glory of her subjects,\nthe praise of queens."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Václav Luks",
+          "description": "Concerto integral oficial; reprodução incorporada não testada.",
+          "url": "https://www.youtube.com/watch?v=DTPRzSV-zZg"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/198.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Václav Luks",
+          "url": "https://www.youtube.com/watch?v=DTPRzSV-zZg"
+        }
+      ]
+    }
+  }
+]
