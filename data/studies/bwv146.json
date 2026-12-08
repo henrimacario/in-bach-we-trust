@@ -62,6 +62,10 @@
         [
           "Escuta",
           "Observe a relação entre o órgão e a orquestra, depois o contraste entre a semeadura de lágrimas e a colheita jubilosa. Compare a citação de Atos na BWV 12."
+        ],
+        [
+          "Coral conclusivo — variantes de execução",
+          "O texto original não foi transmitido. A ficha apresenta somente uma estrofe possível, «Freu dich sehr, o meine Seele». A estrofe «Denn wer selig dahin fähret», do hino Lasset ab von euren Tränen, é outra opção editorial discutida por Alfred Dürr, não uma segunda estrofe obrigatória deste movimento. A comparação com a página de Bischof, que lista ambas, deve portanto distinguir as alternativas."
         ]
       ],
       "movements": [
@@ -165,6 +169,10 @@
         {
           "title": "Bach Cantatas Website — discussão sobre data e transmissão",
           "url": "https://www.bach-cantatas.com/BWV146-D4.htm"
+        },
+        {
+          "title": "Alfred Dürr — The Cantatas of J. S. Bach, edição digital (University of Illinois)",
+          "url": "https://iopn.library.illinois.edu/scalar/bachcantatas/bwv146bca70"
         }
       ]
     }
