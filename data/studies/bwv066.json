@@ -71,6 +71,10 @@
         [
           "Nota sobre o libreto",
           "No quinto movimento, a edição de Bischof apresenta as alternativas de Temor e Esperança entre chaves em uma única linha. A ficha desdobra o texto em duas falas completas e conserva a conclusão conjunta. A diferença de disposição não constitui lacuna de texto."
+        ],
+        [
+          "Nota de apresentação do libreto",
+          "No quarto movimento, a edição com alternativas entre chaves (Mein/Kein e nicht/noch) é apresentada na ficha em falas completas de Esperança e Temor; a repetição de versos resulta dessa apresentação, não de uma estrofe adicional."
         ]
       ],
       "movements": [
@@ -154,6 +158,10 @@
         {
           "title": "J. S. Bach-Stiftung — vídeo integral",
           "url": "https://www.youtube.com/watch?v=qFlTRAhCav8"
+        },
+        {
+          "title": "Bachipedia — BWV 66, diálogo entre Temor e Esperança",
+          "url": "https://bachipedia.org/werke/bwv-66-erfreut-euch-ihr-herzen/"
         }
       ]
     }
