@@ -316,6 +316,11 @@
       ],
       "recordings": [
         {
+          "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
+          "url": "https://www.youtube.com/watch?v=KGMZaPYm-T4",
+          "description": "Execução integral publicada pela fundação. Player incorporado ainda não testado."
+        },
+        {
           "performer": "Discografia de interpretações integrais",
           "description": "Referências de gravações; seleção de link individual e reprodução pendentes.",
           "url": "https://www.bach-cantatas.com/BWV212.htm"
