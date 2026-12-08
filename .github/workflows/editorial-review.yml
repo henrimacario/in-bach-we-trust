@@ -55,6 +55,9 @@ jobs:
           python3 - <<'PY'
           import json
           from pathlib import Path
+          for p in sorted(Path("editorial-staging/bischof").glob("bwv-*.json")):
+              data = json.loads(p.read_text(encoding="utf-8"))
+              print("ORIGINAL_JSON " + json.dumps(data, ensure_ascii=False, separators=(",", ":")))
           for p in Path("editorial-staging/review").glob("review-bwv*.json"):
               data = json.loads(p.read_text(encoding="utf-8"))
               print("REVIEW_JSON " + json.dumps(data, ensure_ascii=False, separators=(",", ":")))
