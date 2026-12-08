@@ -222,6 +222,11 @@
       ],
       "recordings": [
         {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência específica localizada na página da instituição ou em vídeo da fundação; reprodução incorporada ainda não testada.",
+          "url": "https://www.youtube.com/watch?v=2xf0TS6BUWM"
+        },
+        {
           "performer": "Discografia de interpretações integrais",
           "description": "Catálogo de gravações; seleção e reprodução individual pendentes.",
           "url": "https://www.bach-cantatas.com/BWV205.htm"
