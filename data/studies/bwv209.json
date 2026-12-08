@@ -114,6 +114,11 @@
       ],
       "recordings": [
         {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência específica localizada na página da instituição ou em vídeo da fundação; reprodução incorporada ainda não testada.",
+          "url": "https://www.youtube.com/watch?v=sFuxzAELAJU"
+        },
+        {
           "performer": "Gustav Leonhardt — referência discográfica",
           "description": "Consultar o catálogo de gravações; reprodução não testada.",
           "url": "https://bach-cantatas.com/BWV209-Rec6.htm"
