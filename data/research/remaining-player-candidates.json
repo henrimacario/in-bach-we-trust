@@ -1,0 +1,88 @@
+{
+  "checked": "2026-12-08",
+  "baseline": "238bc294d82408ed0fece27d81fba68855a5cdf3",
+  "scope": "Pesquisa de gravações para obras sem player. Nenhum candidato foi incorporado; confirmar metadados, integralidade, créditos, autorização de incorporação e reprodução no navegador.",
+  "validation": {
+    "workflow_runs": {
+      "build": 48151808731,
+      "recordings": 48151808620,
+      "catalog": 48151808763,
+      "discovery": 48151808616,
+      "libretti": 48151808667
+    },
+    "conclusion": "success",
+    "studies": 207,
+    "movements": 1413,
+    "embedded_works": 196,
+    "embedded_distinct_videos": 203,
+    "embedded_metadata_available": 203,
+    "distinct_urls": 428,
+    "http_available": 206,
+    "video_metadata_available": 222,
+    "embedded_title_bwv_unlabeled": [
+      190
+    ],
+    "local_audio_tested": "BWV 140, sete movimentos em Chromium",
+    "deploy": "skipped"
+  },
+  "missing_before": [
+    43,
+    83,
+    113,
+    124,
+    125,
+    143,
+    179,
+    186,
+    193,
+    200,
+    201
+  ],
+  "candidates": [
+    {
+      "id": 113,
+      "performer": "Gli Angeli Genève",
+      "source": "https://bach-chorale-cantatas.com/videos/13-herr-jesu-christ-du-hochstes-gut-bwv-113/",
+      "movements_documented": 8,
+      "note": "Página do projeto do intérprete lista os oito movimentos e créditos; ID do vídeo não confirmado."
+    },
+    {
+      "id": 124,
+      "performer": "Gli Angeli Genève",
+      "source": "https://bach-chorale-cantatas.com/videos/39-meinen-jesum-las-ich-nicht-bwv-124/",
+      "video": "t3RefsT_-Yo",
+      "movements_documented": 6,
+      "note": "ID extraído do link de incorporação na própria página; seis movimentos e créditos; gravação de 7/11/2022. Playback não testado."
+    },
+    {
+      "id": 125,
+      "performer": "J. S. Bach-Stiftung",
+      "source": "https://bachipedia.org/werke/bwv-125-mit-fried-und-freud-ich-fahr-dahin/",
+      "discovery": "https://whichbachcantata.be/de/bwv/125",
+      "video": "kG_1fbzSZdQ",
+      "note": "Link identificado no índice de vídeos pelo título e intérprete; confirmar diretamente metadados, sequência e reprodução."
+    },
+    {
+      "id": 83,
+      "performer": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-83",
+      "note": "Página oficial da execução localizada; recuperar vídeo integral, não confundir com árias isoladas."
+    },
+    {
+      "id": 200,
+      "performer": "James Hall / Academy of Ancient Music",
+      "source": "https://www.youtube.com/watch?v=eN3ka3A5jPI",
+      "video": "eN3ka3A5jPI",
+      "note": "A obra transmitida consiste em uma ária. Título e intérpretes identificados na página de vídeo; não confundir com execução parcial de uma cantata completa."
+    }
+  ],
+  "remaining_without_new_candidate": [
+    43,
+    143,
+    179,
+    186,
+    193,
+    201
+  ],
+  "pending": "Revisar os 42 pares de diferenças menores, traduções PT/EN, reprodução externa e publicar beta apenas depois de validar o novo snapshot."
+}
