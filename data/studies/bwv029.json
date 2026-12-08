@@ -1,0 +1,168 @@
+[
+  {
+    "id": 29,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/29.html"
+      },
+      {
+        "title": "All of Bach — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-29"
+      }
+    ],
+    "study": {
+      "subtitle": "Nós te agradecemos, Deus",
+      "facts": [
+        [
+          "Primeira execução",
+          "27/08/1731, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "8"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Salmo 75:2 e Johann Gramann (1548)"
+        ],
+        [
+          "Ocasião",
+          "Posse do conselho municipal de Leipzig"
+        ]
+      ],
+      "overview_title": "Gratidão pública e oração pelas autoridades",
+      "overview": [
+        "A cantata celebra a renovação do conselho municipal de Leipzig, em um culto que associa a vida cívica à ação de graças.",
+        "A estrutura reúne música concertante, contraponto de tradição motetística, oração solística e coral. Bach adapta material instrumental anterior e posteriormente reutiliza o segundo movimento na Missa em si menor."
+      ],
+      "highlight": "Compare a sinfonia com o prelúdio BWV 1006 e o segundo movimento com o Gratias da BWV 232.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 27 de agosto de 1731, cerimônia de posse municipal."
+        ],
+        [
+          "Bíblia",
+          "Salmo 75:1 (75:2 na numeração alemã); Salmo 85:10; Deuteronômio 4:7; 1 Timóteo 2:1–2 como paralelo temático."
+        ],
+        [
+          "Forma",
+          "Sinfonia, coro, ária, recitativo, ária, recitativo com coro, ária e coral."
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, órgão obbligato, três trompetes, tímpanos, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Relações musicais",
+          "BWV 1006/1, BWV 120a e BWV 232 (Gratias agimus tibi e Dona nobis pacem)."
+        ],
+        [
+          "Escuta",
+          "Reconheça a simetria das duas árias Halleluja em torno da oração da soprano."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental",
+          "voices": "Órgão obbligato, três trompetes, tímpanos, dois oboés, cordas e contínuo",
+          "analysis": "O prelúdio da Partita BWV 1006 é transformado em movimento concertante para órgão e orquestra, por intermédio de uma adaptação anterior associada à BWV 120a.",
+          "listen": "Compare a linha contínua do órgão com o prelúdio para violino solo e observe as intervenções da orquestra.",
+          "de": "Instrumental — kein gesungener Text.",
+          "pt": "Instrumental — sem texto cantado.",
+          "en": "Instrumental — no sung text."
+        },
+        {
+          "title": "Wir danken dir, Gott, wir danken dir",
+          "form": "Coro",
+          "voices": "SATB, três trompetes, tímpanos, dois oboés, cordas e contínuo",
+          "analysis": "O contraponto vocal em estilo antigo cresce progressivamente até a entrada dos metais. O material reaparece no Gratias agimus tibi e no Dona nobis pacem da Missa BWV 232.",
+          "listen": "Acompanhe as entradas imitativas e a ampliação da textura.",
+          "de": "Wir danken dir, Gott, wir danken dir und verkündigen deine Wunder.",
+          "pt": "Nós te agradecemos, Deus, nós te agradecemos e proclamamos tuas maravilhas.",
+          "en": "We thank you, God, we thank you and proclaim your wonders."
+        },
+        {
+          "title": "Halleluja, Stärk und Macht",
+          "form": "Ária",
+          "voices": "Tenor, violino solo e contínuo",
+          "analysis": "O violino obbligato estabelece um diálogo vivo com a voz. A louvação de Sião transpõe a linguagem do salmo para a celebração comunitária.",
+          "listen": "Compare os motivos do violino e do tenor; guarde o tema para o sétimo movimento.",
+          "de": "Halleluja, Stärk und Macht\nSei des Allerhöchsten Namen!\nZion ist noch seine Stadt,\nDa er seine Wohnung hat,\nDa er noch bei unserm Samen\nAn der Väter Bund gedacht.",
+          "pt": "Aleluia, força e poder\nsejam ao nome do Altíssimo!\nSião ainda é sua cidade,\nonde ele tem sua morada,\nonde ainda, junto à nossa descendência,\nse lembra da aliança dos pais.",
+          "en": "Hallelujah, strength and might\nbe to the name of the Most High!\nZion remains his city,\nwhere he makes his dwelling,\nwhere among our descendants\nhe still remembers the covenant of the fathers."
+        },
+        {
+          "title": "Gottlob! es geht uns wohl!",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A gratidão pela proteção da cidade associa justiça e paz à confiança divina. As alusões aos salmos situam a cerimônia municipal no horizonte bíblico.",
+          "listen": "Observe a passagem da exclamação inicial à pergunta retórica.",
+          "de": "Gottlob! es geht uns wohl!\nGott ist noch unsre Zuversicht,\nSein Schutz, sein Trost und Licht\nBeschirmt die Stadt und die Paläste,\nSein Flügel hält die Mauern feste.\nEr lässt uns allerorten segnen,\nDer Treue, die den Frieden küsst,\nMuss für und für\nGerechtigkeit begegnen.\nWo ist ein solches Volk wie wir,\nDem Gott so nah und gnädig ist!",
+          "pt": "Graças a Deus! Estamos bem!\nDeus ainda é nossa confiança,\nsua proteção, seu consolo e sua luz\nguardam a cidade e os palácios,\nsua asa mantém firmes as muralhas.\nEle nos concede bênçãos por toda parte;\nà fidelidade que beija a paz\nhá de sempre\nvir ao encontro a justiça.\nOnde há um povo como o nosso,\na quem Deus seja tão próximo e misericordioso!",
+          "en": "Praise God! All is well with us!\nGod remains our refuge;\nhis protection, comfort and light\nshelter the city and its palaces,\nhis wing keeps the walls secure.\nHe grants us blessings everywhere;\njustice must forever\ncome to meet faithfulness,\nwhich embraces peace.\nWhere is a people such as ours,\nto whom God is so near and gracious!"
+        },
+        {
+          "title": "Gedenk an uns mit deiner Liebe",
+          "form": "Ária",
+          "voices": "Soprano, oboé, cordas e contínuo",
+          "analysis": "O ritmo de siciliana confere delicadeza à oração pelos governantes e governados. O centro da cantata troca a celebração pública pela súplica.",
+          "listen": "Escute o balanço rítmico e a interação do oboé com a voz.",
+          "de": "Gedenk an uns mit deiner Liebe,\nSchleuß uns in dein Erbarmen ein!\nSegne die, so uns regieren,\nDie uns leiten, schützen, führen,\nSegne, die gehorsam sein!",
+          "pt": "Lembra-te de nós com teu amor,\nacolhe-nos em tua misericórdia!\nAbençoa os que nos governam,\nque nos orientam, protegem e conduzem,\nabençoa os que são obedientes!",
+          "en": "Remember us in your love,\nembrace us in your mercy!\nBless those who govern us,\nwho guide, protect and lead us,\nbless those who are obedient!"
+        },
+        {
+          "title": "Vergiß es ferner nicht",
+          "form": "Recitativo e intervenção coral",
+          "voices": "Contralto, SATB e contínuo",
+          "analysis": "A oração individual converte-se em resposta coletiva no Amém. O recurso dramatiza a participação da comunidade.",
+          "listen": "Perceba a entrada do coro no fim do recitativo.",
+          "de": "Vergiß es ferner nicht, mit deiner Hand\nUns Gutes zu erweisen;\nSo soll\nDich unsre Stadt und unser Land,\nDas deiner Ehre voll,\nMit Opfern und mit Danken preisen,\nUnd alles Volk soll sagen:\nAmen!",
+          "pt": "Não deixes de continuar, com tua mão,\na fazer-nos o bem;\nassim nossa cidade e nossa terra,\ncheias de tua honra,\nte louvarão\ncom ofertas e gratidão,\ne todo o povo dirá:\nAmém!",
+          "en": "Do not cease to show us goodness\nwith your hand;\nthen our city and our land,\nfilled with your honour,\nshall praise you\nwith offerings and thanksgiving,\nand all the people shall say:\nAmen!"
+        },
+        {
+          "title": "Halleluja, Stärk und Macht",
+          "form": "Ária",
+          "voices": "Contralto, órgão obbligato e contínuo",
+          "analysis": "A ária condensa o material do terceiro movimento e transfere a parte concertante ao órgão, criando uma correspondência formal.",
+          "listen": "Reconheça a música da ária do tenor sob a nova instrumentação.",
+          "de": "Halleluja, Stärk und Macht\nSei des Allerhöchsten Namen!",
+          "pt": "Aleluia, força e poder\nsejam ao nome do Altíssimo!",
+          "en": "Hallelujah, strength and might\nbe to the name of the Most High!"
+        },
+        {
+          "title": "Sei Lob und Preis mit Ehren",
+          "form": "Coral",
+          "voices": "SATB, três trompetes, tímpanos, oboés, cordas e contínuo",
+          "analysis": "A estrofe conclusiva de Johann Gramann reúne confiança e louvor trinitário. A formação festiva estabelece uma ligação com a abertura.",
+          "listen": "Observe como as trompetes e os tímpanos emolduram o canto coral.",
+          "de": "Sei Lob und Preis mit Ehren\nGott Vater, Sohn, Heiligem Geist!\nDer woll in uns vermehren,\nWas er uns aus Gnaden verheißt,\nDass wir ihm fest vertrauen,\nGänzlich verlassn auf ihn,\nVon Herzen auf ihn bauen,\nDass unsr Herz, Mut und Sinn\nIhm tröstlich solln anhangen;\nDrauf singen wir zur Stund:\nAmen, wir werden's erlangen,\nGlaubn wir aus Herzens Grund.",
+          "pt": "Louvor, exaltação e honra sejam\na Deus Pai, Filho e Espírito Santo!\nQue ele multiplique em nós\no que por graça nos promete,\npara que nele confiemos firmemente,\ninteiramente entregues a ele,\nsobre ele edifiquemos de coração,\ne nosso coração, coragem e mente\nnele se apeguem com consolo;\npor isso cantamos agora:\nAmém, haveremos de alcançá-lo,\nse crermos do fundo do coração.",
+          "en": "Praise, acclaim and honour be\nto God the Father, Son and Holy Spirit!\nMay he increase in us\nwhat he promises us through grace,\nthat we trust him firmly,\nrely on him entirely,\nbuild upon him wholeheartedly,\nthat our heart, courage and mind\nmay cling to him in consolation;\ntherefore we sing at this hour:\nAmen, we shall attain it,\nif we believe from the depths of our hearts."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Martinikerk, Groningen, 15/03/2014; publicação 01/08/2014. Leo van Doeselaar ao órgão. Reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-29"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/29.html"
+        },
+        {
+          "title": "All of Bach — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-29"
+        }
+      ]
+    }
+  }
+]
