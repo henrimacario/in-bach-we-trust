@@ -1,0 +1,179 @@
+[
+  {
+    "id": 193,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/193.html"
+      },
+      {
+        "title": "Julian Mincham — lacunas e reconstrução",
+        "url": "https://www.jsbachcantatas.com/documents/chapter-87-bwv-193/"
+      },
+      {
+        "title": "IMSLP — partitura e inventário",
+        "url": "https://imslp.org/wiki/Ihr_Tore_zu_Zion%2C_BWV_193_%28Bach%2C_Johann_Sebastian%29"
+      },
+      {
+        "title": "Bach Cantatas Website — discografia das reconstruções",
+        "url": "https://www.bach-cantatas.com/BWV193.htm"
+      }
+    ],
+    "study": {
+      "subtitle": "Ó portas de Sião",
+      "facts": [
+        [
+          "Execução",
+          "25/08/1727, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "5 seções com material preservado, 1 recitativo perdido e 1 reprise"
+        ],
+        [
+          "Libreto",
+          "Autor incerto; Bischof atribui a Picander"
+        ],
+        [
+          "Ocasião",
+          "Renovação do conselho municipal"
+        ]
+      ],
+      "overview_title": "Uma cantata cívica transmitida em fragmentos",
+      "overview": [
+        "A versão sacra BWV 193.2 relaciona-se à cantata profana BWV 193a (193.1). Sobrevivem partes incompletas, e uma execução integral depende de decisões de reconstrução.",
+        "A oração por justiça, paz e proteção dos pobres organiza o libreto. A ficha distingue explicitamente o material sobrevivente das hipóteses editoriais."
+      ],
+      "highlight": "Compare a extensão das partes preservadas e reconstruídas em cada movimento.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 25 de agosto de 1727; material relacionado à obra profana de 3 de agosto."
+        ],
+        [
+          "Bíblia",
+          "Salmos 87:2, 100:3, 121:4–5, 122:6–7 e 65:2–3."
+        ],
+        [
+          "Forma",
+          "Coro, recitativo, ária, recitativo, ária, lacuna de recitativo e reprise."
+        ],
+        [
+          "Instrumentação",
+          "Partes preservadas de soprano, contralto, dois oboés, violinos e viola; contínuo e vozes graves ausentes. A formação completa não é determinável."
+        ],
+        [
+          "Revisão",
+          "O sexto item é uma lacuna documental, não um movimento musical recuperado; a numeração de Bischof omite esta lacuna."
+        ],
+        [
+          "Escuta",
+          "Consultar a edição de reconstrução antes de atribuir escolhas instrumentais a Bach."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ihr Tore zu Zion",
+          "form": "Coro — incompleto",
+          "voices": "Partes preservadas: soprano, contralto, dois oboés e cordas",
+          "analysis": "A escrita preservada apresenta uma celebração coletiva; as vozes graves e o contínuo faltam. Metais ou outras partes em gravações reconstruídas não são testemunhos diretos do original.",
+          "listen": "Observe os motivos dos oboés, distinguindo a música transmitida das complementações editoriais.",
+          "de": "Ihr Tore zu Zion, ihr Wohnungen Jakobs, freuet euch!\nGott ist unsers Herzens Freude,\nWir sind Völker seiner Weide,\nEwig ist sein Königreich.",
+          "pt": "Ó portas de Sião, ó moradas de Jacó, alegrai-vos!\nDeus é a alegria de nosso coração,\nsomos povos de seu pasto,\neterno é seu reino.",
+          "en": "O gates of Zion, dwellings of Jacob, rejoice!\nGod is the joy of our hearts,\nwe are peoples of his pasture,\nhis kingdom is everlasting."
+        },
+        {
+          "title": "Der Hüter Israels entschläft noch schlummert nicht",
+          "form": "Recitativo",
+          "voices": "Soprano; contínuo perdido",
+          "analysis": "O texto evoca o guardião de Israel e relaciona proteção divina à abundância da terra.",
+          "listen": "Acompanhe a declamação da soprano; o acompanhamento ouvido é reconstruído.",
+          "de": "Der Hüter Israels entschläft noch schlummert nicht,\nEs ist annoch sein Angesicht\nDer Schatten unsrer rechten Hand;\nUnd das gesamte Land\nHat sein Gewächs im Überfluss gegeben.\nWer kann dich, Herr, genug davor erheben?",
+          "pt": "O guardião de Israel não adormece nem cochila;\nainda é sua face\na sombra de nossa mão direita;\ne toda a terra\ndeu seus frutos em abundância.\nQuem pode, Senhor, louvar-te suficientemente por isso?",
+          "en": "The guardian of Israel neither sleeps nor slumbers;\nhis countenance is still\nthe shade at our right hand;\nand the whole land\nhas yielded its produce in abundance.\nWho can praise you enough for this, Lord?"
+        },
+        {
+          "title": "Gott, wir danken deiner Güte",
+          "form": "Ária",
+          "voices": "Soprano, oboé e cordas; contínuo perdido",
+          "analysis": "O agradecimento associa providência e perdão. A linha vocal, o oboé e as cordas superiores estão preservados, mas o baixo precisa ser completado.",
+          "listen": "Escute a relação entre o oboé e a soprano.",
+          "de": "Gott, wir danken deiner Güte,\nDenn dein väterlich Gemüte\nWähret ewig für und für.\nDu vergibst das Übertreten,\nDu erhörest, wenn wir beten,\nDrum kömmt alles Fleisch zu dir.",
+          "pt": "Deus, agradecemos tua bondade,\npois tua disposição paternal\ndura para todo o sempre.\nPerdoas a transgressão,\nouves quando oramos;\npor isso toda carne vem a ti.",
+          "en": "God, we thank you for your goodness,\nfor your fatherly disposition\nendures for ever and ever.\nYou forgive transgression,\nyou hear us when we pray;\ntherefore all flesh comes to you."
+        },
+        {
+          "title": "O Leipziger Jerusalem",
+          "form": "Recitativo",
+          "voices": "Contralto; contínuo perdido",
+          "analysis": "Leipzig é figurada como Jerusalém, numa oração pela continuidade da paz e da justiça.",
+          "listen": "Observe a mudança da descrição da cidade para a súplica final.",
+          "de": "O Leipziger Jerusalem, vergnüge dich an deinem Feste!\nDer Fried ist noch in deinen Mauern,\nEs stehn annoch die Stühle zum Gericht,\nUnd die Gerechtigkeit bewohnet die Paläste.\nAch bitte, dass dein Ruhm und Licht\nAlso beständig möge dauern!",
+          "pt": "Ó Jerusalém de Leipzig, alegra-te em tua festa!\nA paz ainda está em teus muros,\nainda se erguem os assentos do juízo,\ne a justiça habita os palácios.\nAh, pede que tua glória e tua luz\nassim perdurem continuamente!",
+          "en": "O Jerusalem of Leipzig, rejoice at your festival!\nPeace is still within your walls,\nthe seats of judgement still stand,\nand righteousness inhabits the palaces.\nAh, pray that your glory and light\nmay thus endure continually!"
+        },
+        {
+          "title": "Sende, Herr, den Segen ein",
+          "form": "Ária",
+          "voices": "Contralto e oboé; outras partes não preservadas",
+          "analysis": "A oração pede que as autoridades administrem o direito e protejam os pobres. A relação entre as partes sobreviventes orienta, mas não determina, a reconstrução.",
+          "listen": "Siga a linha do contralto e do oboé, sem tomar o acompanhamento reconstruído como original.",
+          "de": "Sende, Herr, den Segen ein,\nLass die wachsen und erhalten,\nDie vor dich das Recht verwalten\nUnd ein Schutz der Armen sein!\nSende, Herr, den Segen ein!",
+          "pt": "Envia, Senhor, tua bênção,\nfaz prosperar e conserva\naqueles que diante de ti administram a justiça\ne são proteção dos pobres!\nEnvia, Senhor, tua bênção!",
+          "en": "Send down your blessing, Lord,\nlet those prosper and be preserved\nwho administer justice before you\nand are a protection to the poor!\nSend down your blessing, Lord!"
+        },
+        {
+          "title": "Recitativo perdido",
+          "form": "Lacuna documental",
+          "voices": "Formação original desconhecida",
+          "analysis": "Alguns inventários incluem um recitativo antes da repetição final. Seu texto e música não são transmitidos; não se apresenta uma recriação como original.",
+          "listen": "Se a gravação incluir um recitativo neste ponto, consulte os créditos da reconstrução.",
+          "de": "Text und Musik nicht überliefert.",
+          "pt": "Texto e música não preservados.",
+          "en": "Text and music not transmitted."
+        },
+        {
+          "title": "Ihr Tore zu Zion — repetição",
+          "form": "Coro — reprise indicada",
+          "voices": "Repetição do coro inicial em reconstruções",
+          "analysis": "A reprise é indicada na tradição editorial; não existe uma segunda partitura completa independente. Bischof numera esta repetição como movimento 6.",
+          "listen": "Compare a reprise com a abertura na mesma reconstrução.",
+          "de": "Ihr Tore zu Zion, ihr Wohnungen Jakobs, freuet euch!\nGott ist unsers Herzens Freude,\nWir sind Völker seiner Weide,\nEwig ist sein Königreich.",
+          "pt": "Ó portas de Sião, ó moradas de Jacó, alegrai-vos!\nDeus é a alegria de nosso coração,\nsomos povos de seu pasto,\neterno é seu reino.",
+          "en": "O gates of Zion, dwellings of Jacob, rejoice!\nGod is the joy of our hearts,\nwe are peoples of his pasture,\nhis kingdom is everlasting."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Ton Koopman — Amsterdam Baroque Orchestra & Choir",
+          "description": "Reconstrução de Ton Koopman, volume 19 da integral; referência discográfica, sem reprodução incorporada confirmada.",
+          "url": "https://www.bach-cantatas.com/BWV193.htm"
+        },
+        {
+          "performer": "Helmuth Rilling — Bach-Collegium Stuttgart",
+          "description": "Reconstrução de Reinhold Kubik; referência discográfica, sem reprodução incorporada confirmada.",
+          "url": "https://www.bach-cantatas.com/BWV193.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/193.html"
+        },
+        {
+          "title": "Julian Mincham — lacunas e reconstrução",
+          "url": "https://www.jsbachcantatas.com/documents/chapter-87-bwv-193/"
+        },
+        {
+          "title": "IMSLP — partitura e inventário",
+          "url": "https://imslp.org/wiki/Ihr_Tore_zu_Zion%2C_BWV_193_%28Bach%2C_Johann_Sebastian%29"
+        },
+        {
+          "title": "Bach Cantatas Website — discografia das reconstruções",
+          "url": "https://www.bach-cantatas.com/BWV193.htm"
+        }
+      ]
+    }
+  }
+]
