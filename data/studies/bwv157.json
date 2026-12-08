@@ -1,0 +1,137 @@
+[
+  {
+    "id": 157,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/157.html"
+      },
+      {
+        "title": "Página oficial do concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-157-ich-lasse-dich-nicht-du-segnest-mich-denn-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Não te deixarei, a menos que me abençoes",
+      "facts": [
+        [
+          "Datação",
+          "06/02/1727, Pomßen"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Picander; Gênesis 32:26; Christian Keymann"
+        ],
+        [
+          "Ocasião",
+          "Culto memorial de Johann Christoph von Ponickau"
+        ]
+      ],
+      "overview_title": "A bênção de Jacó e a esperança cristã",
+      "overview": [
+        "A cantata abre com a luta de Jacó, interpretada como perseverança da fé. Uma versão posterior, possivelmente associada à Purificação, apresenta alterações instrumentais; a formação aqui segue Bischof."
+      ],
+      "highlight": "Escute a alternância de ária, recitativo e arioso no quarto movimento.",
+      "sections": [
+        [
+          "História",
+          "06/02/1727, Pomßen; Culto memorial de Johann Christoph von Ponickau."
+        ],
+        [
+          "Texto",
+          "Picander; Gênesis 32:26; Christian Keymann. Tradução própria do texto histórico."
+        ],
+        [
+          "Forma",
+          "Dueto, Ária, Recitativo acompanhado, Ária, recitativo e arioso, Coral."
+        ],
+        [
+          "Instrumentação",
+          "Tenor e baixo solistas, coro SATB no coral, flauta transversal, oboés, violino solo, cordas e contínuo."
+        ],
+        [
+          "Bíblia",
+          "Gênesis 32:26 (32:27 na numeração alemã); Apocalipse 19:9."
+        ],
+        [
+          "Escuta",
+          "A cantata abre com a luta de Jacó, interpretada como perseverança da fé. Uma versão posterior, possivelmente associada à Purificação, apresenta alterações instrumentais; a formação aqui segue Bischof."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ich lasse dich nicht, du segnest mich denn!",
+          "form": "Dueto",
+          "voices": "Tenor, baixo, flauta transversal, oboé, violino solo e contínuo",
+          "analysis": "A repetição imitativa das palavras de Jacó dá forma à insistência da súplica.",
+          "listen": "Escute como as vozes se unem na mesma frase.",
+          "de": "Ich lasse dich nicht, du segnest mich denn!",
+          "pt": "Não te deixarei, a menos que me abençoes!",
+          "en": "I will not let you go unless you bless me!"
+        },
+        {
+          "title": "Ich halte meinen Jesum feste,",
+          "form": "Ária",
+          "voices": "Tenor, oboé d'amore e contínuo",
+          "analysis": "O gesto de apego a Jesus é desenvolvido em diálogo com o oboé.",
+          "listen": "Compare as retomadas do motivo inicial.",
+          "de": "Ich halte meinen Jesum feste,\nIch lass ihn nun und ewig nicht.\nEr ist allein mein Aufenthalt,\nDrum fasst mein Glaube mit Gewalt\nSein segenreiches Angesicht;\nDenn dieser Trost ist doch der beste.",
+          "pt": "Agarro-me firmemente ao meu Jesus,\nnão o deixarei agora nem jamais.\nSomente ele é meu refúgio,\npor isso minha fé abraça com força\nsua face cheia de bênçãos;\npois este consolo é o melhor.",
+          "en": "I hold firmly to my Jesus,\nI shall not leave him now or ever.\nHe alone is my refuge,\ntherefore my faith grasps firmly\nhis blessing-filled countenance;\nfor this comfort is the best."
+        },
+        {
+          "title": "Mein lieber Jesu du,",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A oposição entre inquietação e repouso é sustentada pela sonoridade das cordas.",
+          "listen": "Observe a progressão até a súplica final.",
+          "de": "Mein lieber Jesu du,\nWenn ich Verdruss und Kummer leide,\nSo bist du meine Freude,\nIn Unruh meine Ruh\nUnd in der Angst mein sanftes Bette;\nDie falsche Welt ist nicht getreu,\nDer Himmel muss veralten,\nDie Lust der Welt vergeht wie Spreu;\nWenn ich dich nicht, mein Jesu, hätte,\nAn wen sollt ich mich sonsten halten?\nDrum lass ich nimmermehr von dir,\nDein Segen bleibe denn bei mir.",
+          "pt": "Meu amado Jesus,\nquando sofro desgosto e tristeza,\ntu és minha alegria,\nmeu repouso na inquietação\ne meu leito suave na angústia;\no mundo falso não é fiel,\no céu há de envelhecer,\no prazer do mundo passa como palha;\nse não te tivesse, meu Jesus,\na quem mais me apegaria?\nPor isso jamais te deixarei;\npermaneça comigo tua bênção.",
+          "en": "My beloved Jesus,\nwhen I suffer vexation and sorrow,\nyou are my joy,\nmy rest in unrest\nand my gentle bed in anxiety;\nthe false world is not faithful,\nheaven must grow old,\nthe world's pleasure passes like chaff;\nif I did not have you, my Jesus,\nto whom else should I cling?\nTherefore I shall never leave you;\nmay your blessing remain with me."
+        },
+        {
+          "title": "Ja, ja, ich halte Jesum feste,",
+          "form": "Ária, recitativo e arioso",
+          "voices": "Baixo, flauta transversal, violino e contínuo",
+          "analysis": "A estrutura híbrida alterna afirmações líricas e declamação. A linguagem fúnebre pertence à esperança escatológica do libreto memorial.",
+          "listen": "Identifique as reaparições do texto de apego a Jesus.",
+          "de": "Ja, ja, ich halte Jesum feste,\nSo geh ich auch zum Himmel ein,\nWo Gott und seines Lammes Gäste\nIn Kronen zu der Hochzeit sein.\nDa lass ich nicht, mein Heil, von dir,\nDa bleibt dein Segen auch bei mir.\nEi, wie vergnügt\nIst mir mein Sterbekasten,\nWeil Jesus mir in Armen liegt!\nSo kann mein Geist recht freudig rasten!\nJa, ja, ich halte Jesum feste,\nSo geb ich auch zum Himmel ein!\nO schöner Ort!\nKomm, sanfter Tod, und führ mich fort,\nWo Gott und seines Lammes Gäste\nIn Kronen zu der Hochzeit sein.\nIch bin erfreut,\nDas Elend dieser Zeit\nNoch von mir heute abzulegen;\nDenn Jesus wartet mein im Himmel mit dem Segen.\nDa lass ich nicht, mein Heil, von dir,\nDa bleibt dein Segen auch bei mir.",
+          "pt": "Sim, sim, agarro-me a Jesus,\nassim entro também no céu,\nonde os convidados de Deus e de seu Cordeiro\nestão coroados nas bodas.\nAli não te deixarei, minha salvação,\nali tua bênção permanecerá comigo.\nAh, como me é consolador\nmeu caixão,\npois Jesus repousa em meus braços!\nAssim meu espírito pode descansar alegremente!\nSim, sim, agarro-me a Jesus,\nassim entro também no céu!\nÓ belo lugar!\nVem, morte suave, e conduz-me\nonde os convidados de Deus e de seu Cordeiro\nestão coroados nas bodas.\nAlegro-me\npor deixar hoje para trás\na miséria deste tempo;\npois Jesus espera por mim no céu com a bênção.\nAli não te deixarei, minha salvação,\nali tua bênção permanecerá comigo.",
+          "en": "Yes, yes, I hold firmly to Jesus,\nthus I also enter heaven,\nwhere the guests of God and his Lamb\nare crowned at the wedding feast.\nThere I shall not leave you, my salvation,\nthere your blessing remains with me.\nAh, how comforting\nis my coffin to me,\nfor Jesus lies in my arms!\nThus my spirit can rest joyfully!\nYes, yes, I hold firmly to Jesus,\nthus I also enter heaven!\nO beautiful place!\nCome, gentle death, and lead me away,\nwhere the guests of God and his Lamb\nare crowned at the wedding feast.\nI rejoice\nto lay aside today\nthe misery of this time;\nfor Jesus awaits me in heaven with his blessing.\nThere I shall not leave you, my salvation,\nthere your blessing remains with me."
+        },
+        {
+          "title": "Meinen Jesum lass ich nicht,",
+          "form": "Coral",
+          "voices": "SATB, flauta transversal, oboé, cordas e contínuo",
+          "analysis": "O hino de Keymann transforma a declaração pessoal em confissão coletiva.",
+          "listen": "Compare o coral com o dueto inicial.",
+          "de": "Meinen Jesum lass ich nicht,\nGeh ihm ewig an der Seiten;\nChristus lässt mich für und für\nZu dem Lebensbächlein leiten.\nSelig, wer mit mir so spricht:\nMeinen Jesum lass ich nicht.",
+          "pt": "Não deixarei meu Jesus,\nseguirei eternamente ao seu lado;\nCristo me conduz continuamente\nà fonte da vida.\nBem-aventurado quem comigo diz:\nnão deixarei meu Jesus.",
+          "en": "I shall not leave my Jesus,\nI shall walk eternally at his side;\nChrist guides me continually\nto the stream of life.\nBlessed is whoever says with me:\nI shall not leave my Jesus."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Concerto integral na página oficial; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-157-ich-lasse-dich-nicht-du-segnest-mich-denn-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/157.html"
+        },
+        {
+          "title": "Página oficial do concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-157-ich-lasse-dich-nicht-du-segnest-mich-denn-3/"
+        }
+      ]
+    }
+  }
+]
