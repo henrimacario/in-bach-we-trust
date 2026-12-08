@@ -48,7 +48,14 @@ def assemble(research, candidate):
         german = "\n".join(t["text"].strip() for t in texts)
         # Rótulos de personagens e ortografia de época podem divergir.
         # Uma divergência interrompe o processo; nunca altera o original.
-        if not normalize(german).startswith(normalize(movement["title"])):
+        incipit = german
+        # Bischof inclui rótulos de personagens no libreto da cantata do café.
+        # Ignorar apenas o primeiro rótulo conhecido para comparar, preservando-o no texto.
+        if bwv == 211 and i in (3, 7) and source.endswith("/211.html"):
+            lines = german.splitlines()
+            if lines and lines[0].strip().casefold() in {"bass", "sopran", "tenor"}:
+                incipit = "\n".join(lines[1:])
+        if not normalize(incipit).startswith(normalize(movement["title"])):
             raise ValueError(f"Incipit divergente: {i}; conferir manualmente")
         if not all(isinstance(movement.get(k), str) and movement[k].strip() for k in FIELDS):
             raise ValueError(f"Pesquisa incompleta: {i}")
