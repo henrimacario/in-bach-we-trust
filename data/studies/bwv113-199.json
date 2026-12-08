@@ -152,9 +152,9 @@
       ],
       "recordings": [
         {
-          "performer": "Gustav Leonhardt — gravação histórica",
-          "url": "https://www.youtube.com/watch?v=tyf_4gkHAU4",
-          "description": "Referência de escuta localizada pelo título e número BWV; reprodução incorporada ainda não testada."
+          "performer": "Gustav Leonhardt — Leonhardt-Consort, Knabenchor Hannover e Collegium Vocale Gent",
+          "description": "Gravação de novembro de 1980, Viena. O link é indicado na discografia Bach Cantatas Website (25:40); reprodução individual não testada.",
+          "url": "https://www.youtube.com/watch?v=DjLjTE0aZXc"
         },
         {
           "performer": "Gli Angeli Genève",
@@ -178,6 +178,10 @@
         {
           "title": "Bach Cantatas Website — discografia",
           "url": "https://bach-cantatas.com/BWV113.htm"
+        },
+        {
+          "title": "Bach Cantatas Website — discografia",
+          "url": "https://www.bach-cantatas.com/BWV113.htm"
         }
       ]
     }
