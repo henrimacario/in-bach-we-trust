@@ -66,7 +66,7 @@ jobs:
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/checkout@v4
         with:
-          ref: 7901de49c0b3df97a9fb71efb58b47268b3607a3
+          ref: 21da89ad5b53ecc8685d72729d22797884bbf652
           path: beta-src
           persist-credentials: false
       - name: Preparar beta isolada e preservar a raiz estável
@@ -87,7 +87,7 @@ jobs:
           notice = '<div role="note" style="padding:8px 18px;text-align:center;background:#191a18;color:#fff;font:600 12px/1.5 system-ui">BETA EDITORIAL · 207 cantatas · Textos, traduções e gravações em revisão. <a href="../" style="color:inherit">Versão estável</a></div>'
           s = s.replace("<body>", "<body>" + notice, 1)
           p.write_text(s, encoding="utf-8")
-          Path("dist/beta-version.json").write_text(json.dumps({"ref":"7901de49c0b3df97a9fb71efb58b47268b3607a3","status":"beta_editorial","studies":207,"movements":coverage["movements"]}), encoding="utf-8")
+          Path("dist/beta-version.json").write_text(json.dumps({"ref":"21da89ad5b53ecc8685d72729d22797884bbf652","status":"beta_editorial","studies":207,"movements":coverage["movements"]}), encoding="utf-8")
           PY
           cd ..
           mkdir -p dist/beta
@@ -130,6 +130,12 @@ jobs:
               room = browser.new_page(viewport={"width":390,"height":844})
               room.goto(base+"beta/#listen/140",wait_until="domcontentloaded")
               expect(room.locator(".room-queue [data-room-id]")).to_have_count(207)
+              assert room.evaluate("W.filter(w=>canListen(w.id)).length") == 83
+              assert room.evaluate("W.filter(w=>w.video).reduce((n,w)=>n+roomVideos(w.id).length,0)") == 88
+              for bwv, video in [(71,"6LdC03ikkNI"),(191,"Zkx1vgl7RbU"),(194,"rN_6VqK-6hc"),(196,"YNjAHgMMsFs"),(197,"zk7TpLLIa5A"),(198,"DTPRzSV-zZg"),(203,"wWTbcp2ApCY"),(204,"ib6S_95S2q4"),(207,"xVGlNAkyZkc"),(208,"DKPUl1GdtTo"),(210,"Lg2Sv_D6-Q4"),(212,"KGMZaPYm-T4"),(213,"KEDllNTTQac")]:
+                  room.goto(base+f"beta/#listen/{bwv}",wait_until="domcontentloaded")
+                  expect(room.locator(f"#listenBody a[href*='{video}']").first).to_be_visible()
+              room.goto(base+"beta/#listen/140",wait_until="domcontentloaded")
               external_id = room.evaluate("W.find(w=>hasRecordingReferences(w)&&!canListen(w.id)).id")
               room.locator(".room-queue input[type=search]").fill(str(external_id))
               target = room.locator(f".room-queue [data-room-id='{external_id}']")
