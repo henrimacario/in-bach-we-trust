@@ -29,7 +29,7 @@ jobs:
       - name: Preparar fichas para revisão humana
         id: review
         continue-on-error: true
-        run: python3 complete_pending.py --candidates editorial-staging
+        run: python3 complete_pending.py --candidates editorial-staging/bischof
       - name: Exportar fichas candidatas para revisão
         if: always()
         run: |
@@ -57,5 +57,5 @@ jobs:
       - name: Verificar conclusão das etapas
         if: always()
         run: |
-          test "${{ steps.stage.outcome }}" = success
+          test "${{ steps.bischof.outcome }}" = success
           test "${{ steps.review.outcome }}" = success
