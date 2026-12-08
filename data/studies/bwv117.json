@@ -1,0 +1,177 @@
+[
+  {
+    "id": 117,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/117.html"
+      },
+      {
+        "title": "All of Bach — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-117"
+      }
+    ],
+    "study": {
+      "subtitle": "Louvor e honra ao supremo bem",
+      "facts": [
+        [
+          "Datação",
+          "c. 1728–1731, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "9"
+        ],
+        [
+          "Libreto",
+          "Johann Jakob Schütz, 1675"
+        ],
+        [
+          "Ocasião",
+          "Desconhecida; possível casamento ou ação de graças"
+        ]
+      ],
+      "overview_title": "Nove estrofes de louvor ao Criador",
+      "overview": [
+        "O refrão de honra a Deus atravessa nove movimentos. A música alterna três tratamentos corais, três recitativos e três árias; o movimento final retoma a abertura."
+      ],
+      "highlight": "Observe as diferentes apresentações do refrão e a reprise conclusiva.",
+      "sections": [
+        [
+          "História",
+          "c. 1728–1731, Leipzig; Desconhecida; possível casamento ou ação de graças."
+        ],
+        [
+          "Texto",
+          "Johann Jakob Schütz, 1675. Texto histórico conforme Bischof, com tradução própria."
+        ],
+        [
+          "Forma",
+          "Coro, Recitativo, Ária, Coral, Recitativo acompanhado, Ária, Ária, Recitativo, Coro."
+        ],
+        [
+          "Instrumentação",
+          "Soli ATB, coro SATB, flautas transversais, oboés e oboés d'amore, cordas e contínuo."
+        ],
+        [
+          "Bíblia",
+          "Paralelos temáticos: Salmo 96, Salmo 34:6 e Deuteronômio 32:3."
+        ],
+        [
+          "Escuta",
+          "O refrão de honra a Deus atravessa nove movimentos. A música alterna três tratamentos corais, três recitativos e três árias; o movimento final retoma a abertura."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sei Lob und Ehr dem höchsten Gut,",
+          "form": "Coro",
+          "voices": "SATB, flautas, oboés, cordas e contínuo",
+          "analysis": "A fantasia apresenta o hino com atividade imitativa; siga a melodia e o refrão.",
+          "listen": "siga a melodia e o refrão.",
+          "de": "Sei Lob und Ehr dem höchsten Gut,\nDem Vater aller Güte,\nDem Gott, der alle Wunder tut,\nDem Gott, der mein Gemüte\nMit seinem reichen Trost erfüllt,\nDem Gott, der allen Jammer stillt.\nGebt unserm Gott die Ehre!",
+          "pt": "Louvor e honra ao supremo bem,\nao Pai de toda bondade,\nao Deus que opera todas as maravilhas,\nao Deus que meu coração\nenche de rico consolo,\nao Deus que acalma toda aflição.\nDai honra ao nosso Deus!",
+          "en": "Praise and honour to the highest good,\nthe Father of all goodness,\nthe God who works all wonders,\nthe God who fills my heart\nwith his abundant consolation,\nthe God who stills all sorrow.\nGive honour to our God!"
+        },
+        {
+          "title": "Es danken dir die Himmelsheer,",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A declamação celebra a criação; perceba a passagem ao refrão.",
+          "listen": "perceba a passagem ao refrão.",
+          "de": "Es danken dir die Himmelsheer,\nO Herrscher aller Thronen,\nUnd die auf Erden, Luft und Meer\nIn deinem Schatten wohnen,\nDie preisen deine Schöpfermacht,\nDie alles also wohl bedacht.\nGebt unserm Gott die Ehre!",
+          "pt": "Agradecem-te os exércitos celestes,\nó soberano de todos os tronos,\ne os que na terra, no ar e no mar\nhabitam à tua sombra,\nlouvam teu poder criador,\nque tudo tão bem ordenou.\nDai honra ao nosso Deus!",
+          "en": "The heavenly hosts thank you,\nO ruler of all thrones,\nand those on earth, in air and sea\nwho dwell in your shadow\npraise your creative power,\nwhich has so wisely ordered all things.\nGive honour to our God!"
+        },
+        {
+          "title": "Was unser Gott geschaffen hat,",
+          "form": "Ária",
+          "voices": "Tenor, dois oboés d'amore e contínuo",
+          "analysis": "Os sopros dialogam com o tenor; acompanhe os retornos do motivo.",
+          "listen": "acompanhe os retornos do motivo.",
+          "de": "Was unser Gott geschaffen hat,\nDas will er auch erhalten;\nDarüber will er früh und spat\nMit seiner Gnade walten.\nIn seinem ganzen Königreich\nIst alles recht und alles gleich.\nGebt unserm Gott die Ehre!",
+          "pt": "Aquilo que nosso Deus criou,\nele também quer conservar;\nsobre isso, cedo e tarde,\nquer governar com sua graça.\nEm todo seu reino\ntudo é justo e equilibrado.\nDai honra ao nosso Deus!",
+          "en": "What our God has created\nhe also wills to preserve;\nover it early and late\nhe will reign with his grace.\nThroughout his kingdom\nall is right and all is in harmony.\nGive honour to our God!"
+        },
+        {
+          "title": "Ich rief dem Herrn in meiner Not:",
+          "form": "Coral",
+          "voices": "SATB; instrumentação não transmitida",
+          "analysis": "O hino é apresentado em harmonização simples; compare com a fantasia inicial.",
+          "listen": "compare com a fantasia inicial.",
+          "de": "Ich rief dem Herrn in meiner Not:\nAch Gott, vernimm mein Schreien!\nDa half mein Helfer mir vom Tod\nUnd ließ mir Trost gedeihen.\nDrum dank, ach Gott, drum dank ich dir;\nAch danket, danket Gott mit mir!\nGebt unserm Gott die Ehre!",
+          "pt": "Clamei ao Senhor em minha aflição:\nah Deus, ouve meu clamor!\nEntão meu auxiliador me livrou da morte\ne fez crescer meu consolo.\nPor isso, ó Deus, eu te agradeço;\nah, agradecei a Deus comigo!\nDai honra ao nosso Deus!",
+          "en": "I called to the Lord in my distress:\nAh God, hear my crying!\nThen my helper saved me from death\nand granted me consolation.\nTherefore, O God, I thank you;\nah, thank God with me!\nGive honour to our God!"
+        },
+        {
+          "title": "Der Herr ist noch und nimmer nicht",
+          "form": "Recitativo acompanhado",
+          "voices": "Contralto, cordas e contínuo",
+          "analysis": "As cordas sustentam a imagem do cuidado materno; ouça a mudança de caráter.",
+          "listen": "ouça a mudança de caráter.",
+          "de": "Der Herr ist noch und nimmer nicht\nVon seinem Volk geschieden,\nEr bleibet ihre Zuversicht,\nIhr Segen, Heil und Frieden;\nMit Mutterhänden leitet er\nDie Seinen stetig hin und her.\nGebt unserm Gott die Ehre!",
+          "pt": "O Senhor ainda está com seu povo\ne jamais dele se separou;\npermanece sua confiança,\nsua bênção, salvação e paz;\ncom mãos maternas guia\nos seus continuamente por toda parte.\nDai honra ao nosso Deus!",
+          "en": "The Lord is still and never has been\nseparated from his people;\nhe remains their confidence,\ntheir blessing, salvation and peace;\nwith motherly hands he guides\nhis own continually to and fro.\nGive honour to our God!"
+        },
+        {
+          "title": "Wenn Trost und Hülf ermangeln muss,",
+          "form": "Ária",
+          "voices": "Baixo, violino solo e contínuo",
+          "analysis": "A linha do violino oferece contraponto à voz; escute a figuração instrumental.",
+          "listen": "escute a figuração instrumental.",
+          "de": "Wenn Trost und Hülf ermangeln muss,\nDie alle Welt erzeiget,\nSo kommt, so hilft der Überfluss,\nDer Schöpfer selbst, und neiget\nDie Vateraugen denen zu,\nDie sonsten nirgend finden Ruh.\nGebt unserm Gott die Ehre!",
+          "pt": "Quando faltam consolo e auxílio\nque o mundo oferece,\nentão vem e socorre a abundância,\no próprio Criador, e volta\nseus olhos paternos para aqueles\nque em nenhum outro lugar encontram repouso.\nDai honra ao nosso Deus!",
+          "en": "When comfort and help must fail\nwhich all the world offers,\nthen abundance comes and helps,\nthe Creator himself, and turns\nhis fatherly eyes towards those\nwho otherwise find rest nowhere.\nGive honour to our God!"
+        },
+        {
+          "title": "Ich will dich all mein Leben lang,",
+          "form": "Ária",
+          "voices": "Contralto, flauta transversal, cordas e contínuo",
+          "analysis": "A sonoridade da flauta e o ritmo dançante tornam a promessa de louvor particularmente luminosa; siga o diálogo.",
+          "listen": "siga o diálogo.",
+          "de": "Ich will dich all mein Leben lang,\nO Gott, von nun an ehren;\nMan soll, o Gott, den Lobgesang\nAn allen Orten hören.\nMein ganzes Herz ermuntre sich,\nMein Geist und Leib erfreue sich.\nGebt unserm Gott die Ehre!",
+          "pt": "Quero por toda minha vida,\nó Deus, de agora em diante honrar-te;\nque, ó Deus, o canto de louvor\nse ouça em todos os lugares.\nDesperte todo meu coração,\nalegrem-se meu espírito e corpo.\nDai honra ao nosso Deus!",
+          "en": "Throughout my life I will,\nO God, henceforth honour you;\nlet the song of praise, O God,\nbe heard in every place.\nLet my whole heart awaken,\nlet my spirit and body rejoice.\nGive honour to our God!"
+        },
+        {
+          "title": "Ihr, die ihr Christi Namen nennt,",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "As repetidas exortações interrompem a declamação; observe a insistência retórica.",
+          "listen": "observe a insistência retórica.",
+          "de": "Ihr, die ihr Christi Namen nennt,\nGebt unserm Gott die Ehre!\nIhr, die ihr Gottes Macht bekennt,\nGebt unserm Gott die Ehre!\nDie falschen Götzen macht zu Spott,\nDer Herr ist Gott, der Herr ist Gott:\nGebt unserm Gott die Ehre!",
+          "pt": "Vós que invocais o nome de Cristo,\ndai honra ao nosso Deus!\nVós que confessais o poder de Deus,\ndai honra ao nosso Deus!\nRidicularizai os falsos ídolos,\no Senhor é Deus, o Senhor é Deus:\nDai honra ao nosso Deus!",
+          "en": "You who name the name of Christ,\ngive honour to our God!\nYou who confess God's power,\ngive honour to our God!\nHold false idols in derision,\nthe Lord is God, the Lord is God:\nGive honour to our God!"
+        },
+        {
+          "title": "So kommet vor sein Angesicht",
+          "form": "Coro",
+          "voices": "SATB, flautas, oboés, cordas e contínuo",
+          "analysis": "A retomada da música inicial fecha o arco formal; compare a nova estrofe com a primeira.",
+          "listen": "compare a nova estrofe com a primeira.",
+          "de": "So kommet vor sein Angesicht\nMit jauchzenvollem Springen;\nBezahlet die gelobte Pflicht\nUnd lasst uns fröhlich singen:\nGott hat es alles wohl bedacht\nUnd alles, alles recht gemacht.\nGebt unserm Gott die Ehre!",
+          "pt": "Vinde, pois, diante de sua face\ncom saltos de júbilo;\ncumpri o dever prometido\ne cantemos alegremente:\nDeus tudo bem ordenou\ne tudo, tudo fez corretamente.\nDai honra ao nosso Deus!",
+          "en": "Come then before his countenance\nwith jubilant leaps;\nfulfil the promised duty\nand let us sing joyfully:\nGod has wisely considered all things\nand made everything, everything right.\nGive honour to our God!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Shunske Sato — Netherlands Bach Society",
+          "description": "Concerto integral oficial All of Bach; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-117"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/117.html"
+        },
+        {
+          "title": "All of Bach — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-117"
+        }
+      ]
+    }
+  }
+]
