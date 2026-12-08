@@ -154,6 +154,11 @@
       ],
       "recordings": [
         {
+          "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
+          "url": "https://bachipedia.org/en/werke/bwv-214-toenet-ihr-pauken-erschallet-trompeten-3/",
+          "description": "Página institucional com concerto e contexto musical. Player incorporado ainda não testado."
+        },
+        {
           "performer": "Referências de interpretações integrais",
           "description": "Discografia para seleção de gravação oficial; reprodução não testada.",
           "url": "https://www.bach-cantatas.com/BWV214.htm"
