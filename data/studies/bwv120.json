@@ -1,0 +1,156 @@
+[
+  {
+    "id": 120,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/120.html"
+      },
+      {
+        "title": "Netherlands Bach Society — concerto e história das versões",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-120"
+      },
+      {
+        "title": "Bachipedia — concerto e análise",
+        "url": "https://bachipedia.org/werke/bwv-120-gott-man-lobet-dich-in-der-stille/"
+      }
+    ],
+    "study": {
+      "subtitle": "Deus, em silêncio te louvam",
+      "facts": [
+        [
+          "Datação",
+          "Possível execução em 1729; partitura autógrafa da versão preservada de 1742–1744"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Autor anônimo; Salmo 65; Te Deum alemão de Martinho Lutero (1529)"
+        ],
+        [
+          "Ocasião",
+          "Renovação do conselho municipal de Leipzig"
+        ]
+      ],
+      "overview_title": "Do louvor silencioso à celebração pública",
+      "overview": [
+        "A cantata começa com uma ária de contralto e reserva a grande formação cerimonial ao segundo movimento. O contraste entre silêncio e júbilo articula a primeira parte da obra.",
+        "A cronologia das versões BWV 120, 120a e 120b é discutida. A partitura preservada é tardia; a data de 29 de setembro de 1729 indicada por Bischof deve ser tratada como possibilidade, não como estreia confirmada."
+      ],
+      "highlight": "Compare o coro festivo com o Et expecto da Missa em si menor, e a abertura com a ária de soprano e violino concertante.",
+      "sections": [
+        [
+          "História",
+          "Leipzig; possível origem anterior a 1729 e versão preservada de 1742–1744."
+        ],
+        [
+          "Bíblia",
+          "Salmo 65:1 (65:2 na numeração alemã); Salmo 85:10; passagens do Te Deum."
+        ],
+        [
+          "Forma",
+          "Ária, coro, recitativo, ária, recitativo acompanhado e coral."
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, três trompetes, tímpanos, dois oboés d'amore, violino concertante, cordas e contínuo. Instrumentação do último movimento não transmitida segundo Bischof."
+        ],
+        [
+          "Relações musicais",
+          "BWV 120a (casamento), BWV 120b (Confissão de Augsburgo), BWV 1019a e BWV 232 (Et expecto)."
+        ],
+        [
+          "Escuta",
+          "Identifique a alternância entre intimidade camerística e solenidade pública."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Gott, man lobet dich in der Stille",
+          "form": "Ária",
+          "voices": "Contralto, dois oboés d'amore, cordas e contínuo",
+          "analysis": "A abertura solística contrapõe a ideia de louvor silencioso à elaboração melódica da voz e dos instrumentos. A possível origem em um concerto anterior permanece hipotética.",
+          "listen": "Observe o diálogo entre os oboés d'amore e as longas figurações do contralto.",
+          "de": "Gott, man lobet dich in der Stille zu Zion, und dir bezahlet man Gelübde.",
+          "pt": "Deus, em Sião te louvam no silêncio, e a ti cumprem os votos.",
+          "en": "God, in Zion you are praised in silence, and vows are fulfilled to you."
+        },
+        {
+          "title": "Jauchzet, ihr erfreuten Stimmen",
+          "form": "Coro",
+          "voices": "SATB, três trompetes, tímpanos, dois oboés d'amore, cordas e contínuo",
+          "analysis": "A expansão súbita da formação instrumental contrapõe a celebração pública à intimidade da abertura. O material musical foi posteriormente reelaborado no Et expecto da Missa em si menor.",
+          "listen": "Escute a ascensão das frases vocais e compare o tema com o Et expecto da BWV 232.",
+          "de": "Jauchzet, ihr erfreuten Stimmen,\nSteiget bis zum Himmel nauf!\nLobet Gott im Heiligtum\nUnd erhebet seinen Ruhm;\nSeine Güte,\nSein erbarmendes Gemüte\nHört zu keinen Zeiten auf!",
+          "pt": "Exultai, vozes alegres,\nsubi até o céu!\nLouvai a Deus no santuário\ne exaltai sua glória;\nsua bondade,\nseu coração compassivo\njamais cessam!",
+          "en": "Rejoice, you joyful voices,\nascend to heaven!\nPraise God in the sanctuary\nand magnify his glory;\nhis kindness,\nhis compassionate heart\nnever cease!"
+        },
+        {
+          "title": "Auf, du geliebte Lindenstadt",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A invocação à cidade das tílias identifica Leipzig e associa seu bem-estar à gratidão e à responsabilidade dos governantes.",
+          "listen": "Observe a passagem da exortação dirigida à cidade para a oração pelas autoridades.",
+          "de": "Auf, du geliebte Lindenstadt,\nKomm, falle vor dem Höchsten nieder,\nErkenne, wie er dich\nIn deinem Schmuck und Pracht\nSo väterlich\nErhält, beschützt, bewacht\nUnd seine Liebeshand\nNoch über dir beständig hat.\nWohlan,\nBezahle die Gelübde, die du dem Höchsten hast getan,\nUnd singe Dank- und Demutslieder!\nKomm, bitte, dass er Stadt und Land\nUnendlich wolle mehr erquicken\nUnd diese werte Obrigkeit,\nSo heute Sitz und Wahl verneut,\nMit vielem Segen wolle schmücken!",
+          "pt": "Ergue-te, amada cidade das tílias,\nvem, prostra-te diante do Altíssimo,\nreconhece como ele,\nem tua beleza e esplendor,\ncom cuidado paternal\nte sustenta, protege e guarda,\ne mantém sua mão amorosa\nconstantemente sobre ti.\nPois bem,\ncumpre os votos que fizeste ao Altíssimo\ne canta hinos de gratidão e humildade!\nVem, pede que ele queira renovar\ncada vez mais a cidade e a terra,\ne adornar com muitas bênçãos\nestas dignas autoridades,\ncujo mandato hoje se renova.",
+          "en": "Arise, beloved city of lindens,\ncome, bow before the Most High,\nrecognise how he,\namid your beauty and splendour,\nwith fatherly care\nsustains, protects and watches over you,\nand constantly keeps his loving hand\nabove you.\nCome then,\nfulfil the vows you made to the Most High,\nand sing songs of gratitude and humility!\nCome, ask that he may increasingly renew\nthe city and the land,\nand adorn with abundant blessings\nthese worthy authorities,\nwhose office is renewed today."
+        },
+        {
+          "title": "Heil und Segen",
+          "form": "Ária",
+          "voices": "Soprano, violino concertante, cordas e contínuo",
+          "analysis": "O violino obbligato sustenta a oração por justiça e fidelidade. Há uma relação musical com uma versão inicial da sonata BWV 1019, sem que a cronologia de todos os modelos seja segura.",
+          "listen": "Distinga a linha do violino solo e sua interação com a soprano.",
+          "de": "Heil und Segen\nSoll und muss zu aller Zeit\nSich auf unsre Obrigkeit\nIn erwünschter Fülle legen,\nDass sich Recht und Treue müssen\nMiteinander freundlich küssen.",
+          "pt": "Bem-estar e bênção\ndevem repousar a todo tempo\nsobre nossas autoridades\nna plenitude desejada,\npara que justiça e fidelidade\nse beijem amistosamente.",
+          "en": "Welfare and blessing\nshall and must at all times\nrest upon our authorities\nin the fullness we desire,\nso that justice and faithfulness\nmay embrace one another in friendship."
+        },
+        {
+          "title": "Nun, Herr, so weihe selbst",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A oração pela consagração do governo conduz à esperança de que a justiça floresça na vida comunitária. O acompanhamento de cordas sublinha a solenidade.",
+          "listen": "Observe a intensificação das frases finais sobre justiça e glorificação.",
+          "de": "Nun, Herr, so weihe selbst das Regiment mit deinem Segen ein,\nDass alle Bosheit von uns fliehe\nUnd die Gerechtigkeit in unsern Hütten blühe,\nDass deines Vaters reiner Same\nUnd dein gebenedeiter Name\nBei uns verherrlicht möge sein!",
+          "pt": "Agora, Senhor, consagra tu mesmo o governo com tua bênção,\npara que toda maldade fuja de nós\ne a justiça floresça em nossas moradas,\npara que a semente pura de teu Pai\ne teu nome bendito\nsejam glorificados entre nós!",
+          "en": "Now, Lord, consecrate the administration yourself with your blessing,\nso that all wickedness may flee from us\nand righteousness blossom in our dwellings,\nso that your Father's pure seed\nand your blessed name\nmay be glorified among us!"
+        },
+        {
+          "title": "Nun hilf uns, Herr, den Dienern dein",
+          "form": "Coral",
+          "voices": "SATB; instrumentação original não transmitida",
+          "analysis": "A conclusão utiliza a versão alemã do Te Deum de Lutero. O texto transforma a oração particular da cidade em súplica pela comunidade dos fiéis.",
+          "listen": "Observe as frases da melodia e a passagem da oração terrena à esperança eterna; a instrumentação ouvida depende da edição adotada.",
+          "de": "Nun hilf uns, Herr, den Dienern dein,\nDie mit deinm Blut erlöset sein!\nLass uns im Himmel haben teil\nMit den Heilgen im ewgen Heil!\nHilf deinem Volk, Herr Jesu Christ,\nUnd segne, was dein Erbteil ist;\nWart und pfleg ihr zu aller Zeit\nUnd heb sie hoch in Ewigkeit!",
+          "pt": "Agora ajuda-nos, Senhor, teus servos,\nredimidos por teu sangue!\nPermite-nos participar no céu,\ncom os santos, da salvação eterna!\nAjuda teu povo, Senhor Jesus Cristo,\ne abençoa tua herança;\ncuida dele e sustenta-o a todo tempo\ne eleva-o na eternidade!",
+          "en": "Now help us, Lord, your servants,\nredeemed by your blood!\nGrant us a share in heaven\nwith the saints in eternal salvation!\nHelp your people, Lord Jesus Christ,\nand bless your inheritance;\nwatch over and sustain them at all times,\nand raise them up in eternity!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Martinikerk, Groningen, 15/03/2014; publicada em 17/10/2014. Reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-120"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/120.html"
+        },
+        {
+          "title": "Netherlands Bach Society — concerto e história das versões",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-120"
+        },
+        {
+          "title": "Bachipedia — concerto e análise",
+          "url": "https://bachipedia.org/werke/bwv-120-gott-man-lobet-dich-in-der-stille/"
+        }
+      ]
+    }
+  }
+]
