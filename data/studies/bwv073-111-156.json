@@ -108,6 +108,11 @@
       ],
       "recordings": [
         {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página institucional da obra e referência de concerto; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-73-herr-wie-du-willt-so-schicks-mit-mir-3/"
+        },
+        {
           "performer": "Monteverdi Choir e English Baroque Soloists · John Eliot Gardiner",
           "description": "Registro da interpretação vocal nos cinco movimentos, em Bach 333 (disco 15). Referência discográfica.",
           "url": "https://github.com/ICMD/tonal-disc-catalog-en/blob/75911b3e63c9c63842b49c0166f0fce45317cabb/discs/6f/22/4c60c7732589988ccb6cafbd2071.tmd"
@@ -255,6 +260,11 @@
         }
       ],
       "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página institucional da obra e referência de concerto; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-111-was-mein-gott-will-das-gscheh-allzeit-3/"
+        },
         {
           "performer": "Monteverdi Choir e English Baroque Soloists · John Eliot Gardiner",
           "description": "Registro da interpretação vocal dos seis movimentos, em Bach 333 (disco 27). Referência discográfica.",
