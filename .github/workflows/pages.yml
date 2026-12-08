@@ -66,7 +66,7 @@ jobs:
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/checkout@v4
         with:
-          ref: d781126077fc8a42928ddd9600448e55861b061c
+          ref: 7901de49c0b3df97a9fb71efb58b47268b3607a3
           path: beta-src
           persist-credentials: false
       - name: Preparar beta isolada e preservar a raiz estável
@@ -87,7 +87,7 @@ jobs:
           notice = '<div role="note" style="padding:8px 18px;text-align:center;background:#191a18;color:#fff;font:600 12px/1.5 system-ui">BETA EDITORIAL · 207 cantatas · Textos, traduções e gravações em revisão. <a href="../" style="color:inherit">Versão estável</a></div>'
           s = s.replace("<body>", "<body>" + notice, 1)
           p.write_text(s, encoding="utf-8")
-          Path("dist/beta-version.json").write_text(json.dumps({"ref":"d781126077fc8a42928ddd9600448e55861b061c","status":"beta_editorial","studies":207,"movements":coverage["movements"]}), encoding="utf-8")
+          Path("dist/beta-version.json").write_text(json.dumps({"ref":"7901de49c0b3df97a9fb71efb58b47268b3607a3","status":"beta_editorial","studies":207,"movements":coverage["movements"]}), encoding="utf-8")
           PY
           cd ..
           mkdir -p dist/beta
@@ -127,6 +127,21 @@ jobs:
               weekly.locator("#weeklyContent a[href='#bwv/70']").first.click()
               expect(weekly.locator("#detail")).to_be_visible()
               weekly.close()
+              room = browser.new_page(viewport={"width":390,"height":844})
+              room.goto(base+"beta/#listen/140",wait_until="domcontentloaded")
+              expect(room.locator(".room-queue [data-room-id]")).to_have_count(207)
+              external_id = room.evaluate("W.find(w=>hasRecordingReferences(w)&&!canListen(w.id)).id")
+              room.locator(".room-queue input[type=search]").fill(str(external_id))
+              target = room.locator(f".room-queue [data-room-id='{external_id}']")
+              expect(target).to_be_visible()
+              room.locator("#roomOnlyEmbedded").check()
+              expect(target).to_be_hidden()
+              room.locator("#roomOnlyEmbedded").uncheck()
+              target.click()
+              expect(room.locator("#listenBody h2").nth(1)).to_contain_text("Gravações de referência")
+              expect(room.locator("#listenBody iframe")).to_have_count(0)
+              assert room.evaluate("document.documentElement.scrollWidth <= innerWidth + 2")
+              room.close()
               page = browser.new_page(viewport={"width":1440,"height":900})
               page.goto(base+"beta/#listen/140",wait_until="domcontentloaded")
               page.get_by_role("button",name="Reproduzir movimento 1",exact=True).first.click()
