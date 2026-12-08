@@ -1,0 +1,46 @@
+name: Preparar revisão dos libretos finais
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/editorial-review.yml'
+      - 'stage_libretti.py'
+      - 'complete_pending.py'
+      - 'complete_bwv147.py'
+      - 'data/research/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar candidatos históricos
+        id: stage
+        continue-on-error: true
+        run: python3 stage_libretti.py --ids 80 147 201 205 206 207 208 211 212 213 --limit 10 --output editorial-staging
+      - name: Preparar fichas para revisão humana
+        id: review
+        continue-on-error: true
+        run: python3 complete_pending.py --candidates editorial-staging
+      - name: Relatório de pesquisa
+        if: always()
+        run: |
+          if [ -f editorial-staging/report.json ]; then
+            cat editorial-staging/report.json
+          fi
+          find editorial-staging -type f -name '*.json' -print || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: editorial-review-candidates
+          path: editorial-staging/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Verificar conclusão das etapas
+        if: always()
+        run: |
+          test "${{ steps.stage.outcome }}" = success
+          test "${{ steps.review.outcome }}" = success
