@@ -28,7 +28,7 @@ def recording_kind(url):
         return "performer_page"
     if host == "bachipedia.org" and "/werke/" in path:
         return "performer_page"
-    if host in {"spotify.com","open.spotify.com","music.apple.com"}:
+    if host in {"spotify.com","open.spotify.com","music.apple.com","classical.music.apple.com"}:
         return "streaming_reference"
     if path.endswith((".ogg",".mp3",".flac",".wav")):
         return "audio_reference"
