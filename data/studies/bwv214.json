@@ -1,0 +1,174 @@
+[
+  {
+    "id": 214,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/214.html"
+      },
+      {
+        "title": "Bach Cantatas Website — discografia",
+        "url": "https://www.bach-cantatas.com/BWV214.htm"
+      }
+    ],
+    "study": {
+      "subtitle": "Soai, tímpanos! Ressoai, trompetes!",
+      "facts": [
+        [
+          "Primeira execução",
+          "08/12/1733, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "9"
+        ],
+        [
+          "Libreto",
+          "Autor desconhecido"
+        ],
+        [
+          "Ocasião",
+          "Aniversário de Maria Josefa, rainha da Polônia e eleitora da Saxônia"
+        ]
+      ],
+      "overview_title": "A celebração de corte e sua transformação natalina",
+      "overview": [
+        "Drama per musica com Irene (paz), Bellona (guerra), Pallas (sabedoria) e Fama. As personagens representam virtudes e poderes na linguagem alegórica da corte.",
+        "Bach reutilizou material dos movimentos 1, 3 e 7 no Oratório de Natal BWV 248. A letra original permite compreender os gestos instrumentais preservados nas novas versões."
+      ],
+      "highlight": "Compare os tímpanos iniciais com Jauchzet, frohlocket e o trompete solo com Großer Herr.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 8 de dezembro de 1733, aniversário da rainha."
+        ],
+        [
+          "Forma",
+          "Coro, quatro recitativos, três árias e coro final."
+        ],
+        [
+          "Instrumentação",
+          "SATB, três trompetes, tímpanos, flautas transversais, oboés, cordas e contínuo."
+        ],
+        [
+          "Relações musicais",
+          "BWV 248/1, /15 e /8: modelos nos movimentos 1, 3 e 7."
+        ],
+        [
+          "Escuta",
+          "Observe a relação das personagens com seus timbres e a transposição de música profana para a obra natalina."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Tönet, ihr Pauken! Erschallet, Trompeten!",
+          "form": "Coro",
+          "voices": "SATB, trompetes, tímpanos, flautas, oboés, cordas e contínuo",
+          "analysis": "Os tímpanos e trompetes anunciam a festa e o texto chama os instrumentos nominalmente. Compare com Jauchzet, frohlocket, BWV 248/1.",
+          "listen": "Compare com Jauchzet, frohlocket, BWV 248/1.",
+          "de": "Tönet, ihr Pauken! Erschallet, Trompeten!\nKlingende Saiten, erfüllet die Luft!\nSinget itzt Lieder, ihr muntren Poeten,\nKönigin lebe! wird fröhlich geruft.\nKönigin lebe! dies wünschet der Sachse,\nKönigin lebe und blühe und wachse!",
+          "pt": "Soai, tímpanos! Ressoai, trompetes!\nCordas sonoras, enchei o ar!\nCantai agora canções, poetas alegres,\nviva a rainha! clama-se jubiloso.\nViva a rainha! deseja o saxão,\nque a rainha viva, floresça e cresça!",
+          "en": "Sound, drums! Resound, trumpets!\nRinging strings, fill the air!\nSing songs now, merry poets,\nlong live the queen! is joyfully cried.\nLong live the queen! the Saxon wishes,\nmay the queen live, flourish and grow!"
+        },
+        {
+          "title": "Heut ist der Tag,",
+          "form": "Recitativo",
+          "voices": "Tenor (Irene), contínuo",
+          "analysis": "A personificação da paz evoca uma oliveira protegida das tempestades. Observe a mudança para a imagem da árvore.",
+          "listen": "Observe a mudança para a imagem da árvore.",
+          "de": "Heut ist der Tag,\nWo jeder sich erfreuen mag.\nDies ist der frohe Glanz\nDer Königin Geburtsfests-Stunden,\nDie Polen, Sachsen und uns ganz\nIn größter Lust und Glück erfunden.\nMein Ölbaum\nKriegt so Saft als fetten Raum.\nEr zeigt noch keine falbe Blätter;\nMich schreckt kein Sturm, Blitz, trübe Wolken, düstres Wetter.",
+          "pt": "Hoje é o dia\nem que todos podem alegrar-se.\nEste é o alegre esplendor\ndas horas do aniversário da rainha,\nque encontram poloneses, saxões e todos nós\nem grande júbilo e felicidade.\nMinha oliveira\nrecebe seiva e solo fértil.\nAinda não mostra folhas murchas;\nnão me assustam tempestade, raio, nuvens escuras ou mau tempo.",
+          "en": "Today is the day\nwhen everyone may rejoice.\nThis is the joyful splendour\nof the hours of the queen's birthday,\nwhich find Poles, Saxons and all of us\nin greatest delight and happiness.\nMy olive tree\nreceives sap and fertile ground.\nIt shows no withered leaves as yet;\nno storm, lightning, dark clouds or gloomy weather frightens me."
+        },
+        {
+          "title": "Blast die wohlgegriffnen Flöten,",
+          "form": "Ária",
+          "voices": "Soprano (Bellona), duas flautas e contínuo",
+          "analysis": "A deusa da guerra celebra com flautas, criando contraste com a imagem militar. Compare a música com BWV 248/3.",
+          "listen": "Compare a música com BWV 248/3.",
+          "de": "Blast die wohlgegriffnen Flöten,\nDass Feind, Lilien, Mond erröten,\nSchallt mit jauchzendem Gesang!\nTönt mit eurem Waffenklang!\nDieses Fest erfordert Freuden,\nDie so Geist als Sinnen weiden.",
+          "pt": "Soprai as flautas bem manejadas,\npara que inimigos, lírios e lua enrubesçam,\nressoai com canto jubiloso!\nSoai com o estrépito de vossas armas!\nEsta festa exige alegrias\nque deleitem espírito e sentidos.",
+          "en": "Blow the well-fingered flutes,\nthat foes, lilies and moon may blush;\nresound with jubilant song!\nRing out with the sound of your arms!\nThis feast demands joys\nthat delight both spirit and senses."
+        },
+        {
+          "title": "Mein knallendes Metall",
+          "form": "Recitativo",
+          "voices": "Soprano (Bellona), contínuo",
+          "analysis": "O texto usa imagens cerimoniais militares próprias do elogio de corte. Acompanhe a enumeração.",
+          "listen": "Acompanhe a enumeração.",
+          "de": "Mein knallendes Metall\nDer in der Luft erbebenden Kartaunen,\nDer frohe Schall;\nDas angenehme Schauen;\nDie Lust, die Sachsen itzt empfindt,\nRührt vieler Menschen Sinnen.\nMein schimmerndes Gewehr\nNebst meiner Söhne gleichen Schritten\nUnd ihre heldenmäßge Sitten\nVermehren immer mehr und mehr\nDes heutgen Tages süße Freude.",
+          "pt": "Meu metal retumbante\ndos canhões que fazem o ar vibrar,\no som alegre,\no espetáculo agradável,\no prazer que a Saxônia agora sente\ncomovem os sentidos de muitos.\nMinhas armas cintilantes,\ncom os passos cadenciados de meus filhos\ne suas maneiras heroicas,\naumentam cada vez mais\na doce alegria de hoje.",
+          "en": "My resounding metal\nof cannons trembling in the air,\nthe joyful sound,\nthe pleasant spectacle,\nthe delight Saxony now feels\nstir many people's senses.\nMy gleaming arms,\nwith the even steps of my sons\nand their heroic ways,\nincrease more and more\nthe sweet joy of this day."
+        },
+        {
+          "title": "Fromme Musen! meine Glieder!",
+          "form": "Ária",
+          "voices": "Contralto (Pallas), dois oboés e contínuo",
+          "analysis": "A deusa da sabedoria convida as Musas a renovar seu canto. Observe o diálogo dos oboés.",
+          "listen": "Observe o diálogo dos oboés.",
+          "de": "Fromme Musen! meine Glieder!\nSingt nicht längst bekannte Lieder!\nDieser Tag sei eure Lust!\nFüllt mit Freuden eure Brust!\nWerft so Kiel als Schriften nieder\nUnd erfreut euch dreimal wieder!",
+          "pt": "Piedosas Musas, minhas companheiras!\nNão canteis canções há muito conhecidas!\nSeja este dia vosso prazer!\nEnchei o peito de alegria!\nDeixai de lado pena e escritos\ne alegrai-vos três vezes mais!",
+          "en": "Devout Muses, my companions!\nSing no songs long familiar!\nLet this day be your delight!\nFill your breast with joys!\nLay aside both quill and writings\nand rejoice threefold again!"
+        },
+        {
+          "title": "Unsre Königin im Lande,",
+          "form": "Recitativo acompanhado",
+          "voices": "Contralto (Pallas), cordas e contínuo",
+          "analysis": "O elogio à rainha enfatiza o patrocínio às artes. Observe o acompanhamento das cordas.",
+          "listen": "Observe o acompanhamento das cordas.",
+          "de": "Unsre Königin im Lande,\nDie der Himmel zu uns sandte,\nIst der Musen Trost und Schutz.\nMeine Pierinnen wissen,\nDie in Ehrfurcht ihren Saum noch küssen,\nVor ihr stetes Wohlergehn\nDank und Pflicht und Ton stets zu erhöhn.\nJa, sie wünschen, dass ihr Leben\nMöge lange Lust uns geben.",
+          "pt": "Nossa rainha nesta terra,\nque o céu nos enviou,\né consolo e proteção das Musas.\nMinhas Piérides sabem,\nelas que reverentemente beijam a orla de sua veste,\nelevar sempre gratidão, dever e canto\npor seu bem-estar constante.\nSim, desejam que sua vida\npor muito tempo nos dê alegria.",
+          "en": "Our queen in this land,\nwhom heaven sent to us,\nis the Muses' comfort and protection.\nMy Pierian Muses know,\nwho reverently kiss her hem,\nhow ever to raise thanks, duty and song\nfor her continued welfare.\nYes, they wish her life\nto give us joy for a long time."
+        },
+        {
+          "title": "Kron und Preis gekrönter Damen,",
+          "form": "Ária",
+          "voices": "Baixo (Fama), trompete solo, cordas e contínuo",
+          "analysis": "O trompete concertante representa a proclamação da fama. Compare com a ária Großer Herr do Oratório de Natal.",
+          "listen": "Compare com a ária Großer Herr do Oratório de Natal.",
+          "de": "Kron und Preis gekrönter Damen,\nKönigin! mit deinem Namen\nFüll ich diesen Kreis der Welt.\nWas der Tugend stets gefällt\nUnd was nur Heldinnen haben,\nSein dir angeborne Gaben.",
+          "pt": "Coroa e louvor das damas coroadas,\nrainha, com teu nome\nencho este círculo do mundo.\nO que sempre agrada à virtude\ne o que somente heroínas possuem\nsão teus dons inatos.",
+          "en": "Crown and praise of crowned ladies,\nqueen, with your name\nI fill this circle of the world.\nWhat ever pleases virtue\nand what only heroines possess\nare your innate gifts."
+        },
+        {
+          "title": "So dringe in das weite Erdenrund",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo (Fama), flautas, oboés e contínuo",
+          "analysis": "A fama deseja longa vida à soberana. Escute a sustentação dos sopros.",
+          "listen": "Escute a sustentação dos sopros.",
+          "de": "So dringe in das weite Erdenrund\nMein von der Königin erfüllter Mund!\nIhr Ruhm soll bis zum Axen\nDes schön gestirnten Himmels wachsen,\nDie Königin der Sachsen und der Polen\nSei stets des Himmels Schutz empfohlen.\nSo stärkt durch sie der Pol\nSo vieler Untertanen längst erwünschtes Wohl.\nSo soll die Königin noch lange bei uns hier verweilen\nUnd spät, ach! spät zum Sternen eilen.",
+          "pt": "Que penetre no vasto mundo\nminha boca cheia da rainha!\nSua glória cresça até o eixo\ndo céu belamente estrelado;\na rainha dos saxões e poloneses\nseja sempre confiada à proteção do céu.\nAssim o céu fortalece por meio dela\no bem-estar há muito desejado de tantos súditos.\nQue a rainha permaneça conosco por muito tempo\ne tarde, ah, tarde se apresse às estrelas.",
+          "en": "May my mouth filled with the queen\npenetrate the wide world!\nMay her glory grow to the axis\nof the beautifully starry heaven;\nmay the queen of Saxons and Poles\nalways be commended to heaven's protection.\nThus heaven strengthens through her\nthe long-desired welfare of so many subjects.\nMay the queen remain here with us long\nand late, ah, late hasten to the stars."
+        },
+        {
+          "title": "Blühet, ihr Linden in Sachsen, wie Zedern!",
+          "form": "Coro",
+          "voices": "SATB e conjunto completo",
+          "analysis": "As personagens apresentam saudações individuais antes da aclamação coletiva. Compare a conclusão com a abertura.",
+          "listen": "Compare a conclusão com a abertura.",
+          "de": "Blühet, ihr Linden in Sachsen, wie Zedern!\nSchallet mit Waffen und Wagen und Rädern!\nSinget, ihr Musen, mit völligem Klang!\nFröhliche Stunden, ihr freudigen Zeiten!\nGönnt uns noch öfters die güldenen Freuden:\nKönigin, lebe, ja lebe noch lang!",
+          "pt": "Florescei, tílias da Saxônia, como cedros!\nRessoai com armas, carros e rodas!\nCantai, Musas, com som pleno!\nHoras felizes, tempos alegres!\nConcedei-nos mais vezes alegrias douradas:\nrainha, vive, sim, vive ainda muito!",
+          "en": "Bloom, lindens of Saxony, like cedars!\nResound with arms, chariots and wheels!\nSing, Muses, with full sound!\nHappy hours, joyful times!\nGrant us golden joys more often:\nqueen, live, yes, live long yet!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Referências de interpretações integrais",
+          "description": "Discografia para seleção de gravação oficial; reprodução não testada.",
+          "url": "https://www.bach-cantatas.com/BWV214.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/214.html"
+        },
+        {
+          "title": "Bach Cantatas Website — discografia",
+          "url": "https://www.bach-cantatas.com/BWV214.htm"
+        }
+      ]
+    }
+  }
+]
