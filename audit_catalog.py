@@ -49,7 +49,7 @@ def audit_recordings(studies):
                      "has_specific_reference":any(r["kind"] in {"video_reference","performer_page","audio_reference","streaming_reference"} for r in refs)})
     return rows, [{"url":url,"ids":sorted(ids)} for url,ids in seen.items() if len(ids)>1]
 
-def parse_historical(raw):
+def parse_historical(raw, bwv=None):
     parser=Tables()
     try:
         html=raw.decode("utf-8")
@@ -60,26 +60,62 @@ def parse_historical(raw):
     for row in parser.rows:
         if len(row)<2:
             continue
-        m=re.match(r"^(\d+)\.\s*(.+)",clean(row[0]))
-        if not m:
+        label=clean(row[0])
+        m=re.match(r"^(\d+)\.\s*(.+)",label)
+        if bwv==106:
+            sub=re.match(r"^(2[a-d]|3[ab])\.\s*(.+)",label)
+            if sub:
+                number={"2a":2,"2b":3,"2c":4,"2d":5,"3a":6,"3b":7}[sub.group(1)]
+            elif m and m.group(1) in ("1","4"):
+                number=1 if m.group(1)=="1" else 8
+            else:
+                continue
+        elif bwv==145:
+            intro=re.match(r"^([ab])\.\s*(.+)",label)
+            if intro:
+                number={"a":1,"b":2}[intro.group(1)]
+            elif m:
+                number=int(m.group(1))+2
+            else:
+                continue
+        elif m:
+            number=int(m.group(1))
+        else:
             continue
-        rows.append((int(m.group(1)),clean("\n".join(row[1:]))))
+        rows.append((number,clean("\n".join(row[1:]))))
     if not rows or [i for i,_ in rows]!=list(range(1,len(rows)+1)):
         raise ValueError("Numeração da fonte não reconhecida")
     return rows
 
+def dialogue_equivalent(edited, original):
+    # Explicitly scoped to manually reviewed dialogues. Compare all sung tokens;
+    # source and editorial voice labels and line order can differ.
+    def tokens(s):
+        s=re.sub(r"\[(?:Furcht|Hoffnung|Alt|Tenor|Bass|Sopran|SAT|Beide|Seele|Jesus)\]", "", s, flags=re.I)
+        s=re.sub(r"(?im)^\s*(?:Alt|Tenor|Bass|Sopran|beide|Sopran, Alt, Tenor|Seele \(S\), Jesus \(B\))\s*$","",s)
+        return Counter(normalize(s).split())
+    return tokens(edited)==tokens(original)
+
 def compare_originals(work, source):
     edited=work["study"]["movements"]
+    if work["id"]==193 and len(edited)==7 and len(source)==6 and normalize(edited[5]["de"])=="text und musik nicht überliefert":
+        source=source[:5]+[(6,None),(7,source[-1][1])]
     if len(edited)!=len(source):
         return {"id":work["id"],"status":"count_mismatch","editorial":len(edited),"source":len(source)}
     checks=[]
     for (i,original),m in zip(source,edited):
+        if original is None:
+            checks.append({"movement":i,"status":"documented_lacuna","similarity":None})
+            continue
         a,b=normalize(m["de"]),normalize(original)
         if not b:
             status="instrumental_review"
             ratio=None
         elif a==b:
             status="normalized_match"
+            ratio=1.0
+        elif (work["id"],i) in {(60,3),(67,6),(152,6),(156,2),(158,2),(194,9)} and dialogue_equivalent(m["de"],original):
+            status="presentation_match"
             ratio=1.0
         else:
             ratio=round(SequenceMatcher(None,a,b,autojunk=False).ratio(),4)
@@ -98,7 +134,7 @@ def fetch_compare(work):
             raw=res.read(1_000_001)
         if len(raw)>1_000_000:
             raise ValueError("Resposta demasiado grande")
-        return compare_originals(work,parse_historical(raw))
+        return compare_originals(work,parse_historical(raw,work["id"]))
     except Exception as exc:
         return {"id":work["id"],"status":"source_unavailable","reason":str(exc)}
 
