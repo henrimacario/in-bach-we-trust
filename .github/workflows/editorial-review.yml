@@ -21,7 +21,16 @@ jobs:
       - name: Buscar candidatos históricos
         id: stage
         continue-on-error: true
-        run: python3 stage_libretti.py --ids 80 147 201 205 206 207 208 211 212 213 --limit 10 --output editorial-staging
+        run: |
+          mkdir -p editorial-staging
+          ids=()
+          for id in 80 147 201 205 206 207 208 211 212 213; do
+            file=$(printf 'data/studies/bwv%03d.json' "$id")
+            if [ ! -f "$file" ]; then ids+=("$id"); fi
+          done
+          if [ "${#ids[@]}" -gt 0 ]; then
+            python3 stage_libretti.py --ids "${ids[@]}" --limit 10 --output editorial-staging
+          fi
       - name: Buscar alternativa histórica
         id: bischof
         continue-on-error: true
@@ -29,7 +38,17 @@ jobs:
       - name: Preparar fichas para revisão humana
         id: review
         continue-on-error: true
-        run: python3 complete_pending.py --candidates editorial-staging/bischof
+        run: |
+          ids=()
+          for id in 80 147 211; do
+            file=$(printf 'data/studies/bwv%03d.json' "$id")
+            if [ ! -f "$file" ]; then ids+=("$id"); fi
+          done
+          if [ "${#ids[@]}" -gt 0 ]; then
+            python3 complete_pending.py --candidates editorial-staging/bischof --ids "${ids[@]}"
+          else
+            echo "BWV 80, 147 e 211 já integradas ao acervo de rascunhos."
+          fi
       - name: Exportar fichas candidatas para revisão
         if: always()
         run: |
