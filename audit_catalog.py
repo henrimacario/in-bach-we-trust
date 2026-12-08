@@ -134,7 +134,11 @@ def fetch_compare(work):
             raw=res.read(1_000_001)
         if len(raw)>1_000_000:
             raise ValueError("Resposta demasiado grande")
-        return compare_originals(work,parse_historical(raw,work["id"]))
+        originals = parse_historical(raw,work["id"])
+        result = compare_originals(work,originals)
+        if work["id"] in {66,140,145,146}:
+            print("REVIEW_SOURCE " + json.dumps({"id":work["id"],"originals":originals},ensure_ascii=False,separators=(",",":")),flush=True)
+        return result
     except Exception as exc:
         return {"id":work["id"],"status":"source_unavailable","reason":str(exc)}
 
