@@ -226,6 +226,11 @@
       ],
       "recordings": [
         {
+          "performer": "René Jacobs — gravação de referência",
+          "url": "https://www.youtube.com/watch?v=0WQ2BlwjTcI",
+          "description": "Referência de escuta localizada pelo título e número BWV; reprodução incorporada ainda não testada."
+        },
+        {
           "performer": "Discografia de interpretações integrais",
           "description": "Referências de gravações; seleção e reprodução individual ainda pendentes.",
           "url": "https://www.bach-cantatas.com/BWV201.htm"
