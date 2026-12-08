@@ -1,0 +1,186 @@
+[
+  {
+    "id": 207,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/207.html"
+      },
+      {
+        "title": "Universidade de Vermont — contexto e modelos",
+        "url": "https://www.uvm.edu/~classics/faculty/bach/BWV207.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-207-vereinigte-zwietracht-der-wechselnden-saiten/"
+      }
+    ],
+    "study": {
+      "subtitle": "Concórdia das cordas dissonantes",
+      "facts": [
+        [
+          "Datação",
+          "11/12/1726 (provável), Leipzig"
+        ],
+        [
+          "Movimentos",
+          "9"
+        ],
+        [
+          "Libreto",
+          "Anônimo"
+        ],
+        [
+          "Ocasião",
+          "Posse de Gottlieb Kortte como professor de direito romano"
+        ]
+      ],
+      "overview_title": "O mérito, a diligência e a memória do mestre",
+      "overview": [
+        "Diligência, Honra, Fortuna e Gratidão são personificações que celebram o mérito do professor. O discurso alegórico situa a virtude no estudo e no trabalho.",
+        "A abertura adapta o terceiro movimento do Primeiro Concerto de Brandemburgo, BWV 1046; o ritornello instrumental após o dueto também aproveita material desse concerto."
+      ],
+      "highlight": "Compare o primeiro coro com BWV 1046/3 e o ritornello após o dueto com o segundo trio do concerto.",
+      "sections": [
+        [
+          "História",
+          "11/12/1726 (provável), Leipzig; Posse de Gottlieb Kortte como professor de direito romano."
+        ],
+        [
+          "Forma",
+          "Coro, Recitativo, Ária, Recitativo, Dueto e ritornello, Recitativo, Ária, Recitativo, Coro."
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, três trompetes, tímpanos, duas flautas transversais, oboés, oboés d'amore, taille, cordas e contínuo."
+        ],
+        [
+          "Relações musicais",
+          "BWV 1046/3 e segundo trio do movimento final; BWV 207a é uma adaptação posterior."
+        ],
+        [
+          "Escuta",
+          "Compare o primeiro coro com BWV 1046/3 e o ritornello após o dueto com o segundo trio do concerto."
+        ],
+        [
+          "Estado editorial",
+          "Original histórico recuperado de Bischof (SHA256 e9e115c152286cf1460c1fc015ccac6ec7641e84344e79eeba8f046e2356b4ec); traduções próprias e análise preliminares. Revisão especializada e teste individual de reprodução pendentes."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Vereinigte Zwietracht der wechselnden Saiten",
+          "form": "Coro",
+          "voices": "SATB e conjunto completo",
+          "analysis": "A adaptação do concerto instrumental transforma parte de sua textura em material coral.",
+          "listen": "Compare a figuração das cordas e o emprego dos trompetes com o original BWV 1046/3.",
+          "de": "Vereinigte Zwietracht der wechselnden Saiten,\nDer rollenden Pauken durchdringender Knall!\nLocket den lüsteren Hörer herbei,\nSaget mit euren frohlockenden Tönen\nUnd doppelt vermehretem Schall\nDenen mir emsig ergebenen Söhnen,\nWas hier der Lohn der Tugend sei.",
+          "pt": "Concórdia das cordas que alternam dissonâncias,\nestrondo penetrante dos tímpanos que rufam!\nAtraí o ouvinte desejoso,\ndizei com vossos sons jubilantes\ne com sonoridade redobrada\naos filhos que me servem diligentemente\nqual é aqui a recompensa da virtude.",
+          "en": "United discord of alternating strings,\npiercing crash of rolling drums!\nEntice the eager listener here,\ntell with your jubilant sounds\nand doubly increased resonance\nthe sons diligently devoted to me\nwhat the reward of virtue is here."
+        },
+        {
+          "title": "Wen treibt ein edler Trieb",
+          "form": "Recitativo",
+          "voices": "Tenor (Diligência) e contínuo",
+          "analysis": "A declamação elabora a oposição entre o esforço da juventude e o repouso da velhice.",
+          "listen": "Escute como o tenor conclui a máxima sobre o suor e o descanso.",
+          "de": "Wen treibt ein edler Trieb zu dem, was Ehre heißt\nUnd wessen lobbegierger Geist\nSehnt sich, mit dem zu prangen,\nWas man durch Kunst, Verstand und Tugend kann erlangen,\nDer trete meine Bahn\nBeherzt mit stets verneuten Kräften an!\nWas jetzt die junge Hand, der muntre Fuß erwirbt,\nMacht, dass das alte Haupt in keiner Schmach und banger Not verdirbt.\nDer Jugend angewandte Säfte\nErhalten denn des Alters matte Kräfte,\nUnd die in ihrer besten Zeit,\nWie es den Faulen scheint,\nIn nichts als lauter Müh und steter Arbeit schweben,\nDie können nach erlangtem Ziel, an Ehren satt,\nIn stolzer Ruhe leben;\nDenn sie erfahren in der Tat,\nDass der die Ruhe recht genießet,\nDem sie ein saurer Schweiß versüßet.",
+          "pt": "Aquele a quem um nobre impulso leva ao que se chama honra,\ne cujo espírito desejoso de louvor\nanseia distinguir-se\npelo que se pode alcançar com arte, entendimento e virtude,\nque percorra meu caminho\ncorajosamente, com forças sempre renovadas!\nO que agora a mão jovem e o pé ágil conquistam\nimpede que a cabeça envelhecida pereça em vergonha e aflição.\nAs energias empregadas na juventude\nsustentam as forças debilitadas da velhice;\ne aqueles que, no melhor tempo da vida,\nsegundo parece aos preguiçosos,\nnada vivem senão esforço e trabalho constante,\npodem, alcançada a meta, saciados de honra,\nviver em repouso orgulhoso;\npois experimentam de fato\nque desfruta verdadeiramente do descanso\naquele a quem o suor amargo o adoça.",
+          "en": "He whom a noble impulse drives toward what is called honour,\nand whose praise-seeking spirit\nlongs to distinguish itself\nby what art, understanding and virtue can attain,\nlet him tread my path\ncourageously, with ever renewed strength!\nWhat the young hand and nimble foot acquire now\nkeeps the aged head from perishing in disgrace and distress.\nThe energies expended in youth\nsustain the flagging powers of old age;\nand those who, in their prime,\nas the idle see it,\nlive in nothing but toil and constant labour,\nmay, having attained their goal and being full of honours,\nlive in proud repose;\nfor they learn in truth\nthat he rightly enjoys rest\nwhose bitter sweat has sweetened it."
+        },
+        {
+          "title": "Zieht euren Fuß nur nicht zurücke",
+          "form": "Ária",
+          "voices": "Tenor (Diligência) e conjunto instrumental",
+          "analysis": "O texto de perseverança transforma a caminhada em metáfora do mérito.",
+          "listen": "Siga a repetição da exortação inicial e a resposta instrumental.",
+          "de": "Zieht euren Fuß nur nicht zurücke,\nIhr, die ihr meinen Weg erwählt!\nDas Glücke merket eure Schritte,\nDie Ehre zählt die sauren Tritte,\nDamit, dass nach vollbrachter Straße\nEuch werd in gleichem Übermaße\nDer Lohn von ihnen zugezählt.",
+          "pt": "Não recueis o pé,\nvós que escolhestes meu caminho!\nA Fortuna observa vossos passos,\na Honra conta os passos penosos,\npara que, terminado o percurso,\nvós recebais delas em igual abundância\na recompensa que vos cabe.",
+          "en": "Do not draw back your foot,\nyou who have chosen my path!\nFortune notes your steps,\nHonour counts the arduous strides,\nso that, when the road is completed,\nin equal abundance\nyour reward may be allotted by them."
+        },
+        {
+          "title": "Dem nur allein",
+          "form": "Recitativo",
+          "voices": "Baixo (Honra), soprano (Fortuna) e contínuo",
+          "analysis": "As duas figuras definem o trabalho como condição para as recompensas.",
+          "listen": "Distinga as promessas da Honra e da Fortuna.",
+          "de": "Bass\nDem nur allein\nSoll meine Wohnung offen sein,\nDer sich zu deinen Söhnen zählet\nUnd statt der Rosenbahn, die ihm die Wollust zeigt,\nSich deinen Dornenweg erwählet.\nMein Lorbeer soll hinfort nur solche Scheitel zieren,\nIn denen sich ein immerregend Blut,\nEin unerschrocknes Herz und unverdrossner Mut\nZu aller Arbeit lässt verspüren.\nSopran\nAuch ich will mich mit meinen Schätzen\nBei dem, den du erwählst, stets lassen finden.\nDen will ich mir zu einem angenehmen Ziel\nVon meiner Liebe setzen,\nDer stets vor sich genung, vor andre nie zu viel\nVon denen sich durch Müh und Fleiß erworbnen Gaben\nVermeint zu haben.\nZiert denn die unermüdte Hand\nNach meiner Freundin ihr Versprechen\nEin ihrer Taten würdger Stand,\nSo soll sie auch die Frucht des Überflusses brechen.\nSo kann man die, die sich befleißen,\nDes Lorbeers Würdige zu heißen,\nZugleich glückselig preisen.",
+          "pt": "Honra: Somente àquele\nestará aberta minha morada\nque se conta entre teus filhos\ne, em vez do caminho de rosas que o prazer lhe mostra,\nescolhe tua estrada de espinhos.\nMeu louro doravante ornará somente aquelas cabeças\nem que se percebam sangue sempre ativo,\ncoração destemido e coragem incansável\npara todo trabalho.\nFortuna: Também eu, com meus tesouros,\nquero sempre estar junto daquele que escolheres.\nFarei dele o objeto agradável\nde meu amor,\npois julga nunca possuir demasiado para os outros,\ne para si sempre o bastante,\ndos dons que adquiriu com esforço e diligência.\nSe a mão incansável, segundo a promessa de minha amiga,\nfor ornada de uma condição digna de seus feitos,\ntambém colherá o fruto da abundância.\nAssim, aos diligentes,\ndignos de serem chamados merecedores do louro,\npode-se igualmente proclamar felizes.",
+          "en": "Honour: To him alone\nshall my dwelling be open\nwho numbers himself among your sons\nand, instead of the rosy path that pleasure shows him,\nchooses your thorny road.\nMy laurel henceforth shall adorn only those heads\nin which ever-active blood,\na fearless heart and untiring courage\nfor every task can be discerned.\nFortune: I too, with my treasures,\nwill always be found beside the one you choose.\nI will make him a pleasing object\nof my love,\nwho thinks he has never too much for others\nand always enough for himself\nof the gifts acquired through toil and diligence.\nIf the tireless hand, according to my friend's promise,\nis adorned with a station worthy of its deeds,\nit shall also gather the fruit of abundance.\nThus those who apply themselves,\nworthy to be called deserving of the laurel,\nmay likewise be pronounced fortunate."
+        },
+        {
+          "title": "Den soll mein Lorbeer schützend decken",
+          "form": "Dueto e ritornello",
+          "voices": "Baixo (Honra), soprano (Fortuna), contínuo; ritornello instrumental",
+          "analysis": "As vozes alternam e unem suas promessas; a seção instrumental adapta o segundo trio do BWV 1046.",
+          "listen": "Reconheça o contraste entre o dueto e a seção instrumental que o sucede.",
+          "de": "Bass\nDen soll mein Lorbeer schützend decken,\nSopran\nDer soll die Frucht des Segens schmecken,\nbeide\nDer durch den Fleiß zum Sternen steigt.\nBass\nBenetzt des Schweißes Tau die Glieder,\nSo fällt er in die Muscheln nieder,\nWo er der Ehre Perlen zeugt.\nSopran\nWo die erhitzten Tropfen fließen,\nDa wird ein Strom daraus entsprießen,\nDer denen Segensbächen gleicht.",
+          "pt": "Honra: Meu louro há de cobrir e proteger aquele,\nFortuna: aquele há de provar o fruto da bênção,\nAmbos: que pela diligência sobe às estrelas.\nHonra: Se o orvalho do suor umedece os membros,\ncai então nas conchas,\nonde gera as pérolas da honra.\nFortuna: Onde correm as gotas quentes,\ndelas brotará uma corrente\nsemelhante aos regatos da bênção.",
+          "en": "Honour: My laurel shall shelter him,\nFortune: he shall taste the fruit of blessing,\nBoth: who rises to the stars through diligence.\nHonour: If the dew of sweat moistens the limbs,\nit falls into the shells,\nwhere it engenders pearls of honour.\nFortune: Where the heated drops flow,\na stream shall spring from them\nlike the brooks of blessing."
+        },
+        {
+          "title": "Es ist kein leeres Wort",
+          "form": "Recitativo",
+          "voices": "Contralto (Gratidão) e contínuo",
+          "analysis": "A reflexão abstrata torna-se homenagem concreta ao mestre, com referência a Astreia, personificação da justiça.",
+          "listen": "Observe a passagem das máximas morais ao convite para a homenagem pública.",
+          "de": "Es ist kein leeres Wort, kein ohne Grund erregtes Hoffen,\nWas euch der Fleiß als euren Lohn gezeigt;\nObgleich der harte Sinn der Unvergnügten schweigt,\nWenn sie nach ihrem Tun ein gleiches Glück betroffen.\nJa,\nZeiget nur in der Asträa\nDurch den Fleiß geöffneten und aufgeschlossnen Tempel,\nAn einem so beliebt als teuren Lehrer,\nIhr, ihm so sehr getreu als wie verpflicht'ten Hörer,\nDer Welt zufolge ein Exempel,\nAn dem der Neid\nDer Ehre, Glück und Fleiß vereinten Schluss\nVerwundern muss.\nEs müsse diese Zeit\nNicht so vorübergehn!\nLasst durch die Glut der angezündten Kerzen\nDie Flammen eurer ihm ergebnen Herzen\nDen Gönnern so als wie den Neidern sehn!",
+          "pt": "Não é palavra vazia, nem esperança suscitada sem fundamento,\no que a Diligência vos mostrou como recompensa;\nainda que silencie o ânimo obstinado dos descontentes,\nquando fortuna igual lhes coube segundo seus atos.\nSim,\nno templo de Astreia\naberto pela diligência,\nmostrai, em um mestre tão estimado quanto querido,\nvós, ouvintes tão fiéis quanto obrigados a ele,\num exemplo para o mundo,\ndiante do qual a inveja\nhá de admirar a união\nda Honra, Fortuna e Diligência.\nQue esta hora\nnão passe assim!\nQue pelo ardor das velas acesas\nas chamas de vossos corações a ele devotados\nsejam vistas tanto pelos patronos quanto pelos invejosos!",
+          "en": "It is no empty word, no groundless hope,\nwhat Diligence has shown you as your reward;\neven if the stubborn minds of the discontented are silent\nwhen a like fortune has befallen them according to their deeds.\nYes,\nin the temple of Astraea\nopened and unlocked by diligence,\nshow in a teacher as esteemed as he is dear,\nyou listeners as faithful as you are indebted to him,\nan example for the world,\nat which envy\nmust marvel at the union\nof Honour, Fortune and Diligence.\nLet this occasion\nnot pass thus!\nThrough the glow of the lighted candles\nlet the flames of your hearts devoted to him\nbe seen by patrons and envious alike!"
+        },
+        {
+          "title": "Ätzet dieses Angedenken",
+          "form": "Ária",
+          "voices": "Contralto (Gratidão) e conjunto instrumental",
+          "analysis": "A memória gravada na pedra é contraposta à influência duradoura do professor sobre seus alunos.",
+          "listen": "Ouça a mudança expressiva na imagem da pedra que o tempo destrói.",
+          "de": "Ätzet dieses Angedenken\nIn den härtsten Marmor ein!\nDoch die Zeit verdirbt den Stein.\nLasst vielmehr aus euren Taten\nEures Lehrers Tun erraten!\nKann man aus den Früchten lesen,\nWie die Wurzel sei gewesen,\nMuss sie unvergänglich sein.",
+          "pt": "Gravai esta lembrança\nno mais duro mármore!\nMas o tempo destrói a pedra.\nDeixai antes que por vossos atos\nse reconheçam os feitos de vosso mestre!\nSe pelos frutos se pode saber\ncomo foi a raiz,\nela há de ser imperecível.",
+          "en": "Engrave this remembrance\nin the hardest marble!\nYet time destroys the stone.\nRather let your deeds\nreveal your teacher's deeds!\nIf one can read from the fruits\nwhat the root was like,\nit must be imperishable."
+        },
+        {
+          "title": "Ihr Schläfrigen, herbei",
+          "form": "Recitativo",
+          "voices": "Tenor, baixo, soprano, contralto e contínuo",
+          "analysis": "As quatro figuras elogiam aspectos diferentes da trajetória de Kortte.",
+          "listen": "Acompanhe a ordem das personagens e sua convergência no encerramento.",
+          "de": "Tenor\nIhr Schläfrigen, herbei!\nErblickt an meinem mir beliebten Kortten,\nWie dass in meinen Worten\nKein eitler Wahn verborgen sei.\nSein annoch zarter Fuß fing kaum zu gehen an,\nSogleich betrat er meine Bahn,\nUnd, da er nun so zeitig angefangen,\nWas Wunder, dass er kann sein Ziel so früh erlangen!\nWie sehr er mich geliebt,\nWie eifrig er in meinem Dienst gewesen,\nLäßt die gelehrte Schrift auch andern Ländern lesen.\nAllein, was such ich ihn zu loben?\nIst der nicht schon genung erhoben,\nDen der großmächtige Monarch, der als August Gelehrte kennet,\nZu seinen Lehrer nennet.\nBass\nJa, ja, ihr edlen Freunde, seht! wie ich mit Kortten bin verbunden.\nEs hat ihm die gewogne Hand\nSchon manchen Kranz gewunden.\nJetzt soll sein höhrer Stand\nIhm zu dem Lorbeer dienen,\nDer unter einem mächtgen Schutz wird immerwährend grünen.\nSopran\nSo kann er sich an meinen Schätzen,\nDa er durch eure Gunst sich mir in Schoß gebracht,\nWenn er in stolzer Ruhe lacht,\nNach eigner Lust ergötzen.\nAlt\nSo ist, was ich gehofft, erfüllt,\nDa ein so unverhofftes Glück,\nMein nie genung gepriesner Kortte,\nDer Freunde Wünschen stillt.\nDrum denkt ein jeder auch an seine Pflicht zurück\nUnd sucht dir jetzt durch sein Bezeigen\nDie Früchte seiner Gunst zu reichen.\nEs stimmt, wer nur ein wahrer Freund will sein,\nJetzt mit uns ein.",
+          "pt": "Diligência: Vós, sonolentos, vinde!\nVede em meu querido Kortte\nque em minhas palavras\nnão se oculta vã ilusão.\nMal seu pé ainda delicado começou a andar,\nlogo entrou em meu caminho;\ne, tendo começado tão cedo,\nque admira alcançar tão cedo sua meta?\nQuanto me amou,\nquão zeloso foi a meu serviço,\nseus escritos eruditos permitem que outros países também leiam.\nMas por que procuro louvá-lo?\nNão está já suficientemente exaltado\naquele que o poderoso monarca, Augusto, conhecedor dos sábios,\nchama de seu mestre?\nHonra: Sim, nobres amigos, vede como estou unida a Kortte.\nMinha mão favorável\njá lhe teceu muitas coroas.\nAgora sua condição mais elevada\nhá de lhe servir de louro,\nque sob poderosa proteção permanecerá sempre verde.\nFortuna: Assim poderá alegrar-se com meus tesouros,\npois por vosso favor chegou a meu seio,\ne, sorrindo em orgulhoso repouso,\ndesfrutará deles segundo seu prazer.\nGratidão: Assim se cumpriu o que esperava,\npois fortuna tão inesperada,\nmeu Kortte nunca suficientemente louvado,\nsatisfaz os desejos dos amigos.\nPor isso cada um se recorda de seu dever\ne procura agora, por seus atos,\noferecer-te os frutos de seu favor.\nQuem quer ser verdadeiro amigo\nconcorda agora conosco.",
+          "en": "Diligence: You sleepers, come here!\nBehold in my beloved Kortte\nthat in my words\nno vain illusion is hidden.\nHis still tender foot had scarcely begun to walk\nwhen he entered my path at once;\nand having begun so early,\nwhat wonder that he attains his goal so soon!\nHow greatly he loved me,\nhow zealously he served me,\nhis learned writings allow other countries to read as well.\nYet why do I seek to praise him?\nIs he not already sufficiently exalted\nwhom the mighty monarch, Augustus, who knows scholars,\ncalls his teacher?\nHonour: Yes, noble friends, see how I am bound to Kortte.\nMy favourable hand\nhas woven him many a wreath already.\nNow his higher station\nshall serve him as a laurel\nthat under mighty protection shall remain evergreen.\nFortune: Thus he can delight in my treasures,\nsince through your favour he has reached my bosom,\nand as he smiles in proud repose,\nenjoy them according to his own pleasure.\nGratitude: Thus what I hoped for is fulfilled,\nsince such unexpected fortune,\nmy never sufficiently praised Kortte,\nsatisfies the wishes of your friends.\nTherefore everyone recalls his duty\nand seeks now by his actions\nto offer you the fruits of his favour.\nWhoever wishes to be a true friend\nnow joins us."
+        },
+        {
+          "title": "Kortte lebe, Kortte blühe",
+          "form": "Coro",
+          "voices": "SATB e conjunto completo",
+          "analysis": "A aclamação pública condensa as promessas anteriores em votos de prosperidade.",
+          "listen": "Compare o caráter coletivo do final com o coro inicial.",
+          "de": "Kortte lebe, Kortte blühe!\nDen mein Lorbeer unterstützt,\nDer mir selbst im Schoße sitzt,\nDer durch mich stets höher steigt,\nDer die Herzen zu sich neigt,\nMuss in ungezählten Jahren\nStets geehrt in Segen stehn\nUnd zwar wohl der Neider Scharen,\nAber nicht der Feinde sehn.",
+          "pt": "Viva Kortte, floresça Kortte!\nAquele que meu louro sustenta,\nque repousa em meu próprio seio,\nque por mim sobe sempre mais alto,\nque atrai os corações a si,\nhá de permanecer por incontáveis anos\nhonrado e abençoado,\ne verá certamente multidões de invejosos,\nmas não de inimigos.",
+          "en": "Long live Kortte, may Kortte flourish!\nHe whom my laurel supports,\nwho sits in my own bosom,\nwho through me rises ever higher,\nwho draws hearts toward himself,\nmust for countless years\nstand honoured and blessed,\nand indeed see hosts of envious people,\nbut none of enemies."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Concerto integral oficial; player incorporado ainda não testado.",
+          "url": "https://www.youtube.com/watch?v=xVGlNAkyZkc"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/207.html"
+        },
+        {
+          "title": "Universidade de Vermont — contexto e modelos",
+          "url": "https://www.uvm.edu/~classics/faculty/bach/BWV207.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-207-vereinigte-zwietracht-der-wechselnden-saiten/"
+        }
+      ]
+    }
+  }
+]
