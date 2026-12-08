@@ -10,6 +10,10 @@
       {
         "title": "Bach Cantatas Website — discografia",
         "url": "https://www.bach-cantatas.com/BWV203.htm"
+      },
+      {
+        "title": "Netherlands Bach Society — Mattijs van de Woerd e Siebe Henstra",
+        "url": "https://www.youtube.com/watch?v=wWTbcp2ApCY"
       }
     ],
     "study": {
@@ -94,6 +98,11 @@
       ],
       "recordings": [
         {
+          "performer": "Mattijs van de Woerd e Siebe Henstra — All of Bach",
+          "description": "Baixo e cravo, concerto integral oficial; reprodução incorporada não testada.",
+          "url": "https://www.youtube.com/watch?v=wWTbcp2ApCY"
+        },
+        {
           "performer": "Ton Koopman — integral de cantatas",
           "description": "Referência discográfica para conferência; reprodução não verificada.",
           "url": "https://www.bach-cantatas.com/BWV203.htm"
@@ -107,6 +116,10 @@
         {
           "title": "Bach Cantatas Website — discografia",
           "url": "https://www.bach-cantatas.com/BWV203.htm"
+        },
+        {
+          "title": "Netherlands Bach Society — Mattijs van de Woerd e Siebe Henstra",
+          "url": "https://www.youtube.com/watch?v=wWTbcp2ApCY"
         }
       ]
     }
