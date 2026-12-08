@@ -1,0 +1,162 @@
+[
+  {
+    "id": 150,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/150.html"
+      },
+      {
+        "title": "All of Bach — concerto, contexto e créditos",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-150"
+      }
+    ],
+    "study": {
+      "subtitle": "Por ti, Senhor, anseio",
+      "facts": [
+        [
+          "Datação",
+          "c. 1706–1707; estreia desconhecida"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Autor desconhecido; Salmo 25 e poesia devocional"
+        ],
+        [
+          "Ocasião",
+          "Desconhecida"
+        ]
+      ],
+      "overview_title": "Súplica, confiança e perseverança",
+      "overview": [
+        "Entre as obras vocais atribuídas ao início da carreira de Bach, a BWV 150 apresenta uma estrutura de escala reduzida e contrastes expressivos frequentes. Os versos do salmo alternam com poesia devocional.",
+        "Uma hipótese de datação e destinação relaciona o acróstico dos versos livres a Conrad Meckbach, conselheiro de Mühlhausen. A hipótese não estabelece uma estreia documentada. A chacona conclusiva possui uma ligação temática com o finale da Quarta Sinfonia de Brahms."
+      ],
+      "highlight": "Compare a abertura cromática com a estabilidade do baixo repetido na chacona final.",
+      "sections": [
+        [
+          "História",
+          "Datação aproximada: Bischof indica c. 1706; All of Bach, c. 1707 em Mühlhausen. Local e data da estreia não documentados."
+        ],
+        [
+          "Bíblia",
+          "Salmo 25:1–2, 5 e 15."
+        ],
+        [
+          "Forma",
+          "Sinfonia, coro, ária, coro, terzetto, coro e chacona."
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, fagote, dois violinos e contínuo."
+        ],
+        [
+          "Variantes textuais",
+          "Mantida a leitura histórica de Bischof. All of Bach apresenta 'Niemals werden sie verkehrt' no movimento 5 e 'Krönet Himmels Kraft und Segen' no 7, em vez de 'Oftmals' e 'Führen'. As traduções seguem Bischof; não se presume coincidência integral com o texto cantado na gravação."
+        ],
+        [
+          "Relações musicais",
+          "Johannes Brahms: Sinfonia nº 4, op. 98, quarto movimento."
+        ],
+        [
+          "Escuta",
+          "Observe a alternância entre versos bíblicos corais e poesia livre e a construção da chacona."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Sinfonia",
+          "voices": "Fagote, dois violinos e contínuo",
+          "analysis": "A abertura instrumental estabelece o caráter suplicante da obra, com linhas cromáticas que antecipam a expressão do primeiro coro.",
+          "listen": "Observe a tensão das linhas descendentes e a articulação das cordas.",
+          "de": "Instrumental (kein gesungener Text).",
+          "pt": "Instrumental (sem texto cantado).",
+          "en": "Instrumental (no sung text)."
+        },
+        {
+          "title": "Nach dir, Herr, verlanget mich",
+          "form": "Coro",
+          "voices": "SATB, fagote, dois violinos e contínuo",
+          "analysis": "Os versículos iniciais do Salmo 25 são apresentados em episódios contrastantes. O cromatismo exprime o anseio; o movimento rápido associado à alegria dos inimigos contrasta com a súplica.",
+          "listen": "Compare as figuras associadas ao anseio, à vergonha e à alegria.",
+          "de": "Nach dir, Herr, verlanget mich. Mein Gott, ich hoffe auf dich. Lass mich nicht zuschanden werden, dass sich meine Feinde nicht freuen über mich.",
+          "pt": "Por ti, Senhor, anseio. Meu Deus, em ti espero. Não permitas que eu seja envergonhado, para que meus inimigos não se alegrem às minhas custas.",
+          "en": "I long for you, Lord. My God, I place my hope in you. Do not let me be put to shame, lest my enemies rejoice over me."
+        },
+        {
+          "title": "Doch bin und bleibe ich vergnügt",
+          "form": "Ária",
+          "voices": "Soprano, dois violinos e contínuo",
+          "analysis": "A confiança do fiel é contraposta às imagens de provação e tempestade. A escrita para soprano e cordas apresenta uma escala mais íntima após a abertura coral.",
+          "listen": "Acompanhe a relação entre a declaração de confiança e os gestos das cordas.",
+          "de": "Doch bin und bleibe ich vergnügt,\nObgleich hier zeitlich toben\nKreuz, Sturm und andre Proben,\nTod, Höll und was sich fügt.\nOb Unfall schlägt den treuen Knecht,\nRecht ist und bleibet ewig Recht.",
+          "pt": "Contudo, estou e permaneço contente,\nainda que aqui, temporariamente, se enfureçam\ncruz, tempestade e outras provações,\nmorte, inferno e o que mais suceder.\nAinda que o infortúnio atinja o servo fiel,\no justo é e permanece eternamente justo.",
+          "en": "Yet I am and remain content,\nthough for a time there rage here\nthe cross, storms and other trials,\ndeath, hell and whatever else occurs.\nThough misfortune strikes the faithful servant,\nwhat is right is and remains right for ever."
+        },
+        {
+          "title": "Leite mich in deiner Wahrheit",
+          "form": "Coro",
+          "voices": "SATB, fagote, dois violinos e contínuo",
+          "analysis": "A escala ascendente que percorre as vozes e os instrumentos dá expressão musical ao pedido de orientação. O texto retoma diretamente o Salmo 25.",
+          "listen": "Identifique a figura ascendente e sua passagem entre as partes.",
+          "de": "Leite mich in deiner Wahrheit und lehre mich; denn du bist der Gott, der mir hilft, täglich harre ich dein.",
+          "pt": "Guia-me em tua verdade e ensina-me, pois tu és o Deus que me auxilia; diariamente espero por ti.",
+          "en": "Lead me in your truth and teach me, for you are the God who helps me; daily I wait for you."
+        },
+        {
+          "title": "Zedern müssen von den Winden",
+          "form": "Terzetto",
+          "voices": "Contralto, tenor, baixo, fagote e contínuo",
+          "analysis": "O movimento do baixo sugere a agitação das árvores pelo vento, enquanto as três vozes articulam uma reflexão sobre confiança. A variante textual é decisiva para a imagem dos cedros.",
+          "listen": "Compare o movimento do acompanhamento com o perfil das três vozes.",
+          "de": "Zedern müssen von den Winden\nOft viel Ungemach empfinden,\nOftmals werden sie verkehrt.\nRat und Tat auf Gott gestellet,\nAchtet nicht, was widerbellet,\nDenn sein Wort ganz anders lehrt.",
+          "pt": "Os cedros, por causa dos ventos,\nmuitas vezes sofrem grandes adversidades,\ne frequentemente são derrubados.\nQuem confia a Deus seus conselhos e ações\nnão dá atenção ao que ladra contra si,\npois sua palavra ensina algo bem diferente.",
+          "en": "Cedars must often endure\nmuch hardship from the winds;\nthey are frequently overturned.\nCounsel and action entrusted to God\ntake no heed of what barks against them,\nfor his word teaches quite otherwise."
+        },
+        {
+          "title": "Meine Augen sehen stets zu dem Herrn",
+          "form": "Coro",
+          "voices": "SATB, fagote, dois violinos e contínuo",
+          "analysis": "O retorno ao salmo apresenta a confiança na libertação divina. A atividade instrumental dá relevo à imagem dos pés libertos da rede.",
+          "listen": "Observe os motivos das cordas e a mudança expressiva no fim do versículo.",
+          "de": "Meine Augen sehen stets zu dem Herrn; denn er wird meinen Fuß aus dem Netze ziehen.",
+          "pt": "Meus olhos estão sempre voltados ao Senhor, pois ele retirará meu pé da rede.",
+          "en": "My eyes are always turned towards the Lord, for he will draw my foot out of the net."
+        },
+        {
+          "title": "Meine Tage in dem Leide",
+          "form": "Coro — chacona",
+          "voices": "SATB, fagote, dois violinos e contínuo",
+          "analysis": "O baixo repetido organiza a chacona conclusiva e oferece uma base constante para a variação vocal e instrumental. O tema relaciona-se ao final da Quarta Sinfonia de Brahms.",
+          "listen": "Reconheça a recorrência do baixo e observe a transformação das texturas sobre ele.",
+          "de": "Meine Tage in dem Leide\nEndet Gott dennoch zur Freude;\nChristen auf den Dornenwegen\nFühren Himmels Kraft und Segen.\nBleibet Gott mein treuer Schutz,\nAchte ich nicht Menschentrutz,\nChristus, der uns steht zur Seiten,\nHilft mir täglich sieghaft streiten.",
+          "pt": "Meus dias de sofrimento\nDeus, contudo, encerra em alegria;\naos cristãos pelos caminhos espinhosos\nguiam a força e a bênção celestiais.\nSe Deus permanece minha fiel proteção,\nnão temo a oposição humana;\nCristo, que está ao nosso lado,\najuda-me diariamente a lutar com vitória.",
+          "en": "God nevertheless brings my days of suffering\nto an end in joy;\nheavenly strength and blessing\nguide Christians along thorny paths.\nIf God remains my faithful protection,\nI heed not human defiance;\nChrist, who stands beside us,\nhelps me daily to prevail in the struggle."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Shunske Sato",
+          "description": "Groote Kerk, Maassluis, 21/09/2019; publicada em 03/09/2020. Reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-150"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/150.html"
+        },
+        {
+          "title": "All of Bach — concerto, contexto e créditos",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-150"
+        }
+      ]
+    }
+  }
+]
