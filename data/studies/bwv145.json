@@ -75,6 +75,10 @@
         [
           "Nota sobre o libreto",
           "No dueto, as falas simultâneas de Jesus e da Alma foram desdobradas em linhas separadas. A leitura «verschaffet» segue a transcrição de Alfred Dürr disponibilizada pela University of Illinois e o texto da Bachipedia; Bischof apresenta uma grafia divergente."
+        ],
+        [
+          "Nota de revisão do libreto",
+          "A frase final da ária é transmitida com a forma meine Herze em Bischof e Emmanuel Music; a ficha registra essa diferença como variante de transmissão e não altera a tradução de sentido."
         ]
       ],
       "movements": [
@@ -176,6 +180,10 @@
         {
           "title": "Alfred Dürr — The Cantatas of J. S. Bach, edição digital (University of Illinois)",
           "url": "https://iopn.library.illinois.edu/scalar/bachcantatas/bwv145bca60"
+        },
+        {
+          "title": "Emmanuel Music — BWV 145",
+          "url": "https://www.emmanuelmusic.org/bach-translations/bwv-145"
         }
       ]
     }
