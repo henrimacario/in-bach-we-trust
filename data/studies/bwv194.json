@@ -192,6 +192,11 @@
       ],
       "recordings": [
         {
+          "performer": "Emmanuel Music, Boston",
+          "url": "https://www.youtube.com/watch?v=rN_6VqK-6hc",
+          "description": "Referência de escuta localizada pelo título e número BWV; reprodução incorporada ainda não testada."
+        },
+        {
           "performer": "Nikolaus Harnoncourt — Concentus Musicus Wien",
           "description": "Referência discográfica integral; reprodução incorporada não testada.",
           "url": "https://www.bach-cantatas.com/BWV194.htm"
