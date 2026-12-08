@@ -1,0 +1,258 @@
+[
+  {
+    "id": 208,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/208.html"
+      },
+      {
+        "title": "Carus — edição e contexto da primeira versão",
+        "url": "https://www.carus-verlag.com/en/music-scores-and-recordings/johann-sebastian-bach-the-merry-chase-the-hunt-is-my-delight-3120800.html"
+      },
+      {
+        "title": "Bach Cantatas Website — discografia e cronologia",
+        "url": "https://www.bach-cantatas.com/BWV208.htm"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto integral",
+        "url": "https://www.youtube.com/watch?v=DKPUl1GdtTo"
+      }
+    ],
+    "study": {
+      "subtitle": "O que me agrada é somente a alegre caça",
+      "facts": [
+        [
+          "Primeira execução provável",
+          "21–22/02/1713, Weißenfels"
+        ],
+        [
+          "Movimentos",
+          "15"
+        ],
+        [
+          "Libreto",
+          "Salomon Franck"
+        ],
+        [
+          "Ocasião",
+          "Aniversário do duque Christian de Saxe-Weißenfels"
+        ]
+      ],
+      "overview_title": "A caça, a Arcádia e a celebração do governante",
+      "overview": [
+        "Diana, Endimião, Pã e Pales constroem uma homenagem mitológica ao duque. A obra é um marco das cantatas profanas do período de Weimar e combina o ambiente de caça com o imaginário pastoral.",
+        "A conhecida ária Schafe können sicher weiden pertence originalmente à personagem Pales e elogia o governo do príncipe. Outros movimentos foram adaptados para cantatas sacras em Leipzig."
+      ],
+      "highlight": "Compare as trompas da primeira ária com as duas flautas doces da célebre nona ária.",
+      "sections": [
+        [
+          "História",
+          "Primeira versão provavelmente em fevereiro de 1713, Weißenfels; outras versões posteriores."
+        ],
+        [
+          "Forma",
+          "Quinze movimentos de caráter dramático: recitativos, árias, dueto e coros."
+        ],
+        [
+          "Instrumentação",
+          "Duas sopranos, tenor e baixo, duas trompas, duas flautas doces, oboés, taille, cordas e contínuo; a formação varia conforme a edição e versão."
+        ],
+        [
+          "Mitologia",
+          "Diana é a deusa da caça; Endimião, seu amado; Pã, divindade dos campos; Pales, protetora dos rebanhos."
+        ],
+        [
+          "Relações musicais",
+          "BWV 208/12 → BWV 149/6; BWV 208/13 → BWV 68/2; BWV 208/14 → BWV 68/4."
+        ],
+        [
+          "Escuta",
+          "Observe a oposição entre a música de caça, o ambiente pastoral e os coros de homenagem."
+        ],
+        [
+          "Estado editorial",
+          "Original histórico recuperado de Bischof (SHA256 2e7c0e912e5c13a2c6d3332e88bd79d9885159fac2237f6d5140226314af4f93); traduções próprias e análise preliminares. Revisão especializada e reprodução individual pendentes."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Was mir behagt,",
+          "form": "Recitativo",
+          "voices": "Soprano I (Diana) e contínuo",
+          "analysis": "Diana apresenta a caça como sua atividade favorita. A aurora introduz o ambiente mitológico.",
+          "listen": "Observe a rápida caracterização da personagem.",
+          "de": "Was mir behagt,\nIst nur die muntre Jagd!\nEh noch Aurora pranget,\nEh sie sich an den Himmel wagt,\nHat dieser Pfeil schon angenehme Beut erlanget!",
+          "pt": "O que me agrada\né somente a alegre caça!\nAntes que Aurora resplandeça,\nantes que ouse subir ao céu,\nesta flecha já conquistou agradável presa!",
+          "en": "What pleases me\nis only the merry hunt!\nBefore Aurora shines,\nbefore she ventures into the sky,\nthis arrow has already secured delightful prey!"
+        },
+        {
+          "title": "Jagen ist die Lust der Götter,",
+          "form": "Ária",
+          "voices": "Soprano I (Diana), duas trompas e contínuo",
+          "analysis": "As trompas associam a escrita concertante à tradição aristocrática da caça.",
+          "listen": "Escute as chamadas das trompas e sua relação com a voz.",
+          "de": "Jagen ist die Lust der Götter,\nJagen steht den Helden an!\nWeichet, meiner Nymphen Spötter,\nWeichet von Dianen Bahn!",
+          "pt": "Caçar é o prazer dos deuses,\ncaçar convém aos heróis!\nRetirai-vos, escarnecedores de minhas ninfas,\nretirai-vos do caminho de Diana!",
+          "en": "Hunting is the delight of the gods,\nhunting befits heroes!\nAway, mockers of my nymphs,\naway from Diana's path!"
+        },
+        {
+          "title": "Wie? schönste Göttin? wie?",
+          "form": "Recitativo",
+          "voices": "Tenor (Endimião) e contínuo",
+          "analysis": "Endimião relembra o amor de Diana e contrapõe a caça ao vínculo afetivo.",
+          "listen": "Observe as perguntas sucessivas.",
+          "de": "Wie? schönste Göttin? wie?\nKennst du nicht mehr dein vormals halbes Leben?\nHast du nicht dem Endymion\nIn seiner sanften Ruh\nSo manchen Zuckerkuss gegeben?\nBist du denn, Schönste, nu\nVon Liebesbanden frei?\nUnd folgest nur der Jägerei?",
+          "pt": "Como? Belíssima deusa? Como?\nJá não conheces aquele que antes era metade de tua vida?\nNão deste a Endimião,\nem seu repouso suave,\ntantos beijos doces como açúcar?\nEstás então, belíssima, agora\nlivre dos laços do amor?\nE segues somente a caça?",
+          "en": "How? Fairest goddess? How?\nDo you no longer know the one who once was half your life?\nDid you not give Endymion,\nin his gentle repose,\nso many sugar-sweet kisses?\nAre you then, fairest one, now\nfree from the bonds of love?\nAnd do you follow only the hunt?"
+        },
+        {
+          "title": "Willst du dich nicht mehr ergötzen",
+          "form": "Ária",
+          "voices": "Tenor (Endimião) e contínuo",
+          "analysis": "As redes de Amor oferecem uma imagem alternativa de captura, agora voluntária e afetiva.",
+          "listen": "Acompanhe as repetições das palavras sobre redes e laços.",
+          "de": "Willst du dich nicht mehr ergötzen\nAn den Netzen,\nDie der Amor legt?\nWo man auch, wenn man gefangen,\nNach Verlangen,\nLust und Lieb in Banden pflegt.",
+          "pt": "Já não desejas deleitar-te\nnas redes\nque Amor estende?\nOnde mesmo estando preso,\nsegundo o desejo,\nse cultiva prazer e amor nos laços.",
+          "en": "Do you no longer wish to delight\nin the nets\nthat Cupid lays?\nWhere, even when captive,\naccording to desire,\none cherishes pleasure and love in bonds."
+        },
+        {
+          "title": "Ich liebe dich zwar noch!",
+          "form": "Recitativo",
+          "voices": "Soprano I (Diana), tenor (Endimião) e contínuo",
+          "analysis": "A chegada do aniversário do duque reorienta o diálogo amoroso para a homenagem cortesã.",
+          "listen": "Distinga o diálogo e a união das duas vozes.",
+          "de": "Sopran I\nIch liebe dich zwar noch!\nJedoch\nIst heut ein hohes Licht erschienen,\nDas ich vor allem muss\nMit meinem Liebeskuss\nEmpfangen und bedienen!\nDer teure Christian,\nDer Wälder Pan,\nKann in erwünschtem Wohlergehen\nSein hohes Ursprungsfest itzt sehen!\nTenor\nSo gönne mir,\nDiana, dass ich mich mit dir\nItzund verbinde\nUnd an \"ein Freuden-Opfer\" zünde.\nbeide\nJa! ja! wir tragen unsre Flammen\nMit Wunsch und Freuden itzt zusammen!",
+          "pt": "Diana: Ainda te amo!\nContudo,\nhoje apareceu uma elevada luz,\nque antes de tudo devo\ncom meu beijo de amor\nreceber e servir!\nO querido Christian,\nPã dos bosques,\npode em desejada prosperidade\ncontemplar agora a elevada festa de seu nascimento!\nEndimião: Permite-me, pois,\nDiana, que eu agora me una a ti\ne acenda uma oferta de alegria.\nAmbos: Sim, sim! Unamos agora nossas chamas\ncom votos e alegria!",
+          "en": "Diana: I do still love you!\nYet\ntoday a lofty light has appeared,\nwhich before all else I must\nwith my kiss of love\nwelcome and serve!\nDear Christian,\nPan of the forests,\ncan in desired prosperity\nnow behold his exalted birthday feast!\nEndymion: Grant me then,\nDiana, that I now unite with you\nand kindle an offering of joy.\nBoth: Yes, yes! Let us now unite our flames\nwith good wishes and delight!"
+        },
+        {
+          "title": "Ich, der ich sonst ein Gott",
+          "form": "Recitativo",
+          "voices": "Baixo (Pã) e contínuo",
+          "analysis": "Pã subordina seu cajado pastoral ao cetro do duque, estabelecendo uma alegoria do governo.",
+          "listen": "Escute a passagem da primeira pessoa à celebração do território.",
+          "de": "Ich, der ich sonst ein Gott\nIn diesen Feldern bin,\nIch lege meinen Schäferstab\nVor Christians Regierungszepter hin,\nWeil der durchlauchte Pan das Land so glücklich machet,\nDass Wald und Feld und alles lebt und lachet!",
+          "pt": "Eu, que de outro modo sou um deus\nnestes campos,\ndeposito meu cajado de pastor\ndiante do cetro governante de Christian,\npois o ilustre Pã torna a terra tão feliz\nque bosque, campo e tudo vivem e sorriem!",
+          "en": "I, who otherwise am a god\nin these fields,\nlay my shepherd's staff\nbefore Christian's ruling sceptre,\nfor the illustrious Pan makes the land so happy\nthat forest and field and all things live and smile!"
+        },
+        {
+          "title": "Ein Fürst ist seines Landes Pan!",
+          "form": "Ária",
+          "voices": "Baixo (Pã), sopros e contínuo",
+          "analysis": "A metáfora do príncipe como pastor organiza a primeira grande afirmação política da cantata.",
+          "listen": "Observe a oposição entre o corpo vivo e a terra sem governante.",
+          "de": "Ein Fürst ist seines Landes Pan!\nGleichwie der Körper ohne Seele\nNicht leben, noch sich regen kann,\nSo ist das Land die Totenhöhle,\nDas sonder Haupt und Fürsten ist\nUnd so das beste Teil vermisst.",
+          "pt": "Um príncipe é o Pã de sua terra!\nAssim como o corpo sem alma\nnão pode viver nem mover-se,\nassim é um túmulo a terra\nque não tem cabeça nem príncipe\ne assim carece de sua melhor parte.",
+          "en": "A prince is his country's Pan!\nJust as the body without a soul\ncan neither live nor stir,\nso the land is a sepulchre\nthat has neither head nor prince\nand thus lacks its best part."
+        },
+        {
+          "title": "Soll denn der Pales Opfer hier das letzte sein?",
+          "form": "Recitativo",
+          "voices": "Soprano II (Pales) e contínuo",
+          "analysis": "A divindade dos rebanhos assume sua parte na celebração, ampliando o cenário pastoril.",
+          "listen": "Observe a dupla negativa e o convite ao júbilo.",
+          "de": "Soll denn der Pales Opfer hier das letzte sein?\nNein! Nein!\nIch will die Pflicht auch niederlegen,\nUnd da das ganze Land von Vivat schallt,\nAuch dieses schöne Feld\nZu Ehren unsrem Sachsenheld\nZur Freud und Lust bewegen.",
+          "pt": "Deve então a oferta de Pales ser aqui a última?\nNão! Não!\nTambém quero cumprir meu dever,\ne, já que toda a terra ressoa em aclamações,\nincitar também este belo campo\nà alegria e ao prazer,\nem honra de nosso herói saxão.",
+          "en": "Shall Pales's offering then be the last here?\nNo! No!\nI too will fulfil my duty,\nand since the whole land resounds with acclamations,\nmove this lovely field too\nto joy and delight,\nin honour of our Saxon hero."
+        },
+        {
+          "title": "Schafe können sicher weiden,",
+          "form": "Ária",
+          "voices": "Soprano II (Pales), duas flautas doces e contínuo",
+          "analysis": "A célebre ária pastoral combina o timbre suave das flautas doces com a imagem de segurança dos rebanhos. O contexto original é um elogio profano ao governante.",
+          "listen": "Escute o diálogo das flautas e a tranquilidade da linha vocal; evite confundir o contexto original com um hino litúrgico.",
+          "de": "Schafe können sicher weiden,\nWo ein guter Hirte wacht.\nWo Regenten wohl regieren,\nKann man Ruh und Friede spüren\nUnd was Länder glücklich macht.",
+          "pt": "As ovelhas podem pastar em segurança\nonde um bom pastor vela.\nOnde os governantes governam bem,\npode-se sentir repouso e paz\ne aquilo que torna felizes as terras.",
+          "en": "Sheep may graze in safety\nwhere a good shepherd watches.\nWhere rulers govern well,\none may experience rest and peace\nand what makes lands happy."
+        },
+        {
+          "title": "So stimmt mit ein",
+          "form": "Recitativo",
+          "voices": "Soprano I (Diana) e contínuo",
+          "analysis": "O breve convite de Diana reúne as personagens antes da primeira aclamação coral.",
+          "listen": "Escute a transição imediata para o conjunto.",
+          "de": "So stimmt mit ein\nUnd lasst des Tages Lust vollkommen sein!",
+          "pt": "Uni, pois, vossas vozes\ne deixai perfeita a alegria deste dia!",
+          "en": "Join in then\nand let the delight of this day be perfect!"
+        },
+        {
+          "title": "Lebe, Sonne dieser Erden,",
+          "form": "Coro",
+          "voices": "SSTB e conjunto completo",
+          "analysis": "O coro converte a homenagem individual em celebração coletiva, com imagens do sol e da vegetação.",
+          "listen": "Compare a sonoridade coletiva com os solos anteriores.",
+          "de": "Lebe, Sonne dieser Erden,\nWeil Diana bei der Nacht\nAn der Burg des Himmels wacht,\nWeil die Wälder grünen werden,\nLebe, Sonne dieser Erden.",
+          "pt": "Vive, sol desta terra,\nenquanto Diana à noite\nvela na fortaleza do céu,\nenquanto os bosques reverdecerem,\nvive, sol desta terra.",
+          "en": "Live, sun of this earth,\nwhile Diana at night\nkeeps watch at heaven's fortress,\nwhile forests grow green,\nlive, sun of this earth."
+        },
+        {
+          "title": "Entzücket uns beide,",
+          "form": "Dueto",
+          "voices": "Soprano I (Diana), tenor (Endimião) e contínuo",
+          "analysis": "As vozes reconciliadas compartilham votos de alegria ao duque. O movimento serviu de modelo ao dueto da BWV 149.",
+          "listen": "Compare o entrelaçamento vocal com a versão sacra da BWV 149.",
+          "de": "Entzücket uns beide,\nIhr Strahlen der Freude,\nUnd zieret den Himmel mit Demantgeschmeide!\nFürst Christian weide\nAuf lieblichsten Rosen, befreiet vom Leide!",
+          "pt": "Extasiai-nos a ambos,\nó raios da alegria,\ne ornai o céu com joias de diamante!\nQue o príncipe Christian pasteie\nentre as mais amáveis rosas, livre da dor!",
+          "en": "Transport us both with delight,\nyou rays of joy,\nand adorn heaven with diamond jewels!\nMay Prince Christian graze\nupon the loveliest roses, free from sorrow!"
+        },
+        {
+          "title": "Weil die wollenreichen Herden",
+          "form": "Ária",
+          "voices": "Soprano II (Pales) e conjunto instrumental",
+          "analysis": "Pales retorna à imagem da prosperidade dos rebanhos, desta vez numa saudação direta ao governante. Material reaproveitado na BWV 68.",
+          "listen": "Compare a música com a ária de soprano da BWV 68.",
+          "de": "Weil die wollenreichen Herden\nDurch dies weitgepriesne Feld\nLustig ausgetrieben werden,\nLebe dieser Sachsenheld!",
+          "pt": "Enquanto os rebanhos ricos de lã\npor este campo tão celebrado\nforem alegremente conduzidos,\nviva este herói saxão!",
+          "en": "While the wool-rich flocks\nthrough this widely praised field\nare merrily driven out,\nlong live this Saxon hero!"
+        },
+        {
+          "title": "Ihr Felder und Auen,",
+          "form": "Ária",
+          "voices": "Baixo (Pã) e conjunto instrumental",
+          "analysis": "Pã convoca os campos a reverdecer e aclamar o duque; a música também se relaciona à BWV 68.",
+          "listen": "Compare o caráter jubiloso com a ária de baixo da BWV 68.",
+          "de": "Ihr Felder und Auen,\nLasst grünend euch schauen,\nRuft Vivat itzt zu!\nEs lebe der Herzog in Segen und Ruh!",
+          "pt": "Campos e prados,\nmostrai-vos verdes,\nclamai agora viva!\nViva o duque em bênção e repouso!",
+          "en": "Fields and meadows,\nshow yourselves green,\ncry long live now!\nMay the duke live in blessing and repose!"
+        },
+        {
+          "title": "Ihr lieblichste Blicke, ihr freudige Stunden,",
+          "form": "Coro",
+          "voices": "SSTB, trompas, sopros, cordas e contínuo",
+          "analysis": "O encerramento reúne a homenagem e os votos de felicidade, com retorno da formação festiva.",
+          "listen": "Escute a conclusão em conjunto e a aclamação ao príncipe Christian.",
+          "de": "Ihr lieblichste Blicke, ihr freudige Stunden,\nEuch bleibe das Glücke auf ewig verbunden!\nEuch kröne der Himmel mit süßester Lust!\nFürst Christian lebe! Ihm bleibe bewusst,\nWas Herzen vergnüget,\nWas Trauren besieget!",
+          "pt": "Ó olhares amabilíssimos, ó horas alegres,\na vós esteja para sempre unida a felicidade!\nCoroai-vos pelo céu com o mais doce prazer!\nViva o príncipe Christian! Que ele conheça sempre\naquilo que alegra os corações,\naquilo que vence a tristeza!",
+          "en": "O loveliest looks, O joyful hours,\nmay happiness be bound to you forever!\nMay heaven crown you with sweetest delight!\nLong live Prince Christian! May he always know\nwhat gladdens hearts,\nwhat conquers sorrow!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Concerto integral oficial em vídeo; reprodução incorporada não testada.",
+          "url": "https://www.youtube.com/watch?v=DKPUl1GdtTo"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/208.html"
+        },
+        {
+          "title": "Carus — edição e contexto da primeira versão",
+          "url": "https://www.carus-verlag.com/en/music-scores-and-recordings/johann-sebastian-bach-the-merry-chase-the-hunt-is-my-delight-3120800.html"
+        },
+        {
+          "title": "Bach Cantatas Website — discografia e cronologia",
+          "url": "https://www.bach-cantatas.com/BWV208.htm"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto integral",
+          "url": "https://www.youtube.com/watch?v=DKPUl1GdtTo"
+        }
+      ]
+    }
+  }
+]
