@@ -26,10 +26,11 @@ def assemble(research, candidate):
     if bwv == 147:
         return assemble147(research, candidate)
     subtitle, heading, highlight, count = META[bwv]
-    source = f"https://bachcantatatexts.org/BWV{bwv}.json"
+    source = candidate.get("source")
+    allowed = {f"https://bachcantatatexts.org/BWV{bwv}.json", f"https://sites.ualberta.ca/~wfb/cantatas/{bwv}.html"}
     if research.get("status") != "research_only":
         raise ValueError("Pesquisa preliminar esperada")
-    if candidate.get("id") != bwv or candidate.get("stage") != "source_candidate_only" or candidate.get("source") != source:
+    if candidate.get("id") != bwv or candidate.get("stage") != "source_candidate_only" or source not in allowed:
         raise ValueError("Proveniência ou versão divergente")
     digest = candidate.get("sha256", "")
     if len(digest) != 64 or any(c not in "0123456789abcdef" for c in digest):
@@ -53,7 +54,7 @@ def assemble(research, candidate):
             raise ValueError(f"Pesquisa incompleta: {i}")
         movements.append({**{k: movement[k] for k in FIELDS}, "de": german})
     sources = [{"title": s["title"], "url": s["url"]} for s in research["sources"]]
-    sources.append({"title": "BachCantataTexts — edição histórica candidata, variantes a conferir", "url": source})
+    sources.append({"title": "Fonte histórica candidata — variantes a conferir", "url": source})
     overview = ("A cantata da Reforma incorpora quatro estrofes do hino de Martinho Lutero. "
                 "As partes de trompete e tímpanos de Wilhelm Friedemann Bach pertencem a uma intervenção posterior."
                 if bwv == 80 else
