@@ -146,9 +146,9 @@
       ],
       "recordings": [
         {
-          "performer": "Gravação de referência — versão restaurada",
-          "url": "https://www.youtube.com/watch?v=PyqzO3gT_n8",
-          "description": "Referência para escuta da obra transmitida de modo incompleto; conferir a edição ou reconstrução utilizada e a reprodução."
+          "performer": "BWV 193 — registro de escuta (BachHarmony)",
+          "description": "Título e número BWV confirmados nos metadados do vídeo; intérprete e reconstrução não confirmados. Consulte a edição antes de atribuir escolhas a Bach.",
+          "url": "https://www.youtube.com/watch?v=PyqzO3gT_n8"
         },
         {
           "performer": "Ton Koopman — Amsterdam Baroque Orchestra & Choir",
@@ -159,6 +159,11 @@
           "performer": "Helmuth Rilling — Bach-Collegium Stuttgart",
           "description": "Reconstrução de Reinhold Kubik; referência discográfica, sem reprodução incorporada confirmada.",
           "url": "https://www.bach-cantatas.com/BWV193.htm"
+        },
+        {
+          "performer": "Ton Koopman — Amsterdam Baroque Orchestra & Choir",
+          "description": "Gravação Challenge Classics (2007), sete faixas, incluindo recitativo em reconstrução. Serviço de streaming, acesso integral pode exigir assinatura.",
+          "url": "https://classical.music.apple.com/br/recording/johann-sebastian-bach-1685-pp860-218661294?l=en"
         }
       ],
       "sources": [
