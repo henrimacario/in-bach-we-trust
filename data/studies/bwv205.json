@@ -1,0 +1,242 @@
+[
+  {
+    "id": 205,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/205.html"
+      },
+      {
+        "title": "Bach Cantatas Website — contexto e discografia",
+        "url": "https://www.bach-cantatas.com/BWV205.htm"
+      }
+    ],
+    "study": {
+      "subtitle": "Rasgai, despedaçai, destroçai a caverna — Cantata de Éolo",
+      "facts": [
+        [
+          "Primeira execução",
+          "03/08/1725, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "15"
+        ],
+        [
+          "Libreto",
+          "Picander"
+        ],
+        [
+          "Ocasião",
+          "Onomástico do professor August Friedrich Müller"
+        ]
+      ],
+      "overview_title": "A força dos ventos e a persuasão das Musas",
+      "overview": [
+        "Éolo, senhor dos ventos, pretende liberar as tempestades do outono. Zéfiro, Pomona e Palas procuram adiar sua decisão para preservar a alegria da festa do professor Müller.",
+        "A ampla formação instrumental caracteriza o furor dos ventos e a delicadeza das súplicas. A obra combina o imaginário mitológico com a homenagem acadêmica."
+      ],
+      "highlight": "Compare os coros inicial e final, as árias de Éolo e a sonoridade camerística da súplica de Zéfiro.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 3 de agosto de 1725; homenagem onomástica a August Friedrich Müller."
+        ],
+        [
+          "Forma",
+          "Quinze movimentos, com coros, árias, recitativos e dueto."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, contralto, tenor e baixo, coro SATB, três trompetes, tímpanos, duas trompas, flautas, oboés, cordas, viola d'amore, viola da gamba e contínuo."
+        ],
+        [
+          "Mitologia",
+          "Éolo governa os ventos; Zéfiro personifica a brisa suave; Pomona protege os frutos; Palas representa a sabedoria e as artes."
+        ],
+        [
+          "Relações musicais",
+          "BWV 205a — adaptação posterior, com música parcialmente transmitida através da BWV 205."
+        ],
+        [
+          "Escuta",
+          "Observe o contraste entre a violência da abertura, as súplicas individuais e a celebração coletiva."
+        ],
+        [
+          "Estado editorial",
+          "Original histórico recuperado de Bischof (SHA256 d2d14eb4b9ee24f23a23acdf26b0ab71323c332bacc31b4dcc6ca496b587fda7); traduções próprias e análise preliminares. Revisão especializada e reprodução individual pendentes."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Zerreißet, zersprenget, zertrümmert die Gruft,",
+          "form": "Coro",
+          "voices": "Coro dos ventos, SATB e conjunto completo",
+          "analysis": "A agitação orquestral e coral representa os ventos aprisionados que desejam escapar.",
+          "listen": "Escute a intensidade das entradas e as figuras rápidas que atravessam o conjunto.",
+          "de": "Chor der Winde\nZerreißet, zersprenget, zertrümmert die Gruft,\nDie unserm Wüten Grenze gibt!\nDurchbrechet die Luft,\nDass selber die Sonne zur Finsternis werde,\nDurchschneidet die Fluten, durchwühlet die Erde,\nDass sich der Himmel selbst betrübt!",
+          "pt": "Rasgai, despedaçai, destroçai a caverna\nque impõe limites à nossa fúria!\nRompei o ar,\npara que até o sol se torne trevas;\ncortai as ondas, revolvei a terra,\npara que o próprio céu se entristeça!",
+          "en": "Tear apart, burst open, smash the cavern\nthat sets a limit to our raging!\nBreak through the air,\nso that even the sun becomes darkness;\ncut through the waters, churn up the earth,\nso that heaven itself is troubled!"
+        },
+        {
+          "title": "Ja! ja!",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo (Éolo), conjunto instrumental",
+          "analysis": "Éolo promete liberar os ventos no fim do verão. A enumeração de imagens naturais amplia o caráter dramático da cena.",
+          "listen": "Observe a repetição da fórmula de concessão de poder e o apoio orquestral.",
+          "de": "Aeolus\nJa! ja!\nDie Stunden sind nunmehro nah,\nDass ich euch treuen Untertanen\nDen Weg aus eurer Einsamkeit\nNach bald geschlossner Sommerszeit\nZur Freiheit werde bahnen.\nIch geb euch Macht,\nVom Abend bis zum Morgen,\nVom Mittag bis zur Mitternacht\nMit eurer Wut zu rasen,\nDie Blumen, Blätter, Klee\nMit Kälte, Frost und Schnee\nEntsetzlich anzublasen.\nIch geb euch Macht,\nDie Zedern umzuschmeißen\nUnd Bergegipfel aufzureißen.\nIch geb euch Macht,\nDie ungestümen Meeresfluten\nDurch euren Nachdruck zu erhöhn,\nDass das Gestirne wird vermuten,\nIhr Feuer soll durch euch erlöschend untergehn.",
+          "pt": "Éolo: Sim, sim!\nJá estão próximas as horas\nem que a vós, fiéis súditos,\nabrirei o caminho para a liberdade,\nsaindo de vosso isolamento,\nquando logo terminar o verão.\nDou-vos poder,\nda tarde até a manhã,\ndo meio-dia à meia-noite,\npara enfurecer-vos,\npara soprar terrivelmente\nsobre flores, folhas e trevos\ncom frio, geada e neve.\nDou-vos poder\npara derrubar os cedros\ne rasgar os cumes das montanhas.\nDou-vos poder\npara elevar, com vossa força,\nas impetuosas ondas do mar,\nde modo que os astros suponham\nque por vós seu fogo será extinto.",
+          "en": "Aeolus: Yes, yes!\nThe hours are now near\nwhen for you, my faithful subjects,\nI shall open the way to freedom\nfrom your seclusion,\nwhen summer soon has ended.\nI give you power,\nfrom evening until morning,\nfrom noon until midnight,\nto rage in your fury,\nto blow terribly upon flowers, leaves and clover\nwith cold, frost and snow.\nI give you power\nto overthrow the cedars\nand tear open mountain peaks.\nI give you power\nto raise with your force\nthe impetuous waves of the sea,\nso that the stars shall suppose\nthat through you their fire will be extinguished."
+        },
+        {
+          "title": "Wie will ich lustig lachen,",
+          "form": "Ária",
+          "voices": "Baixo (Éolo), cordas e contínuo",
+          "analysis": "O riso de Éolo é representado por uma escrita vocal enérgica, quase grotesca. O movimento reforça a oposição entre violência e suavidade que estrutura a cantata.",
+          "listen": "Escute a repetição e a figuração associadas ao riso.",
+          "de": "Wie will ich lustig lachen,\nWenn alles durcheinandergeht!\nWenn selbst der Fels nicht sicher steht\nUnd wenn die Dächer krachen,\nSo will ich lustig lachen!",
+          "pt": "Como rirei alegremente\nquando tudo estiver em desordem!\nQuando nem a rocha estiver segura\ne os telhados desabarem,\ncomo rirei alegremente!",
+          "en": "How merrily I shall laugh\nwhen everything is in confusion!\nWhen even the rock no longer stands secure\nand the roofs come crashing down,\nhow merrily I shall laugh!"
+        },
+        {
+          "title": "Gefürcht'ter Aeolus,",
+          "form": "Recitativo",
+          "voices": "Tenor (Zéfiro) e contínuo",
+          "analysis": "Zéfiro interpõe uma súplica pessoal diante do decreto de Éolo. O ambiente muda do furor para a compaixão.",
+          "listen": "Observe a delicadeza do pedido de adiamento.",
+          "de": "Gefürcht'ter Aeolus,\nDem ich im Schoße sonsten liege\nUnd deine Ruh vergnüge,\nLass deinen harten Schluss\nMich doch nicht allzufrüh erschrecken;\nVerziehe, lass in dir,\nAus Gunst zu mir,\nEin Mitleid noch erwecken!",
+          "pt": "Temido Éolo,\nem cujo seio costumo repousar\ne alegrar teu descanso,\nnão permitas que tua dura decisão\nme aterrorize demasiado cedo;\nadia a decisão, deixa que em ti,\npor favor para comigo,\nainda desperte alguma compaixão!",
+          "en": "Dreaded Aeolus,\nin whose bosom I usually lie\nand delight your repose,\ndo not let your harsh decree\nfrighten me too soon;\ndelay, let there still awaken in you,\nout of favour towards me,\nsome compassion!"
+        },
+        {
+          "title": "Frische Schatten, meine Freude,",
+          "form": "Ária",
+          "voices": "Tenor (Zéfiro), viola d'amore, viola da gamba e contínuo",
+          "analysis": "As sonoridades delicadas dos instrumentos de cordas contrastam com a violência da abertura. Zéfiro dirige-se às sombras e aos ramos que teme abandonar.",
+          "listen": "Ouça o timbre das cordas solistas e a declamação melancólica.",
+          "de": "Frische Schatten, meine Freude,\nSehet, wie ich schmerzlich scheide,\nKommt, bedauret meine Schmach!\nWindet euch, verwaisten Zweige,\nAch! ich schweige,\nSehet mir nur jammernd nach!",
+          "pt": "Sombras frescas, minha alegria,\nvede como parto dolorosamente,\\vinde lamentar minha desgraça!\nRetorcei-vos, ramos órfãos,\nah, eu me calo,\nvede-me partir com lamento!",
+          "en": "Cool shadows, my delight,\nsee how painfully I depart,\ncome, lament my humiliation!\nTwist yourselves, orphaned branches;\nah, I am silent,\nonly look after me in sorrow!"
+        },
+        {
+          "title": "Beinahe wirst du mich bewegen.",
+          "form": "Recitativo",
+          "voices": "Baixo (Éolo) e contínuo",
+          "analysis": "A primeira súplica quase convence Éolo. A chegada de Pomona e Palas prepara novas tentativas de persuasão.",
+          "listen": "Observe a mudança de atitude da personagem.",
+          "de": "Beinahe wirst du mich bewegen.\nWie? seh ich nicht Pomona hier\nUnd, wo mir recht, die Pallas auch bei ihr?\nSagt, Werte, sagt, was fordert ihr von mir?\nEuch ist gewiss sehr viel daran gelegen.",
+          "pt": "Quase me comoves.\nComo? Não vejo aqui Pomona\ne, se não me engano, Palas também junto dela?\nDizei, estimadas, dizei, o que exigis de mim?\nCertamente muito vos importa isso.",
+          "en": "You almost move me.\nWhat? Do I not see Pomona here,\nand, if I am right, Pallas beside her too?\nTell me, dear ones, tell me, what do you demand of me?\nSurely much depends upon it for you."
+        },
+        {
+          "title": "Können nicht die roten Wangen,",
+          "form": "Ária",
+          "voices": "Contralto (Pomona), oboé d'amore e contínuo",
+          "analysis": "Pomona apela à beleza dos frutos e à vulnerabilidade das folhas. O sopro obbligato reforça o caráter suplicante da ária.",
+          "listen": "Acompanhe o diálogo entre voz e oboé.",
+          "de": "Können nicht die roten Wangen,\nWomit meine Früchte prangen,\nDein ergrimmtes Herze fangen,\nAch, so sage, kannst du sehn,\nWie die Blätter von den Zweigen\nSich betrübt zur Erde beugen,\nUm ihr Elend abzuneigen,\nDas an ihnen soll geschehn.",
+          "pt": "Se as faces avermelhadas\ncom que meus frutos resplandecem\nnão podem conquistar teu coração enfurecido,\nah, dize, podes ver\ncomo as folhas dos ramos\nse inclinam tristemente para a terra,\npara afastar a miséria\nque lhes há de acontecer?",
+          "en": "If the rosy cheeks\nwith which my fruits are adorned\ncannot capture your angry heart,\nah, tell me, can you see\nhow the leaves from the branches\nbend sorrowfully towards the ground,\nto avert the misery\nthat is about to befall them?"
+        },
+        {
+          "title": "So willst du, grimmger Aeolus,",
+          "form": "Recitativo",
+          "voices": "Contralto (Pomona), soprano (Palas) e contínuo",
+          "analysis": "A resistência de Éolo leva Palas a assumir a negociação. As duas personagens unem suas expectativas.",
+          "listen": "Distinga as intervenções das duas vozes e sua conclusão conjunta.",
+          "de": "Alt\nSo willst du, grimmger Aeolus,\nGleich wie ein Fels und Stein\nBei meinen Bitten sein?\nSopran\nWohlan! ich will und muss\nAuch meine Seufzer wagen,\nVielleicht wird mir,\nWas er, Pomona, dir\nStillschweigend abgeschlagen,\nVon ihm gewährt.\n{Sopran, Alt}\nWohl! wenn er gegen {mich, dich} sich gütiger erklärt.",
+          "pt": "Pomona: Então queres, irado Éolo,\nser como rocha e pedra\ndiante de minhas súplicas?\nPalas: Pois bem! Quero e devo\narriscar também meus suspiros;\ntalvez me seja concedido\no que ele, Pomona, a ti\nrecusou em silêncio.\nAmbas: Bem-aventurada eu ou tu,\nse ele se mostrar mais bondoso para comigo ou contigo!",
+          "en": "Pomona: So, wrathful Aeolus,\nyou wish to be like rock and stone\nin the face of my pleas?\nPallas: Very well! I will and must\nventure my sighs as well;\nperhaps I will be granted\nwhat he, Pomona, has silently\nrefused to you.\nBoth: Happy shall I or you be,\nif he declares himself more kindly towards me or you!"
+        },
+        {
+          "title": "Angenehmer Zephyrus,",
+          "form": "Ária",
+          "voices": "Soprano (Palas), violino solo e contínuo",
+          "analysis": "A imagem de uma brisa perfumada é associada a uma textura concertante mais leve. A súplica invoca Zéfiro e se dirige a Éolo.",
+          "listen": "Observe a fluidez da linha instrumental e o retorno do pedido.",
+          "de": "Angenehmer Zephyrus,\nDein von Bisam reicher Kuss\nUnd dein lauschend Kühlen\nSoll auf meinen Höhen spielen.\nGroßer König Aeolus,\nSage doch dem Zephyrus,\nDass sein bisamreicher Kuss\nUnd sein lauschend Kühlen\nSoll auf meinen Höhen spielen.",
+          "pt": "Agradável Zéfiro,\nteu beijo rico em almíscar\ne teu frescor silencioso\nbrinquem sobre minhas alturas.\nGrande rei Éolo,\ndize, pois, a Zéfiro\nque seu beijo rico em almíscar\ne seu frescor silencioso\nbrinquem sobre minhas alturas.",
+          "en": "Pleasant Zephyrus,\nmay your musk-rich kiss\nand your quietly cooling breath\nplay upon my heights.\nGreat King Aeolus,\ntell Zephyrus then\nthat his musk-rich kiss\nand his quietly cooling breath\nshall play upon my heights."
+        },
+        {
+          "title": "Mein Aeolus,",
+          "form": "Recitativo",
+          "voices": "Soprano (Palas), baixo (Éolo) e contínuo",
+          "analysis": "A repetição das palavras sobre Müller transforma o diálogo numa negociação cômica. O nome August permite associar a homenagem à data festiva.",
+          "listen": "Escute a alternância entre a soprano e o baixo, até a concessão final.",
+          "de": "Sopran\nMein Aeolus,\nAcht störe nicht die Fröhlichkeiten,\nWeil meiner Musen Helikon\nEin Fest, ein' angenehme Feier\nAuf seinen Gipfeln angestellt.\nBass\nSo sage mir:\nWarum dann dir\nBesonders dieser Tag so teuer,\nSo wert und heilig fällt?\nO Nachteil und Verdruss!\nSoll ich denn eines Weibes Willen\nIn meinem Regiment erfüllen?\nSopran\nMein Müller, mein August,\nDer Pierinnen Freud und Lust\nBass\nDein Müller, dein August!\nSopran\nUnd mein geliebter Sohn,\nBass\nDein Müller, dein August!\nSopran\nErlebet die vergnügten Zeiten,\nDa ihm die Ewigkeit\nSein weiser Name prophezeit.\nBass\nDein Müller! dein August!\nDer Pierinnen Freud und Lust\nUnd dein geliebter Sohn,\nErlebet die vergnügten Zeiten,\nDa ihm die Ewigkeit\nSein weiser Name prophezeit:\nWohlan! ich lasse mich bezwingen,\nEuer Wunsch soll euch gelingen.",
+          "pt": "Palas: Meu Éolo,\nah, não perturbes as alegrias,\npois o Hélicon de minhas Musas\npreparou uma festa, uma agradável celebração,\nem seus cumes.\nÉolo: Dize-me então:\npor que para ti\neste dia é particularmente caro,\ntão precioso e sagrado?\nÓ prejuízo e desgosto!\nDevo então cumprir a vontade de uma mulher\nem meu governo?\nPalas: Meu Müller, meu August,\nalegria e prazer das Piérides...\nÉolo: Teu Müller, teu August!\nPalas: E meu filho amado...\nÉolo: Teu Müller, teu August!\nPalas: Vive o tempo feliz\nem que seu nome sábio\nlhe profetiza a eternidade.\nÉolo: Teu Müller! Teu August!\nAlegria e prazer das Piérides\ne teu filho amado\nvive o tempo feliz\nem que seu nome sábio\nlhe profetiza a eternidade:\npois bem! Deixo-me convencer,\nvosso desejo há de realizar-se.",
+          "en": "Pallas: My Aeolus,\nah, do not disturb the festivities,\nfor the Helicon of my Muses\nhas arranged a feast, a pleasant celebration,\non its peaks.\nAeolus: Then tell me:\nwhy is this day\nparticularly dear to you,\nso precious and sacred?\nO disadvantage and vexation!\nMust I then fulfil a woman's will\nin my government?\nPallas: My Müller, my August,\nthe joy and delight of the Pierian Muses...\nAeolus: Your Müller, your August!\nPallas: And my beloved son...\nAeolus: Your Müller, your August!\nPallas: Experiences the happy time\nwhen his wise name\nprophesies eternity for him.\nAeolus: Your Müller! Your August!\nThe joy and delight of the Pierian Muses\nand your beloved son\nexperiences the happy time\nwhen his wise name\nprophesies eternity for him:\nvery well! I let myself be persuaded,\nyour wish shall be fulfilled."
+        },
+        {
+          "title": "Zurücke, zurücke, geflügelten Winde,",
+          "form": "Ária",
+          "voices": "Baixo (Éolo), metais, tímpanos e conjunto instrumental",
+          "analysis": "A autoridade sonora de Éolo reaparece, agora empregada para ordenar a contenção dos ventos.",
+          "listen": "Compare o gesto de comando com o caráter da primeira ária de Éolo.",
+          "de": "Zurücke, zurücke, geflügelten Winde,\nBesänftiget euch;\nDoch wehet ihr gleich,\nSo weht doch itzund nur gelinde!",
+          "pt": "Para trás, para trás, ventos alados,\nacalmem-se;\nmas, se ainda soprarem,\nsoprem agora apenas suavemente!",
+          "en": "Back, back, winged winds,\ncalm yourselves;\nbut if you do blow,\nthen blow now only gently!"
+        },
+        {
+          "title": "Was Lust!",
+          "form": "Recitativo",
+          "voices": "Soprano (Palas), contralto (Pomona), tenor (Zéfiro) e contínuo",
+          "analysis": "Os três beneficiários da decisão exprimem alegria e retomam seus projetos. A alternância prepara a homenagem coletiva.",
+          "listen": "Identifique a resposta de cada personagem e a convergência das três vozes.",
+          "de": "Sopran\nWas Lust!\nAlt\nWas Freude!\nTenor\nWelch Vergnügen!\nalle\nEntstehet in der Brust,\nDass sich nach unsrer Lust\nDie Wünsche müssen fügen.\nTenor\nSo kann ich mich bei grünen Zweigen\nNoch fernerhin vergnügt bezeigen.\nAlt\nSo seh ich mein Ergötzen\nAn meinen reifen Schätzen.\nSopran\nSo richt ich in vergnügter Ruh\nMeines Augusts Lustmahl zu.\nAlt, Tenor\nWir sind zu deiner Fröhlichkeit\nMit gleicher Lust bereit.",
+          "pt": "Palas: Que prazer!\nPomona: Que alegria!\nZéfiro: Que contentamento!\nTodos: Nasce no peito,\npois segundo nosso desejo\nhão de cumprir-se nossos votos.\nZéfiro: Assim posso ainda mostrar-me contente\njunto aos ramos verdes.\nPomona: Assim vejo minha alegria\nem meus tesouros maduros.\nPalas: Assim preparo em repouso feliz\no banquete de meu August.\nPomona e Zéfiro: Estamos prontos para tua festa\ncom igual alegria.",
+          "en": "Pallas: What delight!\nPomona: What joy!\nZephyrus: What contentment!\nAll: Arises in the heart,\nfor according to our desire\nour wishes must be fulfilled.\nZephyrus: Thus I can still show myself happy\namong green branches.\nPomona: Thus I behold my delight\nin my ripened treasures.\nPallas: Thus in happy repose I prepare\nthe festive banquet of my August.\nPomona and Zephyrus: We are ready for your celebration\nwith equal delight."
+        },
+        {
+          "title": "Zweig und Äste",
+          "form": "Dueto",
+          "voices": "Contralto (Pomona), tenor (Zéfiro), flautas transversais e contínuo",
+          "analysis": "Os frutos de Pomona e a brisa de Zéfiro constituem presentes complementares. A textura de dueto traduz a cooperação.",
+          "listen": "Escute como as linhas vocais se completam e se unem.",
+          "de": "Alt\nZweig und Äste\nZollen dir zu deinem Feste\nIhrer Gaben Überfluss.\nTenor\nUnd mein Scherzen soll und muss,\nDeinen August zu verehren,\nDieses Tages Lust vermehren.\nAlt, Tenor}\nIch bringe {die Früchte, mein Lispeln} mit Freuden herbei,\nbeide\nDass alles zum Scherzen vollkommener sei.",
+          "pt": "Pomona: Ramos e galhos\noferecem-te para tua festa\na abundância de seus dons.\nZéfiro: E minhas brincadeiras devem,\npara honrar teu August,\naumentar o prazer deste dia.\nAmbos: Trago com alegria os frutos, trago meu sussurro,\npara que tudo seja mais perfeito na diversão.",
+          "en": "Pomona: Branches and boughs\noffer you for your feast\nthe abundance of their gifts.\nZephyrus: And my playfulness shall and must,\nto honour your August,\nincrease the delight of this day.\nBoth: I bring the fruits, I bring my whispering, with joy,\nso that everything may be more perfect for merriment."
+        },
+        {
+          "title": "Ja, ja! ich lad euch selbst zu dieser Feier ein:",
+          "form": "Recitativo",
+          "voices": "Soprano (Palas) e contínuo",
+          "analysis": "Palas convida as figuras a subir ao monte das Musas, encerrando a ficção com uma celebração acadêmica.",
+          "listen": "Observe o impulso da última exortação antes do coro.",
+          "de": "Ja, ja! ich lad euch selbst zu dieser Feier ein:\nErhebet euch zu meinen Spitzen,\nWo schon die Musen freudig sein\nUnd ganz entbrannt vor Eifer sitzen.\nAuf! lasset uns, indem wir eilen,\nDie Luft mit frohen Wünschen teilen!",
+          "pt": "Sim, sim! Eu mesma vos convido para esta festa:\nelevai-vos aos meus cumes,\nonde as Musas já estão alegres\ne sentadas, inflamadas de zelo.\nVamos! Enquanto nos apressamos,\nenchamos o ar de alegres votos!",
+          "en": "Yes, yes! I myself invite you to this celebration:\nrise to my peaks,\nwhere the Muses are already joyful\nand sit all aflame with zeal.\nCome! As we hasten,\nlet us fill the air with joyful wishes!"
+        },
+        {
+          "title": "Vivat August, August vivat,",
+          "form": "Coro",
+          "voices": "SATB e conjunto completo",
+          "analysis": "A aclamação a August Friedrich Müller conclui a alegoria. A metáfora das plantas associa a fecundidade do ensino à prosperidade futura.",
+          "listen": "Compare o júbilo final com a violência do coro de abertura.",
+          "de": "Vivat August, August vivat,\nSei beglückt, gelehrter Mann!\nDein Vergnügen müsse blühen,\nDass dein Lehren, dein Bemühen\nMöge solche Pflanzen ziehen,\nWomit ein Land sich einstens schmücken kann.",
+          "pt": "Viva August, August viva,\nsê feliz, homem erudito!\nQue teu prazer floresça,\npara que teu ensino, teu esforço,\npossam cultivar plantas tais\ncom que um dia uma terra se possa adornar.",
+          "en": "Long live August, August live,\nbe happy, learned man!\nMay your delight blossom,\nso that your teaching, your endeavour,\nmay nurture such plants\nwith which a country may one day adorn itself."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Discografia de interpretações integrais",
+          "description": "Catálogo de gravações; seleção e reprodução individual pendentes.",
+          "url": "https://www.bach-cantatas.com/BWV205.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/205.html"
+        },
+        {
+          "title": "Bach Cantatas Website — contexto e discografia",
+          "url": "https://www.bach-cantatas.com/BWV205.htm"
+        }
+      ]
+    }
+  }
+]
