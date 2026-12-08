@@ -1,0 +1,340 @@
+[
+  {
+    "id": 212,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/212.html"
+      },
+      {
+        "title": "Bach Cantatas Website — contexto e discografia",
+        "url": "https://www.bach-cantatas.com/BWV212.htm"
+      },
+      {
+        "title": "Bach Digital — catálogo de fontes",
+        "url": "https://www.bach-digital.de/"
+      }
+    ],
+    "study": {
+      "subtitle": "Temos uma nova autoridade — Cantata dos Camponeses",
+      "facts": [
+        [
+          "Primeira execução",
+          "30/08/1742, Klein-Zschocher"
+        ],
+        [
+          "Movimentos",
+          "24, incluindo abertura instrumental"
+        ],
+        [
+          "Libreto",
+          "Picander"
+        ],
+        [
+          "Ocasião",
+          "Homenagem de aniversário a Carl Heinrich von Dieskau, novo senhor local"
+        ]
+      ],
+      "overview_title": "A festa rural, o dialeto saxão e a sátira dos tributos",
+      "overview": [
+        "A Cantate burlesque apresenta Mieke e um camponês anônimo, que alternam brincadeiras amorosas, comentários sobre impostos e elogios aos senhores. Sua linguagem dialetal e a brevidade de numerosas árias distinguem a obra das grandes cantatas alegóricas de corte.",
+        "A cantata coloca em cena uma discussão entre o estilo rural e o urbano, exemplificada pelo reaproveitamento da ária de Pã da BWV 201. As traduções preservam o sentido coloquial sem imitar artificialmente um dialeto brasileiro ou inglês."
+      ],
+      "highlight": "Compare as danças da abertura, a ária delicada de Klein-Zschocher e a ária BWV 212/20 com sua versão na BWV 201.",
+      "sections": [
+        [
+          "História",
+          "Klein-Zschocher, 30 de agosto de 1742; homenagem a Carl Heinrich von Dieskau."
+        ],
+        [
+          "Forma",
+          "Abertura instrumental e 23 movimentos vocais, com recitativos, árias e duetos."
+        ],
+        [
+          "Instrumentação",
+          "Soprano e baixo solistas, trompa, flauta transversal, dois violinos, viola e contínuo."
+        ],
+        [
+          "Texto e dialeto",
+          "Picander emprega o dialeto saxão e expressões locais. Schock é uma unidade histórica de contagem e valor; Batzen, Taler e Dukaten são moedas ou unidades monetárias. Algumas alusões fiscais e idiomáticas exigem revisão filológica."
+        ],
+        [
+          "Relações musicais",
+          "BWV 212/20 reaproveita BWV 201/7; compare também as referências a danças e melodias populares."
+        ],
+        [
+          "Escuta",
+          "Observe como a concisão dos números, o contraste entre estilos e as mudanças de instrumentação criam uma comédia musical."
+        ],
+        [
+          "Estado editorial",
+          "Original histórico recuperado de Bischof (SHA256 24c544ed032d6d09540facc12aec00cfb79c34176cbe059b6ceda3d4fdeaf345); traduções próprias preliminares, com especial atenção ao dialeto. Revisão filológica, especializada e teste individual de reprodução pendentes."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ouverture",
+          "form": "Abertura",
+          "voices": "Instrumental: cordas e contínuo",
+          "analysis": "Uma sucessão de melodias e danças estabelece o caráter festivo e popular da obra.",
+          "listen": "Observe as mudanças de andamento, métrica e caráter antes da entrada vocal.",
+          "de": "Instrumental — kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Mer hahn en neue Oberkeet",
+          "form": "Dueto",
+          "voices": "Soprano (Mieke), baixo (camponês), cordas e contínuo",
+          "analysis": "O dialeto saxão caracteriza os personagens; a referência à cerveja e à dança introduz a homenagem com humor.",
+          "listen": "Escute o movimento de dança e a alternância das vozes.",
+          "de": "Mer hahn en neue Oberkeet\nAn unsern Kammerherrn.\nHa gibt uns Bier, das steigt ins Heet,\nDas ist der klare Kern.\nDer Pfarr' mag immer büse tun;\nIhr Speelleut, halt euch flink!\nDer Kittel wackelt Mieken schun,\nDas klene luse Ding.",
+          "pt": "Temos uma nova autoridade\nem nosso camareiro.\nEle nos dá cerveja, que sobe à cabeça,\neis o que realmente importa.\nQue o pastor resmungue à vontade;\nmúsicos, sede ligeiros!\nA saia de Mieke já está balançando,\na pequena travessa.",
+          "en": "We have a new authority\nin our chamberlain.\nHe gives us beer that goes to our heads,\nthat is what really matters.\nLet the pastor grumble as he pleases;\nmusicians, keep lively!\nMieke's skirt is already swaying,\nthe little mischievous thing."
+        },
+        {
+          "title": "Nu, Mieke, gib dein Guschel immer her;",
+          "form": "Recitativo",
+          "voices": "Baixo, soprano e contínuo",
+          "analysis": "A conversa íntima alterna flerte e receio da fiscalização do novo senhor. A linguagem popular contrasta com a retórica de corte.",
+          "listen": "Distinga os dois personagens e o tom de réplica da soprano.",
+          "de": "Bass\nNu, Mieke, gib dein Guschel immer her;\nSopran\nWenn's das alleine wär.\nIch kenn dich schon, du Bärenhäuter,\nDu willst hernach nur immer weiter.\nDer neue Herr hat ein sehr scharf Gesicht.\nBass\nAch! unser Herr schilt nicht;\nEr weiß so gut als wir, und auch wohl besser,\nWie schön ein bisschen Dahlen schmeckt.",
+          "pt": "Camponês: Ora, Mieke, dá-me logo um beijinho;\nMieke: Se fosse só isso!\nJá te conheço, preguiçoso,\ndepois sempre queres ir mais longe.\nO novo senhor tem olhos muito atentos.\nCamponês: Ah! Nosso senhor não ralha;\nsabe tão bem quanto nós, e talvez melhor,\ncomo é gostoso brincar um pouquinho de amor.",
+          "en": "Peasant: Now, Mieke, give me a little kiss;\nMieke: If only that were all!\nI know you already, you lazy fellow,\nafterwards you always want to go further.\nThe new lord has a very sharp eye.\nPeasant: Ah! Our lord does not scold;\nhe knows as well as we do, and perhaps better,\nhow pleasant a little flirtation tastes."
+        },
+        {
+          "title": "Ach, es schmeckt doch gar zu gut,",
+          "form": "Ária",
+          "voices": "Soprano e contínuo",
+          "analysis": "A comparação burlesca com insetos representa a agitação provocada pelo namoro.",
+          "listen": "Observe a figuração vocal associada ao tumulto no ventre.",
+          "de": "Ach, es schmeckt doch gar zu gut,\nWenn ein Paar recht freundlich tut;\nEi, da braust es in dem Ranzen,\nAls wenn eitel Flöh und Wanzen\nUnd ein tolles Wespenheer\nMiteinander zänkisch wär.",
+          "pt": "Ah, é mesmo gostoso demais\nquando um casal se trata com carinho;\nora, então há um tumulto na barriga,\ncomo se pulgas, percevejos\ne um exército de vespas furiosas\nbrigassem uns com os outros.",
+          "en": "Ah, it really tastes all too good\nwhen a couple treats each other affectionately;\nwhy, then there is a tumult in the belly,\nas though fleas and bedbugs\nand a furious army of wasps\nwere quarrelling with one another."
+        },
+        {
+          "title": "Der Herr ist gut: Allein der Schösser,",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O elogio ao senhor é contrastado com a queixa contra o funcionário encarregado da cobrança de tributos.",
+          "listen": "Observe a imagem do raio, usada para caracterizar a rapidez da punição.",
+          "de": "Der Herr ist gut: Allein der Schösser,\nDas ist ein Schwefelsmann,\nDer wie ein Blitz ein neu Schock strafen kann,\nWenn man den Finger kaum ins kalte Wasser steckt.",
+          "pt": "O senhor é bom; mas o cobrador,\nesse é um homem de enxofre,\ncapaz de aplicar num relâmpago uma multa de um novo Schock,\nmal se põe o dedo na água fria.",
+          "en": "The lord is good; but the tax collector,\nhe is a man of sulphur,\nwho can impose a fine of a new Schock in a flash,\nwhen one has scarcely dipped a finger in cold water."
+        },
+        {
+          "title": "Ach, Herr Schösser, geht nicht gar zu schlimm",
+          "form": "Ária",
+          "voices": "Baixo e contínuo",
+          "analysis": "O pedido irônico de moderação compara os arrecadadores a lagartas que devoram as folhas.",
+          "listen": "Escute a oposição entre o apelo de piedade e a caricatura do cobrador.",
+          "de": "Ach, Herr Schösser, geht nicht gar zu schlimm\nMit uns armen Bauersleuten üm!\nSchont nur unsrer Haut;\nFresst ihr gleich das Kraut\nWie die Raupen bis zum kahlen Strunk,\nHabt nur genung!",
+          "pt": "Ah, senhor cobrador, não trate tão mal\nnós, pobres camponeses!\nPoupe ao menos nossa pele;\nmesmo que devore a verdura\ncomo lagartas, até o talo nu,\nque se dê por satisfeito!",
+          "en": "Ah, Mr Tax Collector, do not treat\nus poor peasants quite so harshly!\nAt least spare our skin;\neven if you devour the greens\nlike caterpillars down to the bare stalk,\ndo have enough!"
+        },
+        {
+          "title": "Es bleibt dabei,",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "Mieke retoma a defesa do novo senhor, empregando uma imagem monetária e rural para formular o elogio.",
+          "listen": "Acompanhe a passagem da queixa tributária à afirmação elogiosa.",
+          "de": "Es bleibt dabei,\nDass unser Herr der beste sei.\nEr ist nicht besser abzumalen\nUnd auch mit keinem Hopfensack voll Batzen zu bezahlen.",
+          "pt": "Permanece verdade\nque nosso senhor é o melhor.\nNão se poderia retratá-lo melhor,\nnem pagá-lo com um saco de lúpulo cheio de moedas.",
+          "en": "It remains true\nthat our lord is the best.\nHe could not be portrayed any better,\nnor paid for with a hop sack full of coins."
+        },
+        {
+          "title": "Unser trefflicher,",
+          "form": "Ária",
+          "voices": "Soprano, cordas e contínuo",
+          "analysis": "O caráter breve e direto da ária exprime a cordialidade atribuída ao administrador.",
+          "listen": "Observe a simplicidade da melodia e a concisão do elogio.",
+          "de": "Unser trefflicher,\nLieber Kammerherr\nIst ein kumpabler Mann,\nDen niemand tadeln kann.",
+          "pt": "Nosso excelente,\nquerido camareiro\né um homem companheiro,\na quem ninguém pode censurar.",
+          "en": "Our excellent,\ndear chamberlain\nis an affable fellow\nwhom no one can reproach."
+        },
+        {
+          "title": "Er hilft uns allen, alt und jung.",
+          "form": "Recitativo",
+          "voices": "Baixo, soprano e contínuo",
+          "analysis": "As alusões ao recrutamento e aos impostos ancoram a homenagem nas preocupações concretas da comunidade.",
+          "listen": "Distinga a confidência do baixo da resposta de Mieke.",
+          "de": "Bass\nEr hilft uns allen, alt und jung.\nUnd dir ins Ohr gesprochen:\nIst unser Dorf nicht gut genung\nLetzt bei der Werbung durchgekrochen?\nSopran\nIch weiß wohl noch ein besser Spiel,\nDer Herr gilt bei der Steuer viel.",
+          "pt": "Camponês: Ele ajuda a todos nós, velhos e jovens.\nE, falando-te ao ouvido:\nnão saiu nossa aldeia bem o bastante\nna última leva de recrutamento?\nMieke: Conheço ainda um caso melhor,\no senhor tem grande influência nos impostos.",
+          "en": "Peasant: He helps us all, old and young.\nAnd, whispered in your ear:\ndid our village not come through well enough\nat the last recruiting drive?\nMieke: I know of an even better case;\nthe lord carries great weight in taxation."
+        },
+        {
+          "title": "Das ist galant,",
+          "form": "Ária",
+          "voices": "Soprano e conjunto instrumental",
+          "analysis": "O texto local menciona dívidas ou valores tributários caducos e aldeias vizinhas. O tom é de satisfação com o tratamento fiscal recebido.",
+          "listen": "Escute o contraste entre as referências monetárias e a leveza musical.",
+          "de": "Das ist galant,\nEs spricht niemand\nVon den caducken Schocken.\nNiemand redt ein stummes Wort,\nKnauthain und Cospuden dort\nHat selber Werg am Rocken.",
+          "pt": "Isso é elegante,\nninguém fala\ndos Schock caducos.\nNinguém diz uma palavra sequer;\nKnauthain e Cospuden, lá,\njá têm seus próprios problemas para resolver.",
+          "en": "That is gallant;\nno one speaks\nof the lapsed Schock payments.\nNo one utters a single word;\nKnauthain and Cospuden over there\nhave troubles enough of their own."
+        },
+        {
+          "title": "Und unsre gnädge Frau",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A esposa do senhor é elogiada por sua falta de arrogância e por sua economia doméstica. A última imagem é deliberadamente hiperbólica.",
+          "listen": "Observe a progressão do elogio moral para a piada sobre economia.",
+          "de": "Und unsre gnädge Frau\nIst nicht ein prinkel stolz.\nUnd ist gleich unsereins ein arm und grobes Holz,\nSo redt sie doch mit uns daher,\nAls wenn sie unsersgleichen wär.\nSie ist recht fromm, recht wirtlich und genau\nUnd machte unserm gnädgen Herrn\nAus einer Fledermaus viel Taler gern.",
+          "pt": "E nossa bondosa senhora\nnão tem nem um pouquinho de orgulho.\nE embora gente como nós seja pobre e rústica,\nela fala conosco\ncomo se fosse nossa igual.\nÉ muito piedosa, econômica e cuidadosa,\ne de um morcego faria de bom grado\nmuitos táleres para nosso bondoso senhor.",
+          "en": "And our gracious lady\nis not a bit proud.\nAnd though folk like us are poor and rough,\nshe speaks with us\nas if she were one of us.\nShe is truly pious, thrifty and careful,\nand would gladly make out of a bat\nmany thalers for our gracious lord."
+        },
+        {
+          "title": "Fünfzig Taler bares Geld",
+          "form": "Ária",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A perda de cinquenta táleres é tratada com resignação humorística; a música dá relevo à alternância entre lamentação e aceitação.",
+          "listen": "Acompanhe a mudança de atitude diante do dinheiro perdido.",
+          "de": "Fünfzig Taler bares Geld\nTrockner Weise zu verschmausen,\nIst ein Ding, das harte fällt,\nWenn sie uns die Haare zausen,\nDoch was fort ist, bleibt wohl fort,\nKann man doch am andern Ort\nAlles doppelt wieder sparen;\nLasst die fünfzig Taler fahren!",
+          "pt": "Consumir cinquenta táleres em dinheiro vivo\nassim, sem proveito,\né coisa que custa muito,\nquando nos puxam os cabelos;\nmas o que se foi, foi-se,\ne em outro lugar ainda se pode\neconomizar tudo em dobro;\ndeixai ir os cinquenta táleres!",
+          "en": "To squander fifty thalers in ready money\nin such a profitless way\nis a thing that comes hard\nwhen they pull our hair;\nyet what is gone is gone,\nand elsewhere one may still\nsave everything twice over;\nlet the fifty thalers go!"
+        },
+        {
+          "title": "Im Ernst ein Wort!",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "Mieke anuncia uma homenagem mais séria, preparando uma mudança de estilo em relação às cenas anteriores.",
+          "listen": "Observe o contraste entre a menção à taverna e o convite ao canto.",
+          "de": "Im Ernst ein Wort!\nNoch eh ich dort\nAn unsre Schenke\nUnd an den Tanz gedenke,\nSo sollst du erst der Obrigkeit zu Ehren\nEin neues Liedchen von mir hören.",
+          "pt": "Uma palavra a sério!\nAntes mesmo de pensar\nem nossa taverna\ne na dança,\nhás de ouvir primeiro de mim, em honra da autoridade,\numa nova cançãozinha.",
+          "en": "A word in earnest!\nEven before I think\nof our tavern\nand of the dance,\nyou shall first hear from me, in honour of the authorities,\na little new song."
+        },
+        {
+          "title": "Klein-Zschocher müsse",
+          "form": "Ária",
+          "voices": "Soprano, flauta transversal, cordas e contínuo",
+          "analysis": "A escrita refinada oferece uma homenagem à aldeia, em contraste com o tom rústico dos movimentos anteriores.",
+          "listen": "Escute a delicadeza da flauta e a linha vocal mais extensa.",
+          "de": "Klein-Zschocher müsse\nSo zart und süße\nWie lauter Mandelkerne sein.\nIn unsere Gemeine\nZieh heute ganz alleine\nDer Überfluss des Segens ein.",
+          "pt": "Que Klein-Zschocher\nseja tão delicada e doce\ncomo puras amêndoas.\nQue em nossa comunidade\nentre hoje, inteiramente,\na abundância das bênçãos.",
+          "en": "May Klein-Zschocher\nbe as delicate and sweet\nas pure almond kernels.\nInto our community\nmay there enter today, wholly,\nthe abundance of blessing."
+        },
+        {
+          "title": "Das ist zu klug vor dich",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O camponês critica o estilo urbano do canto de Mieke, instaurando uma discussão cômica sobre gosto musical.",
+          "listen": "Compare esta objeção com o contraste entre Febo e Pã na BWV 201.",
+          "de": "Das ist zu klug vor dich\nUnd nach der Städter Weise;\nWir Bauern singen nicht so leise.\nDas Stückchen, höre nur, das schicket sich vor mich!",
+          "pt": "Isso é sofisticado demais para ti\ne à maneira dos citadinos;\nnós, camponeses, não cantamos tão suavemente.\nEscuta só esta pecinha, que me convém!",
+          "en": "That is too sophisticated for you\nand in the manner of city folk;\nwe peasants do not sing so softly.\nJust listen to this little piece, it suits me!"
+        },
+        {
+          "title": "Es nehme zehntausend Dukaten",
+          "form": "Ária",
+          "voices": "Baixo, trompa e contínuo",
+          "analysis": "A brevidade e a referência exagerada à renda diária produzem uma saudação caricatural.",
+          "listen": "Escute a trompa e a concisão do gesto musical.",
+          "de": "Es nehme zehntausend Dukaten\nDer Kammerherr alle Tag ein!\nEr trink ein gutes Gläschen Wein,\nUnd lass es ihm bekommen sein!",
+          "pt": "Que o camareiro receba\ndez mil ducados todos os dias!\nQue beba um bom copinho de vinho\ne que lhe faça bem!",
+          "en": "May the chamberlain receive\nten thousand ducats every day!\nMay he drink a good little glass of wine\nand may it agree with him!"
+        },
+        {
+          "title": "Das klingt zu liederlich.",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "Mieke considera a canção demasiado vulgar para os convidados e propõe uma melodia antiga.",
+          "listen": "Observe a mudança da crítica musical para o próximo exemplo.",
+          "de": "Das klingt zu liederlich.\nEs sind so hübsche Leute da,\nDie würden ja\nVon Herzen drüber lachen;\nNicht anders, als wenn ich\nDie alte Weise wollte machen:",
+          "pt": "Isso soa demasiado grosseiro.\nHá gente tão distinta aqui,\nque haveria de\nrir disso de coração;\nnão seria diferente se eu\ncantasse a velha melodia:",
+          "en": "That sounds too coarse.\nThere are such fine people here,\nwho would\nlaugh at it heartily;\nno differently than if I\nwere to sing the old tune:"
+        },
+        {
+          "title": "Gib, Schöne,",
+          "form": "Ária",
+          "voices": "Soprano e contínuo",
+          "analysis": "A canção breve deseja descendência à família homenageada e menciona as comunidades vizinhas.",
+          "listen": "Observe a simplicidade da melodia e a organização das rimas.",
+          "de": "Gib, Schöne,\nViel Söhne\nVon artger Gestalt,\nUnd zieh sie fein alt;\nDas wünschet sich Zschocher und Knauthain fein bald!",
+          "pt": "Dá, bela senhora,\nmuitos filhos\nbem constituídos,\ne cria-os até a idade avançada;\nisso desejam Zschocher e Knauthain em breve!",
+          "en": "Grant, lovely lady,\nmany sons\nof fine appearance,\nand raise them to a good old age;\nthis Zschocher and Knauthain wish for soon!"
+        },
+        {
+          "title": "Du hast wohl recht.",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O camponês aceita a necessidade de cantar em estilo urbano; a troca de estilos torna-se parte do enredo.",
+          "listen": "Acompanhe a preparação para a ária seguinte.",
+          "de": "Du hast wohl recht.\nDas Stückchen klingt zu schlecht;\nIch muss mich also zwingen,\nWas Städtisches zu singen.",
+          "pt": "Tens razão.\nA pecinha soa mal demais;\npreciso então me esforçar\npara cantar algo à moda da cidade.",
+          "en": "You are quite right.\nThe little piece sounds too poor;\nI must therefore make myself\nsing something in the city style."
+        },
+        {
+          "title": "Dein Wachstum sei feste und lache vor Lust!",
+          "form": "Ária",
+          "voices": "Baixo, violino solo e contínuo",
+          "analysis": "A música adapta a ária de Pã BWV 201/7. O reaproveitamento é especialmente irônico no contexto de uma discussão entre gosto rural e urbano.",
+          "listen": "Compare a melodia com Zu Tanze, zu Sprunge, da BWV 201.",
+          "de": "Dein Wachstum sei feste und lache vor Lust!\nDeines Herzens Trefflichkeit\nHat dir selbst das Feld bereit',\nAuf dem du blühen musst.",
+          "pt": "Que teu crescimento seja firme e sorria de alegria!\nA excelência de teu coração\npreparou-te por si mesma o campo\nem que hás de florescer.",
+          "en": "May your growth be firm and smile with delight!\nThe excellence of your heart\nhas itself prepared for you the field\nin which you must flourish."
+        },
+        {
+          "title": "Und damit sei es auch genung.",
+          "form": "Recitativo",
+          "voices": "Soprano, baixo e contínuo",
+          "analysis": "As personagens encerram a homenagem e retomam o interesse inicial pela taverna.",
+          "listen": "Escute a rapidez da mudança de assunto.",
+          "de": "Sopran\nUnd damit sei es auch genung.\nBass\nNun müssen wir wohl einen Sprung\nIn unsrer Schenke wagen.\nSopran\nDas heißt, du willst nur das noch sagen:",
+          "pt": "Mieke: E com isso seja suficiente.\nCamponês: Agora precisamos dar um salto\naté nossa taverna.\nMieke: Quer dizer que só queres ainda dizer isto:",
+          "en": "Mieke: And let that be enough.\nPeasant: Now we must surely venture a leap\ninto our tavern.\nMieke: That means you only want to add this:"
+        },
+        {
+          "title": "Und dass ihr's alle wisst,",
+          "form": "Ária",
+          "voices": "Soprano e contínuo",
+          "analysis": "O convite à bebida é apresentado em tom de brincadeira, retomando a sociabilidade da festa.",
+          "listen": "Observe a alternância entre mão direita e esquerda, que encerra o texto com humor.",
+          "de": "Und dass ihr's alle wisst,\nEs ist nunmehr die Frist\nZu trinken.\nWer durstig ist, mag winken.\nVersagt's die rechte Hand,\nSo dreht euch unverwandt\nZur linken!",
+          "pt": "E para que todos saibam,\nagora chegou a hora\nde beber.\nQuem tiver sede, faça sinal.\nSe a mão direita falhar,\nvoltai-vos sem demora\npara a esquerda!",
+          "en": "And so that you all know,\nnow the time has come\nto drink.\nWhoever is thirsty may signal.\nIf the right hand fails,\nturn without delay\nto the left!"
+        },
+        {
+          "title": "Mein Schatz, erraten!",
+          "form": "Recitativo",
+          "voices": "Baixo, soprano e contínuo",
+          "analysis": "Os dois personagens partem e convidam o senhor Ludwig e o fiscal dos tributos a participar da festa.",
+          "listen": "Distinga o convite final e a transição para o dueto.",
+          "de": "Bass\nMein Schatz, erraten!\nSopran\nUnd weil wir nun\nDahier nichts mehr zu tun,\nSo wollen wir auch Schritt vor Schritt\nIn unsre alte Schenke waten.\nBass\nEi! hol mich der und dieser,\nHerr Ludwig und der Steur-Reviser\nMuss heute mit.",
+          "pt": "Camponês: Meu amor, adivinhaste!\nMieke: E como agora\nnada mais temos a fazer aqui,\niremos também passo a passo\naté nossa velha taverna.\nCamponês: Ora, que me leve o diabo,\no senhor Ludwig e o fiscal dos impostos\ntêm de vir hoje conosco.",
+          "en": "Peasant: My treasure, you guessed it!\nMieke: And since now\nwe have nothing more to do here,\nwe shall also wade step by step\ninto our old tavern.\nPeasant: Why, devil take me,\nMr Ludwig and the tax inspector\nmust come along today."
+        },
+        {
+          "title": "Wir gehn nun, wo der Dudelsack",
+          "form": "Dueto final",
+          "voices": "Soprano, baixo, cordas e contínuo",
+          "analysis": "A imagem sonora da gaita de foles reúne a festa popular aos votos dirigidos à família Dieskau. O caráter dançante fecha a obra.",
+          "listen": "Observe a retomada do ambiente da abertura e a aclamação conjunta.",
+          "de": "Wir gehn nun, wo der Dudelsack\nIn unsrer Schenke brummt;\nUnd rufen dabei fröhlich aus:\nEs lebe Dieskau und sein Haus,\nIhm sei beschert,\nWas er begehrt,\nUnd was er sich selbst wünschen mag!",
+          "pt": "Vamos agora aonde a gaita de foles\nressoa em nossa taverna;\ne ali clamamos alegremente:\nviva Dieskau e sua casa,\nseja-lhe concedido\nquanto deseja\ne quanto ele próprio possa almejar!",
+          "en": "We go now where the bagpipe\nhums in our tavern;\nand there we call out joyfully:\nlong live Dieskau and his house,\nmay he be granted\nwhat he desires\nand whatever he himself may wish!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Discografia de interpretações integrais",
+          "description": "Referências de gravações; seleção de link individual e reprodução pendentes.",
+          "url": "https://www.bach-cantatas.com/BWV212.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/212.html"
+        },
+        {
+          "title": "Bach Cantatas Website — contexto e discografia",
+          "url": "https://www.bach-cantatas.com/BWV212.htm"
+        },
+        {
+          "title": "Bach Digital — catálogo de fontes",
+          "url": "https://www.bach-digital.de/"
+        }
+      ]
+    }
+  }
+]
