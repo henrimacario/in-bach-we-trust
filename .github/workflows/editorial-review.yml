@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/editorial-review.yml'
       - 'stage_libretti.py'
+      - 'stage_bischof.py'
       - 'complete_pending.py'
       - 'complete_bwv147.py'
       - 'data/research/**'
@@ -21,10 +22,24 @@ jobs:
         id: stage
         continue-on-error: true
         run: python3 stage_libretti.py --ids 80 147 201 205 206 207 208 211 212 213 --limit 10 --output editorial-staging
+      - name: Buscar alternativa histórica
+        id: bischof
+        continue-on-error: true
+        run: python3 stage_bischof.py --output editorial-staging/bischof
       - name: Preparar fichas para revisão humana
         id: review
         continue-on-error: true
         run: python3 complete_pending.py --candidates editorial-staging
+      - name: Exportar fichas candidatas para revisão
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          for p in Path("editorial-staging/review").glob("review-bwv*.json"):
+              data = json.loads(p.read_text(encoding="utf-8"))
+              print("REVIEW_JSON " + json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+          PY
       - name: Relatório de pesquisa
         if: always()
         run: |
