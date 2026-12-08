@@ -226,9 +226,9 @@
       ],
       "recordings": [
         {
-          "performer": "René Jacobs — gravação de referência",
-          "url": "https://www.youtube.com/watch?v=0WQ2BlwjTcI",
-          "description": "Referência de escuta localizada pelo título e número BWV; reprodução incorporada ainda não testada."
+          "performer": "René Jacobs — RIAS-Kammerchor e Akademie für Alte Musik Berlin",
+          "description": "Gravação de setembro de 1995, Berlim, harmonia mundi, 15 faixas. Página de gravação no Apple Music Classical; acesso integral pode exigir assinatura.",
+          "url": "https://classical.music.apple.com/pt/recording/johann-sebastian-bach-1685-pp1100-877555939"
         },
         {
           "performer": "Discografia de interpretações integrais",
@@ -248,6 +248,10 @@
         {
           "title": "Bach Digital — catálogo de fontes",
           "url": "https://www.bach-digital.de/"
+        },
+        {
+          "title": "Bach Cantatas Website — discografia",
+          "url": "https://bach-cantatas.com/BWV201.htm"
         }
       ]
     }
