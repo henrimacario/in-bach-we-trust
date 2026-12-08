@@ -255,6 +255,15 @@ with sync_playwright() as p:
         page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
         expect(page.locator("#weeklyContent .weekly-card")).to_be_visible()
     print("Cantata da Semana: seleção determinística, mudança semanal, notas históricas, links e layout aprovados.",flush=True)
+    # Concertos novos: verificação da ligação entre ficha, sala e fonte oficial.
+    for bwv, video in [[71,"6LdC03ikkNI"],[191,"Zkx1vgl7RbU"],[194,"rN_6VqK-6hc"],[196,"YNjAHgMMsFs"],[197,"zk7TpLLIa5A"],[198,"DTPRzSV-zZg"],[203,"wWTbcp2ApCY"],[204,"ib6S_95S2q4"],[207,"xVGlNAkyZkc"],[208,"DKPUl1GdtTo"],[210,"Lg2Sv_D6-Q4"],[212,"KGMZaPYm-T4"],[213,"KEDllNTTQac"]]:
+        page.goto(BASE + f"#listen/{bwv}", wait_until="domcontentloaded")
+        expect(page.locator(f"#listenBody a[href*='{video}']").first).to_be_visible()
+        expect(page.locator("#listenBody [data-video-choice]").first).to_be_visible()
+        expect(page.locator("#listenBody iframe")).to_have_count(0)
+        page.goto(BASE + f"#bwv/{bwv}/recordings", wait_until="domcontentloaded")
+        expect(page.locator("#tabContent [data-video-choice]").first).to_be_visible()
+    print("13 novos concertos: ligação ficha/escuta/fonte original aprovada; reprodução externa não certificada.",flush=True)
     # Sala de audição: acervo inteiro, fontes externas e filtro de player.
     page.goto(BASE + "#listen/140", wait_until="domcontentloaded")
     queue = page.locator(".room-queue")
