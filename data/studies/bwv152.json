@@ -124,6 +124,11 @@
       ],
       "recordings": [
         {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência específica localizada na página da instituição ou em vídeo da fundação; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-152-tritt-auf-die-glaubensbahn-2/"
+        },
+        {
           "performer": "Nikolaus Harnoncourt — Concentus Musicus Wien",
           "description": "Gravação de 1985 documentada na discografia; referência bibliográfica, sem reprodução incorporada confirmada.",
           "url": "https://bach-cantatas.com/BWV152.htm"
