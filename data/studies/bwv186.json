@@ -182,9 +182,9 @@
       ],
       "recordings": [
         {
-          "performer": "Nikolaus Harnoncourt — Concentus Musicus Wien",
-          "url": "https://www.youtube.com/watch?v=B5ojx3yr42I",
-          "description": "Referência de escuta localizada pelo título e número BWV; reprodução incorporada ainda não testada."
+          "performer": "Nikolaus Harnoncourt — Concentus Musicus Wien e Tölzer Knabenchor",
+          "description": "Gravação de 1986–1987, Viena, catalogada pela Teldec. Página de gravação no Apple Music Classical; acesso integral pode exigir assinatura.",
+          "url": "https://classical.music.apple.com/ie/recording/johann-sebastian-bach-1685-pp853-451013239"
         },
         {
           "performer": "Monteverdi Choir / English Baroque Soloists — John Eliot Gardiner",
@@ -213,6 +213,10 @@
         {
           "title": "Bach Database — versões de Weimar e Leipzig",
           "url": "https://bachdatabase.com/bwv/186"
+        },
+        {
+          "title": "Bach Cantatas Website — discografia",
+          "url": "https://www.bach-cantatas.com/BWV186.htm"
         }
       ]
     }
