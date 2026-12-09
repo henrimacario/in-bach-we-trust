@@ -95,8 +95,17 @@
         {
           "title": "IMSLP — partitura",
           "url": "https://imslp.org/wiki/Bekennen_will_ich_seinen_Namen%2C_BWV_200_%28Bach%2C_Johann_Sebastian%29"
+        },
+        {
+          "title": "James Hall · Academy of Ancient Music — referência da execução",
+          "url": "https://www.youtube.com/watch?v=eN3ka3A5jPI"
         }
       ]
-    }
+    },
+    "video": [
+      "eN3ka3A5jPI",
+      "James Hall · Academy of Ancient Music"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=eN3ka3A5jPI"
   }
 ]

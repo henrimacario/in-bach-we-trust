@@ -286,6 +286,11 @@
           "performer": "English Baroque Soloists · movimento 5",
           "description": "Monteverdi Choir e English Baroque Soloists, direção de John Eliot Gardiner. Faixa 5 de 5, Es ist das Heil und selig Licht. Link do canal de artista English Baroque Soloists - Topic.",
           "url": "https://www.youtube.com/watch?v=LVh4ovelWDE"
+        },
+        {
+          "performer": "Netherlands Bach Society · Shunske Sato",
+          "description": "Execução institucional com os cinco movimentos documentados, sob direção de Shunske Sato; reprodução incorporada a testar.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-83"
         }
       ],
       "sources": [
@@ -308,9 +313,18 @@
         {
           "title": "Bach 333, disco 15 — índice discográfico dos movimentos e intérpretes",
           "url": "https://github.com/ICMD/tonal-disc-catalog-en/blob/75911b3e63c9c63842b49c0166f0fce45317cabb/discs/6f/22/4c60c7732589988ccb6cafbd2071.tmd"
+        },
+        {
+          "title": "Netherlands Bach Society · Shunske Sato — referência da execução",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-83"
         }
       ]
-    }
+    },
+    "video": [
+      "Rkj2IWR8C3A",
+      "Netherlands Bach Society · Shunske Sato"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=Rkj2IWR8C3A"
   },
   {
     "id": 125,

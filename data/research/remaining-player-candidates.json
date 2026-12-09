@@ -84,5 +84,60 @@
     193,
     201
   ],
-  "pending": "Revisar os 42 pares de diferenças menores, traduções PT/EN, reprodução externa e publicar beta apenas depois de validar o novo snapshot."
+  "pending": "Revisar os 42 pares de diferenças menores, traduções PT/EN, reprodução externa e publicar beta apenas depois de validar o novo snapshot.",
+  "integrated_lot_66": [
+    {
+      "id": 83,
+      "video": "Rkj2IWR8C3A",
+      "performer": "Netherlands Bach Society · Shunske Sato",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-83",
+      "description": "Execução institucional com os cinco movimentos documentados, sob direção de Shunske Sato; reprodução incorporada a testar."
+    },
+    {
+      "id": 124,
+      "video": "t3RefsT_-Yo",
+      "performer": "Gli Angeli Genève",
+      "source": "https://bach-chorale-cantatas.com/videos/39-meinen-jesum-las-ich-nicht-bwv-124/",
+      "description": "Vídeo com partitura e os seis movimentos documentados no projeto oficial; gravação de 7/11/2022; reprodução incorporada a testar."
+    },
+    {
+      "id": 200,
+      "video": "eN3ka3A5jPI",
+      "performer": "James Hall · Academy of Ancient Music",
+      "source": "https://www.youtube.com/watch?v=eN3ka3A5jPI",
+      "description": "Ária preservada, interpretada por James Hall com Academy of Ancient Music; adaptação de Stölzel, não uma cantata integral recuperada; reprodução incorporada a testar."
+    }
+  ],
+  "remaining_without_player": [
+    43,
+    113,
+    125,
+    143,
+    179,
+    186,
+    193,
+    201
+  ],
+  "additional_findings": [
+    {
+      "id": 113,
+      "source": "https://bach-chorale-cantatas.com/videos/13-herr-jesu-christ-du-hochstes-gut-bwv-113/",
+      "note": "Oito movimentos e créditos confirmados; sem ID de vídeo verificável nesta consulta."
+    },
+    {
+      "id": 125,
+      "source": "https://bachipedia.org/werke/bwv-125-mit-fried-und-freud-ich-fahr-dahin/",
+      "note": "Concerto completo documentado (15/02/2008); ID candidato não confirmado."
+    },
+    {
+      "id": 179,
+      "source": "https://bachipedia.org/werke/bwv-179-siehe-zu-dass-deine-gottesfurcht-nicht-heuchelei-sei/",
+      "note": "Concerto de 25/09/2026; página informa vídeo ainda a publicar."
+    },
+    {
+      "id": 43,
+      "source": "https://bachipedia.org/werke/gott-faehret-auf-mit-jauchzen/",
+      "note": "Página institucional localizada; confirmar identificação do vídeo integral."
+    }
+  ]
 }

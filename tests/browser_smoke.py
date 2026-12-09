@@ -267,13 +267,22 @@ with sync_playwright() as p:
     # Lote institucional: testar todos os vínculos selecionados sem disparar 115 players externos.
     manifest = json.loads((ROOT / "data/research/institutional-concerts-selection.json").read_text(encoding="utf-8"))
     assert manifest["works"] == 113 and len(manifest["selected"]) == 115
-    assert page.evaluate("W.filter(w=>canListen(w.id)).length") == 196
+    assert page.evaluate("W.filter(w=>canListen(w.id)).length") == 199
     for entry in manifest["selected"]:
         bwv, video = entry["id"], entry["video"]
         page.goto(BASE + f"#listen/{bwv}", wait_until="domcontentloaded")
         expect(page.locator(f"#listenBody a[href*='{video}']").first).to_be_visible()
         expect(page.locator("#listenBody iframe")).to_have_count(0)
     print("115 concertos institucionais de 113 obras: links e sala de audição verificados; reprodução externa não certificada.",flush=True)
+    # Lote 66: fontes institucionais e fragmento preservado BWV 200.
+    for bwv, video in [[83,"Rkj2IWR8C3A"],[124,"t3RefsT_-Yo"],[200,"eN3ka3A5jPI"]]:
+        page.goto(BASE + f"#listen/{bwv}", wait_until="domcontentloaded")
+        expect(page.locator(f"#listenBody a[href*='{video}']").first).to_be_visible()
+        expect(page.locator("#listenBody [data-video-choice]").first).to_be_visible()
+        expect(page.locator("#listenBody iframe")).to_have_count(0)
+        page.goto(BASE + f"#bwv/{bwv}/recordings", wait_until="domcontentloaded")
+        expect(page.locator("#tabContent [data-video-choice]").first).to_be_visible()
+    print("Lote 66: três novos vínculos verificados; playback externo não certificado.", flush=True)
     # Sala de audição: acervo inteiro, fontes externas e filtro de player.
     page.goto(BASE + "#listen/140", wait_until="domcontentloaded")
     queue = page.locator(".room-queue")
