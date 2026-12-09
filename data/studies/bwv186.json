@@ -195,6 +195,11 @@
           "performer": "Gaechinger Cantorey — Hans-Christoph Rademann",
           "description": "Registro oficial do concerto de 08/07/2023; reprodução integral online ainda não confirmada.",
           "url": "https://www.bachakademie.de/de/mediathek/vision-bach/vision-bach-n-03-die-welt-als-grosse-wuestenei.html"
+        },
+        {
+          "performer": "Bach Santiago · Instituto de Música UC",
+          "url": "https://www.youtube.com/watch?v=sJBvr0p0An0",
+          "description": "Concerto Bach Santiago 43 de 04/08/2024, com BWV 101 e 186. Fonte em vídeo com programa documentado; contém duas obras, não apenas a BWV 186. A posição exata de início da BWV 186 e a reprodução ainda precisam ser verificadas."
         }
       ],
       "sources": [
@@ -217,6 +222,10 @@
         {
           "title": "Bach Cantatas Website — discografia",
           "url": "https://www.bach-cantatas.com/BWV186.htm"
+        },
+        {
+          "title": "Bach Santiago · Instituto de Música UC — referência de gravação",
+          "url": "https://www.youtube.com/watch?v=sJBvr0p0An0"
         }
       ]
     }

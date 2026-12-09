@@ -177,5 +177,41 @@
       "source": "https://www.bach-cantatas.com/BWV186.htm",
       "note": "Bach Santiago, 04/08/2024, concerto inclui BWV 101 e 186; verificar segmento e fonte independente antes de incorporar."
     }
-  ]
+  ],
+  "lot_69": {
+    "date": "2026-12-09",
+    "scope": "Triagem das quatro pendências; sem novos players. Distinguir identificação discográfica, origem da publicação e reprodução.",
+    "findings": [
+      {
+        "id": 143,
+        "source": "https://bach-cantatas.com/BWV143.htm",
+        "candidate": "Salamon Kamp / Lutherania, 04/01/2026, 14:06",
+        "note": "Concerto documentado; link direto institucional ainda não recuperado. Vídeo IAkxGNY1hI8 identifica a gravação Leonhardt e sete movimentos, mas é publicado por MusicArt61, terceiro sem autorização comprovada; não incorporar."
+      },
+      {
+        "id": 179,
+        "source": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-58/",
+        "candidate": "Bach Santiago, registro de 2023; programa 58",
+        "note": "Fonte universitária específica localizada e acrescentada; candidato Gardiner hP5zWviUyjM não verificável diretamente nesta consulta, não incorporar."
+      },
+      {
+        "id": 186,
+        "source": "https://www.youtube.com/watch?v=sJBvr0p0An0",
+        "candidate": "Bach Santiago 43, 04/08/2024, 66:24 segundo BCW",
+        "note": "Fonte com duas cantatas; acrescentada como referência de concerto, sem promover player até conferir início e identidade do segmento."
+      },
+      {
+        "id": 193,
+        "source": "https://www.challengerecords.com/products/1166022848133/complete-bach-cantatas-vol-19",
+        "candidate": "Ton Koopman, reconstrução",
+        "note": "Gravadora confirma edição; vídeo PyqzO3gT_n8 atribuído a Koopman em índice secundário, origem e autorização não confirmadas; não incorporar."
+      }
+    ],
+    "remaining": [
+      143,
+      179,
+      186,
+      193
+    ]
+  }
 }

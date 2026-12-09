@@ -144,6 +144,11 @@
           "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
           "description": "Registro de concerto de 25/09/2026; a página informa que os vídeos ainda serão publicados.",
           "url": "https://bachipedia.org/en/werke/bwv-179-siehe-zu-dass-deine-gottesfurcht-nicht-heuchelei-sei/"
+        },
+        {
+          "performer": "Bach Santiago · Radio Beethoven UC",
+          "url": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-58/",
+          "description": "Programa 58 de 31/08/2025, com gravação de 2023. Página da emissora universitária com audição comentada e créditos; reprodução externa ainda não testada."
         }
       ],
       "sources": [
@@ -166,6 +171,10 @@
         {
           "title": "Bach Cantatas Website — relação entre cantatas e missas",
           "url": "https://www.bach-cantatas.com/Books/B0226-2.htm"
+        },
+        {
+          "title": "Bach Santiago · Radio Beethoven UC — referência de gravação",
+          "url": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-58/"
         }
       ]
     }

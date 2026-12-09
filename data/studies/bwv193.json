@@ -164,6 +164,11 @@
           "performer": "Ton Koopman — Amsterdam Baroque Orchestra & Choir",
           "description": "Gravação Challenge Classics (2007), sete faixas, incluindo recitativo em reconstrução. Serviço de streaming, acesso integral pode exigir assinatura.",
           "url": "https://classical.music.apple.com/br/recording/johann-sebastian-bach-1685-pp860-218661294?l=en"
+        },
+        {
+          "performer": "Ton Koopman · Amsterdam Baroque Orchestra & Choir",
+          "url": "https://www.challengerecords.com/products/1166022848133/complete-bach-cantatas-vol-19",
+          "description": "Catálogo oficial da gravadora, volume 19. Reconstrução de Ton Koopman, pois partes da obra original não sobreviveram. Referência discográfica; não constitui promessa de audição integral gratuita."
         }
       ],
       "sources": [
@@ -182,6 +187,10 @@
         {
           "title": "Bach Cantatas Website — discografia das reconstruções",
           "url": "https://www.bach-cantatas.com/BWV193.htm"
+        },
+        {
+          "title": "Ton Koopman · Amsterdam Baroque Orchestra & Choir — referência de gravação",
+          "url": "https://www.challengerecords.com/products/1166022848133/complete-bach-cantatas-vol-19"
         }
       ]
     }
