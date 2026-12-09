@@ -469,6 +469,11 @@
           "performer": "English Baroque Soloists · movimento 6",
           "description": "Monteverdi Choir e English Baroque Soloists, direção de John Eliot Gardiner. Faixa 6 de 6, Er ist das Heil und selge Licht. Link do canal de artista English Baroque Soloists - Topic.",
           "url": "https://www.youtube.com/watch?v=NRj7IzvdIkI"
+        },
+        {
+          "performer": "J. S. Bach-Stiftung · Rudolf Lutz",
+          "description": "Vídeo de concerto identificado no índice discográfico Which Bach Cantata (22/10/2018), complementado pela ficha institucional Bachipedia. Metadados e reprodução incorporada a testar.",
+          "url": "https://whichbachcantata.be/de/bwv/125"
         }
       ],
       "sources": [
@@ -495,8 +500,17 @@
         {
           "title": "Bach 333, disco 28 — índice discográfico dos movimentos e intérpretes",
           "url": "https://github.com/ICMD/tonal-disc-catalog-en/blob/75911b3e63c9c63842b49c0166f0fce45317cabb/discs/25/28/310eedc62a5b062cc55ed33005f7.tmd"
+        },
+        {
+          "title": "J. S. Bach-Stiftung · Rudolf Lutz — fonte de gravação",
+          "url": "https://whichbachcantata.be/de/bwv/125"
         }
       ]
-    }
+    },
+    "video": [
+      "kG_1fbzSZdQ",
+      "J. S. Bach-Stiftung · Rudolf Lutz"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=kG_1fbzSZdQ"
   }
 ]

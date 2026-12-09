@@ -234,6 +234,11 @@
           "performer": "Discografia de interpretações integrais",
           "description": "Referências de gravações; seleção e reprodução individual ainda pendentes.",
           "url": "https://www.bach-cantatas.com/BWV201.htm"
+        },
+        {
+          "performer": "Kay Johannsen · Stuttgarter Kantorei e Stiftsbarock Stuttgart",
+          "description": "Publicação no canal oficial do regente, concerto Bach:vokal de 24/10/2014, Stiftskirche Stuttgart, duração anunciada 55:17. Reprodução incorporada a testar.",
+          "url": "https://www.youtube.com/watch?v=ORxbBLry6dE"
         }
       ],
       "sources": [
@@ -252,8 +257,17 @@
         {
           "title": "Bach Cantatas Website — discografia",
           "url": "https://bach-cantatas.com/BWV201.htm"
+        },
+        {
+          "title": "Kay Johannsen · Stuttgarter Kantorei e Stiftsbarock Stuttgart — fonte de gravação",
+          "url": "https://www.youtube.com/watch?v=ORxbBLry6dE"
         }
       ]
-    }
+    },
+    "video": [
+      "ORxbBLry6dE",
+      "Kay Johannsen · Stuttgarter Kantorei e Stiftsbarock Stuttgart"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=ORxbBLry6dE"
   }
 ]

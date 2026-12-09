@@ -177,6 +177,11 @@
           "performer": "J. S. Bach-Stiftung",
           "description": "Concerto e contextualização na página oficial, incluindo informação sobre a versão alternativa da ária de baixo; reprodução incorporada não testada.",
           "url": "https://bachipedia.org/werke/gott-faehret-auf-mit-jauchzen/"
+        },
+        {
+          "performer": "Solomon’s Knot · Jonathan Sells",
+          "description": "Registro do concerto de 19/06/2026 em Nuremberg, por BR-Klassik. Vídeo dedicado à BWV 43; reprodução e integralidade a testar.",
+          "url": "https://www.br.de/fernsehen/ard-alpha/programmkalender/ausstrahlung-4116422.html"
         }
       ],
       "sources": [
@@ -187,8 +192,17 @@
         {
           "title": "Bachipedia — concerto e contexto",
           "url": "https://bachipedia.org/werke/gott-faehret-auf-mit-jauchzen/"
+        },
+        {
+          "title": "Solomon’s Knot · Jonathan Sells — fonte de gravação",
+          "url": "https://www.br.de/fernsehen/ard-alpha/programmkalender/ausstrahlung-4116422.html"
         }
       ]
-    }
+    },
+    "video": [
+      "NDOLaMd3bPM",
+      "Solomon’s Knot · Jonathan Sells"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=NDOLaMd3bPM"
   }
 ]

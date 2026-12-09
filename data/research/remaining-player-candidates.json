@@ -84,7 +84,7 @@
     193,
     201
   ],
-  "pending": "Revisar os 42 pares de diferenças menores, traduções PT/EN, reprodução externa e publicar beta apenas depois de validar o novo snapshot.",
+  "pending": "Auditar os quatro novos vídeos, pesquisar as quatro obras restantes e revisar textos e traduções. A beta anterior está publicada com 199 obras; não equivale a playback certificado.",
   "integrated_lot_66": [
     {
       "id": 83,
@@ -109,14 +109,10 @@
     }
   ],
   "remaining_without_player": [
-    43,
-    113,
-    125,
     143,
     179,
     186,
-    193,
-    201
+    193
   ],
   "additional_findings": [
     {
@@ -138,6 +134,48 @@
       "id": 43,
       "source": "https://bachipedia.org/werke/gott-faehret-auf-mit-jauchzen/",
       "note": "Página institucional localizada; confirmar identificação do vídeo integral."
+    }
+  ],
+  "integrated_lot_68": [
+    {
+      "id": 43,
+      "video": "NDOLaMd3bPM",
+      "performer": "Solomon’s Knot · Jonathan Sells",
+      "source": "https://www.br.de/fernsehen/ard-alpha/programmkalender/ausstrahlung-4116422.html",
+      "description": "Registro do concerto de 19/06/2026 em Nuremberg, por BR-Klassik. Vídeo dedicado à BWV 43; reprodução e integralidade a testar."
+    },
+    {
+      "id": 113,
+      "video": "aUpzGCXw5PQ",
+      "performer": "Gli Angeli Genève",
+      "source": "https://bach-chorale-cantatas.com/videos/13-herr-jesu-christ-du-hochstes-gut-bwv-113/",
+      "description": "Vídeo vinculado na página oficial do projeto, com partitura, oito movimentos e créditos das sessões de 2018 e 2024. Reprodução incorporada a testar."
+    },
+    {
+      "id": 125,
+      "video": "kG_1fbzSZdQ",
+      "performer": "J. S. Bach-Stiftung · Rudolf Lutz",
+      "source": "https://whichbachcantata.be/de/bwv/125",
+      "description": "Vídeo de concerto identificado no índice discográfico Which Bach Cantata (22/10/2018), complementado pela ficha institucional Bachipedia. Metadados e reprodução incorporada a testar."
+    },
+    {
+      "id": 201,
+      "video": "ORxbBLry6dE",
+      "performer": "Kay Johannsen · Stuttgarter Kantorei e Stiftsbarock Stuttgart",
+      "source": "https://www.youtube.com/watch?v=ORxbBLry6dE",
+      "description": "Publicação no canal oficial do regente, concerto Bach:vokal de 24/10/2014, Stiftskirche Stuttgart, duração anunciada 55:17. Reprodução incorporada a testar."
+    }
+  ],
+  "additional_candidates_lot_68": [
+    {
+      "id": 179,
+      "source": "https://bach-cantatas.com/BWV179.htm",
+      "note": "Residentie Bachkoor/Bachorkest sob Rodrigo Lluch, 31/08/2025, 15:20; ID independente ainda não recuperado."
+    },
+    {
+      "id": 186,
+      "source": "https://www.bach-cantatas.com/BWV186.htm",
+      "note": "Bach Santiago, 04/08/2024, concerto inclui BWV 101 e 186; verificar segmento e fonte independente antes de incorporar."
     }
   ]
 }
