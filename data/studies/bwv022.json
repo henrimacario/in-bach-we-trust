@@ -81,9 +81,9 @@
           "voices": "Tenor, baixo, SATB, oboé, cordas e contínuo",
           "analysis": "O tenor narra; o baixo representa Cristo; o coro fugado representa os discípulos.",
           "listen": "Siga as entradas das vozes.",
-          "de": "Jesus nahm zu sich die Zwölfe und sprach:\nSehet, wir gehn hinauf gen Jerusalem, und es wird alles vollendet werden, das geschrieben ist von des Menschen Sohn.\nSie aber vernahmen der keines und wussten nicht, was das gesaget war.",
-          "pt": "Jesus tomou consigo os doze e disse:\nEis que subimos a Jerusalém, e se cumprirá tudo o que está escrito acerca do Filho do Homem.\nEles, porém, nada compreenderam e não sabiam o que fora dito.",
-          "en": "Jesus took the twelve aside and said:\nBehold, we are going up to Jerusalem, and all that is written concerning the Son of Man shall be fulfilled.\nBut they understood none of it and did not know what had been said."
+          "de": "[Tenor] Jesus nahm zu sich die Zwölfe und sprach:\n[Bass] Sehet, wir gehn hinauf gen Jerusalem, und es wird alles vollendet werden, das geschrieben ist von des Menschen Sohn.\n[Chor] Sie aber vernahmen der keines und wussten nicht, was das gesaget war.",
+          "pt": "[Tenor] Jesus tomou consigo os doze e disse:\n[Baixo] Eis que subimos a Jerusalém, e se cumprirá tudo o que está escrito acerca do Filho do Homem.\n[Coro] Eles, porém, nada compreenderam e não sabiam o que fora dito.",
+          "en": "[Tenor] Jesus took the twelve aside and said:\n[Bass] Behold, we are going up to Jerusalem, and all that is written concerning the Son of Man shall be fulfilled.\n[Choir] But they understood none of it and did not know what had been said."
         },
         {
           "title": "Mein Jesu, ziehe mich nach dir",

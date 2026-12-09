@@ -21,8 +21,8 @@
       "id": 22,
       "movement": 1,
       "similarity": 0.9651,
-      "status": "voice_labels_or_presentation",
-      "note": "Diferença de rótulo ou disposição aparente; confirmar vozes, sequência e tradução antes de encerrar."
+      "status": "voice_labels_added_trilingual",
+      "note": "Rótulos das intervenções conferidos no texto histórico Bischof e acrescentados em DE/PT/EN. Texto cantado e traduções preservados integralmente; não certifica a qualidade integral das traduções."
     },
     {
       "id": 21,
@@ -105,15 +105,15 @@
       "id": 57,
       "movement": 4,
       "similarity": 0.9545,
-      "status": "voice_labels_or_presentation",
-      "note": "Diferença de rótulo ou disposição aparente; confirmar vozes, sequência e tradução antes de encerrar."
+      "status": "voice_labels_added_trilingual",
+      "note": "Rótulos das intervenções conferidos no texto histórico Bischof e acrescentados em DE/PT/EN. Texto cantado e traduções preservados integralmente; não certifica a qualidade integral das traduções."
     },
     {
       "id": 57,
       "movement": 6,
       "similarity": 0.9865,
-      "status": "voice_labels_or_presentation",
-      "note": "Diferença de rótulo ou disposição aparente; confirmar vozes, sequência e tradução antes de encerrar."
+      "status": "voice_labels_added_trilingual",
+      "note": "Rótulos das intervenções conferidos no texto histórico Bischof e acrescentados em DE/PT/EN. Texto cantado e traduções preservados integralmente; não certifica a qualidade integral das traduções."
     },
     {
       "id": 60,
@@ -287,15 +287,115 @@
       "id": 214,
       "movement": 9,
       "similarity": 0.9542,
-      "status": "voice_labels_or_presentation",
-      "note": "Diferença de rótulo ou disposição aparente; confirmar vozes, sequência e tradução antes de encerrar."
+      "status": "voice_labels_added_trilingual",
+      "note": "Rótulos das intervenções conferidos no texto histórico Bischof e acrescentados em DE/PT/EN. Texto cantado e traduções preservados integralmente; não certifica a qualidade integral das traduções."
     },
     {
       "id": 215,
       "movement": 8,
       "similarity": 0.9857,
-      "status": "voice_labels_or_presentation",
-      "note": "Diferença de rótulo ou disposição aparente; confirmar vozes, sequência e tradução antes de encerrar."
+      "status": "voice_labels_added_trilingual",
+      "note": "Rótulos das intervenções conferidos no texto histórico Bischof e acrescentados em DE/PT/EN. Texto cantado e traduções preservados integralmente; não certifica a qualidade integral das traduções."
     }
-  ]
+  ],
+  "lot_70": {
+    "date": "2026-12-09",
+    "source_run": 48383999055,
+    "source_job": 148589366072,
+    "baseline": "34c1965f7987a0d8017177de7b8dd35a1e79cdad",
+    "current_comparison": {
+      "movements": 1413,
+      "normalized_match": 1338,
+      "minor_difference": 39,
+      "presentation_match": 5,
+      "review_required": 5,
+      "documented_lacuna": 1,
+      "instrumental_review": 25
+    },
+    "reviewed": [
+      {
+        "id": 22,
+        "movement": 1,
+        "voices": [
+          "T",
+          "B",
+          "C"
+        ],
+        "note": "Rótulos das intervenções conferidos no texto histórico Bischof e acrescentados em DE/PT/EN. Texto cantado e traduções preservados integralmente; não certifica a qualidade integral das traduções."
+      },
+      {
+        "id": 57,
+        "movement": 4,
+        "voices": [
+          "B",
+          "S"
+        ],
+        "note": "Rótulos das intervenções conferidos no texto histórico Bischof e acrescentados em DE/PT/EN. Texto cantado e traduções preservados integralmente; não certifica a qualidade integral das traduções."
+      },
+      {
+        "id": 57,
+        "movement": 6,
+        "voices": [
+          "B",
+          "S"
+        ],
+        "note": "Rótulos das intervenções conferidos no texto histórico Bischof e acrescentados em DE/PT/EN. Texto cantado e traduções preservados integralmente; não certifica a qualidade integral das traduções."
+      },
+      {
+        "id": 214,
+        "movement": 9,
+        "voices": [
+          "T",
+          "S",
+          "A",
+          "C"
+        ],
+        "note": "Rótulos das intervenções conferidos no texto histórico Bischof e acrescentados em DE/PT/EN. Texto cantado e traduções preservados integralmente; não certifica a qualidade integral das traduções."
+      },
+      {
+        "id": 215,
+        "movement": 8,
+        "voices": [
+          "T",
+          "B",
+          "S",
+          "ALL"
+        ],
+        "note": "Rótulos das intervenções conferidos no texto histórico Bischof e acrescentados em DE/PT/EN. Texto cantado e traduções preservados integralmente; não certifica a qualidade integral das traduções."
+      }
+    ],
+    "other_findings": [
+      {
+        "id": 36,
+        "movement": 6,
+        "note": "Gottsgewalt/Gott'sgewalt: grafia e apóstrofo; manter edição."
+      },
+      {
+        "id": 36,
+        "movement": 7,
+        "note": "dabei/darbei: variante lexical histórica sem mudança significativa de sentido; manter até comparação com partitura."
+      },
+      {
+        "id": 40,
+        "movement": 6,
+        "note": "erneur’st/erneurst: apóstrofo e capitalização; manter."
+      },
+      {
+        "id": 40,
+        "movement": 8,
+        "note": "sel’ges/selges: apóstrofo e capitalização; manter."
+      },
+      {
+        "id": 140,
+        "movement": 1,
+        "note": "Wohlauf/Wohl auf: separação gráfica; manter."
+      },
+      {
+        "id": 148,
+        "movement": 6,
+        "note": "Alternative 1/2 versus Version 1/2: duas estrofes alternativas transmitidas como candidatas; não confundir com dois movimentos cantados."
+      }
+    ],
+    "scope": "Conferência de rótulos contra saída da auditoria histórica; não certifica partitura ou tradução. As cinco mudanças conservam o texto integral; as demais variantes não foram alteradas."
+  }
 }

@@ -101,9 +101,9 @@
           "voices": "Baixo e soprano, contínuo",
           "analysis": "O breve diálogo constitui uma virada: Jesus oferece a mão e o coração, e a alma reconhece a possibilidade de superar a aflição.",
           "listen": "Distinga as intervenções das duas personagens.",
-          "de": "Ich reiche dir die Hand\nUnd auch damit das Herze.\nAch! süßes Liebespfand,\nDu kannst die Feinde stürzen\nUnd ihren Grimm verkürzen.",
-          "pt": "Estendo-te a mão\ne com ela também o coração.\nAh! Doce penhor de amor,\npodes derrubar os inimigos\ne abreviar sua fúria.",
-          "en": "I extend my hand to you\nand with it my heart as well.\nAh! Sweet pledge of love,\nyou can overthrow the enemies\nand curtail their fury."
+          "de": "[Bass] Ich reiche dir die Hand\nUnd auch damit das Herze.\n[Sopran] Ach! süßes Liebespfand,\nDu kannst die Feinde stürzen\nUnd ihren Grimm verkürzen.",
+          "pt": "[Baixo] Estendo-te a mão\ne com ela também o coração.\n[Soprano] Ah! Doce penhor de amor,\npodes derrubar os inimigos\ne abreviar sua fúria.",
+          "en": "[Bass] I extend my hand to you\nand with it my heart as well.\n[Soprano] Ah! Sweet pledge of love,\nyou can overthrow the enemies\nand curtail their fury."
         },
         {
           "title": "Ja, ja, ich kann die Feinde schlagen",
@@ -121,9 +121,9 @@
           "voices": "Baixo e soprano, contínuo",
           "analysis": "A promessa de repouso e vida introduz a resposta da alma, que evoca a visão celestial de Estêvão. O libreto reflete a esperança escatológica associada ao dia do mártir, não uma orientação de conduta contemporânea.",
           "listen": "Perceba a mudança de voz após a promessa inicial e a ampliação da súplica.",
-          "de": "In meiner Schoß liegt Ruh und Leben,\nDies will ich dir einst ewig geben.\nAch! Jesu, wär ich schon bei dir,\nAch striche mir\nDer Wind schon über Gruft und Grab,\nSo könnt ich alle Not besiegen.\nWohl denen, die im Sarge liegen\nUnd auf den Schall der Engel hofften!\nAch! Jesu, mache mir doch nur,\nWie Stephano, den Himmel offen!\nMein Herz ist schon bereit,\nZu dir hinaufzusteigen.\nKomm, komm, vergnügte Zeit!\nDu magst mir Gruft und Grab\nUnd meinen Jesum zeigen.",
-          "pt": "Em meu seio há repouso e vida,\nisso te concederei um dia para sempre.\nAh, Jesus, estivesse eu já contigo,\nah, se o vento\njá passasse sobre minha sepultura e túmulo,\nentão poderia superar toda aflição.\nFelizes os que repousam no caixão\ne esperaram o som dos anjos!\nAh, Jesus, abre para mim,\ncomo para Estêvão, o céu!\nMeu coração já está preparado\npara subir até ti.\nVem, vem, tempo feliz!\nPodes mostrar-me a sepultura e o túmulo\ne o meu Jesus.",
-          "en": "In my bosom are rest and life,\nthese I shall one day give you for ever.\nAh, Jesus, were I already with you,\nah, were the wind\nalready passing over my tomb and grave,\nthen I could overcome all distress.\nBlessed are those who lie in the coffin\nand hoped for the sound of angels!\nAh, Jesus, open heaven for me,\nas you did for Stephen!\nMy heart is already prepared\nto rise up to you.\nCome, come, joyful time!\nYou may show me tomb and grave\nand my Jesus."
+          "de": "[Bass] In meiner Schoß liegt Ruh und Leben,\nDies will ich dir einst ewig geben.\n[Sopran] Ach! Jesu, wär ich schon bei dir,\nAch striche mir\nDer Wind schon über Gruft und Grab,\nSo könnt ich alle Not besiegen.\nWohl denen, die im Sarge liegen\nUnd auf den Schall der Engel hofften!\nAch! Jesu, mache mir doch nur,\nWie Stephano, den Himmel offen!\nMein Herz ist schon bereit,\nZu dir hinaufzusteigen.\nKomm, komm, vergnügte Zeit!\nDu magst mir Gruft und Grab\nUnd meinen Jesum zeigen.",
+          "pt": "[Baixo] Em meu seio há repouso e vida,\nisso te concederei um dia para sempre.\n[Soprano] Ah, Jesus, estivesse eu já contigo,\nah, se o vento\njá passasse sobre minha sepultura e túmulo,\nentão poderia superar toda aflição.\nFelizes os que repousam no caixão\ne esperaram o som dos anjos!\nAh, Jesus, abre para mim,\ncomo para Estêvão, o céu!\nMeu coração já está preparado\npara subir até ti.\nVem, vem, tempo feliz!\nPodes mostrar-me a sepultura e o túmulo\ne o meu Jesus.",
+          "en": "[Bass] In my bosom are rest and life,\nthese I shall one day give you for ever.\n[Soprano] Ah, Jesus, were I already with you,\nah, were the wind\nalready passing over my tomb and grave,\nthen I could overcome all distress.\nBlessed are those who lie in the coffin\nand hoped for the sound of angels!\nAh, Jesus, open heaven for me,\nas you did for Stephen!\nMy heart is already prepared\nto rise up to you.\nCome, come, joyful time!\nYou may show me tomb and grave\nand my Jesus."
         },
         {
           "title": "Ich ende behände mein irdisches Leben",
