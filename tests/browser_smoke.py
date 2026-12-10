@@ -114,6 +114,31 @@ with sync_playwright() as p:
     expect(page.locator("iframe[data-bach-video]")).to_have_count(0)
     expect(page.locator("#videoDock")).to_be_hidden()
     print("Escuta contínua: áudio real através das abas; iframe persistente, navegação e fechamento verificados com provedor bloqueado.",flush=True)
+    # Simular os erros documentados pela API, sem gerar reproduções externas.
+    page.evaluate("""() => {
+        window.YT = {PlayerState:{PLAYING:1}, Player:class {
+            constructor(iframe, opts){window.__videoEvents=opts.events;this.iframe=iframe}
+            destroy(){}
+        }};
+    }""")
+    page.goto(BASE + "#listen/140", wait_until="domcontentloaded")
+    page.get_by_role("button", name="Concerto oficial", exact=False).first.click()
+    page.wait_for_function("typeof window.__videoEvents?.onError === 'function'")
+    for code, fragment in [(100,"removido"),(101,"restringiu"),(150,"restringiu"),(153,"identificação"),(5,"HTML5")]:
+        page.evaluate("code => window.__videoEvents.onError({data:code})",code)
+        expect(page.locator("#persistentVideo [role=status]")).to_contain_text(fragment)
+        expect(page.locator("#videoHelp")).to_be_visible()
+        expect(page.locator("#persistentVideo a").filter(has_text="Abra a fonte original")).to_be_visible()
+    page.evaluate("window.__videoEvents.onAutoplayBlocked()")
+    expect(page.locator("#persistentVideo [role=status]")).to_contain_text("início automático")
+    page.evaluate("window.__videoEvents.onStateChange({data:1})")
+    expect(page.locator("#videoHelp")).to_be_hidden()
+    page.evaluate("window.__videoEvents.onError({data:150})")
+    page.locator("#videoHelp button").filter(has_text="Tentar novamente").click()
+    expect(page.locator("#videoDock")).to_be_visible()
+    expect(page.locator("#videoHelp")).to_be_hidden()
+    page.locator("#closeVideo").click()
+    print("Erros 100/101/150/153/5, autoplay, recuperação e tentativa explícita: simulados; reprodução remota não certificada.",flush=True)
     # Percurso editorial Advento/Natal e nova ficha de estudo.
     page.goto(BASE + "#home", wait_until="domcontentloaded")
     expect(page.locator("#seasonalWorks .work")).to_have_count(8)
