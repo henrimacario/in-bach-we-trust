@@ -1,0 +1,391 @@
+{
+  "date": "2026-12-10",
+  "baseline": "72f91303f53b7e2664d3f025f0b42925f7f61a36",
+  "scope": "Segunda leitura interna do alemão e revisão pontual da tradução portuguesa; inglês mantido, não certificação independente.",
+  "works": [
+    {
+      "id": 12,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Diferencia Sorgen, Zagen, Angst e Not."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preserva paralelismo de verbunden e vereint."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Erblassen em sentido figurado de morrer. Schmach em registro devocional."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Coerência com incipit revisado da BWV 144/3."
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Liebste como pessoa amada, não objeto abstrato."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza do contraste com o único médico; leitura sintática a conferir."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "erquicken em registro devocional."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Beginnen como proceder. Expressão idiomática de wie wohl."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preserva o duplo gesto de coroar e presentear."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência sem alterar conjunção do libreto."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Verzagen em sentido de perda de coragem."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da ligação anafórica."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Formulação mais natural da metáfora; manter repetição."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Harmonização do coral de paz com BWV 126/6; grafias alemãs preservadas."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Expressão bíblica idiomática."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza da invocação personificada."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da ideia de alegria inesgotável."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Mit mir em contexto de aliança, não combate contra o fiel."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza do referente de uns Müden."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Nothelfer como agente pessoal."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência de sich vertrauen."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Mietlinge em contexto pastoral, não militar. Rachen preserva imagem do lobo."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza sintática de in guter Hut."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Expressão natural de fasse dich."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Sentido de schwacher Schritt e eilt. Explicita o vocativo Abba sem alterar alemão."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Brust como interioridade devocional."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da metáfora."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Harmonização da estrofe com BWV 85/3; variantes alemãs preservadas."
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza da referência à guarda do pastor. Explicita o local implícito em darauf."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Coerência com vocabulário pastoral."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Sentido de auf ... sich lassen."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza de unverzagt und frisch."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Naturalidade de eben no contexto."
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Expressão idiomática de Meines Bleibens ist nicht hier."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Referente de merke, schaue drauf."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preserva metáfora de gebären."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Imagem retórica preservada; interpretação teológica não definitiva."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Harmonização de laben."
+        },
+        {
+          "number": 8,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Jammertal em registro tradicional."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "BWV 42/2 e 5: referências históricas aos judeus no libreto preservadas; não endossar generalizações antijudaicas.",
+    "BWV 12/1,42/1,146/1 instrumentais, sem tradução cantada.",
+    "BWV 103/3: relação sintática entre as duas primeiras linhas permanece sujeita a conferência.",
+    "BWV 146/6: expressão retórica final requer leitura contextual; não transformar em afirmação doutrinária independente."
+  ]
+}

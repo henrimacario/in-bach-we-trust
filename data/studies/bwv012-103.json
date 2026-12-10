@@ -78,7 +78,7 @@
           "analysis": "Um baixo cromático repetido sustenta as entradas vocais; o episódio central contrasta com o lamento inicial.",
           "listen": "Identifique a descida do baixo antes de acompanhar as vozes.",
           "de": "Weinen, Klagen,\nSorgen, Zagen,\nAngst und Not\nSind der Christen Tränenbrot,\nDie das Zeichen Jesu tragen.",
-          "pt": "Pranto, lamento,\naflição, temor,\nangústia e necessidade\nsão o pão de lágrimas dos cristãos\nque carregam o sinal de Jesus.",
+          "pt": "Pranto, lamento,\npreocupação, desânimo,\nangústia e aflição\nsão o pão de lágrimas dos cristãos\nque carregam o sinal de Jesus.",
           "en": "Weeping, lamenting,\nworrying, trembling,\nanguish and distress\nare the bread of tears of Christians\nwho bear the sign of Jesus."
         },
         {
@@ -98,7 +98,7 @@
           "analysis": "A relação entre cruz e coroa articula sofrimento e recompensa sem apagar o conflito.",
           "listen": "Escute o diálogo do oboé com a voz.",
           "de": "Kreuz und Krone sind verbunden,\nKampf und Kleinod sind vereint.\nChristen haben alle Stunden\nIhre Qual und ihren Feind,\nDoch ihr Trost sind Christi Wunden.",
-          "pt": "Cruz e coroa estão unidas,\nluta e prêmio estão ligados.\nOs cristãos têm a toda hora\nseu tormento e seu inimigo,\nmas seu consolo são as feridas de Cristo.",
+          "pt": "Cruz e coroa estão unidas,\ncombate e prêmio estão unidos.\nOs cristãos têm a toda hora\nseu tormento e seu inimigo,\nmas seu consolo são as feridas de Cristo.",
           "en": "Cross and crown are joined,\nstruggle and prize united.\nChristians have at every hour\ntheir torment and their enemy,\nyet their consolation is Christ's wounds."
         },
         {
@@ -108,7 +108,7 @@
           "analysis": "As figuras imitativas associam a ideia de seguir à relação entre as linhas instrumentais e a voz.",
           "listen": "Observe as entradas sucessivas.",
           "de": "Ich folge Christo nach,\nVon ihm will ich nicht lassen\nIm Wohl und Ungemach,\nIm Leben und Erblassen.\nIch küsse Christi Schmach,\nIch will sein Kreuz umfassen.\nIch folge Christo nach,\nVon ihm will ich nicht lassen.",
-          "pt": "Eu sigo a Cristo,\nnão quero afastar-me dele\nna prosperidade e na adversidade,\nna vida e ao empalidecer na morte.\nBeijo a afronta de Cristo,\nquero abraçar sua cruz.\nEu sigo a Cristo,\nnão quero afastar-me dele.",
+          "pt": "Eu sigo a Cristo,\nnão quero afastar-me dele\nna prosperidade e na adversidade,\nna vida e no momento da morte.\nBeijo o opróbrio de Cristo,\nquero abraçar sua cruz.\nEu sigo a Cristo,\nnão quero afastar-me dele.",
           "en": "I follow Christ,\nI will not leave him\nin prosperity and adversity,\nin life and in the pallor of death.\nI kiss Christ's disgrace,\nI wish to embrace his cross.\nI follow Christ,\nI will not leave him."
         },
         {
@@ -128,7 +128,7 @@
           "analysis": "A estrofe de Rodigast encerra a obra com confiança na providência.",
           "listen": "Compare a resolução do coral com o lamento inicial.",
           "de": "Was Gott tut, das ist wohlgetan\nDabei will ich verbleiben,\nEs mag mich auf die rauhe Bahn\nNot, Tod und Elend treiben,\nSo wird Gott mich\nGanz väterlich\nIn seinen Armen halten:\nDrum lass ich ihn nur walten.",
-          "pt": "O que Deus faz é bem-feito;\nnisso quero permanecer.\nAinda que a aflição, a morte e a miséria\nme lancem por caminho áspero,\nDeus me conservará\ncomo um pai,\nem seus braços;\npor isso deixo que ele governe.",
+          "pt": "O que Deus faz, bem o faz;\nnisso quero permanecer.\nAinda que a aflição, a morte e a miséria\nme lancem por caminho áspero,\nDeus me conservará\ncomo um pai,\nem seus braços;\npor isso deixo que ele governe.",
           "en": "What God does is well done;\nin this I will remain.\nThough distress, death and misery\ndrive me upon the rough path,\nGod will hold me\nwith fatherly care\nin his arms;\ntherefore I let him govern."
         }
       ],
@@ -230,7 +230,7 @@
           "analysis": "A ausência do Salvador é vivida como aflição pessoal.",
           "listen": "Observe as perguntas e a aparente falta de resposta.",
           "de": "Wer sollte nicht in Klagen untergehn,\nWenn uns der Liebste wird entrissen?\nDer Seelen Heil, die Zuflucht kranker Herzen\nAcht nicht auf unsre Schmerzen.",
-          "pt": "Quem não sucumbiria em lamentos\nquando nos é arrancado o mais amado?\nA salvação das almas, o refúgio dos corações enfermos,\nnão atenta para nossas dores.",
+          "pt": "Quem não sucumbiria em lamentos\nquando nos arrebatam aquele que mais amamos?\nA salvação das almas, o refúgio dos corações enfermos,\nnão atenta para nossas dores.",
           "en": "Who would not sink into lamentation\nwhen the dearest one is torn from us?\nThe salvation of souls, the refuge of sick hearts,\npays no heed to our pain."
         },
         {
@@ -240,7 +240,7 @@
           "analysis": "A metáfora da cura transforma a tristeza em oração que termina em esperança.",
           "listen": "Escute o diálogo da voz com o instrumento solista.",
           "de": "Kein Arzt ist außer dir zu finden,\nIch suche durch ganz Gilead;\nWer heilt die Wunden meiner Sünden,\nWeil man hier keinen Balsam hat?\nVerbirgst du dich, so muss ich sterben.\nErbarme dich, ach, höre doch!\nDu suchest ja nicht mein Verderben,\nWohlan, so hofft mein Herze noch.",
-          "pt": "Nenhum médico se encontra além de ti,\nprocuro por toda Gileade;\nquem cura as feridas dos meus pecados,\nse aqui não há bálsamo?\nSe te ocultas, devo morrer.\nTem misericórdia, ah, ouve-me!\nTu não procuras minha perdição;\nassim, meu coração ainda espera.",
+          "pt": "Nenhum médico se encontra além de ti,\nainda que eu procure por toda Gileade;\nquem cura as feridas dos meus pecados,\nse aqui não há bálsamo?\nSe te ocultas, devo morrer.\nTem misericórdia, ah, ouve-me!\nTu não procuras minha perdição;\nassim, meu coração ainda espera.",
           "en": "No physician is to be found apart from you,\nI search throughout Gilead;\nwho heals the wounds of my sins,\nsince there is no balm here?\nIf you hide yourself, I must die.\nHave mercy, ah, hear me!\nYou do not seek my destruction;\ntherefore my heart still hopes."
         },
         {
@@ -250,7 +250,7 @@
           "analysis": "A confiança na palavra de promessa prepara a mudança para a alegria.",
           "listen": "Reconheça o retorno do texto evangélico.",
           "de": "Du wirst mich nach der Angst auch wiederum erquicken;\nSo will ich mich zu deiner Ankunft schicken,\nIch traue dem Verheißungswort,\nDass meine Traurigkeit\nIn Freude soll verkehret werden.",
-          "pt": "Depois da angústia voltarás a revigorar-me;\nassim me prepararei para tua chegada.\nConfio na palavra da promessa,\nde que minha tristeza\nse transformará em alegria.",
+          "pt": "Depois da angústia voltarás a dar-me refrigério;\nassim me prepararei para tua chegada.\nConfio na palavra da promessa,\nde que minha tristeza\nse transformará em alegria.",
           "en": "After anguish you will refresh me again;\nthus I will prepare for your arrival.\nI trust the word of promise\nthat my sorrow\nshall be turned into joy."
         },
         {
@@ -260,7 +260,7 @@
           "analysis": "O caráter festivo assinala a transformação emocional prometida no início.",
           "listen": "Ouça a presença jubilosa do trompete.",
           "de": "Erholet euch, betrübte Sinnen,\nIhr tut euch selber allzu weh.\nLasst von dem traurigen Beginnen,\nEh ich in Tränen untergeh,\nMein Jesus lässt sich wieder sehen,\nO Freude, der nichts gleichen kann!\nWie wohl ist mir dadurch geschehen,\nNimm, nimm mein Herz zum Opfer an!",
-          "pt": "Recobrai-vos, sentidos entristecidos,\ncausais a vós mesmos demasiada dor.\nAbandonai esse triste intento,\nantes que eu sucumba em lágrimas;\nmeu Jesus torna a mostrar-se,\nó alegria sem igual!\nQue bem isso me trouxe!\nRecebe, recebe meu coração como oferta!",
+          "pt": "Recobrai-vos, sentidos entristecidos,\ncausais a vós mesmos demasiada dor.\nAbandonai esse proceder entristecido,\nantes que eu sucumba em lágrimas;\nmeu Jesus torna a mostrar-se,\nó alegria sem igual!\nQuão feliz me tornou isso!\nRecebe, recebe meu coração como oferta!",
           "en": "Recover, sorrowful senses,\nyou cause yourselves too much pain.\nAbandon this sad undertaking\nbefore I drown in tears;\nmy Jesus appears again,\nO joy that nothing can equal!\nWhat good has come to me thereby!\nAccept, accept my heart as an offering!"
         },
         {
@@ -270,7 +270,7 @@
           "analysis": "A estrofe de Gerhardt encerra a obra como palavra de consolo.",
           "listen": "Observe como o coral responde ao texto do primeiro movimento.",
           "de": "Ich hab dich einen Augenblick,\nO liebes Kind, verlassen;\nSieh aber, sieh, mit großem Glück\nUnd Trost ohn alle Maßen\nWill ich dir schon die Freudenkron\nAufsetzen und verehren;\nDein kurzes Leid soll sich in Freud\nUnd ewig Wohl verkehren.",
-          "pt": "Eu te deixei por um instante,\nó filho amado;\nmas vê, vê, com grande felicidade\ne consolo sem medida\nquero colocar sobre ti a coroa da alegria\ne presenteá-la a ti;\nteu breve sofrimento se converterá em alegria\ne eterna felicidade.",
+          "pt": "Eu te deixei por um instante,\nó filho amado;\nmas vê, vê, com grande felicidade\ne consolo sem medida\nquero cingir-te com a coroa da alegria\ne oferecê-la a ti;\nteu breve sofrimento se converterá em alegria\ne eterna felicidade.",
           "en": "I left you for a moment,\nO beloved child;\nbut see, see, with great happiness\nand comfort beyond all measure\nI will place the crown of joy upon you\nand bestow it on you;\nyour brief suffering shall turn into joy\nand eternal well-being."
         }
       ],
