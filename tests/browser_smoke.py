@@ -124,11 +124,14 @@ with sync_playwright() as p:
     page.goto(BASE + "#listen/140", wait_until="domcontentloaded")
     page.get_by_role("button", name="Concerto oficial", exact=False).first.click()
     page.wait_for_function("typeof window.__videoEvents?.onError === 'function'")
-    for code, fragment in [(100,"removido"),(101,"restringiu"),(150,"restringiu"),(153,"identificação"),(5,"HTML5")]:
+    for code, fragment in [(100,"removido"),(101,"restrição"),(150,"restrição"),(153,"identificação"),(5,"HTML5")]:
         page.evaluate("code => window.__videoEvents.onError({data:code})",code)
         expect(page.locator("#persistentVideo [role=status]")).to_contain_text(fragment)
         expect(page.locator("#videoHelp")).to_be_visible()
         expect(page.locator("#persistentVideo a").filter(has_text="Abra a fonte original")).to_be_visible()
+    expect(page.locator('#videoHelp [data-institutional-source][href*="bachvereniging.nl"]').first).to_be_visible()
+    expect(page.locator('#videoHelp [data-institutional-source][href*="bachipedia.org"]').first).to_have_attribute("target", "_blank")
+    assert page.evaluate("institutionalVideoSources(140).every(r=>!r.url.includes('spotify')&&!r.url.includes('apple.com'))")
     page.locator("#videoHelp button").filter(has_text="Copiar diagnóstico").click()
     expect(page.locator("#videoDiagnosticText")).to_be_visible()
     diagnostic_text = page.locator("#videoDiagnosticText").input_value()
