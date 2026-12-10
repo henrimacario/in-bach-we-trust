@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-10",
+  "commit": "7922d60a4374988fd4873c06f167d797cd770364",
+  "run": 48592655907,
+  "job": 149316548224,
+  "videos": 210,
+  "counts": {
+    "inconclusive": 210
+  },
+  "interpretation": "Nenhuma resposta HTML forneceu sinal interpretável de playability. Não é evidência de que os vídeos sejam indisponíveis ou reproduzíveis. Não substituir com base nesse relatório.",
+  "next": "Amostra de reprodução real no domínio HTTPS da beta, uma tentativa por gravação; diagnóstico local de falhas, sem coleta remota."
+}

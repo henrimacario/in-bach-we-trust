@@ -299,6 +299,26 @@ function videoErrorMessage(code){
     default:return 'O YouTube informou uma falha de reprodução ('+code+').';
   }
 }
+function videoDiagnostic(){
+  if(!activeVideo)return '';
+  const {id,index}=activeVideo, recording=roomVideos(id)[index];
+  const status=$('#persistentVideo [role="status"]');
+  return ['In Bach We Trust — diagnóstico de vídeo','BWV '+id,'Gravação: '+recording[1],'Vídeo: '+videoLink(recording),'Código: '+(status?.dataset.videoError||'sem erro informado'),'Mensagem: '+(status?.textContent||''),'Origem: '+location.origin+location.pathname].join('\n');
+}
+async function copyVideoDiagnostic(){
+  const report=videoDiagnostic();
+  const field=$('#videoDiagnosticText');
+  if(!field||!report)return;
+  field.value=report;
+  field.hidden=false;
+  field.focus();field.select();
+  const feedback=$('#videoDiagnosticFeedback');
+  try{
+    if(!navigator.clipboard?.writeText)throw Error('Clipboard indisponível');
+    await navigator.clipboard.writeText(report);
+    feedback.textContent='Diagnóstico copiado.';
+  }catch(error){feedback.textContent='Selecione e copie o diagnóstico abaixo.'}
+}
 function loadVideo(id,index,where,force=false){
   const recording=roomVideos(id)[index];
   const box=$('#persistentVideo');
@@ -321,9 +341,10 @@ function loadVideo(id,index,where,force=false){
     ${id===140?' · <button class="btn light" onclick="playAudio(0)">Ouvir áudio aberto</button>':''}</p>
     <div class="video-help" id="videoHelp" hidden><div class="video-help-actions">
     <button onclick="loadVideo(${id},${index},'dock',true)">Tentar novamente</button>
+    <button onclick="copyVideoDiagnostic()">Copiar diagnóstico</button>
     <a href="#bwv/${id}/recordings">Consultar outras fontes ↗</a>
     ${roomVideos(id).map((v,i)=>i===index?'':`<button onclick="loadVideo(${id},${i},'dock')">▶ ${esc(v[1])}</button>`).join('')}
-    </div><span>Se abrir no YouTube, deixe esta página do estudo aberta. As alternativas dependem da disponibilidade de cada fonte.</span></div>`;
+    </div><span id="videoDiagnosticFeedback" aria-live="polite"></span><textarea id="videoDiagnosticText" aria-label="Diagnóstico do vídeo" readonly hidden rows="4" style="width:100%;font-size:11px"></textarea><span>Se abrir no YouTube, deixe esta página do estudo aberta. As alternativas dependem da disponibilidade de cada fonte.</span></div>`;
   const iframe=box.querySelector('iframe');
   const status=box.querySelector('[role="status"]');
   status.textContent='Carregando vídeo…';

@@ -129,6 +129,10 @@ with sync_playwright() as p:
         expect(page.locator("#persistentVideo [role=status]")).to_contain_text(fragment)
         expect(page.locator("#videoHelp")).to_be_visible()
         expect(page.locator("#persistentVideo a").filter(has_text="Abra a fonte original")).to_be_visible()
+    page.locator("#videoHelp button").filter(has_text="Copiar diagnóstico").click()
+    expect(page.locator("#videoDiagnosticText")).to_be_visible()
+    diagnostic_text = page.locator("#videoDiagnosticText").input_value()
+    assert "BWV 140" in diagnostic_text and "Código: 5" in diagnostic_text and "youtube.com/watch" in diagnostic_text
     page.evaluate("window.__videoEvents.onAutoplayBlocked()")
     expect(page.locator("#persistentVideo [role=status]")).to_contain_text("início automático")
     page.evaluate("window.__videoEvents.onStateChange({data:1})")
