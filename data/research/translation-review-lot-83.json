@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-10",
+  "baseline": "1de348879b88c0e5d74f57b83fd4fa6dee8721f5",
+  "scope": "Segunda leitura linguística interna das oito cantatas de Domingo de Ramos e Páscoa (primeiro, segundo e terceiro dias). Não certifica revisão filológica independente.",
+  "works": [
+    {
+      "id": 4,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clarifica a ligação entre os verbos."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "weggetan como remoção."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Harmonização com BWV 158/4."
+        },
+        {
+          "number": 7,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 8,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza da metáfora alimentar."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência do vocativo."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Precisão de rein e Ende."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Imagem de Leuchter."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "meinen em contexto de intenção."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência poética."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência de Schmuck und Ehren."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Rearticulação do imperativo."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "genesen como recuperar-se; preservação da metáfora."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Imagem da ligação entre cabeça e membro."
+        },
+        {
+          "number": 8,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 9,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência de vollkommen wohl geraten, sem acrescentar citação bíblica."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Referente de mit Trost erfüllt. Fluência do diálogo."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência do lamento."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "dichtet preserva a imagem da composição."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "selig em registro devocional."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Registro devocional e possessivo."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência de würke. Evitar redundância."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Handschrift em contexto de dívida."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "an mir zuschanden werden em contexto de acusação."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Coerência da metáfora de fundamento."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da exortação coral."
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Registro contábil."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "stehen mir an como agrado."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Harmonização com BWV 4/6."
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza da ação do amor."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência mantendo símbolos."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Harmonização com BWV 159/5, preservado Uns."
+        },
+        {
+          "number": 8,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        }
+      ]
+    }
+  ]
+}

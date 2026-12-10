@@ -146,6 +146,21 @@ with sync_playwright() as p:
     expect(page.locator("#videoHelp")).to_be_hidden()
     page.locator("#closeVideo").click()
     print("Erros 100/101/150/153/5, autoplay, recuperação e tentativa explícita: simulados; reprodução remota não certificada.",flush=True)
+    # Áudio aberto adicional: arquivo real, escopo explicitamente parcial.
+    page.goto(BASE + "#listen/147", wait_until="domcontentloaded")
+    page.locator("#listenBody [data-open-excerpt='147']").click()
+    expect(page.locator("#videoDock")).to_be_visible()
+    page.wait_for_function("""() => {
+        const a=document.querySelector('#openExcerptAudio');
+        return a && a.currentSrc.endsWith('/media/bwv147-10.ogg') && a.currentTime > .3 && !a.paused && !a.error;
+    }""", timeout=30000)
+    page.locator("#videoText").click()
+    expect(page.locator("#tabContent")).to_have_attribute("data-study-tab","text")
+    page.get_by_role("tab",name="Estudo",exact=True).click()
+    assert page.locator("#openExcerptAudio").evaluate("(a)=>!a.paused")
+    page.locator("#closeVideo").click()
+    expect(page.locator("#openExcerptAudio")).to_have_count(0)
+    print("BWV 147/10: áudio aberto local avançou e permaneceu durante o estudo.",flush=True)
     # Percurso editorial Advento/Natal e nova ficha de estudo.
     page.goto(BASE + "#home", wait_until="domcontentloaded")
     expect(page.locator("#seasonalWorks .work")).to_have_count(8)
