@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-10",
+  "baseline": "ebd154578daea39d0afb0765ed8dcee33dfb59de",
+  "scope": "Segunda leitura interna de alemão e português nas oito cantatas de Cantate, Rogate, Ascensão e Exaudi. Inglês, fontes, análises e alemão preservados; não certificação independente. BWV 43 e 11 fora deste lote.",
+  "works": [
+    {
+      "id": 108,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "getrösten: confiança consoladora."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preserva ênfase de ja."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da metáfora do caminhar."
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Expressão idiomática de im Sinn liegen."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza de bei den Gedanken; mantém imagem do ninho."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência de viele Stücken halten."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Restabelece o contraste entre manhã e anoitecer."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Todesnot como aflição diante da morte."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preserva helf."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Sujeito impessoal de man; evita atribuir alegria exclusivamente a Deus."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Mantém oposição entre adiamento e supressão."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da expressão temporal."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "was dahinter steckt como sentido subjacente."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza da oposição vielmehr; construção final pede cotejo especializado."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Coerência de fasse dich com BWV 104."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Mantém imagem afetiva sem artificialidade."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência do hino nupcial, conserva repetição."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "auf ... bauen como depositar confiança."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Allhier zu dieser Frist como tempo da existência terrena."
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "nachholen: reunir posteriormente; mantém metáfora cabeça/membros."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "heller Schall como som claro/sonoro, não visual."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência de von ferne."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza de Urteil fällen."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza da ordem sintática; leitura de selig überwunden a conferir."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Corrige encaixe sintático."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência e preservação do contraste histórico."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Wetter türmen como imagem meteorológica."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Rat como conselho/solução."
+        }
+      ]
+    },
+    {
+      "id": 183,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência de dabei beruhn."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preserva valor volitivo de soll."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza da alusão a Romanos 8:26."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Corrige sujeito de geholfen habe: der allein helfen kann. Beneficiário implícito."
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "works": 8,
+    "movements": 48,
+    "changed": 32,
+    "unchanged": 16,
+    "cumulative_works": 66,
+    "cumulative_movements": 412
+  },
+  "pending": [
+    "BWV 87/3 e 44/3: cotejo especializado da sintaxe.",
+    "BWV 43 e 11: revisar na sequência.",
+    "Reprodução externa e publicação da revisão: pendentes."
+  ]
+}

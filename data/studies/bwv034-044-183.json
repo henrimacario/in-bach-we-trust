@@ -233,7 +233,7 @@
           "analysis": "A textura de câmara contrasta com a agitação coral, tornando pessoal a reflexão sobre a perseverança.",
           "listen": "Siga o diálogo do oboé com o contralto.",
           "de": "Christen müssen auf der Erden\nChristi wahre Jünger sein.\nAuf sie warten alle Stunden,\nBis sie selig überwunden,\nMarter, Bann und schwere Pein.",
-          "pt": "Os cristãos devem ser na terra\nverdadeiros discípulos de Cristo.\nA cada hora os aguardam,\naté que vençam bem-aventurados,\ntormento, exclusão e grave sofrimento.",
+          "pt": "Os cristãos devem ser na terra\nverdadeiros discípulos de Cristo.\nA toda hora os aguardam\ntormento, exclusão e grave sofrimento,\naté que os vençam e alcancem a bem-aventurança.",
           "en": "Christians on earth must be\ntrue disciples of Christ.\nAt every hour there await them,\nuntil they have overcome in blessedness,\ntorment, banishment and grievous pain."
         },
         {
@@ -243,7 +243,7 @@
           "analysis": "A melodia do hino de Moller enquadra a imagem do caminho estreito.",
           "listen": "Compare a linha sustentada do tenor com o movimento do baixo.",
           "de": "Ach Gott, wie manches Herzeleid\nBegegnet mir zu dieser Zeit.\nDer schmale Weg ist trübsalvoll,\nDen ich zum Himmel wandern soll.",
-          "pt": "Ah, Deus, quanta aflição do coração\nme sobrevém neste tempo.\nO caminho estreito é cheio de tribulações,\npelo qual devo peregrinar ao céu.",
+          "pt": "Ah, Deus, quanta aflição do coração\nme sobrevém neste tempo.\nCheio de tribulações é o caminho estreito\npelo qual devo peregrinar ao céu.",
           "en": "Ah God, how much heartache\nbefalls me at this time.\nThe narrow road is full of tribulation,\non which I must journey to heaven."
         },
         {
@@ -253,7 +253,7 @@
           "analysis": "O contraste entre perseguição e crescimento dos ramos de palmeira prepara a mudança para a esperança.",
           "listen": "Observe a passagem da acusação à imagem da palmeira.",
           "de": "Es sucht der Antichrist,\nDas große Ungeheuer,\nMit Schwert und Feuer\nDie Glieder Christi zu verfolgen,\nWeil ihre Lehre ihm zuwider ist.\nEr bildet sich dabei wohl ein,\nEs müsse sein Tun Gott gefällig sein.\nAllein, es gleichen Christen denen Palmenzweigen,\nDie durch die Last nur desto höher steigen.",
-          "pt": "O anticristo,\no grande monstro,\nprocura perseguir com espada e fogo\nos membros de Cristo,\nporque sua doutrina lhe é contrária.\nImagina, então,\nque sua ação deve agradar a Deus.\nEntretanto os cristãos assemelham-se aos ramos da palmeira,\nque sob o peso se elevam ainda mais.",
+          "pt": "O anticristo,\no grande monstro,\nprocura perseguir com espada e fogo\nos membros de Cristo,\nporque sua doutrina lhe é contrária.\nImagina, contudo,\nque seu proceder há de agradar a Deus.\nEntretanto os cristãos assemelham-se aos ramos da palmeira,\nque sob o peso se elevam ainda mais.",
           "en": "The Antichrist,\nthe great monster,\nseeks with sword and fire\nto persecute the members of Christ,\nbecause their teaching is contrary to him.\nHe imagines thereby\nthat his conduct must please God.\nYet Christians resemble palm branches,\nwhich rise all the higher under their burden."
         },
         {
@@ -263,7 +263,7 @@
           "analysis": "O conjunto acompanha a mudança da tormenta à imagem luminosa da alegria.",
           "listen": "Perceba o contraste entre as imagens da tempestade e do sol.",
           "de": "Es ist und bleibt der Christen Trost,\nDass Gott vor seine Kirche wacht.\nDenn wenn sich gleich die Wetter türmen,\nSo hat doch nach den Trübsalstürmen\nDie Freudensonne bald gelacht.",
-          "pt": "É e permanece o consolo dos cristãos\nque Deus vela por sua Igreja.\nPois, ainda que as tempestades se amontoem,\napós as tormentas da tribulação\nlogo sorri o sol da alegria.",
+          "pt": "É e permanece o consolo dos cristãos\nque Deus vela por sua Igreja.\nPois, ainda que se acumulem nuvens de tempestade,\napós as tormentas da tribulação\nlogo sorri o sol da alegria.",
           "en": "It is and remains the comfort of Christians\nthat God watches over his church.\nFor even though storms pile up,\nafter the tempests of tribulation\nthe sun of joy soon smiles."
         },
         {
@@ -273,7 +273,7 @@
           "analysis": "A estrofe de Fleming encerra a cantata com confiança no Criador.",
           "listen": "Compare a serenidade coletiva com o início dramático.",
           "de": "So sei nun, Seele, deine\nUnd traue dem alleine,\nDer dich erschaffen hat.\nEs gehe, wie es gehe,\nDein Vater in der Höhe,\nDer weiß zu allen Sachen Rat.",
-          "pt": "Sê, pois, senhora de ti, ó alma,\ne confia somente naquele\nque te criou.\nAconteça o que acontecer,\nteu Pai nas alturas\nsabe o remédio para todas as coisas.",
+          "pt": "Sê, pois, senhora de ti, ó alma,\ne confia somente naquele\nque te criou.\nAconteça o que acontecer,\nteu Pai nas alturas\nsabe como resolver todas as coisas.",
           "en": "Be yourself, then, O soul,\nand trust in him alone\nwho created you.\nWhatever may happen,\nyour Father on high\nknows counsel for all things."
         }
       ],
@@ -375,7 +375,7 @@
           "analysis": "A linha instrumental móvel acompanha a declaração de coragem; a linguagem histórica da resposta ao perseguidor não constitui instrução contemporânea de ação.",
           "listen": "Siga a independência melódica do violoncelo piccolo.",
           "de": "Ich fürchte nicht des Todes Schrecken,\nIch scheue ganz kein Ungemach.\nDenn Jesus' Schutzarm wird mich decken,\nIch folge gern und willig nach;\nWollt ihr nicht meines Lebens schonen\nUnd glaubt, Gott einen Dienst zu tun,\nEr soll euch selber noch belohnen,\nWohlan, es mag dabei beruhn.",
-          "pt": "Não temo os terrores da morte,\nnão receio adversidade alguma.\nPois o braço protetor de Jesus me guardará,\neu o sigo de boa vontade;\nse não quereis poupar minha vida\ne pensais prestar serviço a Deus,\nque ele mesmo ainda vos recompense;\npois bem, que assim fique.",
+          "pt": "Não temo os terrores da morte,\nnão receio adversidade alguma.\nPois o braço protetor de Jesus me guardará,\neu o sigo de boa vontade;\nse não quereis poupar minha vida\ne pensais prestar serviço a Deus,\nque ele mesmo ainda vos recompense;\npois bem, que assim seja.",
           "en": "I do not fear the terrors of death,\nI shrink from no adversity.\nFor Jesus' protecting arm will shelter me,\nI follow gladly and willingly;\nif you will not spare my life\nand believe you serve God,\nmay he himself yet reward you;\nwell then, let it rest at that."
         },
         {
@@ -385,7 +385,7 @@
           "analysis": "A declaração de entrega converge para a confiança na assistência do Espírito.",
           "listen": "Observe a presença dos sopros e das cordas.",
           "de": "Ich bin bereit, mein Blut und armes Leben\nVor dich, mein Heiland, hinzugeben,\nMein ganzer Mensch soll dir gewidmet sein;\nIch tröste mich, dein Geist wird bei mir stehen,\nGesetzt, es sollte mir vielleicht zuviel geschehen.",
-          "pt": "Estou pronto a entregar meu sangue e minha pobre vida\npor ti, meu Salvador;\ntodo o meu ser te seja consagrado.\nConsolo-me: teu Espírito estará comigo,\nainda que talvez me sobrevenha mais do que posso suportar.",
+          "pt": "Estou pronto a entregar meu sangue e minha pobre vida\npor ti, meu Salvador;\ntodo o meu ser há de ser consagrado a ti.\nConsolo-me: teu Espírito estará comigo,\nainda que talvez me sobrevenha mais do que posso suportar.",
           "en": "I am ready to give my blood and poor life\nfor you, my Saviour;\nmy whole being shall be devoted to you.\nI take comfort that your Spirit will stand beside me,\neven if perhaps too much should befall me."
         },
         {
@@ -395,7 +395,7 @@
           "analysis": "A oração ao Consolador ocupa o centro de repouso da segunda metade.",
           "listen": "Ouça o timbre dos oboés da caccia e o caráter de súplica.",
           "de": "Höchster Tröster, Heilger Geist,\nDer du mir die Wege weist,\nDarauf ich wandeln soll,\nHilf meine Schwachheit mit vertreten,\nDenn von mir selbst kann ich nicht beten,\nIch weiß, du sorgest vor mein Wohl!",
-          "pt": "Supremo Consolador, Espírito Santo,\nque me mostras os caminhos\npelos quais devo andar,\najuda-me, intercedendo em minha fraqueza,\npois por mim mesmo não sei orar;\nsei que cuidas do meu bem!",
+          "pt": "Supremo Consolador, Espírito Santo,\nque me mostras os caminhos\npelos quais devo andar,\nvem em auxílio de minha fraqueza, intercedendo por mim,\npois por mim mesmo não sei orar;\nsei que cuidas do meu bem!",
           "en": "Highest Comforter, Holy Spirit,\nwho shows me the paths\non which I should walk,\nhelp by interceding in my weakness,\nfor of myself I cannot pray;\nI know you care for my welfare!"
         },
         {
@@ -405,7 +405,7 @@
           "analysis": "A estrofe de Gerhardt transforma a oração solista numa confissão comunitária.",
           "listen": "Siga a ideia ascendente da oração que chega ao céu.",
           "de": "Du bist ein Geist, der lehret,\nWie man recht beten soll;\nDein Beten wird erhöret,\nDein Singen klinget wohl.\nEs steigt zum Himmel an,\nEs steigt und lässt nicht abe,\nBis der geholfen habe,\nDer allein helfen kann.",
-          "pt": "Tu és um Espírito que ensina\ncomo se deve orar corretamente;\ntua oração é ouvida,\nteu canto ressoa bem.\nEle sobe ao céu,\nsobe e não cessa,\naté que tenha socorrido\naquele que somente pode socorrer.",
+          "pt": "Tu és um Espírito que ensina\ncomo se deve orar corretamente;\ntua oração é ouvida,\nteu canto ressoa bem.\nEle sobe ao céu,\nsobe e não cessa,\naté que me tenha socorrido\naquele que, só ele, pode socorrer.",
           "en": "You are a Spirit who teaches\nhow one ought to pray aright;\nyour prayer is heard,\nyour singing sounds well.\nIt rises to heaven,\nit rises and does not cease,\nuntil he has given help\nwho alone can help."
         }
       ],
