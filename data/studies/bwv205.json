@@ -106,7 +106,7 @@
           "analysis": "Zéfiro interpõe uma súplica pessoal diante do decreto de Éolo. O ambiente muda do furor para a compaixão.",
           "listen": "Observe a delicadeza do pedido de adiamento.",
           "de": "Gefürcht'ter Aeolus,\nDem ich im Schoße sonsten liege\nUnd deine Ruh vergnüge,\nLass deinen harten Schluss\nMich doch nicht allzufrüh erschrecken;\nVerziehe, lass in dir,\nAus Gunst zu mir,\nEin Mitleid noch erwecken!",
-          "pt": "Temido Éolo,\nem cujo seio costumo repousar\ne alegrar teu descanso,\nnão permitas que tua dura decisão\nme aterrorize demasiado cedo;\nadia a decisão, deixa que em ti,\npor favor para comigo,\nainda desperte alguma compaixão!",
+          "pt": "Temido Éolo,\nem cujo seio costumo repousar\ne alegrar teu descanso,\nnão permitas que tua dura decisão\nme aterrorize demasiado cedo;\nadia a decisão, deixa que em ti,\npor tua benevolência para comigo,\nainda desperte alguma compaixão!",
           "en": "Dreaded Aeolus,\nin whose bosom I usually lie\nand delight your repose,\ndo not let your harsh decree\nfrighten me too soon;\ndelay, let there still awaken in you,\nout of favour towards me,\nsome compassion!"
         },
         {
@@ -116,7 +116,7 @@
           "analysis": "As sonoridades delicadas dos instrumentos de cordas contrastam com a violência da abertura. Zéfiro dirige-se às sombras e aos ramos que teme abandonar.",
           "listen": "Ouça o timbre das cordas solistas e a declamação melancólica.",
           "de": "Frische Schatten, meine Freude,\nSehet, wie ich schmerzlich scheide,\nKommt, bedauret meine Schmach!\nWindet euch, verwaisten Zweige,\nAch! ich schweige,\nSehet mir nur jammernd nach!",
-          "pt": "Sombras frescas, minha alegria,\nvede como parto dolorosamente,\nvinde lamentar minha desgraça!\nRetorcei-vos, ramos órfãos,\nah, eu me calo,\nvede-me partir com lamento!",
+          "pt": "Sombras refrescantes, minha alegria,\nvede como parto dolorosamente,\nvinde lamentar minha desgraça!\nRetorcei-vos, ramos órfãos,\nah, eu me calo,\nvede-me partir com lamento!",
           "en": "Cool shadows, my delight,\nsee how painfully I depart,\ncome, lament my humiliation!\nTwist yourselves, orphaned branches;\nah, I am silent,\nonly look after me in sorrow!"
         },
         {
@@ -156,7 +156,7 @@
           "analysis": "A imagem de uma brisa perfumada é associada a uma textura concertante mais leve. A súplica invoca Zéfiro e se dirige a Éolo.",
           "listen": "Observe a fluidez da linha instrumental e o retorno do pedido.",
           "de": "Angenehmer Zephyrus,\nDein von Bisam reicher Kuss\nUnd dein lauschend Kühlen\nSoll auf meinen Höhen spielen.\nGroßer König Aeolus,\nSage doch dem Zephyrus,\nDass sein bisamreicher Kuss\nUnd sein lauschend Kühlen\nSoll auf meinen Höhen spielen.",
-          "pt": "Agradável Zéfiro,\nteu beijo rico em almíscar\ne teu frescor silencioso\nbrinquem sobre minhas alturas.\nGrande rei Éolo,\ndize, pois, a Zéfiro\nque seu beijo rico em almíscar\ne seu frescor silencioso\nbrinquem sobre minhas alturas.",
+          "pt": "Agradável Zéfiro,\nteu beijo rico em almíscar\ne teu frescor silencioso\nbrinquem sobre meus cumes.\nGrande rei Éolo,\ndize, pois, a Zéfiro\nque seu beijo rico em almíscar\ne seu frescor silencioso\nbrinquem sobre meus cumes.",
           "en": "Pleasant Zephyrus,\nmay your musk-rich kiss\nand your quietly cooling breath\nplay upon my heights.\nGreat King Aeolus,\ntell Zephyrus then\nthat his musk-rich kiss\nand his quietly cooling breath\nshall play upon my heights."
         },
         {
@@ -176,7 +176,7 @@
           "analysis": "A autoridade sonora de Éolo reaparece, agora empregada para ordenar a contenção dos ventos.",
           "listen": "Compare o gesto de comando com o caráter da primeira ária de Éolo.",
           "de": "Zurücke, zurücke, geflügelten Winde,\nBesänftiget euch;\nDoch wehet ihr gleich,\nSo weht doch itzund nur gelinde!",
-          "pt": "Para trás, para trás, ventos alados,\nacalmem-se;\nmas, se ainda soprarem,\nsoprem agora apenas suavemente!",
+          "pt": "Para trás, para trás, ventos alados,\nacalmai-vos;\nmas, se ainda soprarem,\nsoprem agora apenas suavemente!",
           "en": "Back, back, winged winds,\ncalm yourselves;\nbut if you do blow,\nthen blow now only gently!"
         },
         {
@@ -196,7 +196,7 @@
           "analysis": "Os frutos de Pomona e a brisa de Zéfiro constituem presentes complementares. A textura de dueto traduz a cooperação.",
           "listen": "Escute como as linhas vocais se completam e se unem.",
           "de": "Alt\nZweig und Äste\nZollen dir zu deinem Feste\nIhrer Gaben Überfluss.\nTenor\nUnd mein Scherzen soll und muss,\nDeinen August zu verehren,\nDieses Tages Lust vermehren.\nAlt, Tenor}\nIch bringe {die Früchte, mein Lispeln} mit Freuden herbei,\nbeide\nDass alles zum Scherzen vollkommener sei.",
-          "pt": "Pomona: Ramos e galhos\noferecem-te para tua festa\na abundância de seus dons.\nZéfiro: E minhas brincadeiras devem,\npara honrar teu August,\naumentar o prazer deste dia.\nAmbos: Trago com alegria os frutos, trago meu sussurro,\npara que tudo seja mais perfeito na diversão.",
+          "pt": "Pomona: Ramos e galhos\noferecem-te para tua festa\na abundância de seus dons.\nZéfiro: E minhas brincadeiras devem,\npara honrar teu August,\naumentar o prazer deste dia.\nPomona / Zéfiro: Trago com alegria os frutos / meu sussurro,\npara que tudo seja mais perfeito na diversão.",
           "en": "Pomona: Branches and boughs\noffer you for your feast\nthe abundance of their gifts.\nZephyrus: And my playfulness shall and must,\nto honour your August,\nincrease the delight of this day.\nBoth: I bring the fruits, I bring my whispering, with joy,\nso that everything may be more perfect for merriment."
         },
         {
@@ -216,7 +216,7 @@
           "analysis": "A aclamação a August Friedrich Müller conclui a alegoria. A metáfora das plantas associa a fecundidade do ensino à prosperidade futura.",
           "listen": "Compare o júbilo final com a violência do coro de abertura.",
           "de": "Vivat August, August vivat,\nSei beglückt, gelehrter Mann!\nDein Vergnügen müsse blühen,\nDass dein Lehren, dein Bemühen\nMöge solche Pflanzen ziehen,\nWomit ein Land sich einstens schmücken kann.",
-          "pt": "Viva August, August viva,\nsê feliz, homem erudito!\nQue teu prazer floresça,\npara que teu ensino, teu esforço,\npossam cultivar plantas tais\ncom que um dia uma terra se possa adornar.",
+          "pt": "Viva August, August viva,\nsê feliz, homem erudito!\nQue teu prazer floresça,\npara que teu ensino, teu esforço,\npossam cultivar plantas\nque um dia adornem uma terra.",
           "en": "Long live August, August live,\nbe happy, learned man!\nMay your delight blossom,\nso that your teaching, your endeavour,\nmay nurture such plants\nwith which a country may one day adorn itself."
         }
       ],
