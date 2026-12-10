@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-10",
+  "baseline": "dcffc648f8ccab502f9919fbdb5581b3cd32181b",
+  "scope": "Revisão linguística interna de 31 movimentos das BWV 64,121,122,133,151. Confronto com o alemão existente; não certifica filologia ou revisão independente.",
+  "works": [
+    {
+      "id": 64,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Harmonização com a mesma estrofe do coral da BWV 91/6, preservando grafia e pontuação do alemão de cada ficha."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "laben como encontrar refrigério; explicitação da intensidade de gar."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "en"
+          ],
+          "decision": "Restituição da repetição enfática Du, du."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Maior fluência e precisão de gewiss, selbst e nun und nimmermehr."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação da referência explícita à eternidade e da certeza da fé."
+        },
+        {
+          "number": 8,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Evitar atribuir a schon um sentido temporal moderno inequívoco em hino antigo."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Preservação da repetição retórica nein, nein."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "brünstig dringen: movimento impetuoso de devoção em direção à manjedoura."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Knechtsgestalt como condição de servo; maior naturalidade na oração."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza da oração que apresenta o conteúdo do anúncio."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação da imagem vocal mit vollem Munde, não substituída por expressão relativa ao coração."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Registro devocional e pontuação para distinguir a ameaça da resposta de confiança."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Remoção de ambiguidade do pronome relativo: Der retoma o Senhor, não o dia."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação dos diminutivos afetivos Jesulein e Brüderlein."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Expressão idiomática de wie wohl ist mir geschehen."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "mag como concessão; Gemüt como disposição interior, em registro devocional."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Reformulação idiomática de erwägt nicht e preservação de sobald."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "erretten de escravidão como libertar; niedriger como rebaixamento de condição."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Niedrigsein remete à condição humilde, em continuidade com o recitativo anterior."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt",
+            "analysis",
+            "listen"
+          ],
+          "decision": "Aprofundamento da relação textual entre o recitativo e o coral, sem novas afirmações de partitura."
+        }
+      ]
+    }
+  ]
+}
