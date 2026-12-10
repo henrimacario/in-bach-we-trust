@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-10",
+  "baseline": "08acf18dd6c4a249bfa821e0fe9368adb024f2b9",
+  "scope": "Segunda leitura interna de oito cantatas de Pentecostes, Trindade e primeiro domingo após a Trindade; alemão, inglês, análises e fontes preservados; não certificação independente.",
+  "works": [
+    {
+      "id": 175,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "Estou cheio de saudade.",
+          "after": "Anseio por ti."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "e deves ser o verdadeiro pastor.",
+          "after": "e só podes ser o verdadeiro pastor."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "não sabe o que ele havia dito.",
+          "after": "não compreende o que ele disse."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "Por isso não quero, meu Deus, por toda a eternidade,\nouvir aqueles que me ensinam de outro modo.",
+          "after": "Por isso, meu Deus, jamais quero ouvir\nos que me ensinam de outro modo."
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "Ele o afasta da vaidade e da terra,\npara contemplá-lo\ne confiar a todo tempo em seu favor.",
+          "after": "Ele afasta o rebanho da vaidade e da terra,\npara que o contemple\ne confie a todo tempo em seu favor."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "a sedução da terra lisonjeira",
+          "after": "os atrativos da terra que vos lisonjeia"
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "Aqui experimenta o nobre pasto",
+          "after": "Aqui saboreia o excelente pasto"
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "morrer alegre e voluntariamente.",
+          "after": "morrer com alegria e de boa vontade."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Mantido."
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "me tem feito muito bem.",
+          "after": "me tem feito tanto bem."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "a quem louva tudo\nque paira nos ares;",
+          "after": "a quem tudo o que paira nos ares\nrende louvor;"
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "com alegria o Santo,",
+          "after": "com alegria o cântico do Santo,"
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "Ó corrente que afoga toda iniquidade",
+          "after": "Ó torrente que afoga toda iniquidade"
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "no banho batismal veste-se do sangue de Cristo,\na púrpura da honra.",
+          "after": "no banho batismal é revestido do sangue de Cristo,\nvestimenta púrpura de honra."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "ajuda-me a alegrar-me nisso",
+          "after": "ajuda-me a alegrar-me com essa promessa"
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "imagem de serpente vermelha de sangue,",
+          "after": "imagem da serpente rubra como o sangue,"
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "servem contra toda adversidade;",
+          "after": "são auxílio contra toda adversidade;"
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "obstinado e medroso.",
+          "after": "obstinado e temeroso."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "Digo: verdadeiramente medroso,",
+          "after": "Digo: verdadeiramente temeroso,"
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "de que eu te interrogue de noite!",
+          "after": "por eu te interrogar de noite!"
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "Animai-vos, sentidos temerosos e tímidos,\nrecobrai-vos, ouvi o que Jesus promete:",
+          "after": "Animai-vos, ânimos temerosos e tímidos,\nrecobrai a coragem, ouvi o que Jesus promete:"
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Mantido."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "a ponto de minha língua aderir ao palato.",
+          "after": "a ponto de minha língua se colar ao céu da boca."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "continua incessantemente seu suplício;",
+          "after": "prolonga incessantemente seu suplício;"
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "Breve é o tempo, veloz a morte;",
+          "after": "Breve é o tempo, veloz vem a morte;"
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 7,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 8,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "para comparecer ao juízo do Juiz de todo o mundo!",
+          "after": "para comparecer perante o Juiz de todo o mundo!"
+        },
+        {
+          "number": 9,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "alguém está morto e frio!",
+          "after": "alguém jaz morto e frio!"
+        },
+        {
+          "number": 10,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "Ah, toma por espelho o homem rico,",
+          "after": "Ah, vê-te no espelho do homem rico,"
+        },
+        {
+          "number": 11,
+          "changed_fields": [],
+          "decision": "Mantido."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "tua recuperação crescerá depressa",
+          "after": "tua recuperação avançará depressa"
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "sejamos confortados por seus tesouros.",
+          "after": "sejamos revigorados por seus tesouros."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "semeia aqui a semente da bênção,",
+          "after": "espalha aqui a semente da bênção,"
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "para entregar-te como teu;",
+          "after": "para entregar-te, pois a ti pertence;"
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "se ocupam da aflição alheia,",
+          "after": "se empenham em aliviar a aflição alheia,"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "transformem o espírito em inferno!",
+          "after": "façam do espírito um inferno!"
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "será lá alegrado.",
+          "after": "lá encontrará alegria."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "os anjos recebem junto de si.",
+          "after": "a esse os anjos acolhem junto de si."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "serei alegrado",
+          "after": "encontrarei alegria"
+        },
+        {
+          "number": 8,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 9,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "à vida supraterrena",
+          "after": "à vida que transcende a terra"
+        },
+        {
+          "number": 10,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "pois minha vida cresce juntamente.",
+          "after": "pois com isso minha vida também cresce."
+        },
+        {
+          "number": 11,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 12,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 13,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 14,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste pontual de sentido ou fluência.",
+          "before": "por isso deixo que ele governe.",
+          "after": "por isso deixo tudo sob seu governo."
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "works": 8,
+    "movements": 62,
+    "changed": 38,
+    "unchanged": 24,
+    "cumulative_works": 82,
+    "cumulative_movements": 525
+  },
+  "pending": [
+    "BWV 184/4: construção sintática histórica a conferir.",
+    "BWV 165: conferir nuances tipológicas e sacramentais na revisão especializada.",
+    "BWV 11 segue fora do catálogo atual.",
+    "Reprodução externa, homologação e publicação pendentes."
+  ]
+}
