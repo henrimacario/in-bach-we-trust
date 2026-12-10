@@ -64,6 +64,15 @@ with sync_playwright() as p:
     page.wait_for_function("document.querySelector('#nativeAudio').currentSrc.endsWith('/media/bwv140-6.ogg') && document.querySelector('#nativeAudio').currentTime > 0.3")
     page.locator("#nextTrack").click()
     page.wait_for_function("document.querySelector('#nativeAudio').currentSrc.endsWith('/media/bwv140-7.ogg') && document.querySelector('#nativeAudio').currentTime > 0.3")
+    # O áudio real deve avançar mesmo ao trocar de abas de estudo.
+    page.locator("#playerStudy").click()
+    expect(page.locator("#detail")).to_be_visible()
+    audio_before = audio.evaluate("(a) => a.currentTime")
+    for name in ["Estudo", "Movimentos", "Texto & tradução", "Fontes & partituras", "Gravações"]:
+        page.get_by_role("tab", name=name, exact=True).click()
+        expect(page.locator("#tabContent")).to_be_visible()
+        assert audio.evaluate("(a) => !a.paused"), name
+    page.wait_for_function("t => document.querySelector('#nativeAudio').currentTime > t", arg=audio_before)
     page.locator("header a[href='#catalog']").click()
     expect(page.locator("#catalog")).to_be_visible()
     assert audio.evaluate("(a) => !a.paused"), "Player deve continuar durante navegação"
@@ -76,11 +85,35 @@ with sync_playwright() as p:
     page.get_by_role("button", name="Concerto oficial", exact=False).first.click()
     expect(page.locator("iframe[data-bach-video]")).to_have_attribute("src", __import__("re").compile(r"^https://www\.youtube-nocookie\.com/embed/"))
     expect(page.get_by_role("link", name="abra a fonte original", exact=False)).to_be_visible()
-    expect(page.locator("#roomVideo [role=status]")).to_contain_text("Não foi possível verificar")
+    expect(page.locator("#persistentVideo [role=status]")).to_contain_text("Não foi possível verificar")
     expect(page.get_by_role("button", name="Ouvir áudio aberto", exact=True)).to_be_visible()
     expect(page.locator("iframe[data-bach-video]")).to_have_attribute("referrerpolicy", "strict-origin-when-cross-origin")
+    # Provedor bloqueado de propósito: comprovar identidade do iframe, não reprodução remota.
+    page.evaluate("window.__testVideoFrame = document.querySelector('iframe[data-bach-video]')")
+    page.locator("#videoStudy").click()
+    expect(page.locator("#detail")).to_be_visible()
+    for name in ["Visão geral", "Estudo", "Movimentos", "Texto & tradução", "Gravações", "Fontes & partituras"]:
+        page.get_by_role("tab", name=name, exact=True).click()
+        expect(page.locator("#videoDock")).to_be_visible()
+        assert page.evaluate("window.__testVideoFrame === document.querySelector('iframe[data-bach-video]')"), name
+    page.locator("#videoText").click()
+    expect(page.locator("#tabContent")).to_have_attribute("data-study-tab", "text")
+    page.get_by_label("Idioma da tradução").select_option("en")
+    assert page.evaluate("window.__testVideoFrame === document.querySelector('iframe[data-bach-video]')")
+    for width in [320, 390, 1440]:
+        page.set_viewport_size({"width": width, "height": 844})
+        page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
+        expect(page.locator("#closeVideo")).to_be_visible()
+        assert page.evaluate("window.__testVideoFrame === document.querySelector('iframe[data-bach-video]')")
+    page.locator("#videoRoom").click()
+    expect(page.locator("#listen")).to_be_visible()
+    assert page.evaluate("window.__testVideoFrame === document.querySelector('iframe[data-bach-video]')")
     page.locator("header nav a[href='#home']").click()
+    expect(page.locator("#videoDock")).to_be_visible()
+    page.locator("#closeVideo").click()
     expect(page.locator("iframe[data-bach-video]")).to_have_count(0)
+    expect(page.locator("#videoDock")).to_be_hidden()
+    print("Escuta contínua: áudio real através das abas; iframe persistente, navegação e fechamento verificados com provedor bloqueado.",flush=True)
     # Percurso editorial Advento/Natal e nova ficha de estudo.
     page.goto(BASE + "#home", wait_until="domcontentloaded")
     expect(page.locator("#seasonalWorks .work")).to_have_count(8)
