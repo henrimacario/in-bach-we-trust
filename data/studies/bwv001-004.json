@@ -109,6 +109,16 @@
           "performer": "J. S. Bach-Stiftung",
           "url": "https://www.youtube.com/watch?v=LucVZEqLH0M",
           "description": "Concerto de intérpretes, publicado no canal oficial. Identificação conferida nos metadados do provedor; reprodução sujeita à disponibilidade externa."
+        },
+        {
+          "performer": "Netherlands Bach Society · Lars Ulrik Mortensen",
+          "description": "Concerto do projeto All of Bach; fonte institucional independente da seleção original. Reprodução na página de origem ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-1"
+        },
+        {
+          "performer": "Gli Angeli Genève",
+          "description": "Concerto do projeto The Complete Chorale Cantatas; consultar reprodução e condições na fonte.",
+          "url": "https://bach-chorale-cantatas.com/videos/47-wie-schon-leuchtet-der-morgenstern-bwv-1/"
         }
       ],
       "sources": [

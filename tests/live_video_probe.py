@@ -9,23 +9,24 @@ from editorial import read_const, load_batches
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://henrimacario.github.io/in-bach-we-trust/beta/"
 # Pequena amostra de diferentes gravações e fontes editoriais.
-SAMPLE = [1, 43, 65, 140, 190, 200]
+SAMPLE = [1, 140]
+HOSTS = ['www.youtube-nocookie.com','www.youtube.com']
+CONTROL = ('M7lc1UVf-VE','Exemplo oficial da documentação IFrame API')
 _, _, catalog = read_const((ROOT / "index.html").read_text(encoding="utf-8"), "W")
 catalog, _ = load_batches(catalog, ROOT / "data/studies")
 works = {w["id"]: w for w in catalog}
 results = []
 with sync_playwright() as p:
     browser = p.chromium.launch()
-    for bwv in SAMPLE:
-        w = works[bwv]
-        vid, credit = w["video"]
-        row = {"id": bwv, "video": vid, "credit": credit, "origin": BASE}
+    for bwv, host in [(bwv,host) for bwv in [*SAMPLE,None] for host in HOSTS]:
+        vid, credit = CONTROL if bwv is None else works[bwv]["video"]
+        row = {"id": bwv, "video": vid, "credit": credit, "origin": BASE, "embed_host":host, "control":bwv is None}
         page = browser.new_page(viewport={"width": 1280, "height": 900})
         try:
             response = page.goto(BASE, wait_until="domcontentloaded", timeout=25000)
             if not response or not response.ok:
                 raise RuntimeError("Beta inacessível")
-            page.evaluate("""vid => {
+            page.evaluate("""({vid,host}) => {
                 window.__probe = {state:'loading', events:[]};
                 const box=document.createElement('section');
                 box.style.cssText='position:fixed;inset:12px auto auto 12px;z-index:9999;background:white;padding:10px;width:540px';
@@ -37,7 +38,7 @@ with sync_playwright() as p:
                 iframe.width=520;iframe.height=300;
                 iframe.referrerPolicy='strict-origin-when-cross-origin';
                 iframe.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
-                iframe.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(vid)+'?'+new URLSearchParams({origin:location.origin,enablejsapi:'1',autoplay:'0',rel:'0'});
+                iframe.src='https://'+host+'/embed/'+encodeURIComponent(vid)+'?'+new URLSearchParams({origin:location.origin,enablejsapi:'1',autoplay:'0',rel:'0'});
                 box.append(iframe);document.body.append(box);
                 const probe=window.__probe;
                 function init(){
@@ -57,7 +58,7 @@ with sync_playwright() as p:
                     script.onerror=()=>{probe.state='api_error'};
                     document.head.append(script);
                 }
-            }""", vid)
+            }""", {"vid":vid,"host":host})
             try:
                 page.wait_for_function("['ready','provider_error','api_error'].includes(window.__probe.state)", timeout=18000)
                 if page.evaluate("window.__probe.state") == "ready":
@@ -81,4 +82,4 @@ with sync_playwright() as p:
     browser.close()
 out=ROOT/"audit/live-video-probe.json"
 out.parent.mkdir(exist_ok=True)
-out.write_text(json.dumps({"scope":"Amostra única, navegador Chromium em CI, domínio HTTPS real, sem certificação global.","results":results},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+out.write_text(json.dumps({"scope":"Comparação de modos oficiais de incorporação e vídeo de controle da documentação, no domínio HTTPS da beta. Não é certificação global nem tentativa de contornar restrição de titular.","results":results},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")

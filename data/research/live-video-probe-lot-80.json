@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-10",
+  "commit": "451bbcd25062b0cca6df914acef4c82642cb0430",
+  "run": 48593086907,
+  "job": 149318128253,
+  "results": [
+    {
+      "id": 1,
+      "video": "LucVZEqLH0M",
+      "credit": "J. S. Bach-Stiftung",
+      "origin": "https://henrimacario.github.io/in-bach-we-trust/beta/",
+      "state": "provider_error",
+      "events": [
+        "ready",
+        "error:150"
+      ],
+      "code": 150,
+      "status": "provider_error"
+    },
+    {
+      "id": 43,
+      "video": "NDOLaMd3bPM",
+      "credit": "Solomon’s Knot · Jonathan Sells",
+      "origin": "https://henrimacario.github.io/in-bach-we-trust/beta/",
+      "state": "provider_error",
+      "events": [
+        "ready",
+        "state:-1",
+        "state:3",
+        "error:150",
+        "state:-1"
+      ],
+      "code": 150,
+      "status": "provider_error"
+    },
+    {
+      "id": 65,
+      "video": "qhzr7EU6XS8",
+      "credit": "Netherlands Bach Society · Hans-Christoph Rademann",
+      "origin": "https://henrimacario.github.io/in-bach-we-trust/beta/",
+      "state": "provider_error",
+      "events": [
+        "ready",
+        "state:-1",
+        "state:3",
+        "error:150",
+        "state:-1"
+      ],
+      "code": 150,
+      "status": "provider_error"
+    },
+    {
+      "id": 140,
+      "video": "DqZE54i-muE",
+      "credit": "Netherlands Bach Society · Jos van Veldhoven",
+      "origin": "https://henrimacario.github.io/in-bach-we-trust/beta/",
+      "state": "provider_error",
+      "events": [
+        "ready",
+        "state:-1",
+        "state:3",
+        "error:150",
+        "state:-1"
+      ],
+      "code": 150,
+      "status": "provider_error"
+    },
+    {
+      "id": 190,
+      "video": "N9P-Udo_P-c",
+      "credit": "Philippe Herreweghe · Collegium Vocale Gent",
+      "origin": "https://henrimacario.github.io/in-bach-we-trust/beta/",
+      "state": "provider_error",
+      "events": [
+        "ready",
+        "state:-1",
+        "state:3",
+        "error:150",
+        "state:-1"
+      ],
+      "code": 150,
+      "status": "provider_error"
+    },
+    {
+      "id": 200,
+      "video": "eN3ka3A5jPI",
+      "credit": "James Hall · Academy of Ancient Music",
+      "origin": "https://henrimacario.github.io/in-bach-we-trust/beta/",
+      "state": "provider_error",
+      "events": [
+        "ready",
+        "state:-1",
+        "state:3",
+        "error:150",
+        "state:-1"
+      ],
+      "code": 150,
+      "status": "provider_error"
+    }
+  ],
+  "interpretation": "Seis erros 150 no mesmo ambiente Chromium/CI e no modo youtube-nocookie. A documentação classifica 150 como equivalente a 101 (restrição de reprodução incorporada). Resultado não permite atribuir a causa universalmente ao titular, ao domínio ou ao ambiente. Sem remoções ou bypass. Próximo teste: comparação com incorporação padrão e controle oficial.",
+  "source": "https://developers.google.com/youtube/iframe_api_reference"
+}
