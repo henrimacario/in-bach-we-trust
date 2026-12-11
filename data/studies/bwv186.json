@@ -18,6 +18,10 @@
       {
         "title": "Bach Database — versões de Weimar e Leipzig",
         "url": "https://bachdatabase.com/bwv/186"
+      },
+      {
+        "title": "UC Radio Beethoven — entrevista do regente e programa do concerto 43",
+        "url": "https://www.beethovenfm.cl/recomendado/miguel-angel-castro-las-cantatas-son-una-especie-de-laboratorio-para-bach-y-por-lo-tanto-son-el-reflejo-de-todas-sus-grandes-virtudes-como-compositor/"
       }
     ],
     "study": {
@@ -197,9 +201,9 @@
           "url": "https://www.bachakademie.de/de/mediathek/vision-bach/vision-bach-n-03-die-welt-als-grosse-wuestenei.html"
         },
         {
-          "performer": "Bach Santiago · Instituto de Música UC",
+          "performer": "Bach Santiago · Miguel Ángel Castro Reveco",
           "url": "https://www.youtube.com/watch?v=sJBvr0p0An0",
-          "description": "Concerto Bach Santiago 43 de 04/08/2024, com BWV 101 e 186. Fonte em vídeo com programa documentado; contém duas obras, não apenas a BWV 186. A posição exata de início da BWV 186 e a reprodução ainda precisam ser verificadas."
+          "description": "Concerto 43 de 04/08/2024 na Parroquia La Anunciación, Santiago, sob direção de Miguel Ángel Castro Reveco. Programa contém BWV 101 e 186; início exato da segunda obra e reprodução não confirmados. Não constitui vídeo exclusivo da BWV 186."
         }
       ],
       "sources": [
@@ -226,6 +230,10 @@
         {
           "title": "Bach Santiago · Instituto de Música UC — referência de gravação",
           "url": "https://www.youtube.com/watch?v=sJBvr0p0An0"
+        },
+        {
+          "title": "UC Radio Beethoven — entrevista do regente e programa do concerto 43",
+          "url": "https://www.beethovenfm.cl/recomendado/miguel-angel-castro-las-cantatas-son-una-especie-de-laboratorio-para-bach-y-por-lo-tanto-son-el-reflejo-de-todas-sus-grandes-virtudes-como-compositor/"
         }
       ]
     }

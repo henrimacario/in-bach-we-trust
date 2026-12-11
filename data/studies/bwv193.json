@@ -18,6 +18,14 @@
       {
         "title": "Bach Cantatas Website — discografia das reconstruções",
         "url": "https://www.bach-cantatas.com/BWV193.htm"
+      },
+      {
+        "title": "Lutherania — concerto BWV 193",
+        "url": "https://www.youtube.com/watch?v=cb-cHBDAej4"
+      },
+      {
+        "title": "Discografia de Salamon Kamp — registro C26-02",
+        "url": "https://www.bach-cantatas.com/Performers/Kamp-S-Rec3.htm"
       }
     ],
     "study": {
@@ -146,6 +154,11 @@
       ],
       "recordings": [
         {
+          "performer": "Lutherania Choir & Orchestra · Salamon Kamp",
+          "url": "https://www.youtube.com/watch?v=cb-cHBDAej4",
+          "description": "Concerto de 22/02/2026 na igreja luterana da praça Deák, Budapeste, publicado pelo próprio conjunto em 23/02/2026. Solistas Enikő Krum e Atala Schöck; duração catalogada 23:55. A edição ou reconstrução utilizada não foi identificada. Reprodução incorporada ainda não confirmada."
+        },
+        {
           "performer": "BWV 193 — registro de escuta (BachHarmony)",
           "description": "Título e número BWV confirmados nos metadados do vídeo; intérprete e reconstrução não confirmados. Consulte a edição antes de atribuir escolhas a Bach.",
           "url": "https://www.youtube.com/watch?v=PyqzO3gT_n8"
@@ -191,8 +204,21 @@
         {
           "title": "Ton Koopman · Amsterdam Baroque Orchestra & Choir — referência de gravação",
           "url": "https://www.challengerecords.com/products/1166022848133/complete-bach-cantatas-vol-19"
+        },
+        {
+          "title": "Lutherania — concerto BWV 193",
+          "url": "https://www.youtube.com/watch?v=cb-cHBDAej4"
+        },
+        {
+          "title": "Discografia de Salamon Kamp — registro C26-02",
+          "url": "https://www.bach-cantatas.com/Performers/Kamp-S-Rec3.htm"
         }
       ]
-    }
+    },
+    "video": [
+      "cb-cHBDAej4",
+      "Lutherania Choir & Orchestra · Salamon Kamp · reconstrução não identificada"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=cb-cHBDAej4"
   }
 ]

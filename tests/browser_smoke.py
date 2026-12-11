@@ -370,7 +370,13 @@ with sync_playwright() as p:
     # Lote institucional: testar todos os vínculos selecionados sem disparar 115 players externos.
     manifest = json.loads((ROOT / "data/research/institutional-concerts-selection.json").read_text(encoding="utf-8"))
     assert manifest["works"] == 113 and len(manifest["selected"]) == 115
-    assert page.evaluate("W.filter(w=>canListen(w.id)).length") == 203
+    assert page.evaluate("W.filter(w=>canListen(w.id)).length") == 204
+    page.goto(BASE + "#listen/193", wait_until="domcontentloaded")
+    expect(page.locator("#listenBody [data-video-choice]").first).to_contain_text("reconstrução não identificada")
+    expect(page.locator("#listenBody [data-direct-video][href*='cb-cHBDAej4']")).to_be_visible()
+    page.goto(BASE + "#bwv/193/recordings", wait_until="domcontentloaded")
+    expect(page.locator("#tabContent")).to_contain_text("A edição ou reconstrução utilizada não foi identificada")
+    print("BWV 193: vínculo de concerto do intérprete e ressalva de reconstrução verificados; playback não certificado.",flush=True)
     for entry in manifest["selected"]:
         bwv, video = entry["id"], entry["video"]
         page.goto(BASE + f"#listen/{bwv}", wait_until="domcontentloaded")
