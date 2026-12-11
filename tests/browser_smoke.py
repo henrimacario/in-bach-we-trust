@@ -114,6 +114,21 @@ with sync_playwright() as p:
     expect(page.locator("iframe[data-bach-video]")).to_have_count(0)
     expect(page.locator("#videoDock")).to_be_hidden()
     print("Escuta contínua: áudio real através das abas; iframe persistente, navegação e fechamento verificados com provedor bloqueado.",flush=True)
+    # Alternativas ficam visíveis antes de iniciar o iframe, sem abrir serviços pagos.
+    page.goto(BASE + "#listen/140", wait_until="domcontentloaded")
+    alternatives = page.locator('#listenBody [data-free-listening-alternatives="140"]')
+    expect(alternatives).to_be_visible()
+    expect(alternatives.locator('[data-direct-video]').first).to_have_attribute("target","_blank")
+    expect(alternatives.locator('[data-institutional-source][href*="bachvereniging.nl"]').first).to_be_visible()
+    expect(alternatives.locator('[data-institutional-source][href*="bachipedia.org"]').first).to_be_visible()
+    assert alternatives.locator('a[href*="spotify"], a[href*="apple.com"]').count() == 0
+    expect(page.locator('iframe[data-bach-video]')).to_have_count(0)
+    page.goto(BASE + "#bwv/140/recordings", wait_until="domcontentloaded")
+    expect(page.locator('#tabContent [data-free-listening-alternatives="140"]')).to_be_visible()
+    page.goto(BASE + "#listen/143", wait_until="domcontentloaded")
+    assert page.evaluate("freeListeningAlternatives(143).includes('data-direct-video')") is False
+    assert page.evaluate("videoDiagnostic()") == ""
+    print("Alternativas gratuitas visíveis antes da falha, links externos e estudo preservados; playback externo não certificado.",flush=True)
     # Simular os erros documentados pela API, sem gerar reproduções externas.
     page.evaluate("""() => {
         window.YT = {PlayerState:{PLAYING:1}, Player:class {
