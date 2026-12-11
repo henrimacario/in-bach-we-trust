@@ -1,0 +1,418 @@
+[
+  {
+    "id": 52,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/52.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-52-falsche-welt-dir-trau-ich-nicht-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Mundo falso, não confio em ti!",
+      "facts": [
+        [
+          "Primeira execução",
+          "24/11/1726"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Christoph Birkmann (atribuição em Bischof); Adam Reusner (1533)"
+        ],
+        [
+          "Ocasião",
+          "23º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Mundo falso, não confio em ti!",
+      "overview": [
+        "Uma cantata para soprano que contrapõe a falsidade humana à fidelidade divina.",
+        "A sinfonia utiliza uma versão anterior do primeiro andamento do Concerto de Brandemburgo nº 1, BWV 1046a, sem violino piccolo."
+      ],
+      "highlight": "Compare a sinfonia com BWV 1046/1 e as distintas formações das duas árias.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 24/11/1726. A sinfonia utiliza uma versão anterior do primeiro andamento do Concerto de Brandemburgo nº 1, BWV 1046a, sem violino piccolo."
+        ],
+        [
+          "Bíblia",
+          "Mateus 22:15–22; 2 Samuel 3:27; Ezequiel 2:6; Lucas 10:19; Salmo 31."
+        ],
+        [
+          "Forma",
+          "Instrumental, Recitativo, Ária, Recitativo, Ária, Coral. Traduções editoriais próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Soprano solo, SATB no coral, duas trompas, três oboés, fagote, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a sinfonia com BWV 1046/1 e as distintas formações das duas árias."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental",
+          "voices": "Duas trompas, três oboés, fagote, cordas e contínuo",
+          "analysis": "A abertura apresenta material concertante relacionado ao primeiro Concerto de Brandemburgo.",
+          "listen": "Distinga os grupos instrumentais.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Falsche Welt, dir trau ich nicht!",
+          "form": "Recitativo",
+          "voices": "Soprano, fagote e contínuo",
+          "analysis": "O texto denuncia a duplicidade por meio de imagens bíblicas.",
+          "listen": "Observe o contraste entre amizade aparente e traição.",
+          "de": "Falsche Welt, dir trau ich nicht!\nHier muss ich unter Skorpionen\nUnd unter falschen Schlangen wohnen.\nDein Angesicht,\nDas noch so freundlich ist,\nSinnt auf ein heimliches Verderben:\nWenn Joab küsst,\nSo muss ein frommer Abner sterben.\nDie Redlichkeit ist aus der Welt verbannt,\nDie Falschheit hat sie fortgetrieben,\nNun ist die Heuchelei\nAn ihrer Stelle blieben.\nDer beste Freund ist ungetreu,\nO jämmerlicher Stand!",
+          "pt": "Mundo falso, não confio em ti!\nAqui devo habitar entre escorpiões\ne serpentes traiçoeiras.\nTeu rosto,\nainda tão amigável,\ntrama secretamente a ruína:\nquando Joabe beija,\num piedoso Abner deve morrer.\nA honestidade foi banida do mundo,\na falsidade a expulsou,\nagora a hipocrisia\nficou em seu lugar.\nO melhor amigo é infiel,\nó condição miserável!",
+          "en": "False world, I do not trust you!\nHere I must dwell among scorpions\nand treacherous serpents.\nYour face,\nstill so friendly,\nplots a secret ruin:\nwhen Joab kisses,\na righteous Abner must die.\nHonesty is banished from the world,\nfalsehood has driven it away,\nnow hypocrisy\nhas taken its place.\nThe best friend is unfaithful,\nO miserable condition!"
+        },
+        {
+          "title": "Immerhin, immerhin",
+          "form": "Ária",
+          "voices": "Soprano, dois violinos, fagote e contínuo",
+          "analysis": "A repetição do início dá expressão à resolução da voz.",
+          "listen": "Ouça o contraste entre a rejeição do mundo e a amizade divina.",
+          "de": "Immerhin, immerhin,\nWenn ich gleich verstoßen bin!\nIst die falsche Welt mein Feind,\nO so bleibt doch Gott mein Freund,\nDer es redlich mit mir meint.",
+          "pt": "Seja como for, seja como for,\nainda que eu seja rejeitado!\nSe o mundo falso é meu inimigo,\nDeus permanece meu amigo,\nque tem intenções sinceras para comigo.",
+          "en": "So be it, so be it,\nthough I am cast out!\nIf the false world is my enemy,\nGod nevertheless remains my friend,\nwho deals honestly with me."
+        },
+        {
+          "title": "Gott ist getreu!",
+          "form": "Recitativo",
+          "voices": "Soprano, fagote e contínuo",
+          "analysis": "A confiança divina responde ao lamento inicial.",
+          "listen": "Observe a entrega expressa nas últimas linhas.",
+          "de": "Gott ist getreu!\nEr wird, er kann mich nicht verlassen;\nWill mich die Welt und ihre Raserei\nIn ihre Schlingen fassen,\nSo steht mir seine Hilfe bei.\nAuf seine Freundschaft will ich bauen\nUnd meine Seele, Geist und Sinn\nUnd alles, was ich bin,\nIhm anvertrauen.",
+          "pt": "Deus é fiel!\nEle não me abandonará, não pode abandonar-me;\nse o mundo e sua fúria\nquiserem prender-me em seus laços,\nseu auxílio está ao meu lado.\nSobre sua amizade quero edificar\ne minha alma, espírito e mente,\ne tudo o que sou,\na ele confiar.",
+          "en": "God is faithful!\nHe will not, cannot forsake me;\nif the world and its frenzy\nwould catch me in their snares,\nhis aid stands by me.\nOn his friendship I will build\nand my soul, spirit and mind,\nand all that I am,\nentrust to him."
+        },
+        {
+          "title": "Ich halt es mit dem lieben Gott",
+          "form": "Ária",
+          "voices": "Soprano, três oboés, fagote e contínuo",
+          "analysis": "A troca das cordas pelos sopros colore a afirmação de confiança.",
+          "listen": "Compare a sonoridade com a primeira ária.",
+          "de": "Ich halt es mit dem lieben Gott,\nDie Welt mag nur alleine bleiben.\nGott mit mir, und ich mit Gott,\nAlso kann ich selber Spott\nMit den falschen Zungen treiben.",
+          "pt": "Permaneço com o amado Deus,\nque o mundo fique sozinho.\nDeus comigo, e eu com Deus,\nassim posso eu mesmo rir-me\ndas línguas falsas.",
+          "en": "I stand with dear God,\nlet the world remain alone.\nGod with me, and I with God,\nthus I myself can make mockery\nof false tongues."
+        },
+        {
+          "title": "In dich hab ich gehoffet, Herr",
+          "form": "Coral",
+          "voices": "SATB, trompas, oboés, fagote, cordas e contínuo",
+          "analysis": "A súplica final transforma a afirmação solista em oração coletiva.",
+          "listen": "Observe a conclusão a quatro vozes.",
+          "de": "In dich hab ich gehoffet, Herr,\nHilf, dass ich nicht zuschanden werd,\nNoch ewiglich zu Spotte!\nDas bitt ich dich,\nErhalte mich\nIn deiner Treu, Herr Gotte!",
+          "pt": "Em ti esperei, Senhor,\najuda-me para que não seja envergonhado\nnem eternamente escarnecido!\nIsto te peço,\nconserva-me\nem tua fidelidade, Senhor Deus!",
+          "en": "In you I have hoped, Lord,\nhelp that I may not be put to shame\nnor eternally mocked!\nThis I ask of you,\npreserve me\nin your faithfulness, Lord God!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-52-falsche-welt-dir-trau-ich-nicht-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/52.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-52-falsche-welt-dir-trau-ich-nicht-3/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/60.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Shunske Sato — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-60"
+      }
+    ],
+    "study": {
+      "subtitle": "Ó eternidade, palavra de trovão",
+      "facts": [
+        [
+          "Primeira execução",
+          "07/11/1723"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Johann Rist (1642); Franz Joachim Burmeister (1662); citações bíblicas"
+        ],
+        [
+          "Ocasião",
+          "24º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Ó eternidade, palavra de trovão",
+      "overview": [
+        "Diálogo entre Temor (contralto) e Esperança (tenor), ao qual se junta Cristo (baixo). A última palavra é dada à confiança.",
+        "O coral Es ist genung contém uma conhecida sequência de três tons inteiros no início da melodia; sua harmonização seria citada por Alban Berg no Concerto para violino."
+      ],
+      "highlight": "Acompanhe os interlocutores, a ampliação progressiva da promessa de Cristo e a harmonia do coral final.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 07/11/1723. O coral Es ist genung contém uma conhecida sequência de três tons inteiros no início da melodia; sua harmonização seria citada por Alban Berg no Concerto para violino."
+        ],
+        [
+          "Bíblia",
+          "Mateus 9:18–26; Apocalipse 14:13; Gênesis 49:18 (a frase Herr, ich warte auf dein Heil também é associada a Salmo 119:166 por Bischof)."
+        ],
+        [
+          "Forma",
+          "Ária e coral — diálogo, Recitativo — diálogo, Dueto, Recitativo e arioso, Coral. Traduções editoriais próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Contralto, tenor, baixo, SATB, trompa, dois oboés d’amore, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Acompanhe os interlocutores, a ampliação progressiva da promessa de Cristo e a harmonia do coral final."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "O Ewigkeit, du Donnerwort",
+          "form": "Ária e coral — diálogo",
+          "voices": "Contralto (Temor), tenor (Esperança), trompa, oboés d’amore, cordas e contínuo",
+          "analysis": "A melodia coral do Temor contrasta com a breve afirmação bíblica da Esperança.",
+          "listen": "Separe as duas linhas vocais.",
+          "de": "[Furcht] O Ewigkeit, du Donnerwort,\nO Schwert, das durch die Seele bohrt,\nO Anfang sonder Ende!\nO Ewigkeit, Zeit ohne Zeit,\nIch weiß vor großer Traurigkeit\nNicht, wo ich mich hinwende;\nMein ganz erschrocknes Herze bebt\nDass mir die Zung am Gaumen klebt.\n[Hoffnung] Herr, ich warte auf dein Heil.",
+          "pt": "[Temor] Ó eternidade, palavra de trovão,\nó espada que atravessa a alma,\nó princípio sem fim!\nÓ eternidade, tempo sem tempo,\nde tanta tristeza não sei\npara onde me voltar;\nmeu coração inteiramente assustado treme,\na ponto de minha língua se colar ao céu da boca.\n[Esperança] Senhor, espero tua salvação.",
+          "en": "[Fear] O eternity, word of thunder,\nO sword that pierces the soul,\nO beginning without end!\nO eternity, time without time,\nfor great sadness I know not\nwhere to turn;\nmy wholly frightened heart trembles\nso that my tongue cleaves to my palate.\n[Hope] Lord, I await your salvation."
+        },
+        {
+          "title": "O schwerer Gang zum letzten Kampf und Streite!",
+          "form": "Recitativo — diálogo",
+          "voices": "Contralto (Temor), tenor (Esperança) e contínuo",
+          "analysis": "Cada expressão de medo recebe resposta da Esperança.",
+          "listen": "Observe a alternância dos registros.",
+          "de": "[Furcht] O schwerer Gang zum letzten Kampf und Streite!\n[Hoffnung] Mein Beistand ist schon da,\nMein Heiland steht mir ja\nMit Trost zur Seite.\n[Furcht] Die Todesangst, der letzte Schmerz\nEreilt und überfällt mein Herz\nUnd martert diese Glieder.\n[Hoffnung] Ich lege diesen Leib vor Gott zum Opfer nieder.\nIst gleich der Trübsal Feuer heiß,\nGenung, es reinigt mich zu Gottes Preis.\n[Furcht] Doch nun wird sich der Sünden große Schuld vor mein Gesichte stellen.\n[Hoffnung] Gott wird deswegen doch kein Todesurteil fällen.\nEr gibt ein Ende den Versuchungsplagen,\nDass man sie kann ertragen.",
+          "pt": "[Temor] Ó penoso caminho para o combate derradeiro!\n[Esperança] Meu auxílio já está presente,\nmeu Salvador está ao meu lado\ncom consolo.\n[Temor] A angústia da morte, a última dor,\nalcança e assalta meu coração\ne atormenta estes membros.\n[Esperança] Deposito este corpo diante de Deus como oferta.\nAinda que o fogo da tribulação seja ardente,\nbasta que me purifique para louvor de Deus.\n[Temor] Mas agora a grande culpa dos pecados se apresentará diante de meus olhos.\n[Esperança] Deus contudo não pronunciará por isso sentença de morte.\nEle põe fim às aflições da tentação,\npara que possam ser suportadas.",
+          "en": "[Fear] O difficult journey to the final fight and struggle!\n[Hope] My aid is already here,\nmy Saviour stands beside me\nwith comfort.\n[Fear] The anguish of death, the final pain,\novertakes and assails my heart\nand torments these limbs.\n[Hope] I lay this body before God as an offering.\nThough the fire of tribulation is hot,\nit suffices that it cleanses me to God's praise.\n[Fear] Yet now the great guilt of sins will appear before my eyes.\n[Hope] God will nevertheless pronounce no death sentence on that account.\nHe puts an end to the afflictions of temptation,\nso that they may be endured."
+        },
+        {
+          "title": "Mein letztes Lager will mich schrecken",
+          "form": "Dueto",
+          "voices": "Contralto (Temor), tenor (Esperança), oboé d’amore, violino solo e contínuo",
+          "analysis": "Os instrumentos e vozes sustentam o diálogo de perspectivas opostas.",
+          "listen": "Distinga a resposta da Esperança a cada frase.",
+          "de": "[Furcht] Mein letztes Lager will mich schrecken,\n[Hoffnung] Mich wird des Heilands Hand bedecken,\n[Furcht] Des Glaubens Schwachheit sinket fast,\n[Hoffnung] Mein Jesus trägt mit mir die Last.\n[Furcht] Das offne Grab sieht greulich aus,\n[Hoffnung] Es wird mir doch ein Friedenshaus.",
+          "pt": "[Temor] Meu último leito me causa temor,\n[Esperança] a mão do Salvador me cobrirá,\n[Temor] a fraqueza da fé quase sucumbe,\n[Esperança] meu Jesus carrega comigo o fardo.\n[Temor] O túmulo aberto tem aspecto horrível,\n[Esperança] contudo será para mim uma casa de paz.",
+          "en": "[Fear] My final bed threatens to frighten me,\n[Hope] the Saviour's hand will cover me,\n[Fear] the weakness of faith almost sinks,\n[Hope] my Jesus bears the burden with me.\n[Fear] The open grave looks dreadful,\n[Hope] yet it will be a house of peace for me."
+        },
+        {
+          "title": "Der Tod bleibt doch der menschlichen Natur verhasst",
+          "form": "Recitativo e arioso",
+          "voices": "Contralto (Temor), baixo (Cristo) e contínuo",
+          "analysis": "A promessa de Apocalipse 14:13 é apresentada em três extensões sucessivas.",
+          "listen": "Ouça como o baixo completa progressivamente a sentença.",
+          "de": "[Furcht] Der Tod bleibt doch der menschlichen Natur verhasst\nUnd reißet fast\nDie Hoffnung ganz zu Boden.\n[Christus] Selig sind die Toten;\n[Furcht] Ach! aber ach, wieviel Gefahr\nStellt sich der Seele dar,\nDen Sterbeweg zu gehen!\nVielleicht wird ihr der Höllenrachen\nDen Tod erschrecklich machen,\nWenn er sie zu verschlingen sucht;\nVielleicht ist sie bereits verflucht\nZum ewigen Verderben.\n[Christus] Selig sind die Toten, die in dem Herren sterben;\n[Furcht] Wenn ich im Herren sterbe,\nIst denn die Seligkeit mein Teil und Erbe?\nDer Leib wird ja der Würmer Speise!\nJa, werden meine Glieder\nZu Staub und Erde wieder,\nDa ich ein Kind des Todes heiße,\nSo schein ich ja im Grabe zu verderben.\n[Christus] Selig sind die Toten, die in dem Herren sterben, von nun an.\n[Furcht] Wohlan!\nSoll ich von nun an selig sein:\nSo stelle dich, o Hoffnung, wieder ein!\nMein Leib mag ohne Furcht im Schlafe ruhn,\nDer Geist kann einen Blick in jene Freude tun.",
+          "pt": "[Temor] A morte permanece odiosa à natureza humana\ne quase lança\ninteiramente por terra a esperança.\n[Cristo] Bem-aventurados os mortos;\n[Temor] Ah! Mas, ah, quanto perigo\nse apresenta à alma\nao percorrer o caminho da morte!\nTalvez as fauces do inferno\nlhe tornem a morte aterradora,\nquando procuram devorá-la;\ntalvez já esteja condenada\nà perdição eterna.\n[Cristo] Bem-aventurados os mortos que morrem no Senhor;\n[Temor] Se morro no Senhor,\né então a bem-aventurança minha porção e herança?\nO corpo se torna alimento dos vermes!\nSim, se meus membros\nnovamente se tornam pó e terra,\npois sou chamado filho da morte,\npareço perecer no túmulo.\n[Cristo] Bem-aventurados os mortos que morrem no Senhor, desde agora.\n[Temor] Pois bem!\nSe desde agora serei bem-aventurado,\nvolta, ó esperança!\nMeu corpo pode repousar sem temor no sono,\no espírito pode vislumbrar aquela alegria.",
+          "en": "[Fear] Death nevertheless remains hateful to human nature\nand almost casts\nhope entirely to the ground.\n[Christ] Blessed are the dead;\n[Fear] Ah! But alas, how much danger\npresents itself to the soul\nin walking the path of death!\nPerhaps the jaws of hell\nwill make death terrifying to it,\nwhen they seek to devour it;\nperhaps it is already condemned\nto eternal perdition.\n[Christ] Blessed are the dead who die in the Lord;\n[Fear] If I die in the Lord,\nis blessedness then my portion and inheritance?\nThe body becomes food for worms!\nYes, if my limbs\nbecome dust and earth again,\nsince I am called a child of death,\nI appear to perish in the grave.\n[Christ] Blessed are the dead who die in the Lord, from now on.\n[Fear] Well then!\nIf from now on I shall be blessed,\nreturn, O hope!\nMy body may rest in sleep without fear,\nthe spirit may glimpse that joy."
+        },
+        {
+          "title": "Es ist genung",
+          "form": "Coral",
+          "voices": "SATB, trompa, oboés d’amore, cordas e contínuo",
+          "analysis": "A melodia inicial de tons inteiros e a harmonização conclusiva são particularmente marcantes.",
+          "listen": "Escute as primeiras quatro notas e as mudanças harmônicas.",
+          "de": "Es ist genung;\nHerr, wenn es dir gefällt,\nSo spanne mich doch aus!\nMein Jesus kömmt;\nNun gute Nacht, o Welt!\nIch fahr ins Himmelshaus,\nIch fahre sicher hin mit Frieden,\nMein großer Jammer bleibt danieden.\nEs ist genung.",
+          "pt": "Já basta;\nSenhor, se te apraz,\nliberta-me do jugo!\nMeu Jesus vem;\nagora, boa noite, ó mundo!\nParto para a morada celestial,\nparto seguro, em paz,\nminha grande aflição fica aqui embaixo.\nJá basta.",
+          "en": "It is enough;\nLord, if it pleases you,\nrelease me from the yoke!\nMy Jesus comes;\nnow good night, O world!\nI depart for the heavenly home,\nI depart safely in peace,\nmy great misery remains below.\nIt is enough."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Shunske Sato",
+          "description": "Página de concerto; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-60"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/60.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Shunske Sato — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-60"
+        }
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/26.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-26-ach-wie-fluechtig-ach-wie-nichtig-4/"
+      }
+    ],
+    "study": {
+      "subtitle": "Ah, quão fugaz, ah, quão vão",
+      "facts": [
+        [
+          "Primeira execução",
+          "19/11/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Michael Franck (c. 1650–1652); paráfrases anônimas"
+        ],
+        [
+          "Ocasião",
+          "24º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Ah, quão fugaz, ah, quão vão",
+      "overview": [
+        "A névoa, a água corrente, as flores e as ruínas simbolizam a transitoriedade da vida.",
+        "Cantata coral de 1724, baseada no hino de Michael Franck. Os dois extremos preservam as estrofes do hino."
+      ],
+      "highlight": "Compare a figuração da névoa no coro, o movimento da água na ária de tenor e o trio de oboés na ária de baixo.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 19/11/1724. Cantata coral de 1724, baseada no hino de Michael Franck. Os dois extremos preservam as estrofes do hino."
+        ],
+        [
+          "Bíblia",
+          "Mateus 9:18–26; Salmo 39:5–6; Tiago 4:14; Isaías 40:6–8."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Ária, Recitativo, Ária, Recitativo, Coral. Traduções editoriais próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, trompa, flauta traversa, três oboés, cordas, órgão e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a figuração da névoa no coro, o movimento da água na ária de tenor e o trio de oboés na ária de baixo."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ach wie flüchtig, ach wie nichtig",
+          "form": "Fantasia coral",
+          "voices": "SATB, trompa, flauta, três oboés, cordas, órgão e contínuo",
+          "analysis": "O movimento instrumental contínuo evoca a fugacidade das imagens do hino.",
+          "listen": "Siga o cantus firmus no soprano.",
+          "de": "Ach wie flüchtig, ach wie nichtig\nIst der Menschen Leben!\nWie ein Nebel bald entstehet\nUnd auch wieder bald vergehet,\nSo ist unser Leben, sehet!",
+          "pt": "Ah, quão fugaz, ah, quão vã\né a vida dos homens!\nComo uma névoa logo surge\ne logo volta a desaparecer,\nassim é nossa vida, vede!",
+          "en": "Ah, how fleeting, ah, how empty\nis human life!\nAs a mist soon arises\nand soon vanishes again,\nso is our life, behold!"
+        },
+        {
+          "title": "So schnell ein rauschend Wasser schießt",
+          "form": "Ária",
+          "voices": "Tenor, flauta traversa solo, violino solo e contínuo",
+          "analysis": "O fluxo das linhas solistas representa a água que corre.",
+          "listen": "Ouça a continuidade das figurações.",
+          "de": "So schnell ein rauschend Wasser schießt,\nSo eilen unser Lebenstage.\nDie Zeit vergeht, die Stunden eilen,\nWie sich die Tropfen plötzlich teilen,\nWenn alles in den Abgrund schießt.",
+          "pt": "Tão depressa quanto se precipita uma corrente impetuosa,\nassim se apressam os dias de nossa vida.\nO tempo passa, as horas correm,\ncomo as gotas subitamente se separam,\nquando tudo se precipita no abismo.",
+          "en": "As swiftly as rushing water shoots forth,\nso hasten the days of our lives.\nTime passes, the hours hurry,\nas the drops suddenly separate\nwhen all rushes into the abyss."
+        },
+        {
+          "title": "Die Freude wird zur Traurigkeit",
+          "form": "Recitativo",
+          "voices": "Contralto, órgão e contínuo",
+          "analysis": "A enumeração estende a imagem da transitoriedade à força, ao prestígio e ao saber.",
+          "listen": "Observe a acumulação de exemplos.",
+          "de": "Die Freude wird zur Traurigkeit,\nDie Schönheit fällt als eine Blume,\nDie größte Stärke wird geschwächt,\nEs ändert sich das Glücke mit der Zeit,\nBald ist es aus mit Ehr und Ruhme,\nDie Wissenschaft und was ein Mensche dichtet,\nWird endlich durch das Grab vernichtet.",
+          "pt": "A alegria torna-se tristeza,\na beleza murcha como uma flor,\na maior força enfraquece,\na fortuna muda com o tempo,\nlogo chegam ao fim honra e glória,\no saber e o que o homem cria\nsão enfim destruídos pelo túmulo.",
+          "en": "Joy turns into sadness,\nbeauty falls like a flower,\nthe greatest strength is weakened,\nfortune changes with time,\nhonour and glory soon come to an end,\nknowledge and what a person devises\nare finally destroyed by the grave."
+        },
+        {
+          "title": "An irdische Schätze das Herze zu hängen",
+          "form": "Ária",
+          "voices": "Baixo, três oboés, órgão e contínuo",
+          "analysis": "A sonoridade dos oboés acompanha a advertência contra a fixação nos bens terrenos.",
+          "listen": "Observe as figurações relativas ao fogo e às águas.",
+          "de": "An irdische Schätze das Herze zu hängen,\nIst eine Verführung der törichten Welt.\nWie leichtlich entstehen verzehrende Gluten,\nWie rauschen und reißen die wallenden Fluten,\nBis alles zerschmettert in Trümmern zerfällt.",
+          "pt": "Prender o coração aos tesouros terrenos\né uma sedução do mundo insensato.\nQuão facilmente surgem chamas devoradoras,\ncomo rugem e arrastam as águas revoltas,\naté que tudo se desfaça em destroços.",
+          "en": "To attach the heart to earthly treasures\nis a seduction of the foolish world.\nHow easily consuming flames arise,\nhow the surging floods roar and tear,\nuntil everything shattered falls into ruins."
+        },
+        {
+          "title": "Die höchste Herrlichkeit und Pracht",
+          "form": "Recitativo",
+          "voices": "Soprano, órgão e contínuo",
+          "analysis": "A declamação aplica a finitude à mais elevada posição humana.",
+          "listen": "Observe o contraste entre altura social e pó.",
+          "de": "Die höchste Herrlichkeit und Pracht\nUmhüllt zuletzt des Todes Nacht.\nWer gleichsam als ein Gott gesessen,\nEntgeht dem Staub und Asche nicht,\nUnd wenn die letzte Stunde schläget,\nDass man ihn zu der Erde träget,\nUnd seiner Hoheit Grund zerbricht,\nWird seiner ganz vergessen.",
+          "pt": "A mais elevada glória e esplendor\nsão por fim envolvidos pela noite da morte.\nQuem esteve sentado como um deus\nnão escapa ao pó e à cinza;\ne quando soa a última hora,\nquando o levam à terra\ne se rompe o fundamento de sua grandeza,\né inteiramente esquecido.",
+          "en": "The highest glory and splendour\nare finally enveloped by death's night.\nWhoever sat as though a god\ndoes not escape dust and ashes;\nand when the last hour strikes,\nwhen he is carried to the earth\nand the foundation of his greatness breaks,\nhe is utterly forgotten."
+        },
+        {
+          "title": "Ach wie flüchtig, ach wie nichtig",
+          "form": "Coral",
+          "voices": "SATB, trompa, flauta, oboés, cordas, órgão e contínuo",
+          "analysis": "A estrofe conclusiva acrescenta uma afirmação de permanência espiritual.",
+          "listen": "Compare as duas estrofes extremas.",
+          "de": "Ach wie flüchtig, ach wie nichtig\nSind der Menschen Sachen!\nAlles, alles, was wir sehen,\nDas muss fallen und vergehen.\nWer Gott fürcht', bleibt ewig stehen.",
+          "pt": "Ah, quão fugazes, ah, quão vãs\nsão as coisas dos homens!\nTudo, tudo o que vemos\nhá de cair e passar.\nQuem teme a Deus permanece eternamente.",
+          "en": "Ah, how fleeting, ah, how empty\nare human affairs!\nEverything, everything we see\nmust fall and pass away.\nWhoever fears God remains forever."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-26-ach-wie-fluechtig-ach-wie-nichtig-4/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/26.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-26-ach-wie-fluechtig-ach-wie-nichtig-4/"
+        }
+      ]
+    }
+  }
+]

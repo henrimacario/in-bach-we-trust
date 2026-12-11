@@ -1,0 +1,241 @@
+[
+  {
+    "id": 186,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/186.html"
+      },
+      {
+        "title": "Bachakademie — concerto VISION.BACH",
+        "url": "https://www.bachakademie.de/de/mediathek/vision-bach/vision-bach-n-03-die-welt-als-grosse-wuestenei.html"
+      },
+      {
+        "title": "Monteverdi Choir — edição fonográfica SDG 156",
+        "url": "https://shop.monteverdi.co.uk/product/bach-cantatas-vol-4/"
+      },
+      {
+        "title": "Bach Database — versões de Weimar e Leipzig",
+        "url": "https://bachdatabase.com/bwv/186"
+      },
+      {
+        "title": "UC Radio Beethoven — entrevista do regente e programa do concerto 43",
+        "url": "https://www.beethovenfm.cl/recomendado/miguel-angel-castro-las-cantatas-son-una-especie-de-laboratorio-para-bach-y-por-lo-tanto-son-el-reflejo-de-todas-sus-grandes-virtudes-como-compositor/"
+      }
+    ],
+    "study": {
+      "subtitle": "Não te escandalizes, ó alma · Leipzig, 1723",
+      "facts": [
+        [
+          "Primeira execução",
+          "11/07/1723 (versão de Leipzig)"
+        ],
+        [
+          "Movimentos",
+          "11 (6 + 5)"
+        ],
+        [
+          "Libreto",
+          "Salomo Franck; recitativos anônimos; Paul Speratus"
+        ],
+        [
+          "Ocasião",
+          "7º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Reconhecer Cristo na humildade e confiar em sua Palavra.",
+      "overview": [
+        "A cantata amplia a obra de Advento BWV 186a, de Weimar (1716), para a celebração do sétimo domingo após a Trindade em Leipzig. Novos recitativos e dois corais articulam a versão em duas partes.",
+        "A primeira parte enfrenta a dúvida provocada pela condição humilde de Cristo. A segunda relaciona a alimentação da multidão ao sustento espiritual pela Palavra."
+      ],
+      "highlight": "Compare os corais que encerram as duas partes e o contraste entre a ária de baixo com contínuo e o dueto final.",
+      "sections": [
+        [
+          "História",
+          "A versão de Leipzig foi executada em 11 de julho de 1723, reelaborando a cantata de Advento de 13 de dezembro de 1716, BWV 186a. O material de Weimar não se preservou integralmente."
+        ],
+        [
+          "Bíblia",
+          "Marcos 8:1–9; Mateus 11:2–6; Filipenses 2:7; Salmos 13:1, 34:8 e 119:105. A interpretação espiritual da fome no texto não invalida a necessidade de auxílio material."
+        ],
+        [
+          "Forma",
+          "Parte I: coro, recitativo, ária, recitativo, ária e coral. Parte II: recitativo, ária, recitativo, dueto e coral. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB, quatro solistas, dois oboés, taille, fagote, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Observe a alternância de texturas e o retorno da música coral em ambas as partes. Compare o primeiro coral com BWV 9/7 e o último com BWV 86/6."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ärgre dich, o Seele, nicht",
+          "form": "Coro — parte I",
+          "voices": "SATB, oboés, taille, fagote, cordas e contínuo",
+          "analysis": "A abertura repete a advertência contra o escândalo diante da humildade de Cristo, envolvendo-a em escrita contrapontística.",
+          "listen": "Observe a repetição da frase inicial.",
+          "de": "Ärgre dich, o Seele, nicht,\nDass das allerhöchste Licht,\nGottes Glanz und Ebenbild,\nSich in Knechtsgestalt verhüllt,\nÄrgre dich, o Seele, nicht!",
+          "pt": "Não te escandalizes, ó alma,\nporque a luz suprema,\nesplendor e imagem de Deus,\nse oculta sob a forma de servo;\nnão te escandalizes, ó alma!",
+          "en": "Do not take offence, O soul,\nthat the highest light,\nGod's radiance and image,\nconceals itself in the form of a servant;\ndo not take offence, O soul!"
+        },
+        {
+          "title": "Die Knechtsgestalt, die Not, der Mangel",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A declamação contrapõe a pobreza de Cristo à sedução da abundância e à impaciência diante das necessidades.",
+          "listen": "Observe a pergunta final, alusiva ao Salmo 13.",
+          "de": "Die Knechtsgestalt, die Not, der Mangel\nTrifft Christi Glieder nicht allein,\nEs will ihr Haupt selbst arm und elend sein.\nUnd ist nicht Reichtum, ist nicht Überfluss\nDes Satans Angel,\nSo man mit Sorgfalt meiden muss?\nWird dir im Gegenteil\nDie Last zu viel zu tragen,\nWenn Armut dich beschwert,\nWenn Hunger dich verzehrt,\nUnd willst sogleich verzagen,\nSo denkst du nicht an Jesum, an dein Heil.\nHast du wie jenes Volk nicht bald zu essen,\nSo seufzest du: Ach Herr, wie lange willst du mein vergessen?",
+          "pt": "A condição de servo, a aflição, a carência\nnão atingem somente os membros de Cristo;\na própria cabeça quer ser pobre e aflita.\nE não são a riqueza e a abundância\no anzol de Satanás,\nque se deve evitar cuidadosamente?\nSe, pelo contrário,\no fardo se torna pesado demais para ti,\nquando a pobreza te oprime,\nquando a fome te consome,\ne logo queres desanimar,\nnão pensas em Jesus, tua salvação.\nSe, como aquele povo, não tens logo o que comer,\nsuspiras: ah, Senhor, até quando te esquecerás de mim?",
+          "en": "The form of a servant, distress and want\naffect not only Christ's members;\ntheir head himself wishes to be poor and afflicted.\nAnd are not wealth and abundance\nSatan's hook,\nwhich one must carefully avoid?\nIf on the contrary\nthe burden becomes too heavy for you,\nwhen poverty oppresses you,\nwhen hunger consumes you,\nand you immediately wish to despair,\nyou do not think of Jesus, your salvation.\nIf, like that people, you do not soon have food,\nyou sigh: ah Lord, how long will you forget me?"
+        },
+        {
+          "title": "Bist du, der mir helfen soll",
+          "form": "Ária",
+          "voices": "Baixo e contínuo",
+          "analysis": "A formação reduzida dá relevo às perguntas e à resposta interior que exorta à confiança.",
+          "listen": "Distinga a mudança em Doch, o Seele.",
+          "de": "Bist du, der mir helfen soll,\nEilst du nicht, mir beizustehen?\nMein Gemüt ist zweifelsvoll,\nDu verwirfst vielleicht mein Flehen;\nDoch, o Seele, zweifle nicht,\nLass Vernunft dich nicht bestricken.\nDeinen Helfer, Jakobs Licht,\nKannst du in der Schrift erblicken.",
+          "pt": "És tu aquele que deve socorrer-me,\nnão te apressas em amparar-me?\nMeu coração está cheio de dúvidas,\ntalvez rejeites minha súplica;\nmas, ó alma, não duvides,\nnão te deixes enredar pela razão.\nTeu auxiliador, luz de Jacó,\npodes contemplar nas Escrituras.",
+          "en": "Are you the one who should help me,\ndo you not hasten to stand by me?\nMy heart is full of doubts,\nperhaps you reject my pleading;\nyet, O soul, do not doubt,\ndo not let reason ensnare you.\nYour helper, Jacob's light,\nyou can behold in Scripture."
+        },
+        {
+          "title": "Ach, dass ein Christ so sehr",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A reflexão sobre a fragilidade corporal desemboca na imagem do maná espiritual.",
+          "listen": "Observe a passagem da fragilidade ao convite de Salmo 34.",
+          "de": "Ach, dass ein Christ so sehr\nVor seinen Körper sorgt!\nWas ist er mehr?\nEin Bau von Erden,\nDer wieder muss zur Erde werden,\nEin Kleid, so nur geborgt.\nEr könnte ja das beste Teil erwählen,\nSo seine Hoffnung nie betrügt:\nDas Heil der Seelen,\nSo in Jesu liegt.\nO selig! wer ihn in der Schrift erblickt,\nWie er durch seine Lehren\nAuf alle, die ihn hören,\nEin geistlich Manna schickt!\nDrum, wenn der Kummer gleich das Herze nagt und frisst,\nSo schmeckt und sehet doch, wie freundlich Jesus ist.",
+          "pt": "Ah, que o cristão tanto\nse preocupe com seu corpo!\nQue mais é ele?\nUma construção de terra,\nque deve tornar-se terra novamente,\numa veste apenas emprestada.\nPoderia escolher a melhor parte,\nque jamais frustra sua esperança:\na salvação das almas,\nque está em Jesus.\nÓ bem-aventurado quem o contempla nas Escrituras,\ncomo por seus ensinamentos\nenvia a todos os que o ouvem\num maná espiritual!\nPor isso, ainda que a tristeza roa e consuma o coração,\nprovai e vede quão bondoso é Jesus.",
+          "en": "Ah, that a Christian should care so much\nfor the body!\nWhat more is it?\nA structure of earth,\nwhich must become earth again,\na garment merely borrowed.\nOne could indeed choose the better portion,\nwhich never deceives one's hope:\nthe salvation of souls,\nwhich lies in Jesus.\nO blessed is the one who beholds him in Scripture,\nhow through his teachings\nhe sends to all who hear him\na spiritual manna!\nTherefore, though grief gnaws and consumes the heart,\ntaste and see how gracious Jesus is."
+        },
+        {
+          "title": "Mein Heiland lässt sich merken",
+          "form": "Ária",
+          "voices": "Tenor, oboé e contínuo",
+          "analysis": "O diálogo com o oboé sustenta a afirmação de que Cristo alimenta corpo e espírito.",
+          "listen": "Escute as frases de voz e oboé.",
+          "de": "Mein Heiland lässt sich merken\nIn seinen Gnadenwerken.\nDa er sich kräftig weist,\nDen schwachen Geist zu lehren,\nDen matten Leib zu nähren,\nDies sättigt Leib und Geist.",
+          "pt": "Meu Salvador se faz reconhecer\nem suas obras de graça.\nEle manifesta seu poder\nensinando o espírito fraco\ne nutrindo o corpo fatigado;\nassim sacia corpo e espírito.",
+          "en": "My Saviour makes himself known\nin his works of grace.\nAs he shows his power\nto teach the weak spirit,\nto nourish the weary body,\nthis satisfies body and spirit."
+        },
+        {
+          "title": "Ob sichs anließ, als wollt er nicht",
+          "form": "Coral elaborado",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A estrofe de Speratus encerra a primeira parte com confiança na promessa, envolvida pelo acompanhamento instrumental.",
+          "listen": "Compare o texto com o último coral da BWV 9.",
+          "de": "Ob sichs anließ, als wollt er nicht,\nLass dich es nicht erschrecken;\nDenn wo er ist am besten mit,\nDa will ers nicht entdecken.\nSein Wort lass dir gewisser sein,\nUnd ob dein Herz spräch lauter Nein,\nSo lass dir doch nicht grauen.",
+          "pt": "Ainda que pareça que ele não queira,\nnão te deixes assustar;\npois, quando mais nos favorece,\nnão quer revelá-lo.\nQue sua Palavra te seja mais certa,\ne ainda que teu coração diga somente não,\nnão te deixes dominar pelo temor.",
+          "en": "Though it seem as if he were unwilling,\ndo not let it frighten you;\nfor where his intentions are best,\nhe does not wish to reveal them.\nLet his word be more certain to you,\nand though your heart say nothing but no,\nlet yourself not be afraid."
+        },
+        {
+          "title": "Es ist die Welt die große Wüstenei",
+          "form": "Recitativo acompanhado — parte II",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A imagem do deserto relaciona a carência do povo à compaixão de Cristo.",
+          "listen": "Observe a mudança do deserto à promessa de bênção.",
+          "de": "Es ist die Welt die große Wüstenei;\nDer Himmel wird zu Erz, die Erde wird zu Eisen,\nWenn Christen durch den Glauben weisen,\nDass Christi Wort ihr größter Reichtum sei;\nDer Nahrungssegen scheint\nVon ihnen fast zu fliehen,\nEin steter Mangel wird beweint,\nDamit sie nur der Welt sich desto mehr entziehen;\nDa findet erst des Heilands Wort,\nDer höchste Schatz,\nIn ihren Herzen Platz:\nJa, jammert ihn des Volkes dort,\nSo muss auch hier sein Herze brechen\nUnd über sie den Segen sprechen.",
+          "pt": "O mundo é o grande deserto;\no céu torna-se bronze, a terra torna-se ferro,\nquando os cristãos demonstram pela fé\nque a Palavra de Cristo é sua maior riqueza;\na bênção do alimento parece\nquase fugir deles,\nlamenta-se uma carência constante,\npara que tanto mais se afastem do mundo;\nentão a Palavra do Salvador,\no tesouro supremo,\nencontra lugar em seus corações:\nsim, se ele se compadece daquele povo,\ntambém aqui seu coração há de comover-se\ne pronunciar sobre eles a bênção.",
+          "en": "The world is the great wilderness;\nheaven becomes bronze, earth becomes iron,\nwhen Christians demonstrate through faith\nthat Christ's word is their greatest wealth;\nthe blessing of nourishment seems\nalmost to flee from them,\na constant want is lamented,\nso that they withdraw all the more from the world;\nthen the Saviour's word,\nthe highest treasure,\nfinds room in their hearts:\nindeed, if he has compassion on that people,\nhere too his heart must be moved\nand pronounce the blessing upon them."
+        },
+        {
+          "title": "Die Armen will der Herr umarmen",
+          "form": "Ária",
+          "voices": "Soprano, violinos em uníssono e contínuo",
+          "analysis": "Os violinos em uníssono acompanham a imagem do abraço misericordioso.",
+          "listen": "Escute a linha unificada dos violinos.",
+          "de": "Die Armen will der Herr umarmen\nMit Gnaden hier und dort;\nEr schenket ihnen aus Erbarmen\nDen höchsten Schatz, das Lebenswort.",
+          "pt": "O Senhor quer abraçar os pobres\ncom graça aqui e lá;\nconcede-lhes por misericórdia\no maior tesouro, a Palavra da vida.",
+          "en": "The Lord wishes to embrace the poor\nwith grace here and there;\nout of mercy he gives them\nthe highest treasure, the word of life."
+        },
+        {
+          "title": "Nun mag die Welt mit ihrer Lust vergehen",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A Palavra como lâmpada e alimento fundamenta a perseverança da alma.",
+          "listen": "Identifique a alusão ao Salmo 119.",
+          "de": "Nun mag die Welt mit ihrer Lust vergehen;\nBricht gleich der Mangel ein,\nDoch kann die Seele freudig sein.\nWird durch dies Jammertal der Gang\nZu schwer, zu lang,\nIn Jesu Wort liegt Heil und Segen.\nEs ist ihres Fußes Leuchte und ein Licht auf ihren Wegen.\nWer gläubig durch die Wüste reist,\nWird durch dies Wort getränkt, gespeist;\nDer Heiland öffnet selbst, nach diesem Worte,\nIhm einst des Paradieses Pforte,\nUnd nach vollbrachtem Lauf\nSetzt er den Gläubigen die Krone auf.",
+          "pt": "Agora pode o mundo com seus prazeres passar;\nainda que sobrevenha a carência,\na alma pode estar alegre.\nSe por este vale de lamentos a caminhada\nse torna pesada demais, longa demais,\nna Palavra de Jesus estão salvação e bênção.\nEla é lâmpada para seus pés e luz em seus caminhos.\nQuem atravessa o deserto com fé\nrecebe bebida e alimento por essa Palavra;\no próprio Salvador, segundo esta Palavra,\num dia lhe abrirá a porta do paraíso,\ne, terminada a carreira,\ncolocará a coroa sobre os fiéis.",
+          "en": "Now the world with its pleasures may pass away;\nthough want breaks in,\nyet the soul can be joyful.\nIf through this valley of misery the journey\nbecomes too hard, too long,\nin Jesus' word lie salvation and blessing.\nIt is a lamp for the soul's feet and a light upon its paths.\nWhoever travels through the wilderness in faith\nis given drink and food through this word;\nthe Saviour himself, according to this word,\nwill one day open paradise's gate to that person,\nand when the course is completed\nhe places the crown upon the faithful."
+        },
+        {
+          "title": "Lass, Seele, kein Leiden",
+          "form": "Dueto",
+          "voices": "Soprano, contralto, oboés, taille, cordas e contínuo",
+          "analysis": "As duas vozes convergem na exortação à perseverança, com acompanhamento de maior amplitude.",
+          "listen": "Observe a cooperação vocal e instrumental.",
+          "de": "Lass, Seele, kein Leiden\nVon Jesu dich scheiden,\nSei, Seele, getreu!\nDir bleibet die Krone\nAus Gnaden zu Lohne,\nWenn du von Banden des Leibes nun frei.",
+          "pt": "Não permitas, ó alma, que sofrimento algum\nte separe de Jesus;\nsê fiel, ó alma!\nEstá reservada para ti a coroa,\npor graça, como recompensa,\nquando estiveres livre dos vínculos do corpo.",
+          "en": "Let no suffering, O soul,\nseparate you from Jesus;\nbe faithful, O soul!\nThe crown remains for you,\nby grace as your reward,\nwhen you are free from the bonds of the body."
+        },
+        {
+          "title": "Die Hoffnung wart' der rechten Zeit",
+          "form": "Coral elaborado",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A música do primeiro coral retorna com outra estrofe de Speratus, reforçando a confiança no tempo divino.",
+          "listen": "Compare as duas conclusões e o coral de BWV 86.",
+          "de": "Die Hoffnung wart' der rechten Zeit,\nWas Gottes Wort zusaget.\nWenn das geschehen soll zur Freud,\nSetzt Gott kein g'wisse Tage.\nEr weiß wohl, wenn's am besten ist,\nUnd braucht an uns kein arge List,\nDes solln wir ihm vertrauen.",
+          "pt": "A esperança aguarda o tempo certo\ndaquilo que a Palavra de Deus promete.\nQuando isso acontecerá para nossa alegria,\nDeus não fixa uma data certa.\nEle bem sabe quando é melhor\ne não usa conosco engano malicioso;\npor isso devemos confiar nele.",
+          "en": "Hope awaits the proper time\nfor what God's word promises.\nWhen it shall happen for our joy,\nGod appoints no fixed day.\nHe knows well when it is best\nand practises no wicked deceit upon us;\ntherefore we should trust him."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Nikolaus Harnoncourt — Concentus Musicus Wien e Tölzer Knabenchor",
+          "description": "Gravação de 1986–1987, Viena, catalogada pela Teldec. Página de gravação no Apple Music Classical; acesso integral pode exigir assinatura.",
+          "url": "https://classical.music.apple.com/ie/recording/johann-sebastian-bach-1685-pp853-451013239"
+        },
+        {
+          "performer": "Monteverdi Choir / English Baroque Soloists — John Eliot Gardiner",
+          "description": "Gravação integral no álbum SDG 156, edição comercial oficial; acesso gratuito não confirmado.",
+          "url": "https://shop.monteverdi.co.uk/product/bach-cantatas-vol-4/"
+        },
+        {
+          "performer": "Gaechinger Cantorey — Hans-Christoph Rademann",
+          "description": "Registro oficial do concerto de 08/07/2023; reprodução integral online ainda não confirmada.",
+          "url": "https://www.bachakademie.de/de/mediathek/vision-bach/vision-bach-n-03-die-welt-als-grosse-wuestenei.html"
+        },
+        {
+          "performer": "Bach Santiago · Miguel Ángel Castro Reveco",
+          "url": "https://www.youtube.com/watch?v=sJBvr0p0An0",
+          "description": "Concerto 43 de 04/08/2024 na Parroquia La Anunciación, Santiago, sob direção de Miguel Ángel Castro Reveco. Programa contém BWV 101 e 186; início exato da segunda obra e reprodução não confirmados. Não constitui vídeo exclusivo da BWV 186."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/186.html"
+        },
+        {
+          "title": "Bachakademie — concerto VISION.BACH",
+          "url": "https://www.bachakademie.de/de/mediathek/vision-bach/vision-bach-n-03-die-welt-als-grosse-wuestenei.html"
+        },
+        {
+          "title": "Monteverdi Choir — edição fonográfica SDG 156",
+          "url": "https://shop.monteverdi.co.uk/product/bach-cantatas-vol-4/"
+        },
+        {
+          "title": "Bach Database — versões de Weimar e Leipzig",
+          "url": "https://bachdatabase.com/bwv/186"
+        },
+        {
+          "title": "Bach Cantatas Website — discografia",
+          "url": "https://www.bach-cantatas.com/BWV186.htm"
+        },
+        {
+          "title": "Bach Santiago · Instituto de Música UC — referência de gravação",
+          "url": "https://www.youtube.com/watch?v=sJBvr0p0An0"
+        },
+        {
+          "title": "UC Radio Beethoven — entrevista do regente e programa do concerto 43",
+          "url": "https://www.beethovenfm.cl/recomendado/miguel-angel-castro-las-cantatas-son-una-especie-de-laboratorio-para-bach-y-por-lo-tanto-son-el-reflejo-de-todas-sus-grandes-virtudes-como-compositor/"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,144 @@
+[
+  {
+    "id": 122,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/122.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/das-neugeborne-kindelein/"
+      }
+    ],
+    "study": {
+      "subtitle": "O menino recém-nascido",
+      "facts": [
+        [
+          "Primeira execução",
+          "31/12/1724, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Hino de Cyriakus Schneegaß (1597), adaptado por autor desconhecido"
+        ],
+        [
+          "Ocasião",
+          "Domingo após o Natal"
+        ]
+      ],
+      "overview_title": "Natal, reconciliação e renovação",
+      "overview": [
+        "A cantata pertence ao ciclo de cantatas corais de 1724–1725. O hino natalino relaciona a encarnação à renovação do ano.",
+        "A melodia do coral reaparece em diferentes formações: coro, flautas doces, contralto solista e harmonização final."
+      ],
+      "highlight": "Localize as quatro apresentações da melodia coral nos movimentos 1, 3, 4 e 6.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 31 de dezembro de 1724."
+        ],
+        [
+          "Bíblia",
+          "Lucas 2:33–40; Gênesis 3:24; Lucas 2:14; Salmo 118:24; Hebreus 13:15."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, ária, recitativo com coral instrumental, trio com coral, recitativo acompanhado e coral."
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, três flautas doces, dois oboés, taille, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare as quatro aparições do hino e a sonoridade das três flautas doces."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Das neugeborne Kindelein",
+          "form": "Fantasia coral",
+          "voices": "SATB, dois oboés, taille, cordas e contínuo",
+          "analysis": "O coral natalino serve de base à abertura. A textura orquestral dá movimento às frases do hino e associa nascimento e renovação.",
+          "listen": "Siga a melodia do hino na soprano e a atividade das demais vozes.",
+          "de": "Das neugeborne Kindelein,\nDas herzeliebe Jesulein\nBringt abermal ein neues Jahr\nDer auserwählten Christenschar.",
+          "pt": "O menino recém-nascido,\no querido menino Jesus,\ntraz mais uma vez um novo ano\nà comunidade cristã eleita.",
+          "en": "The newborn little child,\nthe dearly beloved infant Jesus,\nbrings once again a new year\nto the chosen Christian congregation."
+        },
+        {
+          "title": "O Menschen, die ihr täglich sündigt",
+          "form": "Ária",
+          "voices": "Baixo e contínuo",
+          "analysis": "A formação reduzida destaca a oposição entre o pecado humano e a alegria dos anjos pela reconciliação.",
+          "listen": "Observe o movimento do contínuo e a mudança de caráter ao mencionar a alegria.",
+          "de": "O Menschen, die ihr täglich sündigt,\nIhr sollt der Engel Freude sein.\nIhr jubilierendes Geschrei,\nDass Gott mit euch versöhnet sei,\nHat euch den süßen Trost verkündigt.",
+          "pt": "Ó seres humanos, que pecais diariamente,\ndeveis ser a alegria dos anjos.\nSeu clamor jubiloso,\nanunciando que Deus está reconciliado convosco,\nproclamou-vos o doce consolo.",
+          "en": "O people who sin daily,\nyou shall be the joy of angels.\nTheir jubilant cry,\nthat God is reconciled with you,\nhas proclaimed sweet consolation to you."
+        },
+        {
+          "title": "Die Engel, welche sich zuvor",
+          "form": "Recitativo e coral instrumental",
+          "voices": "Soprano, três flautas doces e contínuo",
+          "analysis": "O recitativo é acompanhado pela melodia do hino tocada pelas três flautas doces; a sonoridade remete ao anúncio angelical.",
+          "listen": "Escute a melodia instrumental enquanto a soprano declama o texto.",
+          "de": "Die Engel, welche sich zuvor\nVor euch als vor Verfluchten scheuen,\nErfüllen nun die Luft im höhern Chor,\nUm über euer Heil sich zu erfreuen.\nGott, so euch aus dem Paradies\nAus englischer Gemeinschaft stieß,\nLäßt euch nun wiederum auf Erden\nDurch seine Gegenwart vollkommen selig werden:\nSo danket nun mit vollem Munde\nVor die gewünschte Zeit im neuen Bunde.",
+          "pt": "Os anjos que antes\nrecuavam diante de vós como diante de amaldiçoados\nagora enchem o ar em coro celeste,\npara se alegrarem por vossa salvação.\nDeus, que vos expulsou do paraíso,\nda comunhão dos anjos,\nagora permite que novamente na terra\nalcanceis plena bem-aventurança por sua presença:\ndai, pois, graças a plena voz\npelo tempo desejado na nova aliança.",
+          "en": "The angels who formerly\nshrank from you as from the accursed\nnow fill the air in heavenly choir,\nrejoicing over your salvation.\nGod, who drove you from paradise,\nfrom the fellowship of angels,\nnow lets you once again on earth\nbecome fully blessed through his presence:\nso give thanks with full voice\nfor the longed-for time of the new covenant."
+        },
+        {
+          "title": "Ist Gott versöhnt und unser Freund",
+          "form": "Ária — trio e coral",
+          "voices": "Soprano, contralto, tenor, cordas e contínuo",
+          "analysis": "A melodia coral no contralto sustenta o diálogo entre soprano e tenor. As camadas simultâneas articulam a segurança coletiva e a reflexão individual.",
+          "listen": "Identifique primeiro o coral do contralto e depois as outras duas vozes.",
+          "de": "Ist Gott versöhnt und unser Freund,\nO wohl uns, die wir an ihn glauben,\nWas kann uns tun der arge Feind?\nSein Grimm kann unsern Trost nicht rauben;\nTrotz Teufel und der Höllen Pfort,\nIhr Wüten wird sie wenig nützen,\nDas Jesulein ist unser Hort.\nGott ist mit uns und will uns schützen.",
+          "pt": "Se Deus está reconciliado e é nosso amigo,\nbem-aventurados nós que nele cremos;\nque pode fazer-nos o inimigo maligno?\nSua ira não pode roubar-nos o consolo;\na despeito do diabo e das portas do inferno,\npouco lhes valerá seu furor;\no menino Jesus é nosso refúgio.\nDeus está conosco e quer proteger-nos.",
+          "en": "If God is reconciled and is our friend,\nblessed are we who believe in him;\nwhat can the wicked enemy do to us?\nHis wrath cannot rob us of our consolation;\ndespite the devil and the gates of hell,\ntheir rage will avail them little,\nthe infant Jesus is our refuge.\nGod is with us and will protect us."
+        },
+        {
+          "title": "Dies ist ein Tag, den selbst der Herr gemacht",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "O recitativo celebra o cumprimento da espera messiânica, acumulando exclamações de gratidão.",
+          "listen": "Perceba como as exclamações sucessivas intensificam o texto.",
+          "de": "Dies ist ein Tag, den selbst der Herr gemacht,\nDer seinen Sohn in diese Welt gebracht.\nO selge Zeit, die nun erfüllt!\nO gläubigs Warten, das nunmehr gestillt!\nO Glaube, der sein Ende sieht!\nO Liebe, die Gott zu sich zieht!\nO Freudigkeit, so durch die Trübsal dringt\nUnd Gott der Lippen Opfer bringt!",
+          "pt": "Este é um dia que o próprio Senhor fez,\nele que trouxe seu Filho a este mundo.\nÓ tempo bendito, agora cumprido!\nÓ espera de fé, agora satisfeita!\nÓ fé, que contempla sua consumação!\nÓ amor, que Deus atrai a si!\nÓ alegria, que atravessa a tribulação\ne oferece a Deus o sacrifício dos lábios!",
+          "en": "This is a day the Lord himself has made,\nwho brought his Son into this world.\nO blessed time, now fulfilled!\nO faithful waiting, now satisfied!\nO faith, which sees its fulfilment!\nO love, which God draws to himself!\nO joy, which penetrates tribulation\nand brings God the sacrifice of lips!"
+        },
+        {
+          "title": "Es bringt das rechte Jubeljahr",
+          "form": "Coral",
+          "voices": "SATB, oboés, taille, cordas e contínuo",
+          "analysis": "A estrofe final apresenta a chegada de Cristo como verdadeiro jubileu. A harmonização a quatro vozes conclui a obra.",
+          "listen": "Compare a apresentação simples do coral com a fantasia inicial.",
+          "de": "Es bringt das rechte Jubeljahr,\nWas trauern wir denn immerdar?\nFrisch auf! itzt ist es Singenszeit,\nDas Jesulein wendt alles Leid.",
+          "pt": "Ele traz o verdadeiro ano jubilar;\npor que, então, vivemos sempre tristes?\nÂnimo! Agora é tempo de cantar;\no menino Jesus afasta toda dor.",
+          "en": "He brings the true year of jubilee;\nwhy then do we mourn continually?\nTake heart! Now is the time for singing;\nthe infant Jesus turns away all sorrow."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
+          "description": "Página de concerto integral, introdução e reflexão; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/das-neugeborne-kindelein/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/122.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/das-neugeborne-kindelein/"
+        }
+      ]
+    }
+  }
+]

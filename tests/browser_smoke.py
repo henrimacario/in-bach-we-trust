@@ -64,6 +64,15 @@ with sync_playwright() as p:
     page.wait_for_function("document.querySelector('#nativeAudio').currentSrc.endsWith('/media/bwv140-6.ogg') && document.querySelector('#nativeAudio').currentTime > 0.3")
     page.locator("#nextTrack").click()
     page.wait_for_function("document.querySelector('#nativeAudio').currentSrc.endsWith('/media/bwv140-7.ogg') && document.querySelector('#nativeAudio').currentTime > 0.3")
+    # O áudio real deve avançar mesmo ao trocar de abas de estudo.
+    page.locator("#playerStudy").click()
+    expect(page.locator("#detail")).to_be_visible()
+    audio_before = audio.evaluate("(a) => a.currentTime")
+    for name in ["Estudo", "Movimentos", "Texto & tradução", "Fontes & partituras", "Gravações"]:
+        page.get_by_role("tab", name=name, exact=True).click()
+        expect(page.locator("#tabContent")).to_be_visible()
+        assert audio.evaluate("(a) => !a.paused"), name
+    page.wait_for_function("t => document.querySelector('#nativeAudio').currentTime > t", arg=audio_before)
     page.locator("header a[href='#catalog']").click()
     expect(page.locator("#catalog")).to_be_visible()
     assert audio.evaluate("(a) => !a.paused"), "Player deve continuar durante navegação"
@@ -76,11 +85,105 @@ with sync_playwright() as p:
     page.get_by_role("button", name="Concerto oficial", exact=False).first.click()
     expect(page.locator("iframe[data-bach-video]")).to_have_attribute("src", __import__("re").compile(r"^https://www\.youtube-nocookie\.com/embed/"))
     expect(page.get_by_role("link", name="abra a fonte original", exact=False)).to_be_visible()
-    expect(page.locator("#roomVideo [role=status]")).to_contain_text("Não foi possível verificar")
+    expect(page.locator("#persistentVideo [role=status]")).to_contain_text("Não foi possível verificar")
     expect(page.get_by_role("button", name="Ouvir áudio aberto", exact=True)).to_be_visible()
     expect(page.locator("iframe[data-bach-video]")).to_have_attribute("referrerpolicy", "strict-origin-when-cross-origin")
+    # Provedor bloqueado de propósito: comprovar identidade do iframe, não reprodução remota.
+    page.evaluate("window.__testVideoFrame = document.querySelector('iframe[data-bach-video]')")
+    page.locator("#videoStudy").click()
+    expect(page.locator("#detail")).to_be_visible()
+    for name in ["Visão geral", "Estudo", "Movimentos", "Texto & tradução", "Gravações", "Fontes & partituras"]:
+        page.get_by_role("tab", name=name, exact=True).click()
+        expect(page.locator("#videoDock")).to_be_visible()
+        assert page.evaluate("window.__testVideoFrame === document.querySelector('iframe[data-bach-video]')"), name
+    page.locator("#videoText").click()
+    expect(page.locator("#tabContent")).to_have_attribute("data-study-tab", "text")
+    page.get_by_label("Idioma da tradução").select_option("en")
+    assert page.evaluate("window.__testVideoFrame === document.querySelector('iframe[data-bach-video]')")
+    for width in [320, 390, 1440]:
+        page.set_viewport_size({"width": width, "height": 844})
+        page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
+        expect(page.locator("#closeVideo")).to_be_visible()
+        assert page.evaluate("window.__testVideoFrame === document.querySelector('iframe[data-bach-video]')")
+    page.locator("#videoRoom").click()
+    expect(page.locator("#listen")).to_be_visible()
+    assert page.evaluate("window.__testVideoFrame === document.querySelector('iframe[data-bach-video]')")
     page.locator("header nav a[href='#home']").click()
+    expect(page.locator("#videoDock")).to_be_visible()
+    page.locator("#closeVideo").click()
     expect(page.locator("iframe[data-bach-video]")).to_have_count(0)
+    expect(page.locator("#videoDock")).to_be_hidden()
+    print("Escuta contínua: áudio real através das abas; iframe persistente, navegação e fechamento verificados com provedor bloqueado.",flush=True)
+    # Alternativas ficam visíveis antes de iniciar o iframe, sem abrir serviços pagos.
+    page.goto(BASE + "#listen/140", wait_until="domcontentloaded")
+    alternatives = page.locator('#listenBody [data-free-listening-alternatives="140"]')
+    expect(alternatives).to_be_visible()
+    expect(alternatives.locator('[data-direct-video]').first).to_have_attribute("target","_blank")
+    expect(alternatives.locator('[data-institutional-source][href*="bachvereniging.nl"]').first).to_be_visible()
+    expect(alternatives.locator('[data-institutional-source][href*="bachipedia.org"]').first).to_be_visible()
+    assert alternatives.locator('a[href*="spotify"], a[href*="apple.com"]').count() == 0
+    expect(page.locator('iframe[data-bach-video]')).to_have_count(0)
+    page.goto(BASE + "#bwv/140/recordings", wait_until="domcontentloaded")
+    expect(page.locator('#tabContent [data-free-listening-alternatives="140"]')).to_be_visible()
+    page.goto(BASE + "#listen/143", wait_until="domcontentloaded")
+    assert page.evaluate("freeListeningAlternatives(143).includes('data-direct-video')") is False
+    assert page.evaluate("videoDiagnostic()") == ""
+    print("Alternativas gratuitas visíveis antes da falha, links externos e estudo preservados; playback externo não certificado.",flush=True)
+    # Programas de rádio oficiais: duas obras no mesmo programa, links externos.
+    for bwv, program in [(61,123),(36,123),(33,110),(192,110),(62,72),(110,72)]:
+        page.goto(BASE + f"#listen/{bwv}", wait_until="domcontentloaded")
+        link = page.locator(f'#listenBody [data-free-listening-alternatives="{bwv}"] a[href*="beethovenfm.cl"][href$="programa-{program}/"]')
+        expect(link).to_be_visible()
+        expect(link).to_have_attribute("target", "_blank")
+        expect(page.locator('iframe[data-bach-video]')).to_have_count(0)
+    print("Seis obras com novas referências de rádio: navegação validada; áudio externo não certificado.", flush=True)
+    # Simular os erros documentados pela API, sem gerar reproduções externas.
+    page.evaluate("""() => {
+        window.YT = {PlayerState:{PLAYING:1}, Player:class {
+            constructor(iframe, opts){window.__videoEvents=opts.events;this.iframe=iframe}
+            destroy(){}
+        }};
+    }""")
+    page.goto(BASE + "#listen/140", wait_until="domcontentloaded")
+    page.get_by_role("button", name="Concerto oficial", exact=False).first.click()
+    page.wait_for_function("typeof window.__videoEvents?.onError === 'function'")
+    for code, fragment in [(100,"removido"),(101,"restrição"),(150,"restrição"),(153,"identificação"),(5,"HTML5")]:
+        page.evaluate("code => window.__videoEvents.onError({data:code})",code)
+        expect(page.locator("#persistentVideo [role=status]")).to_contain_text(fragment)
+        expect(page.locator("#videoHelp")).to_be_visible()
+        expect(page.locator("#persistentVideo a").filter(has_text="Abra a fonte original")).to_be_visible()
+    expect(page.locator('#videoHelp [data-institutional-source][href*="bachvereniging.nl"]').first).to_be_visible()
+    expect(page.locator('#videoHelp [data-institutional-source][href*="bachipedia.org"]').first).to_have_attribute("target", "_blank")
+    assert page.evaluate("institutionalVideoSources(140).every(r=>!r.url.includes('spotify')&&!r.url.includes('apple.com'))")
+    page.locator("#videoHelp button").filter(has_text="Copiar diagnóstico").click()
+    expect(page.locator("#videoDiagnosticText")).to_be_visible()
+    diagnostic_text = page.locator("#videoDiagnosticText").input_value()
+    assert "BWV 140" in diagnostic_text and "Código: 5" in diagnostic_text and "youtube.com/watch" in diagnostic_text
+    page.evaluate("window.__videoEvents.onAutoplayBlocked()")
+    expect(page.locator("#persistentVideo [role=status]")).to_contain_text("início automático")
+    page.evaluate("window.__videoEvents.onStateChange({data:1})")
+    expect(page.locator("#videoHelp")).to_be_hidden()
+    page.evaluate("window.__videoEvents.onError({data:150})")
+    page.locator("#videoHelp button").filter(has_text="Tentar novamente").click()
+    expect(page.locator("#videoDock")).to_be_visible()
+    expect(page.locator("#videoHelp")).to_be_hidden()
+    page.locator("#closeVideo").click()
+    print("Erros 100/101/150/153/5, autoplay, recuperação e tentativa explícita: simulados; reprodução remota não certificada.",flush=True)
+    # Áudio aberto adicional: arquivo real, escopo explicitamente parcial.
+    page.goto(BASE + "#listen/147", wait_until="domcontentloaded")
+    page.locator("#listenBody [data-open-excerpt='147']").click()
+    expect(page.locator("#videoDock")).to_be_visible()
+    page.wait_for_function("""() => {
+        const a=document.querySelector('#openExcerptAudio');
+        return a && a.currentSrc.endsWith('/media/bwv147-10.ogg') && a.currentTime > .3 && !a.paused && !a.error;
+    }""", timeout=30000)
+    page.locator("#videoText").click()
+    expect(page.locator("#tabContent")).to_have_attribute("data-study-tab","text")
+    page.get_by_role("tab",name="Estudo",exact=True).click()
+    assert page.locator("#openExcerptAudio").evaluate("(a)=>!a.paused")
+    page.locator("#closeVideo").click()
+    expect(page.locator("#openExcerptAudio")).to_have_count(0)
+    print("BWV 147/10: áudio aberto local avançou e permaneceu durante o estudo.",flush=True)
     # Percurso editorial Advento/Natal e nova ficha de estudo.
     page.goto(BASE + "#home", wait_until="domcontentloaded")
     expect(page.locator("#seasonalWorks .work")).to_have_count(8)
@@ -221,6 +324,131 @@ with sync_playwright() as p:
         page.get_by_role("tab", name="Gravações", exact=True).click()
         expect(page.locator(f"#tabContent a[href*='{host}']").first).to_be_visible()
     print("Segundo domingo após Epifania: BWV 3, 13 e 155, 17 movimentos e fontes verificadas.", flush=True)
+    # Destaque semanal: calendário, virada de domingo, obras relacionadas e rotas.
+    page.goto(BASE + "#home", wait_until="domcontentloaded")
+    expect(page.locator("#weeklyFeature")).to_be_visible()
+    for date, expected_id, mode in [
+        ([2026, 11, 8], 70, "related"),
+        ([2026, 11, 12], 70, "related"),
+        ([2026, 11, 13], 186, "related"),
+        ([2026, 11, 20], 132, "liturgical"),
+        ([2027, 0, 6], None, None),
+    ]:
+        selection = page.evaluate("""parts => {
+            const date = new Date(parts[0],parts[1],parts[2],12);
+            renderWeekly(date);
+            const selected = weeklySelection(date);
+            return {id:selected.work.id,mode:selected.mode,hasStudy:!!selected.work.study,occasion:selected.event?.title};
+        }""", date)
+        assert selection["hasStudy"], selection
+        if expected_id is not None:
+            assert selection["id"] == expected_id and selection["mode"] == mode, selection
+        expect(page.locator("#weeklyContent [data-weekly-bwv]")).to_have_count(1)
+        expect(page.locator("#weeklyContent a").first).to_have_attribute("href", f"#bwv/{selection['id']}")
+        if mode == "related":
+            expect(page.locator("#weeklyContent .weekly-extra")).to_contain_text("Weimar")
+    page.evaluate("renderWeekly(new Date(2026,11,8,12))")
+    page.locator("#weeklyContent a[href='#bwv/70']").first.click()
+    expect(page.locator("#detail")).to_be_visible()
+    expect(page.locator("#detailBody h1")).to_be_visible()
+    page.goto(BASE + "#home", wait_until="domcontentloaded")
+    expect(page.locator("#weeklyContent [data-weekly-bwv]")).to_be_visible()
+    for width in (320,390,1440):
+        page.set_viewport_size({"width":width,"height":900})
+        page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
+        expect(page.locator("#weeklyContent .weekly-card")).to_be_visible()
+    print("Cantata da Semana: seleção determinística, mudança semanal, notas históricas, links e layout aprovados.",flush=True)
+    # Estudos complementares: não colidem com IDs numéricos e não alteram o catálogo principal.
+    page.goto(BASE + "#catalog", wait_until="domcontentloaded")
+    page.locator("#catalogSearch").fill("69a")
+    expect(page.locator("#supplementaryCatalog a[href='#bwv/69a']")).to_be_visible()
+    expect(page.locator("#supplementaryCatalog a[href='#bwv/11']")).to_have_count(0)
+    expect(page.locator("#catalogWorks")).not_to_contain_text("Nenhuma cantata encontrada")
+    page.locator("#supplementaryCatalog a[href='#bwv/69a']").click()
+    expect(page.locator("#detailBody h1")).to_contain_text("Lobe den Herrn")
+    expect(page.locator("[data-supplementary-movement]")).to_have_count(6)
+    expect(page.locator("[data-supplementary-movement='1']")).to_contain_text("Louva ao Senhor")
+    expect(page.locator("#detailBody a[href='#bwv/69']")).to_be_visible()
+    page.locator("#detailBody a[href='#bwv/69']").click()
+    expect(page.locator("#detailBody a[href='#bwv/69a']")).to_be_visible()
+    page.goto(BASE + "#bwv/11", wait_until="domcontentloaded")
+    expect(page.locator("[data-supplementary-movement]")).to_have_count(11)
+    expect(page.locator("#detailBody h1")).to_contain_text("Lobet Gott")
+    assert page.evaluate("W.length") == 207
+    assert page.evaluate("SUPPLEMENTARY_WORKS.every(w=>w.movement_studies.every(m=>m.en&&m.pt&&m.de))")
+    for width in (320, 390, 1440):
+        page.set_viewport_size({"width":width,"height":900})
+        page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
+    page.goto(BASE + "#catalog", wait_until="domcontentloaded")
+    expect(page.locator("#catalogSearch")).to_be_visible()
+    page.locator("#catalogSearch").fill("")
+    expect(page.locator("#supplementaryCatalog a[href='#bwv/11']")).to_be_visible()
+    expect(page.locator("#supplementaryCatalog a[href='#bwv/69a']")).to_be_visible()
+    print("BWV 11 e 69a: 17 movimentos complementares, busca, rotas e layout verificados.",flush=True)
+    # Concertos novos: verificação da ligação entre ficha, sala e fonte oficial.
+    for bwv, video in [[71,"6LdC03ikkNI"],[191,"Zkx1vgl7RbU"],[194,"rN_6VqK-6hc"],[196,"YNjAHgMMsFs"],[197,"zk7TpLLIa5A"],[198,"DTPRzSV-zZg"],[203,"wWTbcp2ApCY"],[204,"ib6S_95S2q4"],[207,"xVGlNAkyZkc"],[208,"DKPUl1GdtTo"],[210,"Lg2Sv_D6-Q4"],[212,"KGMZaPYm-T4"],[213,"KEDllNTTQac"]]:
+        page.goto(BASE + f"#listen/{bwv}", wait_until="domcontentloaded")
+        expect(page.locator(f"#listenBody a[href*='{video}']").first).to_be_visible()
+        expect(page.locator("#listenBody [data-video-choice]").first).to_be_visible()
+        expect(page.locator("#listenBody iframe")).to_have_count(0)
+        page.goto(BASE + f"#bwv/{bwv}/recordings", wait_until="domcontentloaded")
+        expect(page.locator("#tabContent [data-video-choice]").first).to_be_visible()
+    print("13 novos concertos: ligação ficha/escuta/fonte original aprovada; reprodução externa não certificada.",flush=True)
+    # Lote institucional: testar todos os vínculos selecionados sem disparar 115 players externos.
+    manifest = json.loads((ROOT / "data/research/institutional-concerts-selection.json").read_text(encoding="utf-8"))
+    assert manifest["works"] == 113 and len(manifest["selected"]) == 115
+    assert page.evaluate("W.filter(w=>canListen(w.id)).length") == 204
+    page.goto(BASE + "#listen/193", wait_until="domcontentloaded")
+    expect(page.locator("#listenBody [data-video-choice]").first).to_contain_text("reconstrução não identificada")
+    expect(page.locator("#listenBody [data-direct-video][href*='cb-cHBDAej4']")).to_be_visible()
+    page.goto(BASE + "#bwv/193/recordings", wait_until="domcontentloaded")
+    expect(page.locator("#tabContent")).to_contain_text("A edição ou reconstrução utilizada não foi identificada")
+    print("BWV 193: vínculo de concerto do intérprete e ressalva de reconstrução verificados; playback não certificado.",flush=True)
+    for entry in manifest["selected"]:
+        bwv, video = entry["id"], entry["video"]
+        page.goto(BASE + f"#listen/{bwv}", wait_until="domcontentloaded")
+        expect(page.locator(f"#listenBody a[href*='{video}']").first).to_be_visible()
+        expect(page.locator("#listenBody iframe")).to_have_count(0)
+    print("115 concertos institucionais de 113 obras: links e sala de audição verificados; reprodução externa não certificada.",flush=True)
+    # Lote 66: fontes institucionais e fragmento preservado BWV 200.
+    for bwv, video in [[83,"Rkj2IWR8C3A"],[124,"t3RefsT_-Yo"],[200,"eN3ka3A5jPI"]]:
+        page.goto(BASE + f"#listen/{bwv}", wait_until="domcontentloaded")
+        expect(page.locator(f"#listenBody a[href*='{video}']").first).to_be_visible()
+        expect(page.locator("#listenBody [data-video-choice]").first).to_be_visible()
+        expect(page.locator("#listenBody iframe")).to_have_count(0)
+        page.goto(BASE + f"#bwv/{bwv}/recordings", wait_until="domcontentloaded")
+        expect(page.locator("#tabContent [data-video-choice]").first).to_be_visible()
+    print("Lote 66: três novos vínculos verificados; playback externo não certificado.", flush=True)
+    # Lote 68: quatro referências de concerto, sem autoplay externo.
+    for bwv, video in [[43,"NDOLaMd3bPM"],[113,"aUpzGCXw5PQ"],[125,"kG_1fbzSZdQ"],[201,"ORxbBLry6dE"]]:
+        page.goto(BASE + f"#listen/{bwv}", wait_until="domcontentloaded")
+        expect(page.locator(f"#listenBody a[href*='{video}']").first).to_be_visible()
+        expect(page.locator("#listenBody [data-video-choice]").first).to_be_visible()
+        expect(page.locator("#listenBody iframe")).to_have_count(0)
+        page.goto(BASE + f"#bwv/{bwv}/recordings", wait_until="domcontentloaded")
+        expect(page.locator("#tabContent [data-video-choice]").first).to_be_visible()
+    print("Lote 68: quatro vínculos de concerto verificados; playback externo não certificado.", flush=True)
+    # Sala de audição: acervo inteiro, fontes externas e filtro de player.
+    page.goto(BASE + "#listen/140", wait_until="domcontentloaded")
+    queue = page.locator(".room-queue")
+    assert queue.locator("[data-room-id]").count() == len(studies)
+    external_id = page.evaluate("W.find(w=>hasRecordingReferences(w)&&!canListen(w.id)).id")
+    search = queue.get_by_label("Pesquisar na sala de audição")
+    search.fill(str(external_id))
+    target = queue.locator(f"[data-room-id='{external_id}']")
+    expect(target).to_be_visible()
+    queue.locator("#roomOnlyEmbedded").check()
+    expect(target).to_be_hidden()
+    queue.locator("#roomOnlyEmbedded").uncheck()
+    expect(target).to_be_visible()
+    target.click()
+    expect(page.locator("#listenBody h2").nth(1)).to_contain_text("Gravações de referência")
+    expect(page.locator("#listenBody a").filter(has_text="Abrir fonte").first).to_be_visible()
+    expect(page.locator("#listenBody iframe")).to_have_count(0)
+    expect(page.locator(".room-queue")).to_be_visible()
+    page.goto(BASE + f"#bwv/{external_id}", wait_until="domcontentloaded")
+    expect(page.locator(f"#detailBody a[href='#listen/{external_id}']").first).to_be_visible()
+    print("Sala de audição: referências externas, filtro de player e retorno ao estudo verificados.", flush=True)
     screenshots = ROOT / "test-screenshots"
     screenshots.mkdir(exist_ok=True)
     # Layout: validar diferentes dimensões e rotas, sem ocultar overflow artificialmente.

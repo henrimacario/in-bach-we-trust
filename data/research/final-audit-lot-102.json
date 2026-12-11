@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-11",
+  "baseline": "3b8dc4d793123f69fd8beac5296e4057290ee398",
+  "validated": {
+    "workflows": "7/7",
+    "build_run": 48775282542,
+    "build_job": 149949462295,
+    "media": "12/12, 11 pelo cache e 1 original",
+    "alternatives": "teste de interface aprovado",
+    "deployment": "skipped"
+  },
+  "new_radio_links": [
+    {
+      "id": 33,
+      "performer": "Bach Santiago · Felipe Ramos Taky · UC Radio Beethoven",
+      "description": "Programa de rádio 110, 30/08/2026. BWV 33: primeira cantata do programa; gravação de 2020. Áudio na página da emissora; não requer iniciar o vídeo incorporado. Reprodução integral ainda não testada.",
+      "url": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-110/",
+      "scope": "external_only",
+      "playback": "not_tested"
+    },
+    {
+      "id": 36,
+      "performer": "Bach Santiago · Felipe Ramos Taky · UC Radio Beethoven",
+      "description": "Programa de rádio 123, 29/11/2026. BWV 36: segunda cantata do programa; gravação de 2020. Áudio na página da emissora; não requer iniciar o vídeo incorporado. Reprodução integral ainda não testada.",
+      "url": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-123/",
+      "scope": "external_only",
+      "playback": "not_tested"
+    },
+    {
+      "id": 61,
+      "performer": "Bach Santiago · Víctor Alarcón · UC Radio Beethoven",
+      "description": "Programa de rádio 123, 29/11/2026. BWV 61: primeira cantata do programa; gravação de 2018. Áudio na página da emissora; não requer iniciar o vídeo incorporado. Reprodução integral ainda não testada.",
+      "url": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-123/",
+      "scope": "external_only",
+      "playback": "not_tested"
+    },
+    {
+      "id": 62,
+      "performer": "Bach Santiago · Gerard Ramos · UC Radio Beethoven",
+      "description": "Programa de rádio 72, 07/12/2025. BWV 62: primeira cantata do programa. Áudio na página da emissora; não requer iniciar o vídeo incorporado. Reprodução integral ainda não testada.",
+      "url": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-72/",
+      "scope": "external_only",
+      "playback": "not_tested"
+    },
+    {
+      "id": 110,
+      "performer": "Bach Santiago · Ola Rudner · UC Radio Beethoven",
+      "description": "Programa de rádio 72, 07/12/2025. BWV 110: segunda cantata do programa. Áudio na página da emissora; não requer iniciar o vídeo incorporado. Reprodução integral ainda não testada.",
+      "url": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-72/",
+      "scope": "external_only",
+      "playback": "not_tested"
+    },
+    {
+      "id": 192,
+      "performer": "Bach Santiago · Felipe Ramos Taky · UC Radio Beethoven",
+      "description": "Programa de rádio 110, 30/08/2026. BWV 192: segunda cantata do programa; gravação de 2022. Áudio na página da emissora; não requer iniciar o vídeo incorporado. Reprodução integral ainda não testada.",
+      "url": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-110/",
+      "scope": "external_only",
+      "playback": "not_tested"
+    }
+  ],
+  "research": {
+    "lutherania": {
+      "source": "https://lutherania.lutheran.hu/recordings.php",
+      "observed_catalog": "Arquivo institucional lista MP3 de BWV 32, 38, 61 por movimento e ZIP de outras obras.",
+      "status": "source_catalog_seen; URL sem sessão e arquivos MP3 não acessíveis no navegador de pesquisa; não incorporar ou redistribuir"
+    },
+    "commons": {
+      "source": "https://commons.wikimedia.org/wiki/Category:Audio_files_of_cantatas_by_Johann_Sebastian_Bach",
+      "candidates": [
+        {
+          "id": 2,
+          "source": "https://commons.wikimedia.org/wiki/File:Ach_Gott,_vom_Himmel_sieh_darein,_BWV_2.ogg",
+          "license": "CC BY 4.0",
+          "note": "Junção de realizações WIMA/IMSLP, não classificar como concerto."
+        },
+        {
+          "id": 6,
+          "source": "https://commons.wikimedia.org/wiki/File:Bleib_bei_uns,_denn_es_will_Abend_werden,_BWV_6.ogg",
+          "license": "CC BY-SA 4.0",
+          "note": "Junção de realizações WIMA/IMSLP, conferir origem e atribuição dos componentes."
+        }
+      ],
+      "status": "não promover antes de cotejo de natureza e licença"
+    },
+    "missing_players": {
+      "143": "BCW lista gravação Lutherania de 04/01/2026, mas acesso binário e autorização de incorporação não confirmados.",
+      "179": "Já possui programa Radio Beethoven 58; BCW lista gravação adicional Lutherania; não promover sem prova.",
+      "186": "Concertos documentados, nenhum áudio independente novo confirmado.",
+      "193": "Canal Lutherania possui registro de concerto; edição/reconstrução e incorporação não verificadas."
+    }
+  },
+  "pending": [
+    "Testar novos links de rádio no CI e, separadamente, reprodução na origem.",
+    "Investigar áudio integral autorizado para quatro obras sem player; não confundir podcast com reprodução nativa.",
+    "Publicação consolidada, privada e revisão independente."
+  ]
+}

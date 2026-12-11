@@ -1,0 +1,187 @@
+[
+  {
+    "id": 119,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/119.html"
+      },
+      {
+        "title": "Bachipedia — concerto e análise",
+        "url": "https://bachipedia.org/en/werke/bwv-119-preise-jerusalem-den-herrn-3/"
+      },
+      {
+        "title": "Netherlands Bach Society — All of Bach",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-119"
+      }
+    ],
+    "study": {
+      "subtitle": "Louva, Jerusalém, ao Senhor",
+      "facts": [
+        [
+          "Primeira execução",
+          "30/08/1723, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "9"
+        ],
+        [
+          "Libreto",
+          "Autor desconhecido; Salmo 147:12–14; Te Deum alemão de Martinho Lutero"
+        ],
+        [
+          "Ocasião",
+          "Renovação do conselho municipal de Leipzig"
+        ]
+      ],
+      "overview_title": "Uma celebração da cidade e de sua administração",
+      "overview": [
+        "A primeira cantata para a renovação do conselho municipal de Leipzig durante o período de Bach como Thomaskantor apresenta uma formação instrumental excepcionalmente ampla, incluindo quatro trompetes.",
+        "A abertura de caráter francês, os recitativos, as árias camerísticas e o coral final articulam diferentes escalas de celebração. A linguagem sobre o governo pertence à cultura confessional e política do século XVIII."
+      ],
+      "highlight": "Compare a abertura de caráter régio com a textura de câmara das árias para tenor e contralto.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 30 de agosto de 1723."
+        ],
+        [
+          "Bíblia",
+          "Salmo 147:12–14; Salmo 85:10; Salmo 118:24; Romanos 13:1–7 como contexto temático."
+        ],
+        [
+          "Forma",
+          "Coro, recitativo, ária, recitativo acompanhado, ária, recitativo, coro, recitativo e coral."
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, quatro trompetes, tímpanos, duas flautas doces, três oboés, dois oboés da caccia, cordas e contínuo. Instrumentação do coral final não transmitida segundo Bischof."
+        ],
+        [
+          "Escuta",
+          "Observe a diversidade de grupos instrumentais, especialmente no quarto movimento."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Preise, Jerusalem, den Herrn",
+          "form": "Coro — abertura francesa",
+          "voices": "SATB, quatro trompetes, tímpanos, duas flautas doces, três oboés, cordas e contínuo",
+          "analysis": "A abertura de caráter cerimonial, com ritmos pontuados e seção contrapontística, associa a renovação do conselho municipal à solenidade de uma celebração pública.",
+          "listen": "Distinga os ritmos pontuados da abertura e a seção mais movimentada.",
+          "de": "Preise, Jerusalem, den Herrn, lobe, Zion, deinen Gott! Denn er machet fest die Riegel deiner Tore und segnet deine Kinder drinnen, er schaffet deinen Grenzen Frieden.",
+          "pt": "Louva, Jerusalém, ao Senhor; louva, Sião, teu Deus! Pois ele fortalece os ferrolhos de tuas portas, abençoa teus filhos dentro de ti e estabelece a paz em tuas fronteiras.",
+          "en": "Praise the Lord, Jerusalem; praise your God, Zion! For he strengthens the bars of your gates, blesses your children within you and establishes peace at your borders."
+        },
+        {
+          "title": "Gesegnet Land, glückselge Stadt",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "O texto relaciona a felicidade da cidade à presença divina e ao encontro entre justiça e paz, evocando o Salmo 85.",
+          "listen": "Observe a repetição da saudação à cidade no início e no fim.",
+          "de": "Gesegnet Land, glückselge Stadt,\nWoselbst der Herr sein Herd und Feuer hat!\nWie kann Gott besser lohnen,\nAls wo er Ehre lässt in einem Lande wohnen?\nWie kann er eine Stadt\nMit reicherm Nachdruck segnen,\nAls wo er Güt und Treu einander lässt begegnen,\nWo er Gerechtigkeit und Friede\nZu küssen niemals müde,\nNicht müde, niemals satt\nZu werden teur verheißen, auch in der Tat erfüllet hat?\nDa ist der Schluss gemacht: Gesegnet Land, glückselge Stadt!",
+          "pt": "Terra abençoada, cidade feliz,\nonde o Senhor tem sua lareira e seu fogo!\nComo poderia Deus recompensar melhor\nsenão fazendo habitar a honra numa terra?\nComo poderia abençoar uma cidade\ncom maior abundância\nsenão fazendo bondade e fidelidade encontrarem-se,\nonde prometeu solenemente que justiça e paz\njamais se cansariam de beijar-se,\njamais se cansariam nem se fartariam,\ne cumpriu de fato essa promessa?\nEis a conclusão: terra abençoada, cidade feliz!",
+          "en": "Blessed land, happy city,\nwhere the Lord has his hearth and fire!\nHow could God reward more richly\nthan by making honour dwell in a land?\nHow could he bless a city\nwith greater abundance\nthan by bringing goodness and faithfulness together,\nwhere he solemnly promised that righteousness and peace\nwould never tire of kissing,\nnever grow weary or satisfied,\nand has fulfilled that promise in deed?\nThis is the conclusion: blessed land, happy city!"
+        },
+        {
+          "title": "Wohl dir, du Volk der Linden",
+          "form": "Ária",
+          "voices": "Tenor, dois oboés da caccia e contínuo",
+          "analysis": "Os dois oboés da caccia estabelecem uma textura de câmara. A referência às tílias identifica Leipzig, cujo bem-estar é apresentado como motivo de gratidão.",
+          "listen": "Escute as duas linhas instrumentais e sua interação com o tenor.",
+          "de": "Wohl dir, du Volk der Linden,\nWohl dir, du hast es gut!\nWieviel an Gottes Segen\nUnd seiner Huld gelegen,\nDie überschwenglich tut,\nKannst du an dir befinden.",
+          "pt": "Feliz de ti, povo das tílias,\nfeliz de ti, que prosperas!\nQuanto deves à bênção de Deus\ne de sua benevolência,\nque age com abundância,\npodes reconhecer em ti mesmo.",
+          "en": "Blessed are you, people of the lindens,\nblessed are you, for you fare well!\nHow much depends on God's blessing\nand his favour,\nwhich acts so abundantly,\nyou can perceive in yourself."
+        },
+        {
+          "title": "So herrlich stehst du, liebe Stadt!",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, quatro trompetes, tímpanos, duas flautas doces, dois oboés da caccia e contínuo",
+          "analysis": "A alternância de grupos instrumentais confere caráter retórico à proclamação sobre a cidade e seus governantes. A linguagem reflete a concepção religiosa de autoridade pública da época.",
+          "listen": "Perceba o contraste de timbres entre as intervenções instrumentais.",
+          "de": "So herrlich stehst du, liebe Stadt!\nDu Volk, das Gott zum Erbteil sich erwählet hat!\nDoch wohl! und aber wohl! wo man's zu Herzen fassen\nUnd recht erkennen will,\nDurch wen der Herr den Segen wachsen lassen.\nJa!\nWas bedarf es viel?\nDas Zeugnis ist schon da,\nHerz und Gewissen wird uns überzeugen,\nDass, was wir Gutes bei uns sehn,\nNächst Gott durch kluge Obrigkeit\nUnd durch ihr weises Regiment geschehn.\nDrum sei, geliebtes Volk, zu treuem Dank bereit,\nSonst würden auch davon nicht deine Mauern schweigen!",
+          "pt": "Quão gloriosa te apresentas, querida cidade!\nÓ povo que Deus escolheu por herança!\nMas quão feliz aquele que toma a peito\ne reconhece verdadeiramente\npor meio de quem o Senhor fez crescer a bênção.\nSim!\nQue mais é necessário?\nO testemunho já está presente,\ncoração e consciência nos convencerão\nde que o bem que vemos entre nós,\ndepois de Deus, vem de autoridades prudentes\ne de seu governo sábio.\nPortanto, povo amado, dispõe-te à fiel gratidão,\npois até tuas muralhas não se calariam a respeito!",
+          "en": "How glorious you stand, beloved city!\nYou people whom God has chosen as his inheritance!\nYet blessed indeed is the one who takes to heart\nand rightly recognises\nthrough whom the Lord has increased the blessing.\nYes!\nWhat more is needed?\nThe testimony is already there;\nheart and conscience will convince us\nthat the good we see among us,\nafter God, comes through prudent authorities\nand their wise administration.\nTherefore, beloved people, be ready for faithful thanks,\notherwise even your walls would not remain silent about it!"
+        },
+        {
+          "title": "Die Obrigkeit ist Gottes Gabe",
+          "form": "Ária",
+          "voices": "Contralto, duas flautas doces e contínuo",
+          "analysis": "A formação delicada contrasta com o recitativo cerimonial anterior. O texto expressa uma visão luterana barroca das autoridades, que deve ser compreendida em seu contexto histórico.",
+          "listen": "Acompanhe os desenhos das flautas e sua relação com a voz.",
+          "de": "Die Obrigkeit ist Gottes Gabe,\nJa selber Gottes Ebenbild.\nWer ihre Macht nicht will ermessen,\nDer muss auch Gottes gar vergessen:\nWie würde sonst sein Wort erfüllt?",
+          "pt": "A autoridade é dom de Deus,\nsim, imagem do próprio Deus.\nQuem não quer reconhecer seu poder\nhá de esquecer-se também de Deus:\nde que outro modo se cumpriria sua palavra?",
+          "en": "Authority is God's gift,\nindeed the very image of God.\nWhoever refuses to recognise its power\nmust also forget God entirely:\nhow else would his word be fulfilled?"
+        },
+        {
+          "title": "Nun! wir erkennen es und bringen dir",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A oração reconhece a transição de responsabilidades entre os conselheiros, tanto os que deixam o cargo como os que assumem novas obrigações.",
+          "listen": "Observe como a última frase prepara diretamente a entrada do coro.",
+          "de": "Nun! wir erkennen es und bringen dir,\nO höchster Gott, ein Opfer unsers Danks dafür.\nZumal, nachdem der heutge Tag,\nDer Tag, den uns der Herr gemacht,\nEuch, teure Väter, teils von eurer Last entbunden,\nTeils auch auf euch\nSchlaflose Sorgenstunden\nBei einer neuen Wahl gebracht,\nSo seufzt ein treues Volk mit Herz und Mund zugleich:",
+          "pt": "Pois bem! Reconhecemos isso e te trazemos,\nó Deus altíssimo, uma oferta de nossa gratidão.\nSobretudo porque o dia de hoje,\no dia que o Senhor nos fez,\nqueridos pais, em parte vos libertou de vosso encargo,\ne em parte também vos trouxe\nhoras insones de preocupação\npor ocasião de uma nova eleição,\num povo fiel suspira de coração e boca ao mesmo tempo:",
+          "en": "Now! We recognise it and bring you,\nO most high God, an offering of our thanks for it.\nEspecially since this present day,\nthe day the Lord has made for us,\ndear fathers, has partly released you from your burden,\nand partly brought upon you\nsleepless hours of care\nat a new election,\na faithful people sighs with heart and mouth together:"
+        },
+        {
+          "title": "Der Herr hat Guts an uns getan",
+          "form": "Coro",
+          "voices": "SATB, quatro trompetes, tímpanos, duas flautas doces, três oboés, cordas e contínuo",
+          "analysis": "O retorno do conjunto completo transforma a gratidão em proclamação coletiva. A seção intermediária pede a preservação dos governantes em seus encargos.",
+          "listen": "Compare a sonoridade deste coro com a abertura.",
+          "de": "Der Herr hat Guts an uns getan,\nDes sind wir alle fröhlich.\nEr seh die teuren Väter an\nUnd halte auf unzählig\nUnd späte lange Jahre naus\nIn ihrem Regimente Haus,\nSo wollen wir ihn preisen.",
+          "pt": "O Senhor fez-nos o bem,\npor isso todos estamos alegres.\nQue ele contemple os queridos pais\ne os conserve por incontáveis\nlongos anos vindouros\nà frente de seu governo;\nassim queremos louvá-lo.",
+          "en": "The Lord has done good to us,\ntherefore we are all joyful.\nMay he look upon the dear fathers\nand preserve them for countless\nlong years to come\nin the house of their administration;\nthus we wish to praise him."
+        },
+        {
+          "title": "Zuletzt!",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A brevidade do recitativo reduz a escala da celebração e prepara a oração conclusiva, reunindo boca, coração e alma.",
+          "listen": "Escute a passagem da proclamação pública à súplica individual.",
+          "de": "Zuletzt!\nDa du uns, Herr, zu deinem Volk gesetzt,\nSo lass von deinen Frommen\nNur noch ein arm Gebet vor deine Ohren kommen\nUnd höre! ja erhöre!\nDer Mund, das Herz und Seele seufzet sehre.",
+          "pt": "Por fim!\nJá que nos constituíste, Senhor, como teu povo,\npermite que de teus fiéis\nmais uma humilde oração chegue a teus ouvidos,\ne ouve! Sim, atende!\nA boca, o coração e a alma suspiram com fervor.",
+          "en": "Finally!\nSince you, Lord, have made us your people,\nlet from your faithful ones\njust one more humble prayer come before your ears,\nand hear! Yes, grant it!\nMouth, heart and soul sigh deeply."
+        },
+        {
+          "title": "Hilf deinem Volk, Herr Jesu Christ",
+          "form": "Coral",
+          "voices": "SATB; instrumentação não transmitida",
+          "analysis": "A estrofe do Te Deum alemão de Lutero encerra a obra com uma oração pela comunidade. A instrumentação do coral não foi preservada segundo Bischof.",
+          "listen": "Observe o contraste entre a concisão do coral e a amplitude dos coros festivos; a realização instrumental pode variar.",
+          "de": "Hilf deinem Volk, Herr Jesu Christ,\nUnd segne, was dein Erbteil ist.\nWart und pfleg ihr zu aller Zeit\nUnd heb sie hoch in Ewigkeit!\nAmen.",
+          "pt": "Ajuda teu povo, Senhor Jesus Cristo,\ne abençoa tua herança.\nCuida dele e sustenta-o a todo tempo\ne eleva-o na eternidade!\nAmém.",
+          "en": "Help your people, Lord Jesus Christ,\nand bless your inheritance.\nWatch over and sustain them at all times\nand raise them up in eternity!\nAmen."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página de concerto e análise Bachipedia; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-119-preise-jerusalem-den-herrn-3/"
+        },
+        {
+          "performer": "Netherlands Bach Society",
+          "description": "Referência integral All of Bach; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-119"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/119.html"
+        },
+        {
+          "title": "Bachipedia — concerto e análise",
+          "url": "https://bachipedia.org/en/werke/bwv-119-preise-jerusalem-den-herrn-3/"
+        },
+        {
+          "title": "Netherlands Bach Society — All of Bach",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-119"
+        }
+      ]
+    }
+  }
+]

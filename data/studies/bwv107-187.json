@@ -1,0 +1,306 @@
+[
+  {
+    "id": 107,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/107.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/werke/bwv-107-was-willst-du-dich-betrueben/"
+      }
+    ],
+    "study": {
+      "subtitle": "Por que te entristeces? · Leipzig, 1724",
+      "facts": [
+        [
+          "Primeira execução",
+          "23/07/1724"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Johann Heermann (1630); atribuição da estrofe final incerta em Bischof"
+        ],
+        [
+          "Ocasião",
+          "7º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Confiança na vontade divina.",
+      "overview": [
+        "A obra emprega sete estrofes de hino sem paráfrases livres: uma abertura coral, um recitativo, quatro árias e uma conclusão coral.",
+        "As quatro árias consecutivas recebem diferentes instrumentações, permitindo que a mesma forma estrófica produza contrastes expressivos."
+      ],
+      "highlight": "Compare as quatro árias sucessivas: cordas, contínuo, oboés d’amore e flautas.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 23 de julho de 1724. Pertence ao ciclo coral; Bischof atribui as seis primeiras estrofes a Heermann e registra a autoria da última como desconhecida."
+        ],
+        [
+          "Bíblia",
+          "Marcos 8:1–9; Romanos 6:19–23; Mateus 1:23. A referência a Immanuel associa a confiança à presença de Deus."
+        ],
+        [
+          "Forma",
+          "Coro, Recitativo, Ária, Ária, Ária, Ária, Coro coral. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB, soprano, tenor e baixo, trompa de caça, duas flautas traversas, dois oboés d’amore, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare as quatro árias sucessivas: cordas, contínuo, oboés d’amore e flautas."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Was willst du dich betrüben",
+          "form": "Coro",
+          "voices": "SATB, trompa, duas flautas traversas, dois oboés d’amore, cordas e contínuo",
+          "analysis": "A fantasia coral apresenta a pergunta à alma emoldurada pela atividade instrumental.",
+          "listen": "Siga a melodia do hino no soprano.",
+          "de": "Was willst du dich betrüben,\nO meine liebe Seel?\nErgib dich, den zu lieben,\nDer heißt Immanuel!\nVertraue ihm allein,\nEr wird gut alles machen\nUnd fördern deine Sachen.\nWie dir's wird selig sein!",
+          "pt": "Por que queres entristecer-te,\nó minha querida alma?\nEntrega-te a amar aquele\nque se chama Emanuel!\nConfia somente nele,\nele tudo conduzirá para o bem\ne fará prosperar teus empreendimentos,\ncomo for para tua salvação!",
+          "en": "Why would you grieve,\nO my dear soul?\nDevote yourself to loving him\nwho is called Emmanuel!\nTrust in him alone,\nhe will make all things well\nand prosper your affairs,\nas will be for your salvation!"
+        },
+        {
+          "title": "Denn Gott verlässet keinen",
+          "form": "Recitativo",
+          "voices": "Baixo, dois oboés d’amore e contínuo",
+          "analysis": "O recitativo acompanhado transforma uma estrofe de hino em declamação expressiva.",
+          "listen": "Observe a presença dos oboés em torno da voz.",
+          "de": "Denn Gott verlässet keinen,\nDer sich auf ihn verlässt.\nEr bleibt getreu den Seinen.\nDie ihm vertrauen fest.\nLäßt sich's an wunderlich,\nSo lass dir doch nicht grauen!\nMit Freuden wirst du schauen,\nWie Gott wird retten dich.",
+          "pt": "Pois Deus não abandona ninguém\nque nele confia.\nPermanece fiel aos seus,\nque firmemente nele confiam.\nAinda que tudo pareça estranho,\nnão te deixes dominar pelo temor!\nCom alegria contemplarás\ncomo Deus te salvará.",
+          "en": "For God forsakes no one\nwho relies upon him.\nHe remains faithful to his own\nwho firmly trust him.\nThough things seem strange,\nlet yourself not be afraid!\nWith joy you will behold\nhow God will rescue you."
+        },
+        {
+          "title": "Auf ihn magst du es wagen",
+          "form": "Ária",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A escrita das cordas acompanha a disposição de agir com coragem.",
+          "listen": "Ouça a pulsação e as afirmações da voz grave.",
+          "de": "Auf ihn magst du es wagen\nMit unerschrocknem Mut,\nDu wird mit ihm erjagen,\nWas dir ist nütz und gut.\nWas Gott beschlossen hat,\nDas kann niemand hindern\nAus allen Menschenkindern;\nEs geht nach seinem Rat.",
+          "pt": "Confiando nele podes arriscar-te\ncom ânimo destemido;\ncom ele alcançarás\no que te é útil e bom.\nO que Deus determinou,\nninguém pode impedir\nentre todos os filhos dos homens;\ntudo segue seu conselho.",
+          "en": "Relying upon him you may venture\nwith fearless courage;\nwith him you will obtain\nwhat is useful and good for you.\nWhat God has decreed,\nno one can hinder\namong all the children of humankind;\nit proceeds according to his counsel."
+        },
+        {
+          "title": "Wenn auch gleich aus der Höllen",
+          "form": "Ária",
+          "voices": "Tenor e contínuo",
+          "analysis": "A textura concentrada dá intensidade ao confronto descrito na estrofe.",
+          "listen": "Escute as figuras do baixo e da voz associadas à oposição.",
+          "de": "Wenn auch gleich aus der Höllen\nDer Satan wollte sich\nDir selbst entgegenstellen\nUnd toben wider dich.\nSo muss er doch mit Spott\nVon seinen Ränken lassen,\nDamit er dich will fassen;\nDenn dein Werk fördert Gott.",
+          "pt": "Ainda que do inferno\nSatanás quisesse\nopor-se a ti\ne enfurecer-se contra ti,\nteria, contudo, de abandonar, envergonhado,\nsuas artimanhas,\ncom que te quer apanhar;\npois Deus favorece tua obra.",
+          "en": "Even if from hell\nSatan wished\nto oppose you himself\nand rage against you,\nyet he must, in mockery,\nabandon his schemes\nwith which he wishes to ensnare you;\nfor God furthers your work."
+        },
+        {
+          "title": "Es richt's zu seinen Ehren",
+          "form": "Ária",
+          "voices": "Soprano, dois oboés d’amore e contínuo",
+          "analysis": "O diálogo dos sopros acompanha a afirmação da vontade divina.",
+          "listen": "Distinga as linhas dos dois oboés.",
+          "de": "Es richt's zu seinen Ehren\nUnd deiner Seligkeit;\nSoll's sein, kein Mensch kanns wehren.\nUnd wärs ihm doch so leid.\nWill's denn Gott haben nicht,\nSo kann's niemand forttreiben.\nEs muss zurückebleiben,\nWas Gott will, das geschicht.",
+          "pt": "Ele dirige tudo para sua honra\ne para tua salvação;\nse há de acontecer, ninguém pode impedi-lo,\nainda que muito lhe desagrade.\nSe Deus não o quer,\nninguém pode levá-lo adiante.\nDeve ficar para trás;\no que Deus quer, acontece.",
+          "en": "He directs it to his honour\nand your salvation;\nif it is to be, no one can prevent it,\nthough it grieve them sorely.\nIf God does not will it,\nno one can advance it.\nIt must remain behind;\nwhat God wills comes to pass."
+        },
+        {
+          "title": "Darum ich mich ihm ergebe",
+          "form": "Ária",
+          "voices": "Tenor, duas flautas traversas e contínuo",
+          "analysis": "A sonoridade das flautas acompanha a entrega serena da vontade pessoal.",
+          "listen": "Compare o timbre com o da ária anterior.",
+          "de": "Darum ich mich ihm ergebe,\nIm sei es heimgestellt;\nNach nichts ich sonst mehr strebe\nDenn nur was ihm gefällt.\nDrauf wart ich und bin still,\nSein Will der ist der beste.\nDas glaub ich steif und feste,\nGott mach es, wie er will!",
+          "pt": "Por isso me entrego a ele,\na ele seja tudo confiado;\na nada mais aspiro\nsenão ao que lhe agrada.\nPor isso aguardo em silêncio;\nsua vontade é a melhor.\nCreio nisso firmemente;\nDeus faça como quiser!",
+          "en": "Therefore I surrender myself to him,\nlet it be entrusted to him;\nI strive for nothing else\nbut what pleases him.\nThus I wait and am still,\nhis will is the best.\nI believe this firmly and steadfastly;\nlet God do as he wills!"
+        },
+        {
+          "title": "Herr, gib, dass ich dein Ehre",
+          "form": "Coro coral",
+          "voices": "SATB, trompa, flautas, oboés d’amore, cordas e contínuo",
+          "analysis": "A conclusão coral retoma o conjunto e culmina no louvor trinitário.",
+          "listen": "Observe a relação entre a melodia do hino e o acompanhamento instrumental.",
+          "de": "Herr, gib, dass ich dein Ehre\nJa all mein Leben lang\nVon Herzensgrund vermehre,\nDir sage Lob und Dank!\nO Vater, Sohn und Geist,\nDer du aus lauter Gnade\nAbwendest Not und Schaden,\nSei immerdar gepreist.",
+          "pt": "Senhor, concede que eu engrandeça tua honra\ndurante toda a minha vida,\ndo fundo do coração,\ne te ofereça louvor e gratidão!\nÓ Pai, Filho e Espírito,\nque por pura graça\nafastas aflição e dano,\nsê para sempre louvado.",
+          "en": "Lord, grant that I may increase your honour\nthroughout all my life,\nfrom the depths of my heart,\nand offer you praise and thanks!\nO Father, Son and Spirit,\nwho through pure grace\nturn away distress and harm,\nbe praised forever."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência oficial de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-107-was-willst-du-dich-betrueben/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/107.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/werke/bwv-107-was-willst-du-dich-betrueben/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 187,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/187.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/werke/bwv-187-es-wartet-alles-auf-dich/"
+      }
+    ],
+    "study": {
+      "subtitle": "Tudo espera por ti · Leipzig, 1726",
+      "facts": [
+        [
+          "Primeira execução",
+          "04/08/1726"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Salmo 104:27–28; Mateus 6:31–32; Hans Vogel"
+        ],
+        [
+          "Ocasião",
+          "7º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "A providência divina e a gratidão.",
+      "overview": [
+        "A primeira parte parte da contemplação da criação; a segunda aplica a promessa de sustento às preocupações humanas.",
+        "O coro e as três árias foram posteriormente reelaborados na Missa em sol menor BWV 235."
+      ],
+      "highlight": "Compare a elaboração contrapontística do primeiro coro com as três árias e suas versões na BWV 235.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 4 de agosto de 1726, em duas partes (3 + 4). Quatro movimentos foram reutilizados na BWV 235."
+        ],
+        [
+          "Bíblia",
+          "Salmo 104:27–28; Mateus 6:31–32; Marcos 8:1–9; Salmo 65:11. A promessa é entendida no horizonte devocional do libreto, não como garantia individual de prosperidade."
+        ],
+        [
+          "Forma",
+          "Coro — parte I, Recitativo, Ária, Ária — parte II, Ária, Recitativo acompanhado, Coral. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB, soprano, contralto e baixo, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a elaboração contrapontística do primeiro coro com as três árias e suas versões na BWV 235."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Es wartet alles auf dich",
+          "form": "Coro — parte I",
+          "voices": "SATB, dois oboés, cordas e contínuo",
+          "analysis": "O texto do salmo recebe uma extensa elaboração coral e instrumental, passando da espera à imagem da abundância.",
+          "listen": "Escute as entradas imitativas e a expansão das frases.",
+          "de": "Es wartet alles auf dich, dass du ihnen Speise gebest zu seiner Zeit. Wenn du ihnen gibest, so sammlen sie, wenn du deine Hand auftust, so werden sie mit Güte gesättiget.",
+          "pt": "Tudo espera por ti, para que lhes dês alimento a seu tempo. Quando lhes dás, recolhem; quando abres tua mão, são saciados de bens.",
+          "en": "All things wait upon you, that you may give them food in due season. When you give to them, they gather; when you open your hand, they are satisfied with goodness."
+        },
+        {
+          "title": "Was Kreaturen hält",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A enumeração das criaturas conduz à pergunta sobre quem pode sustentá-las.",
+          "listen": "Observe as perguntas sucessivas sobre o poder dos monarcas.",
+          "de": "Was Kreaturen hält\nDas große Rund der Welt!\nSchau doch die Berge an, da sie bei tausend gehen;\nWas zeuget nicht die Flut? Es wimmeln Ström und Seen.\nDer Vögel großes Heer\nZieht durch die Luft zu Feld.\nWer nähret solche Zahl,\nUnd wer\nVermag ihr wohl die Notdurft abzugeben?\nKann irgendein Monarch nach solcher Ehre streben?\nZahlt aller Erden Gold\nIhr wohl ein einig Mal?",
+          "pt": "Quantas criaturas contém\no grande orbe do mundo!\nContempla os montes, onde andam aos milhares;\nque não produz a água? Rios e lagos fervilham de vida.\nO grande exército das aves\navança pelos ares.\nQuem alimenta tão grande número,\ne quem\npode fornecer-lhe o necessário?\nPode algum monarca aspirar a tal honra?\nTodo o ouro da terra\npagaria sequer uma única refeição para elas?",
+          "en": "How many creatures are held\nby the great globe of the world!\nLook at the mountains, where they go by thousands;\nwhat does the water not bring forth? Rivers and lakes teem.\nThe great host of birds\ngoes forth through the air.\nWho nourishes such a number,\nand who\ncan supply their necessities?\nCan any monarch aspire to such honour?\nWould all the gold of earth\npay for even a single meal for them?"
+        },
+        {
+          "title": "Du Herr, du krönst allein das Jahr",
+          "form": "Ária",
+          "voices": "Contralto, dois oboés, cordas e contínuo",
+          "analysis": "O conjunto instrumental acompanha a imagem da fecundidade da criação e do curso do ano.",
+          "listen": "Observe a mudança de frase entre bênção e graça.",
+          "de": "Du Herr, du krönst allein das Jahr mit deinem Gut.\nEs träufet Fett und Segen\nAuf deines Fußes Wegen,\nUnd deine Gnade ists, die allen Gutes tut.",
+          "pt": "Tu, Senhor, somente tu coroas o ano com teus bens.\nAbundância e bênção gotejam\ndos caminhos por onde passas,\ne é tua graça que faz bem a todos.",
+          "en": "You, Lord, alone crown the year with your goodness.\nRichness and blessing drip\nupon the paths of your feet,\nand it is your grace that does good to all."
+        },
+        {
+          "title": "Darum sollt ihr nicht sorgen",
+          "form": "Ária — parte II",
+          "voices": "Baixo, violinos e contínuo",
+          "analysis": "A voz grave pronuncia as palavras de Cristo sobre as preocupações com o sustento.",
+          "listen": "Escute a sucessão das perguntas e a resposta final.",
+          "de": "Darum sollt ihr nicht sorgen noch sagen: Was werden wir essen, was werden wir trinken, womit werden wir uns kleiden? Nach solchem allen trachten die Heiden. Denn euer himmlischer Vater weiß, dass ihr dies alles bedürfet.",
+          "pt": "Por isso não vos preocupeis, dizendo: Que comeremos, que beberemos, com que nos vestiremos? Os gentios procuram todas essas coisas. Pois vosso Pai celestial sabe que necessitais de tudo isso.",
+          "en": "Therefore do not worry or say: What shall we eat, what shall we drink, with what shall we clothe ourselves? The Gentiles seek all these things. For your heavenly Father knows that you need them all."
+        },
+        {
+          "title": "Gott versorget alles Leben",
+          "form": "Ária",
+          "voices": "Soprano, oboé solo e contínuo",
+          "analysis": "A confiança pessoal é desenvolvida em uma textura de câmara com oboé.",
+          "listen": "Escute a relação entre a linha do oboé e as frases vocais.",
+          "de": "Gott versorget alles Leben,\nWas hienieden Odem hegt.\nSollt er mir allein nicht geben,\nWas er allen zugesagt?\nWeicht, ihr Sorgen, seine Treue\nIst auch meiner eingedenk\nUnd wird ob mir täglich neue\nDurch manch Vaterliebs-Geschenk.",
+          "pt": "Deus sustenta todos os seres vivos\nque respiram aqui na terra.\nAcaso somente a mim não concederia\no que prometeu a todos?\nRetirai-vos, preocupações, sua fidelidade\ntambém se lembra de mim\ne se renova diariamente sobre mim\npor muitos dons do amor paterno.",
+          "en": "God provides for all life\nthat cherishes breath here below.\nWould he withhold from me alone\nwhat he has promised to all?\nDepart, cares; his faithfulness\nremembers me too\nand is renewed daily over me\nthrough many gifts of fatherly love."
+        },
+        {
+          "title": "Halt ich nur fest an ihm",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano, cordas e contínuo",
+          "analysis": "A declamação associa a confiança filial à gratidão pelo que se recebe.",
+          "listen": "Observe como a reflexão prepara a oração coral.",
+          "de": "Halt ich nur fest an ihm mit kindlichem Vertrauen\nUnd nehm mit Dankbarkeit, was er mir zugedacht,\nSo werd ich mich nie ohne Hülfe schauen,\nUnd wie er auch vor mich die Rechnung hab gemacht.\nDas Grämen nützet nicht, die Mühe ist verloren,\nDie das verzagte Herz um seine Notdurft nimmt;\nDer ewig reiche Gott hat sich die Sorge auserkoren,\nSo weiß ich, dass er mir auch meinen Teil bestimmt.",
+          "pt": "Se apenas me apego a ele com confiança filial\ne recebo com gratidão o que me destinou,\njamais me verei sem auxílio,\ne verei como também cuidou de minhas necessidades.\nA aflição não aproveita, é perdido o esforço\nque o coração desanimado despende por suas necessidades;\no Deus eternamente rico tomou para si esse cuidado,\npor isso sei que também me destinou minha parte.",
+          "en": "If only I hold fast to him with childlike trust\nand receive with gratitude what he has allotted me,\nI shall never see myself without help,\nand shall see how he has also made provision for me.\nGrieving is of no use, the effort is lost\nthat the despondent heart expends upon its needs;\nthe eternally rich God has chosen to take that care upon himself,\nso I know that he has allotted my share as well."
+        },
+        {
+          "title": "Gott hat die Erde zugericht'",
+          "form": "Coral",
+          "voices": "SATB, dois oboés, cordas e contínuo",
+          "analysis": "As duas estrofes de Vogel unem a ação de graças pela criação à oração por entendimento espiritual.",
+          "listen": "Acompanhe a mudança da primeira para a segunda estrofe.",
+          "de": "Gott hat die Erde zugericht',\nLässts an Nahrung mangeln nicht;\nBerg und Tal, die macht er nass,\nDass dem Vieh auch wächst sein Gras;\nAus der Erden Wein und Brot\nSchaffet Gott und gibts uns satt,\nDass der Mensch sein Leben hat.\nWir danken sehr und bitten ihn,\nDass er uns geb des Geistes Sinn,\nDass wir solches recht verstehn,\nStets in sein' Geboten gehn,\nSeinen Namen machen groß\nIn Christo ohn Unterlass:\nSo singn wir recht das Gratias.",
+          "pt": "Deus preparou a terra,\nnão permite que lhe falte alimento;\nrega montes e vales,\npara que cresça a erva também para o gado;\nda terra, vinho e pão\nDeus produz e nos dá em abundância,\npara que o homem tenha vida.\nMuito lhe agradecemos e rogamos\nque nos conceda o entendimento do Espírito,\npara que compreendamos corretamente essas coisas,\nandemos sempre em seus mandamentos,\nengrandecendo seu nome\nem Cristo sem cessar:\nassim entoamos devidamente nosso cântico de gratidão.",
+          "en": "God has prepared the earth,\nhe lets it lack no nourishment;\nhe waters mountain and valley,\nso that grass grows for the cattle too;\nfrom the earth, wine and bread\nGod creates and gives us in abundance,\nso that humankind may have life.\nWe thank him greatly and ask him\nto grant us the understanding of the Spirit,\nthat we may rightly understand these things,\nalways walk in his commandments,\nmagnifying his name\nin Christ without ceasing:\nthus we rightly sing thanksgiving."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência oficial de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-187-es-wartet-alles-auf-dich/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/187.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/werke/bwv-187-es-wartet-alles-auf-dich/"
+        }
+      ]
+    }
+  }
+]

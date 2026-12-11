@@ -1,0 +1,177 @@
+[
+  {
+    "id": 97,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/97.html"
+      },
+      {
+        "title": "All of Bach — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-97"
+      }
+    ],
+    "study": {
+      "subtitle": "Em todas as minhas ações",
+      "facts": [
+        [
+          "Datação",
+          "1734, Leipzig; estreia desconhecida"
+        ],
+        [
+          "Movimentos",
+          "9"
+        ],
+        [
+          "Libreto",
+          "Paul Fleming, hino publicado em 1642"
+        ],
+        [
+          "Ocasião",
+          "Possível casamento; ocasião incerta"
+        ]
+      ],
+      "overview_title": "Confiança na providência em nove estrofes",
+      "overview": [
+        "Bach conserva as nove estrofes sem paráfrase. A abertura em estilo de ouverture francesa e o coral final utilizam a melodia de Innsbruck, ich muss dich lassen. A indicação de casamento riscada na partitura não confirma uma estreia matrimonial."
+      ],
+      "highlight": "Compare a abertura francesa, a ária de tenor com violino e o coral final.",
+      "sections": [
+        [
+          "História",
+          "1734, Leipzig; estreia desconhecida; Possível casamento; ocasião incerta."
+        ],
+        [
+          "Texto",
+          "Paul Fleming, hino publicado em 1642. Texto histórico conforme Bischof, com tradução própria."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Ária, Recitativo, Ária, Recitativo acompanhado, Ária, Dueto, Ária, Coral."
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, dois oboés, fagote, cordas, violino solo e contínuo."
+        ],
+        [
+          "Bíblia",
+          "Paralelos temáticos: Provérbios 3:5–6; Salmos 37 e 121."
+        ],
+        [
+          "Escuta",
+          "Bach conserva as nove estrofes sem paráfrase. A abertura em estilo de ouverture francesa e o coral final utilizam a melodia de Innsbruck, ich muss dich lassen. A indicação de casamento riscada na partitura não confirma uma estreia matrimonial."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "In allen meinen Taten",
+          "form": "Fantasia coral",
+          "voices": "SATB, oboés, fagote, cordas e contínuo",
+          "analysis": "A abertura francesa combina ritmos pontuados com imitação; siga a melodia na soprano.",
+          "listen": "siga a melodia na soprano.",
+          "de": "In allen meinen Taten\nLass ich den Höchsten raten,\nDer alles kann und hat;\nEr muss zu allen Dingen,\nSolls anders wohl gelingen,\nSelbst geben Rat und Tat.",
+          "pt": "Em todas as minhas ações\naceito o conselho do Altíssimo,\nque tudo pode e possui;\nele deve em todas as coisas,\npara que prosperem,\ndar conselho e auxílio.",
+          "en": "In all my deeds\nI let the Most High advise me,\nwho can do and has all things;\nin everything he himself must,\nif it is to succeed,\ngive counsel and action."
+        },
+        {
+          "title": "Nichts ist es spät und frühe",
+          "form": "Ária",
+          "voices": "Baixo e contínuo",
+          "analysis": "A economia de meios põe em relevo a renúncia à preocupação; escute o baixo instrumental.",
+          "listen": "escute o baixo instrumental.",
+          "de": "Nichts ist es spät und frühe\nUm alle meine Mühe,\nMein Sorgen ist umsonst.\nEr mags mit meinen Sachen\nNach seinem Willen machen,\nIch stells in seine Gunst.",
+          "pt": "De nada vale, tarde ou cedo,\ntodo meu esforço,\nminha preocupação é vã.\nQue ele disponha de meus assuntos\nsegundo sua vontade;\nconfio-os à sua benevolência.",
+          "en": "Late and early\nall my toil is nothing,\nmy worrying is in vain.\nLet him deal with my affairs\naccording to his will;\nI entrust them to his favour."
+        },
+        {
+          "title": "Es kann mir nichts geschehen,",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A declamação silábica exprime aceitação; observe a conclusão.",
+          "listen": "observe a conclusão.",
+          "de": "Es kann mir nichts geschehen,\nAls was er hat ersehen,\nUnd was mir selig ist:\nIch nehm es, wie ers gibet;\nWas ihm von mir beliebet,\nDas hab ich auch erkiest.",
+          "pt": "Nada me pode acontecer\nsenão o que ele previu\ne o que me é benéfico:\nrecebo como ele dá;\no que ele deseja de mim,\ntambém escolhi.",
+          "en": "Nothing can happen to me\nbut what he has foreseen\nand what is blessed for me;\nI take it as he gives it;\nWhat he desires of me,\nthat too I have chosen."
+        },
+        {
+          "title": "Ich traue seiner Gnaden,",
+          "form": "Ária",
+          "voices": "Tenor, violino solo e contínuo",
+          "analysis": "O virtuosismo do violino, inclusive cordas duplas, contrasta com a confiança vocal; acompanhe as duas linhas.",
+          "listen": "acompanhe as duas linhas.",
+          "de": "Ich traue seiner Gnaden,\nDie mich vor allem Schaden,\nVor allem Übel schützt.\nLeb ich nach seinen Gesetzen,\nSo wird mich nichts verletzen,\nNichts fehlen, was mir nützt.",
+          "pt": "Confio em sua graça,\nque de todo dano,\nde todo mal me protege.\nSe vivo segundo suas leis,\nnada me ferirá,\nnada útil me faltará.",
+          "en": "I trust his grace,\nwhich protects me from all harm,\nfrom all evil.\nIf I live according to his laws,\nnothing shall injure me,\nnothing useful shall be lacking."
+        },
+        {
+          "title": "Er wolle meiner Sünden",
+          "form": "Recitativo acompanhado",
+          "voices": "Contralto, cordas e contínuo",
+          "analysis": "As cordas sustentam o pedido de perdão; observe o contraste entre culpa e paciência.",
+          "listen": "observe o contraste entre culpa e paciência.",
+          "de": "Er wolle meiner Sünden\nIn Gnaden mich entbinden,\nDurchstreichen meine Schuld!\nEr wird auf mein Verbrechen\nNicht stracks das Urteil sprechen\nUnd haben noch Geduld.",
+          "pt": "Que ele me livre dos pecados\npor sua graça,\napague minha culpa!\nPor minha transgressão\nnão pronunciará imediatamente a sentença,\nmas ainda terá paciência.",
+          "en": "May he release me from my sins\nin grace,\ncancel my guilt!\nFor my transgression\nhe will not immediately pronounce judgment,\nbut will still have patience."
+        },
+        {
+          "title": "Leg ich mich späte nieder,",
+          "form": "Ária",
+          "voices": "Contralto, cordas e contínuo",
+          "analysis": "O movimento das cordas acompanha as imagens de repouso e jornada; siga as frases vocais.",
+          "listen": "siga as frases vocais.",
+          "de": "Leg ich mich späte nieder,\nErwache frühe wieder,\nLieg und ziehe fort,\nIn Schwachheit und in Banden,\nUnd was mir stößt zuhanden,\nSo tröstet mich sein Wort.",
+          "pt": "Quer me deite tarde,\nquer desperte cedo,\nrepouse ou siga viagem,\nna fraqueza e nas prisões,\naconteça-me o que acontecer,\nsua palavra me consola.",
+          "en": "Whether I lie down late,\nwake again early,\nrest or travel on,\nin weakness and in bonds,\nwhatever befalls me,\nhis word comforts me."
+        },
+        {
+          "title": "Hat er es denn beschlossen,",
+          "form": "Dueto",
+          "voices": "Soprano, baixo e contínuo",
+          "analysis": "As duas vozes compartilham a resolução de perseverar; identifique as imitações.",
+          "listen": "identifique as imitações.",
+          "de": "Hat er es denn beschlossen,\nSo will ich unverdrossen\nAn mein Verhängnis gehn!\nKein Unfall unter allen\nSoll mir zu harte fallen,\nIch will ihn überstehn.",
+          "pt": "Se ele assim decidiu,\nirei sem desânimo\nao encontro de meu destino!\nNenhum infortúnio\nhá de pesar demasiado sobre mim;\nhei de superá-lo.",
+          "en": "If he has resolved it,\nI shall go undaunted\ntowards my destiny!\nNo misfortune of all\nshall weigh too heavily on me;\nI shall endure it."
+        },
+        {
+          "title": "Ich hab mich ihm ergeben",
+          "form": "Ária",
+          "voices": "Soprano, dois oboés e contínuo",
+          "analysis": "Os oboés formam uma textura camerística; escute a tranquilidade da entrega.",
+          "listen": "escute a tranquilidade da entrega.",
+          "de": "Ich hab mich ihm ergeben\nZu sterben und zu leben,\nSobald er mir gebeut.\nEs sei heut oder morgen,\nDafür lass ich ihn sorgen;\nEr weiß die rechte Zeit.",
+          "pt": "Entreguei-me a ele\npara morrer e viver,\nquando me ordenar.\nSeja hoje ou amanhã,\ndeixo que ele cuide disso;\nele sabe o tempo certo.",
+          "en": "I have surrendered myself to him\nto die and to live,\nwhenever he commands me.\nWhether today or tomorrow,\nI leave that care to him;\nhe knows the right time."
+        },
+        {
+          "title": "So sein nun, Seele, deine",
+          "form": "Coral",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A melodia do hino retorna com cordas elaboradas; compare com a abertura.",
+          "listen": "compare com a abertura.",
+          "de": "So sein nun, Seele, deine\nUnd traue dem alleine,\nDer Dich erschaffen hat;\nEs gehe, wie es gehe,\nDein Vater in der Höhe\nWeiß allen Sachen Rat.",
+          "pt": "Sê agora senhora de ti, minha alma,\ne confia somente naquele\nque te criou;\naconteça o que acontecer,\nteu Pai nas alturas\nsabe dar conselho em todas as coisas.",
+          "en": "Now, soul, be your own\nand trust him alone\nwho created you;\nhowever things may go,\nyour Father on high\nknows counsel for every matter."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Shunske Sato — Netherlands Bach Society",
+          "description": "Concerto integral oficial All of Bach; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-97"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/97.html"
+        },
+        {
+          "title": "All of Bach — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-97"
+        }
+      ]
+    }
+  }
+]

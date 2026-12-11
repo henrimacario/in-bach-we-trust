@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-11",
+  "baseline": "8528b2ba1c0597b8aaf5db51c935f4907ccdce3e",
+  "lot99": {
+    "workflows_passed": 6,
+    "workflows_failed": 1,
+    "consistency": {
+      "examined": 1388,
+      "groups": 8,
+      "divergent": 0
+    },
+    "cache_tests": "5/5",
+    "media": "11/12; Wikimedia HTTP 429; cache inicial ausente"
+  },
+  "change": {
+    "strategy": "Tentar recuperar somente BWV 147/10 CC0 da distribuição própria antes de solicitar ao fornecedor original; verificar tamanho e SHA-1, não alterar créditos ou critérios --strict.",
+    "key": "bwv147-10.ogg",
+    "sha1": "42f9cd90c3228fa480ada72ba17040339e3aa8ba",
+    "bytes": 3726571,
+    "paths": [
+      "https://henrimacario.github.io/in-bach-we-trust/beta/media/bwv147-10.ogg",
+      "https://henrimacario.github.io/in-bach-we-trust/media/bwv147-10.ogg"
+    ],
+    "cache": "Preservar também arquivos já verificados em execução incompleta, com chave parcial separada."
+  },
+  "limitations": [
+    "Consulta direta ao site no ambiente de trabalho falhou por resolução DNS; cópia ainda não confirmada.",
+    "Seis testes de recuperação implementados; execução CI pendente.",
+    "Se a cópia publicada não existir ou não corresponder ao manifesto, publicação continua bloqueada.",
+    "Não alterar acesso público/privado ou publicar antes de homologação."
+  ],
+  "next": "Verificar novo CI, resultado da recuperação, reprodução e navegação; não confundir referência de vídeo com playback."
+}

@@ -1,0 +1,438 @@
+[
+  {
+    "id": 162,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/162.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — referência de concerto",
+        "url": "https://bachipedia.org/en/werke/bwv-162-ach-ich-sehe-itzt-da-ich-zur-hochzeit-gehe-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Ah, vejo agora, ao ir para as bodas",
+      "facts": [
+        [
+          "Primeira execução",
+          "03/11/1715 ou 25/10/1716 — datação discutida"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Salomo Franck (1715); Johann Rosenmüller (1652)"
+        ],
+        [
+          "Ocasião",
+          "20º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Ah, vejo agora, ao ir para as bodas",
+      "overview": [
+        "A parábola das bodas reais é interpretada como convite à comunhão com Cristo. O traje nupcial representa a fé e a justiça recebida.",
+        "Composta em Weimar; a cronologia de 1715 ou 1716 é discutida. Bach retomou a obra em Leipzig. A ficha segue o texto e a formação transmitidos em Bischof; a edição do concerto pode apresentar complementos instrumentais."
+      ],
+      "highlight": "Compare a ária de baixo, com seus contrastes de texto, à textura reduzida do dueto.",
+      "sections": [
+        [
+          "História",
+          "Composta em Weimar; a cronologia de 1715 ou 1716 é discutida. Bach retomou a obra em Leipzig. A ficha segue o texto e a formação transmitidos em Bischof; a edição do concerto pode apresentar complementos instrumentais."
+        ],
+        [
+          "Bíblia",
+          "Mateus 22:1–14; Isaías 61:10; Apocalipse 19:7–9."
+        ],
+        [
+          "Forma",
+          "Ária, Recitativo, Ária, Recitativo, Dueto, Coral. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, corno da tirarsi, cordas, fagote e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a ária de baixo, com seus contrastes de texto, à textura reduzida do dueto."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ach! ich sehe",
+          "form": "Ária",
+          "voices": "Baixo, corno da tirarsi, cordas, fagote e contínuo",
+          "analysis": "A enumeração de contrastes expõe a ambivalência do convite.",
+          "listen": "Observe as mudanças de caráter nas imagens de vida e morte.",
+          "de": "Ach! ich sehe,\nItzt, da ich zur Hochzeit gehe,\nWohl und Wehe.\nSeelengift und Lebensbrot,\nHimmel, Hölle, Leben, Tod,\nHimmelsglanz und Höllenflammen\nSind beisammen.\nJesu, hilf, dass ich bestehe!",
+          "pt": "Ah! Vejo,\nagora que vou às bodas,\nbem e aflição.\nVeneno da alma e pão da vida,\ncéu, inferno, vida, morte,\nesplendor celeste e chamas infernais\nestão juntos.\nJesus, ajuda-me a subsistir!",
+          "en": "Ah! I see,\nnow as I go to the wedding,\nweal and woe.\nPoison of the soul and bread of life,\nheaven, hell, life, death,\nheavenly splendour and infernal flames\nare together.\nJesus, help me to stand!"
+        },
+        {
+          "title": "O großes Hochzeitfest",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "O convite é relacionado à encarnação e à união de Cristo com a humanidade.",
+          "listen": "Ouça a passagem da pergunta ao anúncio do banquete.",
+          "de": "O großes Hochzeitfest,\nDarzu der Himmelskönig\nDie Menschen rufen lässt!\nIst denn die arme Braut,\nDie menschliche Natur, nicht viel zu schlecht und wenig,\nDass sich mit ihr der Sohn des Höchsten traut?\nO großes Hochzeitfest,\nWie ist das Fleisch zu solcher Ehre kommen,\nDass Gottes Sohn\nEs hat auf ewig angenommen?\nDer Himmel ist sein Thron,\nDie Erde dient zum Schemel seinen Füßen,\nNoch will er diese Welt\nAls Braut und Liebste küssen!\nDas Hochzeitmahl ist angestellt,\nDas Mastvieh ist geschlachtet;\nWie herrlich ist doch alles zubereitet!\nWie selig ist, den hier der Glaube leitet,\nUnd wie verflucht ist doch, der dieses Mahl verachtet!",
+          "pt": "Ó grande festa de bodas,\nà qual o Rei celestial\nmanda chamar os homens!\nNão é a pobre noiva,\na natureza humana, demasiado indigna e pequena\npara que com ela se despose o Filho do Altíssimo?\nÓ grande festa de bodas,\ncomo chegou a carne a tamanha honra,\nque o Filho de Deus\na assumiu para sempre?\nO céu é seu trono,\na terra serve de escabelo a seus pés,\ne, contudo, quer beijar este mundo\ncomo noiva e amada!\nO banquete de bodas está preparado,\nos animais cevados foram abatidos;\nquão magnificamente está tudo disposto!\nQuão bem-aventurado aquele a quem aqui guia a fé,\ne quão maldito aquele que despreza esta refeição!",
+          "en": "O great wedding feast,\nto which the heavenly King\nhas humankind summoned!\nIs not the poor bride,\nhuman nature, far too lowly and small\nfor the Son of the Most High to marry her?\nO great wedding feast,\nhow has flesh come to such honour\nthat God's Son\nhas assumed it forever?\nHeaven is his throne,\nthe earth serves as his footstool,\nyet he wishes to kiss this world\nas bride and beloved!\nThe wedding meal is prepared,\nthe fattened cattle are slaughtered;\nhow splendidly everything is ready!\nHow blessed is the one whom faith guides here,\nand how accursed the one who despises this meal!"
+        },
+        {
+          "title": "Jesu, Brunnquell aller Gnaden",
+          "form": "Ária",
+          "voices": "Soprano e contínuo; partes instrumentais possivelmente perdidas",
+          "analysis": "A imagem da fome espiritual concentra a súplica no pão da vida.",
+          "listen": "Escute a linha vocal e considere a edição adotada pela gravação.",
+          "de": "Jesu, Brunnquell aller Gnaden,\nLabe mich elenden Gast,\nWeil du mich berufen hast!\nIch bin matt, schwach und beladen,\nAch! erquicke meine Seele,\nAch! wie hungert mich nach dir!\nLebensbrot, das ich erwähle,\nKomm, vereine dich mit mir!",
+          "pt": "Jesus, fonte de toda graça,\nrefrigera-me, hóspede miserável,\npois me chamaste!\nEstou fatigado, fraco e sobrecarregado;\nah, restaura minha alma,\nah, quanta fome tenho de ti!\nPão da vida que escolho,\nvem, une-te a mim!",
+          "en": "Jesus, fountain of all grace,\nrefresh me, wretched guest,\nfor you have called me!\nI am weary, weak and burdened;\nah, revive my soul,\nah, how I hunger for you!\nBread of life that I choose,\ncome, unite yourself with me!"
+        },
+        {
+          "title": "Mein Jesu, lass mich nicht",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "O traje nupcial simboliza a justiça recebida de Cristo.",
+          "listen": "Observe a sucessão das imagens de vestes.",
+          "de": "Mein Jesu, lass mich nicht\nZur Hochzeit unbekleidet kommen,\nDass mich nicht treu dein Gericht;\nMit Schrecken hab ich ja vernommen,\nWie du den kühnen Hochzeitgast,\nDer ohne Kleid erschienen,\nVerworfen und verdammet hast!\nIch weiß auch mein Unwürdigkeit:\nAch! schenke mir des Glaubens Hochzeitkleid;\nLass dein Verdienst zu meinem Schmucke dienen!\nGib mir zum Hochzeitkleide\nDen Rock des Heils, der Unschuld weiße Seide!\nAch! lass dein Blut, den hohen Purpur, decken\nDen alten Adamsrock und seine Lasterflecken,\nSo werd ich schön und rein\nUnd dir willkommen sein,\nSo werd ich würdiglich das Mahl des Lammes schmecken.",
+          "pt": "Meu Jesus, não permitas\nque eu chegue às bodas sem veste,\npara que teu juízo não me aflija;\ncom temor ouvi\ncomo rejeitaste e condenaste\no ousado convidado\nque apareceu sem veste!\nConheço também minha indignidade:\nah, concede-me a veste nupcial da fé;\nque teu mérito seja meu ornamento!\nDá-me por traje nupcial\na túnica da salvação, a seda branca da inocência!\nAh, que teu sangue, a nobre púrpura, cubra\na velha veste de Adão e suas manchas de vício;\nassim serei belo e puro\ne bem-vindo a ti,\ne provarei dignamente o banquete do Cordeiro.",
+          "en": "My Jesus, do not let me\ncome to the wedding unclothed,\nthat your judgment may not afflict me;\nwith terror I have heard\nhow you rejected and condemned\nthe bold wedding guest\nwho appeared without a garment!\nI know my own unworthiness:\nah, give me the wedding garment of faith;\nlet your merit serve as my adornment!\nGive me as wedding garment\nthe robe of salvation, innocence's white silk!\nAh, let your blood, the noble purple, cover\nold Adam's robe and its stains of vice;\nthen I shall be beautiful and pure\nand welcome to you,\nand worthily taste the Lamb's meal."
+        },
+        {
+          "title": "In meinem Gott bin ich erfreut",
+          "form": "Dueto",
+          "voices": "Contralto, tenor e contínuo",
+          "analysis": "As duas vozes compartilham a alegria da justiça recebida.",
+          "listen": "Observe as entradas vocais.",
+          "de": "In meinem Gott bin ich erfreut!\nDie Liebesmacht hat ihn bewogen,\nDass er mir in der Gnadenzeit\nAus lauter Huld hat angezogen\nDie Kleider der Gerechtigkeit.\nIch weiß, er wird nach diesem Leben\nDer Ehre weißes Kleid\nMir auch im Himmel geben.",
+          "pt": "Em meu Deus me alegro!\nO poder do amor o moveu\na revestir-me, no tempo da graça,\npor puro favor,\ncom as vestes da justiça.\nSei que, depois desta vida,\ntambém me dará no céu\na veste branca da honra.",
+          "en": "In my God I rejoice!\nThe power of love moved him\nin the time of grace\nto clothe me out of pure favour\nin the garments of righteousness.\nI know that after this life\nhe will also give me in heaven\nthe white garment of honour."
+        },
+        {
+          "title": "Ach, ich habe schon erblicket",
+          "form": "Coral",
+          "voices": "SATB, corno da tirarsi, cordas e contínuo",
+          "analysis": "O coral final reúne as imagens da veste e da coroa.",
+          "listen": "Observe a conclusão coletiva.",
+          "de": "Ach, ich habe schon erblicket\nDiese große Herrlichkeit.\nItzund werd ich schön geschmücket\nMit dem weißen Himmelskleid;\nMit der güldnen Ehrenkrone\nSteh ich da für Gottes Throne,\nSchaue solche Freude an,\nDie kein Ende nehmen kann.",
+          "pt": "Ah, já contemplei\nesta grande glória.\nAgora sou adornado com beleza\ncom a veste branca do céu;\ncom a coroa dourada de honra\nestou diante do trono de Deus,\ncontemplando tal alegria\nque não pode ter fim.",
+          "en": "Ah, I have already beheld\nthis great glory.\nNow I am beautifully adorned\nwith the white heavenly robe;\nwith the golden crown of honour\nI stand before God's throne,\nbeholding such joy\nas cannot come to an end."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-162-ach-ich-sehe-itzt-da-ich-zur-hochzeit-gehe-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/162.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — referência de concerto",
+          "url": "https://bachipedia.org/en/werke/bwv-162-ach-ich-sehe-itzt-da-ich-zur-hochzeit-gehe-3/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 180,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/180.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — referência de concerto",
+        "url": "https://bachipedia.org/werke/bwv-180-schmuecke-dich-o-liebe-seele/"
+      }
+    ],
+    "study": {
+      "subtitle": "Adorna-te, ó alma querida",
+      "facts": [
+        [
+          "Primeira execução",
+          "22/10/1724"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Johann Franck; paráfrases anônimas"
+        ],
+        [
+          "Ocasião",
+          "20º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Adorna-te, ó alma querida",
+      "overview": [
+        "O hino eucarístico associa o convite às bodas à comunhão espiritual. As estrofes preservadas articulam a fantasia inicial, o coral solista e a conclusão.",
+        "Cantata do ciclo coral de 1724, com flautas doces, traversa e violoncelo piccolo. A melodia de Johann Crüger também fundamenta a peça de órgão BWV 654."
+      ],
+      "highlight": "Compare a fantasia inicial com a ária de tenor e a linha do violoncelo piccolo no terceiro movimento.",
+      "sections": [
+        [
+          "História",
+          "Cantata do ciclo coral de 1724, com flautas doces, traversa e violoncelo piccolo. A melodia de Johann Crüger também fundamenta a peça de órgão BWV 654."
+        ],
+        [
+          "Bíblia",
+          "Mateus 22:1–14; João 6:35; Apocalipse 3:20."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Ária, Recitativo e coral, Recitativo acompanhado, Ária, Recitativo, Coral. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, duas flautas doces, flauta traversa, oboé, oboé da caccia, cordas, violoncelo piccolo e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a fantasia inicial com a ária de tenor e a linha do violoncelo piccolo no terceiro movimento."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Schmücke dich, o liebe Seele",
+          "form": "Fantasia coral",
+          "voices": "SATB, flautas doces, oboés, cordas e contínuo",
+          "analysis": "O hino é envolvido em uma textura de pulsação dançante.",
+          "listen": "Siga a melodia coral no soprano.",
+          "de": "Schmücke dich, o liebe Seele,\nLass die dunkle Sündenhöhle,\nKomm ans helle Licht gegangen,\nFange herrlich an zu prangen;\nDenn der Herr voll Heil und Gnaden\nLässt dich itzt zu Gaste laden.\nDer den Himmel kann verwalten,\nWill selbst Herberg in dir halten.",
+          "pt": "Adorna-te, ó alma querida,\ndeixa a sombria caverna do pecado,\nvem para a clara luz,\ncomeça a brilhar em todo o esplendor;\npois o Senhor, cheio de salvação e graça,\nagora te convida como hóspede.\nAquele que governa o céu\nquer ele mesmo hospedar-se em ti.",
+          "en": "Adorn yourself, O beloved soul,\nleave the dark cave of sin,\ncome into the bright light,\nbegin to shine gloriously;\nfor the Lord full of salvation and grace\nnow invites you as his guest.\nHe who governs heaven\nwishes himself to lodge within you."
+        },
+        {
+          "title": "Ermuntre dich: dein Heiland klopft",
+          "form": "Ária",
+          "voices": "Tenor, flauta traversa e contínuo",
+          "analysis": "A figuração da flauta acompanha o chamado para abrir a porta do coração.",
+          "listen": "Observe os motivos instrumentais e a alegria vocal.",
+          "de": "Ermuntre dich: dein Heiland klopft,\nAch, öffne bald die Herzenspforte!\nOb du gleich in entzückter Lust\nNur halb gebrochne Freudenworte\nZu deinem Jesu sagen musst.",
+          "pt": "Anima-te: teu Salvador bate à porta,\nah, abre logo a porta do coração!\nAinda que, em alegria extasiada,\nsó consigas dizer palavras de júbilo entrecortadas\na teu Jesus.",
+          "en": "Take heart: your Saviour knocks,\nah, soon open the door of your heart!\nEven if in enraptured delight\nyou can utter only half-broken words of joy\nto your Jesus."
+        },
+        {
+          "title": "Wie teuer sind des heilgen Mahles Gaben",
+          "form": "Recitativo e coral",
+          "voices": "Soprano, violoncelo piccolo e contínuo",
+          "analysis": "A declamação livre dá lugar à melodia do hino e à linha solista do violoncelo piccolo.",
+          "listen": "Distinga a passagem do recitativo ao coral.",
+          "de": "Wie teuer sind des heilgen Mahles Gaben!\nSie finden ihresgleichen nicht.\nWas sonst die Welt\nVor kostbar hält,\nSind Tand und Eitelkeiten;\nEin Gotteskind wünscht diesen Schatz zu haben\nUnd spricht:\nAch, wie hungert mein Gemüte,\nMenschenfreund, nach deiner Güte!\nAch, wie pfleg ich oft mit Tränen\nMich nach dieser Kost zu sehnen!\nAch, wie pfleget mich zu dürsten\nNach dem Trank des Lebensfürsten!\nWünsche stets, dass mein Gebeine\nMich durch Gott mit Gott vereine.",
+          "pt": "Quão preciosos são os dons da santa ceia!\nNão têm igual.\nO que o mundo\njulga precioso\nsão bagatelas e vaidades;\num filho de Deus deseja possuir esse tesouro\ne diz:\nah, quanta fome tem meu coração,\namigo dos homens, de tua bondade!\nAh, quantas vezes, com lágrimas,\nanelo esse alimento!\nAh, quanta sede costumo ter\nda bebida do Príncipe da vida!\nDesejo sempre que meu ser\npor Deus se una a Deus.",
+          "en": "How precious are the gifts of the holy meal!\nThey have no equal.\nWhat the world otherwise\nconsiders precious\nis trinkets and vanities;\na child of God desires this treasure\nand says:\nah, how my heart hungers,\nfriend of humankind, for your goodness!\nAh, how often with tears\nI yearn for this nourishment!\nAh, how I thirst\nfor the drink of the Prince of life!\nI continually wish that my being\nthrough God may unite me with God."
+        },
+        {
+          "title": "Mein Herz fühlt in sich Furcht und Freude",
+          "form": "Recitativo acompanhado",
+          "voices": "Contralto, duas flautas doces e contínuo",
+          "analysis": "O texto contrapõe temor diante do mistério e alegria pelo amor divino.",
+          "listen": "Ouça as intervenções dos sopros.",
+          "de": "Mein Herz fühlt in sich Furcht und Freude;\nEs wird die Furcht erregt\nWenn es die Hoheit überlegt\nWenn es sich nicht in das Geheimnis findet,\nNoch durch Vernunft dies hohe Werk ergründet.\nNur Gottes Geist kann durch sein Wort uns lehren,\nWie sich allhier die Seelen nähren,\nDie sich im Glauben zugeschickt.\nDie Freude aber wird gestärket,\nWenn sie des Heilands Herz erblickt\nUnd seiner Liebe Größe merket.",
+          "pt": "Meu coração sente temor e alegria;\no temor é despertado\nquando considera a majestade,\nquando não consegue compreender o mistério\nnem pela razão sonda esta elevada obra.\nSomente o Espírito de Deus pode ensinar-nos pela Palavra\ncomo aqui se alimentam as almas\nque se prepararam na fé.\nA alegria, porém, se fortalece\nquando contempla o coração do Salvador\ne percebe a grandeza de seu amor.",
+          "en": "My heart feels fear and joy within;\nfear is stirred\nwhen it considers the majesty,\nwhen it cannot comprehend the mystery\nnor fathom this lofty work through reason.\nOnly God's Spirit through his word can teach us\nhow souls are nourished here\nthat have prepared themselves in faith.\nJoy, however, is strengthened\nwhen it beholds the Saviour's heart\nand perceives the greatness of his love."
+        },
+        {
+          "title": "Lebens Sonne, Licht der Sinnen",
+          "form": "Ária",
+          "voices": "Soprano, flautas doces, oboés, cordas e contínuo",
+          "analysis": "O conjunto instrumental amplia a afirmação de confiança.",
+          "listen": "Compare a luminosidade desta ária com a do primeiro coro.",
+          "de": "Lebens Sonne, Licht der Sinnen,\nHerr, der du mein alles bist!\nDu wirst meine Treue sehen\nUnd den Glauben nicht verschmähen,\nDer noch schwach und furchtsam ist.",
+          "pt": "Sol da vida, luz dos sentidos,\nSenhor, que és meu tudo!\nVerás minha fidelidade\ne não desprezarás a fé\nque ainda é fraca e temerosa.",
+          "en": "Sun of life, light of the senses,\nLord, who are my all!\nYou will see my faithfulness\nand not despise the faith\nthat is still weak and fearful."
+        },
+        {
+          "title": "Herr, lass an mir dein treues Lieben",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A oração pede que o amor recebido produza resposta no fiel.",
+          "listen": "Observe a passagem da encarnação à lembrança do amor.",
+          "de": "Herr, lass an mir dein treues Lieben,\nSo dich vom Himmel abgetrieben,\nJa nicht vergeblich sein!\nEntzünde du in Liebe meinen Geist,\nDass er sich nur nach dem, was himmlisch heißt,\nIm Glauben lenke\nUnd deiner Liebe stets gedenke.",
+          "pt": "Senhor, não permitas que em mim seja vão\nteu amor fiel,\nque te trouxe do céu!\nInflama de amor meu espírito,\npara que somente ao que é celestial\nse dirija na fé\ne sempre recorde teu amor.",
+          "en": "Lord, let your faithful love,\nwhich brought you down from heaven,\nnot be in vain in me!\nKindle my spirit in love,\nthat it may direct itself in faith\nonly towards what is heavenly\nand always remember your love."
+        },
+        {
+          "title": "Jesu, wahres Brot des Lebens",
+          "form": "Coral",
+          "voices": "SATB e contínuo conforme Bischof",
+          "analysis": "A oração conclusiva une o alimento espiritual à esperança celestial.",
+          "listen": "Compare a apresentação do hino com a abertura.",
+          "de": "Jesu, wahres Brot des Lebens,\nHilf, dass ich doch nicht vergebens\nOder mir vielleicht zum Schaden\nSei zu deinem Tisch geladen.\nLass mich durch dies Seelenessen\nDeine Liebe recht ermessen,\nDass ich auch, wie itzt auf Erden,\nMög ein Gast im Himmel werden.",
+          "pt": "Jesus, verdadeiro pão da vida,\najuda-me a não ser convidado à tua mesa\nem vão\nou para meu próprio dano.\nPermite que por esse alimento da alma\neu compreenda devidamente teu amor,\npara que, assim como agora na terra,\nseja também hóspede no céu.",
+          "en": "Jesus, true bread of life,\nhelp that I may not in vain\nor perhaps to my own harm\nbe invited to your table.\nLet me through this nourishment of the soul\nrightly comprehend your love,\nthat as now on earth\nI may also become a guest in heaven."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-180-schmuecke-dich-o-liebe-seele/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/180.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — referência de concerto",
+          "url": "https://bachipedia.org/werke/bwv-180-schmuecke-dich-o-liebe-seele/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/49.html"
+      },
+      {
+        "title": "Netherlands Bach Society — referência de concerto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-49"
+      }
+    ],
+    "study": {
+      "subtitle": "Vou e busco com saudade",
+      "facts": [
+        [
+          "Primeira execução",
+          "03/11/1726"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Christoph Birkmann; Philipp Nicolai (1599)"
+        ],
+        [
+          "Ocasião",
+          "20º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Vou e busco com saudade",
+      "overview": [
+        "O diálogo entre Jesus (baixo) e a alma (soprano) interpreta a parábola das bodas como união espiritual. A cantata não emprega coro a quatro vozes.",
+        "A sinfonia está relacionada ao terceiro andamento do concerto BWV 1053. O coral final integra a melodia do hino de Nicolai ao diálogo solista."
+      ],
+      "highlight": "Compare a sinfonia com BWV 1053/3 e acompanhe a distribuição das falas no último movimento.",
+      "sections": [
+        [
+          "História",
+          "A sinfonia está relacionada ao terceiro andamento do concerto BWV 1053. O coral final integra a melodia do hino de Nicolai ao diálogo solista."
+        ],
+        [
+          "Bíblia",
+          "Mateus 22:1–14; Cântico dos Cânticos; Jeremias 31:3; Apocalipse 3:20 e 22:20."
+        ],
+        [
+          "Forma",
+          "Instrumental, Ária, Recitativo e dueto, Ária, Recitativo — diálogo, Ária e coral. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, baixo, oboé d’amore, violoncelo piccolo, cordas, órgão obbligato e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a sinfonia com BWV 1053/3 e acompanhe a distribuição das falas no último movimento."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental",
+          "voices": "Oboé d’amore, cordas, órgão obbligato e contínuo",
+          "analysis": "A escrita concertante prepara o diálogo espiritual.",
+          "listen": "Ouça a alternância de órgão e conjunto.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Ich geh und suche mit Verlangen",
+          "form": "Ária",
+          "voices": "Baixo, órgão obbligato e contínuo",
+          "analysis": "A voz de Jesus apresenta a procura da noiva.",
+          "listen": "Observe o diálogo do órgão com a voz grave.",
+          "de": "Ich geh und suche mit Verlangen\nDich, meine Taube, schönste Braut.\nSag an, wo bist du hingegangen,\nDass dich mein Auge nicht mehr schaut?",
+          "pt": "Vou em busca, com anseio,\na ti, minha pomba, belíssima noiva.\nDize, para onde foste,\nque meus olhos já não te contemplam?",
+          "en": "I go and seek with longing\nyou, my dove, most beautiful bride.\nTell me, where have you gone,\nthat my eye no longer beholds you?"
+        },
+        {
+          "title": "Mein Mahl ist zubereit'",
+          "form": "Recitativo e dueto",
+          "voices": "Baixo (Jesus), soprano (alma), cordas e contínuo",
+          "analysis": "As vozes alternam e se unem no convite ao banquete.",
+          "listen": "Distinga as falas simultâneas, conforme as indicações.",
+          "de": "[Bass] Mein Mahl ist zubereit'\nUnd meine Hochzeittafel fertig,\nNur meine Braut ist noch nicht gegenwärtig.\n[Sopran] Mein Jesus redt von mir;\nO Stimme, welche mich erfreut!\n[Bass] Ich geh und suche mit Verlangen\nDich, meine Taube, schönste Braut.\n[Sopran] Mein Bräutigam, ich falle dir zu Füßen.\n[Bass / Sopran] Komm, {Schönste / Schönster}, komm und lass dich küssen,\n{Du sollst mein / Lass mich dein} fettes Mahl genießen.\n{Komm, liebe Braut, und / Mein Bräutigam! ich} eile nun,\n[Beide] Die Hochzeitkleider anzutun.",
+          "pt": "[Baixo] Minha refeição está preparada\ne minha mesa de bodas pronta,\nsomente minha noiva ainda não está presente.\n[Soprano] Meu Jesus fala de mim;\nó voz que me alegra!\n[Baixo] Vou em busca, com anseio,\na ti, minha pomba, belíssima noiva.\n[Soprano] Meu noivo, caio a teus pés.\n[Baixo / Soprano] Vem, {belíssima / belíssimo}, vem e deixa-te beijar,\n{desfrutarás meu / deixa-me desfrutar teu} farto banquete.\n{Vem, querida noiva, e / Meu noivo! Eu} apresso-me agora,\n[Ambos] a vestir as vestes nupciais.",
+          "en": "[Bass] My meal is prepared\nand my wedding table ready,\nonly my bride is not yet present.\n[Soprano] My Jesus speaks of me;\nO voice that delights me!\n[Bass] I go and seek with longing\nyou, my dove, most beautiful bride.\n[Soprano] My bridegroom, I fall at your feet.\n[Bass / Soprano] Come, {fairest bride / fairest groom}, come and let yourself be kissed,\n{you shall enjoy my / let me enjoy your} lavish meal.\n{Come, dear bride, and / My bridegroom! I} hasten now,\n[Both] to put on the wedding garments."
+        },
+        {
+          "title": "Ich bin herrlich, ich bin schön",
+          "form": "Ária",
+          "voices": "Soprano, oboé d’amore, violoncelo piccolo e contínuo",
+          "analysis": "A alma descreve a justiça recebida como seu ornamento.",
+          "listen": "Distinga os timbres dos dois instrumentos solistas.",
+          "de": "Ich bin herrlich, ich bin schön,\nMeinen Heiland zu entzünden.\nSeines Heils Gerechtigkeit\nIst mein Schmuck und Ehrenkleid;\nUnd damit will ich bestehn,\nWenn ich werd im Himmel gehn.",
+          "pt": "Sou gloriosa, sou bela,\npara inflamar meu Salvador.\nA justiça de sua salvação\né meu ornamento e veste de honra;\ne com ela quero subsistir\nquando entrar no céu.",
+          "en": "I am glorious, I am beautiful,\nto kindle my Saviour.\nThe righteousness of his salvation\nis my adornment and robe of honour;\nand with it I shall stand\nwhen I enter heaven."
+        },
+        {
+          "title": "Mein Glaube hat mich selbst so angezogen",
+          "form": "Recitativo — diálogo",
+          "voices": "Soprano, baixo e contínuo",
+          "analysis": "O diálogo culmina na promessa da coroa da vida.",
+          "listen": "Observe a alternância entre a alma e Jesus.",
+          "de": "[Sopran] Mein Glaube hat mich selbst so angezogen.\n[Bass] So bleibt mein Herze dir gewogen,\nSo will ich mich mit dir\nIn Ewigkeit vertrauen und verloben.\n[Sopran] Wie wohl ist mir!\nDer Himmel ist mir aufgehoben:\nDie Majestät ruft selbst und sendet ihre Knechte,\nDass das gefallene Geschlechte\nIm Himmelssaal\nBei dem Erlösungsmahl\nZu Gaste möge sein,\nHier komm ich, Jesu, lass mich ein!\n[Bass] Sei bis in Tod getreu,\nSo leg ich dir die Lebenskrone bei.",
+          "pt": "[Soprano] Minha fé assim me revestiu.\n[Baixo] Assim meu coração permanece afeiçoado a ti,\nassim quero contigo\nunir-me e desposar-me eternamente.\n[Soprano] Quão feliz me sinto!\nO céu está reservado para mim:\na Majestade chama pessoalmente e envia seus servos,\npara que a humanidade caída\nno salão celestial,\nno banquete da redenção,\nseja hóspede.\nAqui venho, Jesus, deixa-me entrar!\n[Baixo] Sê fiel até a morte,\ne te concederei a coroa da vida.",
+          "en": "[Soprano] My faith has clothed me thus.\n[Bass] Thus my heart remains devoted to you,\nthus I wish to unite myself with you\nand be betrothed forever.\n[Soprano] How well I am!\nHeaven is reserved for me:\nMajesty itself calls and sends its servants,\nthat fallen humankind\nin heaven's hall,\nat the meal of redemption,\nmay be a guest.\nHere I come, Jesus, let me enter!\n[Bass] Be faithful unto death,\nand I shall grant you the crown of life."
+        },
+        {
+          "title": "Dich hab ich je und je geliebet",
+          "form": "Ária e coral",
+          "voices": "Baixo (Jesus), soprano (alma), oboé d’amore, cordas, órgão obbligato e contínuo",
+          "analysis": "O baixo canta a promessa enquanto o soprano apresenta o coral. Texto intercalado conforme Bischof.",
+          "listen": "Siga a melodia do soprano separadamente da voz grave.",
+          "de": "Dich hab ich je und je geliebet,\nWie bin ich doch so herzlich froh,\nDass mein Schatz ist das A und O,\nDer Anfang und das Ende.\nUnd darum zieh ich dich zu mir.\nEr wird mich doch zu seinem Preis\nAufnehmen in das Paradeis;\nDes klopf ich in die Hände.\nIch komme bald,\nAmen! Amen!\nIch stehe vor der Tür,\nKomm, du schöne Freudenkrone, bleib nicht lange!\nMach auf, mein Aufenthalt!\nDeiner wart ich mit Verlangen.\nDich hab ich je und je geliebet,\nUnd darum zieh ich dich zu mir.",
+          "pt": "Eu te amei desde sempre,\nquão profundamente alegre estou,\npois meu tesouro é o Alfa e o Ômega,\no princípio e o fim.\nPor isso te atraio a mim.\nEle, para seu louvor,\nme acolherá no paraíso;\npor isso bato palmas.\nVenho em breve,\namém! Amém!\nEstou à porta,\nvem, bela coroa de alegria, não tardes!\nAbre, minha morada!\nEspero-te com anseio.\nEu te amei desde sempre,\ne por isso te atraio a mim.",
+          "en": "I have loved you from everlasting,\nhow heartily glad I am,\nthat my treasure is the Alpha and Omega,\nthe beginning and the end.\nAnd therefore I draw you to myself.\nHe will, to his praise,\nreceive me into paradise;\nfor this I clap my hands.\nI come soon,\nAmen! Amen!\nI stand at the door,\ncome, lovely crown of joy, do not delay!\nOpen, my dwelling!\nI await you with longing.\nI have loved you from everlasting,\nand therefore I draw you to myself."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society",
+          "description": "Referência de concerto; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-49"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/49.html"
+        },
+        {
+          "title": "Netherlands Bach Society — referência de concerto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-49"
+        }
+      ]
+    }
+  }
+]

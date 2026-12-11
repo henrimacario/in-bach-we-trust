@@ -1,0 +1,177 @@
+[
+  {
+    "id": 202,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/202.html"
+      },
+      {
+        "title": "Página oficial do concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-202"
+      }
+    ],
+    "study": {
+      "subtitle": "Afastai-vos, sombras tristes",
+      "facts": [
+        [
+          "Datação",
+          "Possivelmente 1718–1723; estreia desconhecida"
+        ],
+        [
+          "Movimentos",
+          "9"
+        ],
+        [
+          "Libreto",
+          "Autor desconhecido"
+        ],
+        [
+          "Ocasião",
+          "Casamento; noivos desconhecidos"
+        ]
+      ],
+      "overview_title": "Primavera, amor e celebração nupcial",
+      "overview": [
+        "A cantata profana para soprano aproxima a renovação da natureza da união matrimonial. Flora, Febo e Amor são figuras mitológicas da poesia festiva. A datação é incerta."
+      ],
+      "highlight": "Compare o oboé na abertura, o violino solo na quinta ária e a gavota final.",
+      "sections": [
+        [
+          "História",
+          "Possivelmente 1718–1723; estreia desconhecida; Casamento; noivos desconhecidos."
+        ],
+        [
+          "Texto",
+          "Autor desconhecido. Tradução própria do texto histórico."
+        ],
+        [
+          "Forma",
+          "Ária, Recitativo, Ária, Recitativo, Ária, Recitativo, Ária, Recitativo, Ária — gavota."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, oboé, dois violinos, viola, contínuo e violino solo."
+        ],
+        [
+          "Mitologia",
+          "Flora personifica as flores; Febo representa o sol; Amor (Cupido) personifica o amor."
+        ],
+        [
+          "Escuta",
+          "A cantata profana para soprano aproxima a renovação da natureza da união matrimonial. Flora, Febo e Amor são figuras mitológicas da poesia festiva. A datação é incerta."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Weichet nur, betrübte Schatten,",
+          "form": "Ária",
+          "voices": "Soprano, oboé, cordas e contínuo",
+          "analysis": "A abertura lenta evoca o inverno, com mudança para o caráter alegre da primavera.",
+          "listen": "Escute o contraste entre as seções e a linha do oboé.",
+          "de": "Weichet nur, betrübte Schatten,\nFrost und Winde, geht zur Ruh!\nFlorens Lust\nWill der Brust\nNichts als frohes Glück verstatten,\nDenn sie träget Blumen zu.",
+          "pt": "Afastai-vos, sombras tristes,\ngeada e ventos, repousai!\nA alegria de Flora\nquer conceder ao coração\nsomente felicidade jubilosa,\npois traz flores.",
+          "en": "Depart, sorrowful shadows,\nfrost and winds, go to rest!\nFlora's delight\nwishes to grant the heart\nnothing but joyful happiness,\nfor she brings flowers."
+        },
+        {
+          "title": "Die Welt wird wieder neu,",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A descrição da renovação prepara a imagem solar da ária seguinte.",
+          "listen": "Observe a brevidade da passagem.",
+          "de": "Die Welt wird wieder neu,\nAuf Bergen und in Gründen\nWill sich die Anmut doppelt schön verbinden,\nDer Tag ist von der Kälte frei.",
+          "pt": "O mundo se renova,\nnos montes e nos vales\na graça quer unir-se em beleza redobrada,\no dia está livre do frio.",
+          "en": "The world becomes new again;\non mountains and in valleys\ngrace wishes to unite in doubly lovely beauty;\nthe day is free of cold."
+        },
+        {
+          "title": "Phoebus eilt mit schnellen Pferden",
+          "form": "Ária",
+          "voices": "Soprano e contínuo",
+          "analysis": "A figuração do baixo evoca a corrida dos cavalos de Febo, figura solar.",
+          "listen": "Escute o movimento rápido do contínuo.",
+          "de": "Phoebus eilt mit schnellen Pferden\nDurch die neugeborne Welt.\nJa, weil sie ihm wohlgefällt,\nWill er selbst ein Buhler werden.",
+          "pt": "Febo se apressa com cavalos velozes\npelo mundo recém-nascido.\nSim, porque este lhe agrada,\nele próprio quer tornar-se amante.",
+          "en": "Phoebus hastens with swift horses\nthrough the newly born world.\nYes, because it pleases him,\nhe himself wishes to become a lover."
+        },
+        {
+          "title": "Drum sucht auch Amor sein Vergnügen,",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A personificação do Amor liga as flores aos corações apaixonados.",
+          "listen": "Siga a transição entre natureza e sentimento.",
+          "de": "Drum sucht auch Amor sein Vergnügen,\nWenn Purpur in den Wiesen lacht,\nWenn Florens Pracht sich herrlich macht,\nUnd wenn in seinem Reich,\nDen schönen Blumen gleich,\nAuch Herzen feurig siegen.",
+          "pt": "Por isso também Amor busca seu prazer,\nquando a púrpura sorri nos prados,\nquando o esplendor de Flora se manifesta glorioso,\ne quando em seu reino,\nsemelhantes às belas flores,\ntambém os corações vencem ardentes.",
+          "en": "Therefore Cupid also seeks his pleasure,\nwhen purple smiles in the meadows,\nwhen Flora's splendour displays its glory,\nand when in his realm,\nlike the beautiful flowers,\nhearts too triumph ardently."
+        },
+        {
+          "title": "Wenn die Frühlingslüfte streichen",
+          "form": "Ária",
+          "voices": "Soprano, violino solo e contínuo",
+          "analysis": "O violino concertante sugere a leveza das brisas primaveris.",
+          "listen": "Acompanhe as figuras do violino e as respostas vocais.",
+          "de": "Wenn die Frühlingslüfte streichen\nUnd durch bunte Felder wehn,\nPflegt auch Amor auszuschleichen,\nUm nach seinem Schmuck zu sehn,\nWelcher, glaubt man, dieser ist,\nDass ein Herz das andre küsst.",
+          "pt": "Quando as brisas da primavera passam\ne sopram pelos campos coloridos,\nAmor costuma sair furtivamente\npara procurar seu adorno,\nque, acredita-se, consiste nisto:\num coração beijar o outro.",
+          "en": "When the spring breezes pass\nand blow through colourful fields,\nCupid too slips out\nto seek his ornament,\nwhich, one believes, is this:\nthat one heart kisses another."
+        },
+        {
+          "title": "Und dieses ist das Glücke,",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "O texto aplica o simbolismo da primavera diretamente à união das duas almas.",
+          "listen": "Observe a preparação da nova ária.",
+          "de": "Und dieses ist das Glücke,\nDass durch ein hohes Gunstgeschicke\nZwei Seelen einen Schmuck erlanget,\nAn dem viel Heil und Segen pranget.",
+          "pt": "E esta é a felicidade:\nque por um destino tão propício\nduas almas alcancem um adorno\nem que resplandecem salvação e bênção.",
+          "en": "And this is happiness:\nthat through a highly favourable destiny\ntwo souls attain an ornament\non which much welfare and blessing shine."
+        },
+        {
+          "title": "Sich üben im Lieben,",
+          "form": "Ária",
+          "voices": "Soprano, oboé e contínuo",
+          "analysis": "A escrita dançante e o jogo sonoro das rimas valorizam a alegria do amor duradouro.",
+          "listen": "Compare as frases do oboé e a articulação das rimas.",
+          "de": "Sich üben im Lieben,\nIn Scherzen sich herzen\nIst besser als Florens vergängliche Lust.\nHier quellen die Wellen,\nHier lachen und wachen\nDie siegenden Palmen auf Lippen und Brust.",
+          "pt": "Cultivar o amor,\nacariciar-se em brincadeiras\né melhor que o prazer passageiro de Flora.\nAqui brotam as ondas,\naqui sorriem e despertam\nas palmas da vitória nos lábios e no peito.",
+          "en": "To practise loving,\nto embrace in playful joy,\nis better than Flora's fleeting pleasure.\nHere the waves well up,\nhere laugh and awaken\nthe victorious palms upon lips and breast."
+        },
+        {
+          "title": "So sei das Band der keuschen Liebe,",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "Uma bênção deseja estabilidade aos noivos, contraposta às mudanças da natureza.",
+          "listen": "Observe a exortação direta ao casal.",
+          "de": "So sei das Band der keuschen Liebe,\nVerlobte Zwei,\nVom Unbestand des Wechsels frei!\nKein jäher Fall\nNoch Donnerknall\nErschrecke die verliebten Triebe!",
+          "pt": "Que o vínculo do amor casto,\nó casal de noivos,\nseja livre da inconstância das mudanças!\nQue nenhuma queda repentina\nnem estrondo de trovão\nassuste os impulsos amorosos!",
+          "en": "May the bond of chaste love,\nyou betrothed pair,\nbe free from the instability of change!\nMay no sudden fall\nnor thunderclap\nfrighten the impulses of love!"
+        },
+        {
+          "title": "Sehet in Zufriedenheit",
+          "form": "Ária — gavota",
+          "voices": "Soprano, oboé, cordas e contínuo",
+          "analysis": "A gavota conclusiva aproxima o desejo de felicidade do ambiente festivo da dança.",
+          "listen": "Reconheça a pulsação da gavota.",
+          "de": "Sehet in Zufriedenheit\nTausend helle Wohlfahrtstage,\nDass bald bei der Folgezeit\nEure Liebe Blumen trage!",
+          "pt": "Contemplai com satisfação\nmil dias luminosos de prosperidade,\npara que logo, no tempo vindouro,\nvosso amor floresça!",
+          "en": "See in contentment\na thousand bright days of prosperity,\nso that soon, in the time to come,\nyour love may bear flowers!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Sayuri Yamagata",
+          "description": "Concerto integral na página oficial; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-202"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/202.html"
+        },
+        {
+          "title": "Página oficial do concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-202"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,428 @@
+[
+  {
+    "id": 47,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/47.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — Bachipedia",
+        "url": "https://bachipedia.org/werke/bwv-47-wer-sich-selbst-erhoehet-der-soll-erniedriget-werden/"
+      }
+    ],
+    "study": {
+      "subtitle": "Quem se exalta será humilhado",
+      "facts": [
+        [
+          "Primeira execução",
+          "13/10/1726"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Johann Friedrich Helbig (1720); Lucas 14:11; coral de autor desconhecido"
+        ],
+        [
+          "Ocasião",
+          "17º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Quem se exalta será humilhado",
+      "overview": [
+        "A sentença evangélica sobre exaltação e humildade abre a obra; o restante do libreto aplica o ensinamento à conduta cristã.",
+        "É a única cantata conhecida de Bach que utiliza o ciclo de libretos de Helbig publicado em 1720. A ária de soprano apresenta variantes com órgão ou violino obbligato."
+      ],
+      "highlight": "Compare os contornos ascendentes e descendentes do primeiro coro com a súplica de baixo acompanhada por oboé e violino.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 13/10/1726. É a única cantata conhecida de Bach que utiliza o ciclo de libretos de Helbig publicado em 1720. A ária de soprano apresenta variantes com órgão ou violino obbligato."
+        ],
+        [
+          "Bíblia",
+          "Lucas 14:1–11; Filipenses 2:5–8; 1 Pedro 5:6."
+        ],
+        [
+          "Forma",
+          "Coro, Ária, Recitativo acompanhado, Ária, Coral. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB, soprano e baixo solistas, dois oboés, cordas, órgão obbligato e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare os contornos ascendentes e descendentes do primeiro coro com a súplica de baixo acompanhada por oboé e violino."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Wer sich selbst erhöhet",
+          "form": "Coro",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A escrita contrapontística explora a oposição entre elevar-se e ser humilhado.",
+          "listen": "Siga as direções opostas dos motivos.",
+          "de": "Wer sich selbst erhöhet, der soll erniedriget werden, und wer sich selbst erniedriget, der soll erhöhet werden.",
+          "pt": "Quem se exalta será humilhado, e quem se humilha será exaltado.",
+          "en": "Whoever exalts himself shall be humbled, and whoever humbles himself shall be exalted."
+        },
+        {
+          "title": "Wer ein wahrer Christ will heißen",
+          "form": "Ária",
+          "voices": "Soprano, órgão obbligato e contínuo; variante com violino",
+          "analysis": "A linha solista torna expressiva a oposição entre humildade e soberba.",
+          "listen": "Compare a primeira seção à mais incisiva seção central.",
+          "de": "Wer ein wahrer Christ will heißen,\nMuss der Demut sich befleißen;\nDemut stammt aus Jesu Reich.\nHoffart ist dem Teufel gleich;\nGott pflegt alle die zu hassen,\nSo den Stolz nicht fahrenlassen.",
+          "pt": "Quem quer chamar-se verdadeiro cristão\ndeve empenhar-se na humildade;\na humildade provém do reino de Jesus.\nA soberba é semelhante ao diabo;\nDeus costuma odiar todos aqueles\nque não abandonam o orgulho.",
+          "en": "Whoever would be called a true Christian\nmust strive for humility;\nhumility comes from Jesus' kingdom.\nArrogance is like the devil;\nGod is wont to hate all those\nwho will not abandon pride."
+        },
+        {
+          "title": "Der Mensch ist Kot, Staub, Asch und Erde",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A fragilidade humana é contrastada com a humilhação voluntária de Cristo.",
+          "listen": "Observe a mudança da interrogação à exortação.",
+          "de": "Der Mensch ist Kot, Staub, Asch und Erde;\nIst's möglich, dass vom Übermut,\nAls einer Teufelsbrut,\nEr noch bezaubert werde?\nAch Jesus, Gottes Sohn,\nDer Schöpfer aller Dinge,\nWard unsretwegen niedrig und geringe,\nEr duldte Schmach und Hohn;\nUnd du, du armer Wurm, suchst dich zu brüsten?\nGehört sich das vor einen Christen?\nGeh, schäme dich, du stolze Kreatur,\nTu Buß und folge Christi Spur;\nWirf dich vor Gott im Geiste gläubig nieder!\nZu seiner Zeit erhöht er dich auch wieder.",
+          "pt": "O homem é lama, pó, cinza e terra;\né possível que pela presunção,\ncria do diabo,\nainda se deixe enfeitiçar?\nAh, Jesus, Filho de Deus,\nCriador de todas as coisas,\npor nossa causa tornou-se humilde e pequeno,\nsuportou afronta e escárnio;\ne tu, pobre verme, buscas vangloriar-te?\nIsso convém a um cristão?\nVai, envergonha-te, criatura orgulhosa,\narrepende-te e segue os passos de Cristo;\nprostra-te diante de Deus com espírito de fé!\nA seu tempo ele novamente te exaltará.",
+          "en": "Humankind is mud, dust, ash and earth;\nis it possible that by arrogance,\na brood of the devil,\none should still be enchanted?\nAh, Jesus, God's Son,\nthe Creator of all things,\nbecame lowly and small for our sake,\nendured shame and scorn;\nand you, poor worm, seek to boast?\nIs that fitting for a Christian?\nGo, be ashamed, proud creature,\nrepent and follow Christ's footsteps;\ncast yourself down before God in faith!\nIn his time he will raise you again."
+        },
+        {
+          "title": "Jesu, beuge doch mein Herze",
+          "form": "Ária",
+          "voices": "Baixo, oboé, violino e contínuo",
+          "analysis": "O diálogo instrumental acompanha uma oração pessoal por humildade.",
+          "listen": "Distinga as três linhas melódicas.",
+          "de": "Jesu, beuge doch mein Herze\nUnter deine starke Hand,\nDass ich nicht mein Heil verscherze\nWie der erste Höllenbrand.\nLass mich deine Demut suchen\nUnd den Hochmut ganz verfluchen;\nGib mir einen niedern Sinn,\nDass ich dir gefällig bin!",
+          "pt": "Jesus, inclina meu coração\nsob tua mão poderosa,\npara que eu não desperdice minha salvação\ncomo o primeiro condenado ao inferno.\nPermite-me buscar tua humildade\ne rejeitar inteiramente a soberba;\nconcede-me um espírito humilde,\npara que eu te seja agradável!",
+          "en": "Jesus, bend my heart\nbeneath your mighty hand,\nthat I may not forfeit my salvation\nlike the first firebrand of hell.\nLet me seek your humility\nand utterly reject arrogance;\ngrant me a lowly mind,\nthat I may be pleasing to you!"
+        },
+        {
+          "title": "Der zeitlichen Ehrn will ich gern entbehrn",
+          "form": "Coral",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A conclusão contrapõe honras temporais e eternidade.",
+          "listen": "Observe a oração final.",
+          "de": "Der zeitlichen Ehrn will ich gern entbehrn,\nDu wollst mir nur das Ewge gewährn,\nDas du erworben hast\nDurch deinen herben, bittern Tod.\nDas bitt ich dich, mein Herr und Gott.",
+          "pt": "De bom grado renuncio às honras temporais;\nconcede-me somente o que é eterno,\nque adquiriste\npor tua dura e amarga morte.\nIsso te peço, meu Senhor e Deus.",
+          "en": "I gladly do without temporal honours;\nmay you grant me only the eternal,\nwhich you acquired\nthrough your harsh, bitter death.\nThis I ask of you, my Lord and God."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de referência; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-47-wer-sich-selbst-erhoehet-der-soll-erniedriget-werden/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/47.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — Bachipedia",
+          "url": "https://bachipedia.org/werke/bwv-47-wer-sich-selbst-erhoehet-der-soll-erniedriget-werden/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/96.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — Bachipedia",
+        "url": "https://bachipedia.org/werke/bwv-96-herr-christ-der-einge-gottessohn/"
+      }
+    ],
+    "study": {
+      "subtitle": "Senhor Cristo, Filho único de Deus",
+      "facts": [
+        [
+          "Primeira execução",
+          "08/10/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Elisabeth Cruciger (1524); paráfrases anônimas"
+        ],
+        [
+          "Ocasião",
+          "18º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Senhor Cristo, Filho único de Deus",
+      "overview": [
+        "O hino relaciona Cristo à estrela da manhã e à encarnação. A cantata pede iluminação e direção para o fiel.",
+        "No coro inicial, o cantus firmus está no contralto; a parte aguda do flauto piccolo destaca a imagem da estrela."
+      ],
+      "highlight": "Escute o instrumento agudo na fantasia inicial, a flauta na ária de tenor e a alternância dos grupos na ária de baixo.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 08/10/1724. No coro inicial, o cantus firmus está no contralto; a parte aguda do flauto piccolo destaca a imagem da estrela."
+        ],
+        [
+          "Bíblia",
+          "Mateus 22:34–46; Salmo 110:1; Apocalipse 22:16."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Recitativo, Ária, Recitativo, Ária, Coral. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB, quatro solistas, flauto piccolo (ou variante com violino piccolo), flauta traversa, trompa/trombone conforme versão, oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Escute o instrumento agudo na fantasia inicial, a flauta na ária de tenor e a alternância dos grupos na ária de baixo."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Herr Christ, der einge Gottessohn",
+          "form": "Fantasia coral",
+          "voices": "SATB, flauto piccolo, oboés, cordas, metal e contínuo",
+          "analysis": "A melodia coral no contralto está envolvida por uma pulsação de caráter pastoral.",
+          "listen": "Identifique a estrela musical no registro agudo e o cantus firmus interno.",
+          "de": "Herr Christ, der einge Gottessohn,\nVaters in Ewigkeit,\nAus seinem Herzn entsprossen,\nGleichwie geschrieben steht,\nEr ist der Morgensterne,\nSein' Glanz streckt er so ferne\nVor andern Sternen klar.",
+          "pt": "Senhor Cristo, Filho único de Deus,\ndo Pai desde a eternidade,\nbrotado de seu coração,\ncomo está escrito,\nele é a estrela da manhã,\nseu esplendor irradia ao longe,\nmais claro que o das outras estrelas.",
+          "en": "Lord Christ, the only Son of God,\nof the Father in eternity,\nsprung from his heart,\nas it is written,\nhe is the morning star,\nhis radiance extends so far,\nbright beyond the other stars."
+        },
+        {
+          "title": "O Wunderkraft der Liebe",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A encarnação é contemplada como manifestação do amor divino.",
+          "listen": "Observe a referência a Davi e a abertura do céu.",
+          "de": "O Wunderkraft der Liebe,\nWenn Gott an sein Geschöpfe denket,\nWenn sich die Herrlichkeit\nIm letzten Teil der Zeit\nZur Erde senket.\nO unbegreifliche, geheime Macht!\nEs trägt ein auserwählter Leib\nDen großen Gottessohn,\nDen David schon\nIm Geist als seinen Herrn verehrte,\nDa dies gebenedeite Weib\nIn unverletzter Keuschheit bliebe.\nO reiche Segenskraft! so sich auf uns ergossen,\nDa er den Himmel auf-, die Hölle zugeschlossen.",
+          "pt": "Ó poder maravilhoso do amor,\nquando Deus pensa em suas criaturas,\nquando a glória,\nnos últimos tempos,\ndesce à terra.\nÓ poder secreto, incompreensível!\nUm corpo escolhido carrega\no grande Filho de Deus,\na quem Davi já\nem espírito venerava como seu Senhor,\npermanecendo essa mulher bendita\nem castidade intacta.\nÓ abundante poder de bênção que sobre nós se derramou,\nquando ele abriu o céu e fechou o inferno.",
+          "en": "O wondrous power of love,\nwhen God thinks of his creatures,\nwhen glory\nin the latter part of time\ndescends to earth.\nO incomprehensible, hidden power!\nA chosen body bears\nthe great Son of God,\nwhom David already\nin spirit revered as his Lord,\nwhile this blessed woman\nremained in unbroken chastity.\nO abundant power of blessing poured upon us,\nwhen he opened heaven and closed hell."
+        },
+        {
+          "title": "Ach, ziehe die Seele mit Seilen der Liebe",
+          "form": "Ária",
+          "voices": "Tenor, flauta traversa e contínuo",
+          "analysis": "A mobilidade da flauta acompanha a imagem de ser atraído pelo amor.",
+          "listen": "Ouça a interação entre a flauta e a voz.",
+          "de": "Ach, ziehe die Seele mit Seilen der Liebe,\nO Jesu, ach zeige dich kräftig in ihr!\nErleuchte sie, dass sie dich gläubig erkenne,\nGib, dass sie mit heiligen Flammen entbrenne,\nAch würke ein gläubiges Dürsten nach dir!",
+          "pt": "Ah, atrai a alma com cordas de amor,\nó Jesus, manifesta nela teu poder!\nIlumina-a para que te reconheça pela fé,\nconcede que arda em chamas santas,\nah, desperta nela, pela fé, a sede de ti!",
+          "en": "Ah, draw the soul with cords of love,\nO Jesus, show yourself mighty within it!\nIlluminate it that it may know you in faith,\ngrant that it may blaze with holy flames,\nah, awaken in it a faithful thirst for you!"
+        },
+        {
+          "title": "Ach, führe mich, o Gott, zum rechten Wege",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A oração transforma a contemplação cristológica em pedido pessoal de direção.",
+          "listen": "Escute a mudança da confissão à confiança.",
+          "de": "Ach, führe mich, o Gott, zum rechten Wege,\nMich, der ich unerleuchtet bin,\nDer ich nach meines Fleisches Sinn\nSo oft zu irren pflege;\nJedoch gehst du nur mir zur Seiten,\nWillst du mich nur mit deinen Augen leiten,\nSo gehet meine Bahn\nGewiss zum Himmel an.",
+          "pt": "Ah, conduz-me, Deus, ao caminho reto,\na mim, que careço de luz,\nque segundo o desejo de minha carne\ntantas vezes costumo errar;\nmas se apenas caminhares a meu lado,\nse quiseres guiar-me com teus olhos,\nmeu caminho certamente\nconduzirá ao céu.",
+          "en": "Ah, lead me, O God, to the right path,\nme, who am unenlightened,\nwho according to the desires of my flesh\nso often go astray;\nyet if only you walk beside me,\nif only you guide me with your eyes,\nmy path will surely\nlead towards heaven."
+        },
+        {
+          "title": "Bald zur Rechten, bald zur Linken",
+          "form": "Ária",
+          "voices": "Baixo, oboés, cordas e contínuo",
+          "analysis": "Os grupos instrumentais alternados dão forma aos passos que se desviam para os lados.",
+          "listen": "Perceba a alternância das cordas e dos oboés.",
+          "de": "Bald zur Rechten, bald zur Linken\nLenkt sich mein verirrter Schritt.\nGehe doch, mein Heiland, mit,\nLass mich in Gefahr nicht sinken,\nLass mich ja dein weises Führen\nBis zur Himmelspforte spüren!",
+          "pt": "Ora à direita, ora à esquerda\ndesvia-se meu passo extraviado.\nCaminha comigo, meu Salvador,\nnão me deixes afundar no perigo,\nfaze-me sentir tua sábia direção\naté a porta do céu!",
+          "en": "Now to the right, now to the left\nmy erring step turns.\nWalk with me, my Saviour,\ndo not let me sink in danger,\nlet me feel your wise guidance\nas far as heaven's gate!"
+        },
+        {
+          "title": "Ertöt uns durch dein Güte",
+          "form": "Coral",
+          "voices": "SATB, metal, oboés, cordas e contínuo",
+          "analysis": "A oração conclui com a renovação espiritual do ser humano.",
+          "listen": "Compare com o coral final da BWV 164.",
+          "de": "Ertöt uns durch dein Güte,\nErweck uns durch dein Gnad;\nDen alten Menschen kränke,\nDass er neu Leben hab\nWohl hier auf dieser Erden,\nDen Sinn und all Begierden\nUnd G'danken hab'n zu dir.",
+          "pt": "Mortifica-nos por tua bondade,\ndesperta-nos por tua graça;\nabate o velho homem,\npara que tenha nova vida\naqui nesta terra,\ncom a mente, todos os desejos\ne pensamentos voltados para ti.",
+          "en": "Mortify us through your goodness,\nawaken us through your grace;\nweaken the old self,\nthat it may have new life\nhere upon this earth,\nwith mind and all desires\nand thoughts directed towards you."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de referência; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-96-herr-christ-der-einge-gottessohn/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/96.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — Bachipedia",
+          "url": "https://bachipedia.org/werke/bwv-96-herr-christ-der-einge-gottessohn/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 169,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/169.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — Bachipedia",
+        "url": "https://bachipedia.org/werke/bwv-169-gott-soll-allein-mein-herze-haben/"
+      }
+    ],
+    "study": {
+      "subtitle": "Somente Deus deve possuir meu coração",
+      "facts": [
+        [
+          "Primeira execução",
+          "20/10/1726"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Christoph Birkmann (identificado por pesquisa recente); Martin Luther (1524)"
+        ],
+        [
+          "Ocasião",
+          "18º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Somente Deus deve possuir meu coração",
+      "overview": [
+        "A cantata solista de contralto desenvolve o mandamento do amor a Deus, concluindo com o amor ao próximo em um coral coletivo.",
+        "A sinfonia e a segunda ária estão relacionadas aos movimentos do concerto para cravo BWV 1053, com possível origem em concerto anterior."
+      ],
+      "highlight": "Compare a sinfonia com BWV 1053/1 e a ária Stirb in mir com BWV 1053/2.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 20/10/1726. A sinfonia e a segunda ária estão relacionadas aos movimentos do concerto para cravo BWV 1053, com possível origem em concerto anterior."
+        ],
+        [
+          "Bíblia",
+          "Mateus 22:34–46; Deuteronômio 6:5; Levítico 19:18; 2 Reis 2:11."
+        ],
+        [
+          "Forma",
+          "Instrumental, Arioso, Ária, Recitativo, Ária, Recitativo, Coral. Traduções próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Contralto, SATB no coral final, dois oboés, taille, cordas, órgão obbligato e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a sinfonia com BWV 1053/1 e a ária Stirb in mir com BWV 1053/2."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental",
+          "voices": "Oboés, taille, cordas, órgão obbligato e contínuo",
+          "analysis": "O órgão assume papel concertante em diálogo com o conjunto.",
+          "listen": "Compare o material com o concerto BWV 1053.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Gott soll allein mein Herze haben",
+          "form": "Arioso",
+          "voices": "Contralto e contínuo",
+          "analysis": "A frase inicial funciona como lema recorrente em meio à reflexão declamada.",
+          "listen": "Observe os retornos da mesma declaração.",
+          "de": "Gott soll allein mein Herze haben.\nZwar merk ich an der Welt,\nDie ihren Kot unschätzbar hält,\nWeil sie so freundlich mit mir tut,\nSie wollte gern allein\nDas Liebste meiner Seele sein.\nDoch nein; Gott soll allein mein Herze haben:\nIch find in ihm das höchste Gut.\nWir sehen zwar\nAuf Erden hier und dar\nEin Bächlein der Zufriedenheit,\nDas von des Höchsten Güte quillet;\nGott aber ist der Quell, mit Strömen angefüllet,\nDa schöpf ich, was mich allezeit\nKann sattsam und wahrhaftig laben:\nGott soll allein mein Herze haben.",
+          "pt": "Somente Deus deve possuir meu coração.\nPercebo, de fato, no mundo,\nque julga inestimável sua própria lama,\npor tratar-me tão amigavelmente,\nque desejaria ser o único amado\nde minha alma.\nMas não; somente Deus deve possuir meu coração:\nnele encontro o bem supremo.\nVemos, de fato,\naqui e ali na terra,\num riacho de contentamento,\nque brota da bondade do Altíssimo;\nDeus, porém, é a fonte cheia de torrentes,\ndela retiro o que a todo tempo\npode verdadeiramente saciar-me:\nsomente Deus deve possuir meu coração.",
+          "en": "God alone shall have my heart.\nIndeed I notice in the world,\nwhich regards its own mud as priceless,\nbecause it treats me so kindly,\nthat it would like to be alone\nthe dearest thing to my soul.\nBut no; God alone shall have my heart:\nin him I find the highest good.\nWe indeed see\nhere and there on earth\na little stream of contentment,\nwhich springs from the Most High's goodness;\nGod, however, is the fountain filled with streams,\nfrom which I draw what at all times\ncan truly and fully refresh me:\nGod alone shall have my heart."
+        },
+        {
+          "title": "Gott soll allein mein Herze haben",
+          "form": "Ária",
+          "voices": "Contralto, órgão obbligato e contínuo",
+          "analysis": "A declaração recorrente ganha uma forma melódica mais ampla.",
+          "listen": "Distinga a linha do órgão da voz.",
+          "de": "Gott soll allein mein Herze haben,\nIch find in ihm das höchste Gut.\nEr liebt mich in der bösen Zeit\nUnd will mich in der Seligkeit\nMit Gütern seines Hauses laben.",
+          "pt": "Somente Deus deve possuir meu coração,\nnele encontro o bem supremo.\nEle me ama no tempo adverso\ne quer, na bem-aventurança,\nsaciar-me com os bens de sua casa.",
+          "en": "God alone shall have my heart,\nin him I find the highest good.\nHe loves me in the evil time\nand wishes in blessedness\nto refresh me with the goods of his house."
+        },
+        {
+          "title": "Was ist die Liebe Gottes?",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A declamação define o amor por meio de imagens de repouso e paraíso.",
+          "listen": "Observe a alusão ao carro de Elias.",
+          "de": "Was ist die Liebe Gottes?\nDes Geistes Ruh,\nDer Sinnen Lustgenieß,\nDer Seele Paradies.\nSie schließt die Hölle zu,\nDen Himmel aber auf;\nSie ist Elias Wagen,\nDa werden wir im Himmel nauf\nIn Abrahms Schoß getragen.",
+          "pt": "Que é o amor de Deus?\nRepouso do espírito,\ndeleite dos sentidos,\nparaíso da alma.\nEle fecha o inferno,\nmas abre o céu;\né o carro de Elias,\npelo qual somos levados para o céu,\nao seio de Abraão.",
+          "en": "What is the love of God?\nRest of the spirit,\ndelight of the senses,\nparadise of the soul.\nIt closes hell,\nbut opens heaven;\nit is Elijah's chariot,\nby which we are carried up to heaven\ninto Abraham's bosom."
+        },
+        {
+          "title": "Stirb in mir",
+          "form": "Ária",
+          "voices": "Contralto, cordas, órgão obbligato e contínuo",
+          "analysis": "A escrita de caráter de siciliana sustenta a renúncia espiritual do texto, não uma despedida literal da vida.",
+          "listen": "Compare a textura com o andamento lento da BWV 1053.",
+          "de": "Stirb in mir,\nWelt und alle deine Liebe,\nDass die Brust\nSich auf Erden für und für\nIn der Liebe Gottes übe;\nStirb in mir,\nHoffart, Reichtum, Augenlust,\nIhr verworfnen Fleischestriebe!",
+          "pt": "Morre em mim,\nmundo e todo teu amor,\npara que meu peito\nna terra continuamente\nse exercite no amor de Deus;\nmorrei em mim,\nsoberba, riqueza, desejo dos olhos,\nimpulsos rejeitados da carne!",
+          "en": "Die within me,\nworld and all your love,\nthat my breast\non earth continually\nmay practise the love of God;\ndie within me,\npride, riches, lust of the eyes,\nyou rejected impulses of the flesh!"
+        },
+        {
+          "title": "Doch meint es auch dabei",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "O amor a Deus é explicitamente unido ao amor ao próximo.",
+          "listen": "Ouça a conclusão bíblica.",
+          "de": "Doch meint es auch dabei\nMit eurem Nächsten treu!\nDenn so steht in der Schrift geschrieben:\nDu sollst Gott und den Nächsten lieben.",
+          "pt": "Contudo, tratai também com fidelidade\nvosso próximo!\nPois assim está escrito nas Escrituras:\namarás a Deus e ao próximo.",
+          "en": "Yet be faithful also\ntowards your neighbour!\nFor thus it is written in Scripture:\nyou shall love God and your neighbour."
+        },
+        {
+          "title": "Du süße Liebe, schenk uns deine Gunst",
+          "form": "Coral",
+          "voices": "SATB, oboés, taille, cordas e contínuo",
+          "analysis": "A comunidade se reúne em oração pela paz e pelo amor mútuo.",
+          "listen": "Observe a passagem da voz solista ao coro.",
+          "de": "Du süße Liebe, schenk uns deine Gunst,\nLass uns empfinden der Liebe Brunst,\nDass wir uns von Herzen einander lieben\nUnd in Friede auf einem Sinn bleiben.\nKyrie eleis.",
+          "pt": "Ó doce amor, concede-nos teu favor,\nfaze-nos sentir o ardor do amor,\npara que nos amemos de coração uns aos outros\ne permaneçamos em paz, com um só sentimento.\nSenhor, tem misericórdia.",
+          "en": "O sweet love, grant us your favour,\nlet us feel the ardour of love,\nthat we may love one another from our hearts\nand remain in peace, of one mind.\nLord, have mercy."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de referência; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-169-gott-soll-allein-mein-herze-haben/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/169.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — Bachipedia",
+          "url": "https://bachipedia.org/werke/bwv-169-gott-soll-allein-mein-herze-haben/"
+        }
+      ]
+    }
+  }
+]

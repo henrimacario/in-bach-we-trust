@@ -1,0 +1,180 @@
+[
+  {
+    "id": 146,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/146.html"
+      },
+      {
+        "title": "All of Bach — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-146"
+      },
+      {
+        "title": "Bach Cantatas Website — discussão sobre data e transmissão",
+        "url": "https://www.bach-cantatas.com/BWV146-D4.htm"
+      }
+    ],
+    "study": {
+      "subtitle": "Por muitas tribulações devemos entrar no reino de Deus · Leipzig, c. 1726–1728",
+      "facts": [
+        [
+          "Primeira execução",
+          "Incerta: 12/05/1726 ou 18/04/1728 entre as hipóteses"
+        ],
+        [
+          "Movimentos",
+          "8"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Atos 14:22; texto do coral final não preservado"
+        ],
+        [
+          "Ocasião",
+          "Jubilate — terceiro domingo após a Páscoa"
+        ]
+      ],
+      "overview_title": "A esperança de alegria após a tribulação.",
+      "overview": [
+        "A cantata desenvolve a relação entre o sofrimento presente e a esperança futura. A sinfonia e o coro reutilizam material também conhecido do concerto BWV 1052, provavelmente oriundo de um concerto de violino perdido.",
+        "O órgão concertante caracteriza as peças iniciais; a obra termina com um dueto jubiloso e um coral cujo texto original não foi preservado."
+      ],
+      "highlight": "Compare as duas peças iniciais com os movimentos correspondentes de BWV 1052 e ouça a mudança expressiva da quinta ária.",
+      "sections": [
+        [
+          "História",
+          "A estreia não é documentada com segurança; são propostas datas em 1726 e 1728. O texto do coral conclusivo não sobreviveu nas fontes musicais. A primeira estrofe alternativa listada por Bischof é usada nesta ficha e na gravação All of Bach; não se trata de texto autógrafo comprovado."
+        ],
+        [
+          "Bíblia",
+          "Atos 14:22 fundamenta o coro; a semeadura em lágrimas evoca Salmo 126:5–6; o recitativo de tenor remete a Romanos 8:18; a imagem das estrelas e do sol evoca Daniel 12:3 e Mateus 13:43."
+        ],
+        [
+          "Forma",
+          "Sinfonia, coro, ária, recitativo, ária, recitativo, dueto e coral. Traduções próprias do texto histórico; a estrofe final é uma alternativa editorial."
+        ],
+        [
+          "Instrumentação",
+          "Órgão concertante, flauta traversa, oboés, taille, oboés d’amore, cordas e contínuo; quatro solistas e coro SATB. A distribuição segue a ficha de Bischof, complementada pela indicação do órgão nas peças iniciais."
+        ],
+        [
+          "Escuta",
+          "Observe a relação entre o órgão e a orquestra, depois o contraste entre a semeadura de lágrimas e a colheita jubilosa. Compare a citação de Atos na BWV 12."
+        ],
+        [
+          "Coral conclusivo — variantes de execução",
+          "O texto original não foi transmitido. A ficha apresenta somente uma estrofe possível, «Freu dich sehr, o meine Seele». A estrofe «Denn wer selig dahin fähret», do hino Lasset ab von euren Tränen, é outra opção editorial discutida por Alfred Dürr, não uma segunda estrofe obrigatória deste movimento. A comparação com a página de Bischof, que lista ambas, deve portanto distinguir as alternativas."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental",
+          "voices": "Órgão, dois oboés, taille, cordas e contínuo",
+          "analysis": "O órgão desempenha papel concertante em música relacionada ao primeiro movimento de BWV 1052.",
+          "listen": "Siga a alternância entre órgão e conjunto instrumental.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Wir müssen durch viel Trübsal",
+          "form": "Coro",
+          "voices": "SATB, órgão, cordas e contínuo",
+          "analysis": "As linhas vocais são superpostas ao material de concerto, criando tensão entre a repetição instrumental e a afirmação bíblica.",
+          "listen": "Compare o baixo recorrente com o movimento lento de BWV 1052.",
+          "de": "Wir müssen durch viel Trübsal in das Reich Gottes eingehen.",
+          "pt": "Devemos entrar no reino de Deus por meio de muitas tribulações.",
+          "en": "We must enter the kingdom of God through much tribulation."
+        },
+        {
+          "title": "Ich will nach dem Himmel zu",
+          "form": "Ária",
+          "voices": "Contralto, violino e contínuo",
+          "analysis": "A voz manifesta desejo de afastamento do mundo; o violino acompanha a direção ascendente do discurso.",
+          "listen": "Escute a relação entre a voz e o violino.",
+          "de": "Ich will nach dem Himmel zu,\nSchnödes Sodom, ich und du\nSind nunmehr geschieden.\nMeines Bleibens ist nicht hier,\nDenn ich lebe doch bei dir\nNimmermehr in Frieden.",
+          "pt": "Quero ir para o céu,\nvil Sodoma, eu e tu\nestamos agora separados.\nAqui não hei de permanecer,\npois junto de ti\njamais vivo em paz.",
+          "en": "I wish to go towards heaven,\nvile Sodom, you and I\nare now parted.\nMy abiding place is not here,\nfor with you I never live\nin peace."
+        },
+        {
+          "title": "Ach! wer doch schon im Himmel wär!",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano, cordas e contínuo",
+          "analysis": "A declamação traduz a intensidade da aflição e termina no desejo de estar com Cristo.",
+          "listen": "Observe os contrastes das cordas e as repetições de Weinen.",
+          "de": "Ach! wer doch schon im Himmel wär!\nWie dränget mich nicht die böse Welt!\nMit Weinen steh ich auf,\nMit Weinen leg ich mich zu Bette,\nWie trüglich wird mir nachgestellt!\nHerr! merke, schaue drauf,\nSie hassen mich, und ohne Schuld,\nAls wenn die Welt die Macht,\nMich gar zu töten hätte;\nUnd leb ich denn mit Seufzen und Geduld\nVerlassen und veracht',\nSo hat sie noch an meinem Leide\nDie größte Freude.\nMein Gott, das fällt mir schwer.\nAch! wenn ich doch,\nMein Jesu, heute noch\nBei dir im Himmel wär!",
+          "pt": "Ah, quem dera já estar no céu!\nComo o mundo mau me oprime!\nCom pranto me levanto,\ncom pranto me deito;\ncom que falsidade me perseguem!\nSenhor, atenta para isso, contempla:\nodeiam-me sem que eu tenha culpa,\ncomo se o mundo tivesse poder\naté para matar-me;\ne se vivo com suspiros e paciência,\nabandonado e desprezado,\nele ainda encontra em meu sofrimento\na maior alegria.\nMeu Deus, isso me pesa.\nAh, quem dera,\nmeu Jesus, ainda hoje\nestar contigo no céu!",
+          "en": "Ah, would that I were already in heaven!\nHow the evil world oppresses me!\nWith weeping I rise,\nwith weeping I go to bed;\nhow deceitfully I am pursued!\nLord, take notice, look upon it:\nthey hate me without guilt on my part,\nas if the world had power\neven to kill me;\nand if I live with sighs and patience,\nabandoned and despised,\nit still finds in my suffering\nthe greatest delight.\nMy God, this weighs heavily on me.\nAh, would that I,\nmy Jesus, this very day\nwere with you in heaven!"
+        },
+        {
+          "title": "Ich säe meine Zähren",
+          "form": "Ária",
+          "voices": "Soprano, flauta traversa, dois oboés d’amore e contínuo",
+          "analysis": "A textura de sopros acompanha a passagem da semeadura angustiada à expectativa da colheita.",
+          "listen": "Perceba a mudança de caráter entre lágrimas e glória.",
+          "de": "Ich säe meine Zähren\nMit bangem Herzen aus.\nJedoch mein Herzeleid\nWird mir die Herrlichkeit\nAm Tage der seligen Ernte gebären.",
+          "pt": "Semeio minhas lágrimas\ncom coração angustiado.\nContudo a angústia de meu coração\nfará nascer para mim a glória\nno dia da colheita bem-aventurada.",
+          "en": "I sow my tears\nwith an anxious heart.\nYet my heartache\nwill bring forth glory for me\non the day of the blessed harvest."
+        },
+        {
+          "title": "Ich bin bereit",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "O texto converte a lamentação em disposição de perseverar, contrastando a alegria passageira e a futura.",
+          "listen": "Siga a passagem de Itzt wein ich para Bald kommt die Zeit.",
+          "de": "Ich bin bereit,\nMein Kreuz geduldig zu ertragen;\nIch weiß, dass alle meine Plagen\nNicht wert der Herrlichkeit,\nDie Gott an den erwählten Scharen\nUnd auch an mir wird offenbaren.\nItzt wein ich, da das Weltgetümmel\nBei meinem Jammer fröhlich scheint.\nBald kommt die Zeit,\nDa sich mein Herz erfreut,\nUnd da die Welt einst ohne Tröster weint.\nWer mit dem Feinde ringt und schlägt,\nDem wird die Krone beigelegt;\nDenn Gott trägt keinen nicht mit Händen in den Himmel.",
+          "pt": "Estou pronto\npara suportar pacientemente minha cruz;\nsei que todos os meus tormentos\nnão se comparam à glória\nque Deus revelará às multidões escolhidas\ne também a mim.\nAgora choro, enquanto o tumulto do mundo\nparece alegrar-se com minha aflição.\nLogo chegará o tempo\nem que meu coração se alegrará\ne em que o mundo chorará sem consolador.\nQuem luta e combate o inimigo\nrecebe a coroa;\npois Deus não leva ninguém ao céu carregado nas mãos.",
+          "en": "I am ready\nto bear my cross patiently;\nI know that all my afflictions\nare not worthy of the glory\nthat God will reveal to the chosen multitudes\nand also to me.\nNow I weep, while the tumult of the world\nseems merry at my misery.\nSoon the time will come\nwhen my heart rejoices,\nand when the world weeps without a comforter.\nWhoever wrestles and fights the enemy\nis awarded the crown;\nfor God carries no one to heaven by the hands."
+        },
+        {
+          "title": "Wie will ich mich freuen",
+          "form": "Dueto",
+          "voices": "Tenor, baixo, dois oboés, cordas e contínuo",
+          "analysis": "O caráter dançante e o diálogo das vozes antecipam a alegria futura.",
+          "listen": "Escute a expansão melódica das imagens luminosas.",
+          "de": "Wie will ich mich freuen, wie will ich mich laben,\nWenn alle vergängliche Trübsal vorbei!\nDa glänz ich wie Sterne und leuchte wie Sonne,\nDa störet die himmlische selige Wonne\nKein Trauern, Heulen und Geschrei.",
+          "pt": "Como me alegrarei, como encontrarei refrigério,\nquando toda tribulação passageira tiver terminado!\nAli brilharei como estrelas e resplandecerei como o sol;\nali nenhuma tristeza, lamento ou clamor\nperturba a bem-aventurada alegria celeste.",
+          "en": "How I shall rejoice, how I shall refresh myself,\nwhen all passing tribulation is over!\nThere I shine like stars and gleam like the sun;\nthere no mourning, wailing or crying\ntroubles the blessed heavenly joy."
+        },
+        {
+          "title": "Freu dich sehr, o meine Seele",
+          "form": "Coral — texto editorial alternativo",
+          "voices": "SATB; texto original não preservado",
+          "analysis": "A harmonização final conclui a obra; a estrofe escolhida é uma alternativa moderna de execução, não uma identificação segura do texto original.",
+          "listen": "Ouça a melodia do coral e a resolução coletiva.",
+          "de": "Freu dich sehr, o meine Seele,\nund vergiß all Not und Qual,\nweil dich nun Christus, dein Herre,\nruft aus diesem Jammertal.\nAus Trübsal und großem Leid\nsollst du fahren in die Freud,\ndie kein Ohre je hat gehöret,\nund in Ewigkeit auch währt.",
+          "pt": "Alegra-te muito, ó minha alma,\ne esquece toda aflição e tormento,\npois agora Cristo, teu Senhor,\nte chama deste vale de lágrimas.\nDa tribulação e grande sofrimento\npartirás para a alegria\nque ouvido algum jamais ouviu\ne que também dura eternamente.",
+          "en": "Rejoice greatly, O my soul,\nand forget all distress and torment,\nfor now Christ, your Lord,\ncalls you from this vale of misery.\nOut of tribulation and great suffering\nyou shall depart into joy\nwhich no ear has ever heard\nand which endures eternally."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Concerto integral oficial, com a estrofe Freu dich sehr no final; reprodução no site ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-146"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/146.html"
+        },
+        {
+          "title": "All of Bach — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-146"
+        },
+        {
+          "title": "Bach Cantatas Website — discussão sobre data e transmissão",
+          "url": "https://www.bach-cantatas.com/BWV146-D4.htm"
+        },
+        {
+          "title": "Alfred Dürr — The Cantatas of J. S. Bach, edição digital (University of Illinois)",
+          "url": "https://iopn.library.illinois.edu/scalar/bachcantatas/bwv146bca70"
+        }
+      ]
+    }
+  }
+]

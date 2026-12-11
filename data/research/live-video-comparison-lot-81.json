@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-10",
+  "baseline": "6ad80a3ff66eb877501a80639151a157078475b4",
+  "run": 48593533050,
+  "job": 149319736945,
+  "results": [
+    {
+      "id": 1,
+      "video": "LucVZEqLH0M",
+      "credit": "J. S. Bach-Stiftung",
+      "origin": "https://henrimacario.github.io/in-bach-we-trust/beta/",
+      "embed_host": "www.youtube-nocookie.com",
+      "control": false,
+      "state": "provider_error",
+      "events": [
+        "ready",
+        "error:150"
+      ],
+      "code": 150,
+      "status": "provider_error"
+    },
+    {
+      "id": 1,
+      "video": "LucVZEqLH0M",
+      "credit": "J. S. Bach-Stiftung",
+      "origin": "https://henrimacario.github.io/in-bach-we-trust/beta/",
+      "embed_host": "www.youtube.com",
+      "control": false,
+      "state": "provider_error",
+      "events": [
+        "ready",
+        "error:150"
+      ],
+      "code": 150,
+      "status": "provider_error"
+    },
+    {
+      "id": 140,
+      "video": "DqZE54i-muE",
+      "credit": "Netherlands Bach Society · Jos van Veldhoven",
+      "origin": "https://henrimacario.github.io/in-bach-we-trust/beta/",
+      "embed_host": "www.youtube-nocookie.com",
+      "control": false,
+      "state": "provider_error",
+      "events": [
+        "ready",
+        "state:-1",
+        "state:3",
+        "error:150",
+        "state:-1"
+      ],
+      "code": 150,
+      "status": "provider_error"
+    },
+    {
+      "id": 140,
+      "video": "DqZE54i-muE",
+      "credit": "Netherlands Bach Society · Jos van Veldhoven",
+      "origin": "https://henrimacario.github.io/in-bach-we-trust/beta/",
+      "embed_host": "www.youtube.com",
+      "control": false,
+      "state": "provider_error",
+      "events": [
+        "ready",
+        "state:-1",
+        "state:3",
+        "error:150",
+        "state:-1"
+      ],
+      "code": 150,
+      "status": "provider_error"
+    },
+    {
+      "id": null,
+      "video": "M7lc1UVf-VE",
+      "credit": "Exemplo oficial da documentação IFrame API",
+      "origin": "https://henrimacario.github.io/in-bach-we-trust/beta/",
+      "embed_host": "www.youtube-nocookie.com",
+      "control": true,
+      "state": "provider_error",
+      "events": [
+        "ready",
+        "state:-1",
+        "state:3",
+        "error:150",
+        "state:-1"
+      ],
+      "code": 150,
+      "status": "provider_error"
+    },
+    {
+      "id": null,
+      "video": "M7lc1UVf-VE",
+      "credit": "Exemplo oficial da documentação IFrame API",
+      "origin": "https://henrimacario.github.io/in-bach-we-trust/beta/",
+      "embed_host": "www.youtube.com",
+      "control": true,
+      "state": "provider_error",
+      "events": [
+        "ready",
+        "state:-1",
+        "state:3",
+        "error:150",
+        "state:-1"
+      ],
+      "code": 150,
+      "status": "provider_error"
+    }
+  ],
+  "interpretation": "Ambos os hosts retornaram 150 também para o vídeo de controle. Não há evidência de que trocar o host resolva. Ambiente de teste não discrimina permissões específicas. Preservar a escolha do usuário e não remover vídeos indiscriminadamente.",
+  "sources": [
+    "https://developers.google.com/youtube/iframe_api_reference",
+    "https://www.bachvereniging.nl/en/bwv/bwv-1",
+    "https://bachipedia.org/en/werke/bwv-140-wachet-auf-ruft-uns-die-stimme-3/"
+  ]
+}

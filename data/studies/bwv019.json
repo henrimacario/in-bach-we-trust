@@ -1,0 +1,154 @@
+[
+  {
+    "id": 19,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/19.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/werke/bwv-19-es-erhub-sich-ein-streit/"
+      }
+    ],
+    "study": {
+      "subtitle": "Houve uma batalha",
+      "facts": [
+        [
+          "Primeira execução",
+          "29/09/1726"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Picander (1725), adaptado possivelmente por Christoph Birkmann; coral de Freiberg (1620)"
+        ],
+        [
+          "Ocasião",
+          "São Miguel e todos os anjos"
+        ]
+      ],
+      "overview_title": "O conflito celeste e a proteção dos anjos",
+      "overview": [
+        "A batalha de Apocalipse 12 fundamenta uma abertura coral intensa, seguida por peças que contemplam a proteção divina.",
+        "A cantata foi executada em Leipzig em 1726. A autoria da adaptação do libreto de Picander não é inteiramente segura."
+      ],
+      "highlight": "Compare a fuga inicial com o caráter sereno da quinta peça e seu coral instrumental.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 29 de setembro de 1726."
+        ],
+        [
+          "Bíblia",
+          "Apocalipse 12:7–12; Gênesis 32:1–2; 2 Reis 6:17; Lucas 16:22."
+        ],
+        [
+          "Forma",
+          "Sete movimentos, com coro inicial, três recitativos, duas árias e coral final."
+        ],
+        [
+          "Instrumentação",
+          "SATB, soprano, tenor e baixo, três trompetes, tímpanos, oboés, oboés d’amore, taille, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Identifique a melodia coral no trompete da quinta peça."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Es erhub sich ein Streit",
+          "form": "Coro",
+          "voices": "SATB, três trompetes, tímpanos, dois oboés, taille, cordas e contínuo",
+          "analysis": "A fuga vocal começa sem introdução orquestral e dramatiza o conflito do texto.",
+          "listen": "Escute a entrada imediata das vozes e a expansão contrapontística.",
+          "de": "Es erhub sich ein Streit.\nDie rasende Schlange, der höllische Drache\nStürmt wider den Himmel mit wütender Rache.\nAber Michael bezwingt,\nUnd die Schar, die ihn umringt\nStürzt des Satans Grausamkeit.",
+          "pt": "Houve uma batalha.\nA serpente enfurecida, o dragão infernal,\ninveste contra o céu com vingança furiosa.\nMas Miguel o domina,\ne a multidão que o rodeia\nderruba a crueldade de Satanás.",
+          "en": "A battle arose.\nThe raging serpent, the infernal dragon,\nstorms against heaven with furious vengeance.\nBut Michael overcomes him,\nand the host surrounding him\ncasts down Satan's cruelty."
+        },
+        {
+          "title": "Gottlob! der Drache liegt",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A derrota do dragão conduz à afirmação da proteção dos anjos. A expressão Michael não criado pertence à cristologia histórica do texto.",
+          "listen": "Observe a transição do relato para a confiança.",
+          "de": "Gottlob! der Drache liegt.\nDer unerschaffne Michael\nUnd seiner Engel\nHeer hat ihn besiegt.\nDort liegt er in der Finsternis\nMit Ketten angebunden,\nUnd seine Stätte wird nicht mehr\nIm Himmelreich gefunden.\nWir stehen sicher und gewiss,\nUnd wenn uns gleich sein Brüllen schrecket,\nSo wird doch unser Leib und Seel\nMit Engeln zugedecket.",
+          "pt": "Louvado seja Deus! O dragão jaz vencido.\nMiguel, não criado,\ne o exército de seus anjos\no derrotaram.\nAli jaz nas trevas,\npreso por correntes,\ne seu lugar já não se encontra\nno reino dos céus.\nPermanecemos seguros e confiantes,\ne ainda que seu rugido nos assuste,\nnosso corpo e alma\nsão protegidos pelos anjos.",
+          "en": "Praise God! The dragon lies defeated.\nThe uncreated Michael\nand the host of his angels\nhave defeated him.\nThere he lies in darkness,\nbound with chains,\nand his place is no longer found\nin heaven's kingdom.\nWe stand safe and certain,\nand though his roaring frightens us,\nour body and soul\nare sheltered by angels."
+        },
+        {
+          "title": "Gott schickt uns Mahanaim zu",
+          "form": "Ária",
+          "voices": "Soprano, dois oboés d’amore e contínuo",
+          "analysis": "A imagem de Maanaim, ligada a Jacó, contrasta com a agitação inicial.",
+          "listen": "Distinga as duas linhas dos oboés.",
+          "de": "Gott schickt uns Mahanaim zu;\nWir stehen oder gehen,\nSo können wir in sichrer Ruh\nVor unsern Feinden stehen.\nEs lagert sich, so nah als fern,\nUm uns der Engel unsers Herrn\nMit Feuer, Roß und Wagen.",
+          "pt": "Deus nos envia Maanaim;\nestejamos parados ou caminhando,\npodemos, em segura tranquilidade,\npermanecer diante de nossos inimigos.\nPerto ou longe, acampa\nem torno de nós o anjo de nosso Senhor,\ncom fogo, cavalos e carros.",
+          "en": "God sends us Mahanaim;\nwhether we stand or walk,\nwe can in secure repose\nstand before our enemies.\nNear or far, the angel of our Lord\nencamps around us\nwith fire, horses and chariots."
+        },
+        {
+          "title": "Was ist der schnöde Mensch, das Erdenkind?",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A fragilidade humana é contraposta à atenção divina.",
+          "listen": "Observe a mudança da pergunta para a contemplação.",
+          "de": "Was ist der schnöde Mensch, das Erdenkind?\nEin Wurm, ein armer Sünder.\nSchaut, wie ihn selbst der Herr so lieb gewinnt,\nDass er ihn nicht zu niedrig schätzet\nUnd ihm die Himmelskinder,\nDer Seraphinen Heer,\nZu seiner Wacht und Gegenwehr,\nZu seinem Schutze setzet.",
+          "pt": "Que é o desprezível homem, filho da terra?\nUm verme, um pobre pecador.\nVede como o próprio Senhor tanto o ama,\nque não o considera demasiado pequeno\ne lhe destina os filhos do céu,\no exército dos serafins,\npara sua guarda e defesa,\npara sua proteção.",
+          "en": "What is lowly humankind, the child of earth?\nA worm, a poor sinner.\nSee how the Lord himself loves him so dearly\nthat he does not esteem him too lowly\nand appoints the children of heaven,\nthe host of seraphim,\nfor his watch and defence,\nfor his protection."
+        },
+        {
+          "title": "Bleibt, ihr Engel, bleibt bei mir!",
+          "form": "Ária com coral instrumental",
+          "voices": "Tenor, trompete, cordas e contínuo",
+          "analysis": "O trompete apresenta uma melodia coral sobre a oração do tenor.",
+          "listen": "Separe a melodia do trompete da linha vocal.",
+          "de": "Bleibt, ihr Engel, bleibt bei mir!\nFühret mich auf beiden Seiten,\nDass mein Fuß nicht möge gleiten!\nAber lernt mich auch allhier\nEuer großes Heilig singen\nUnd dem Höchsten Dank zu singen!",
+          "pt": "Permanecei, anjos, permanecei comigo!\nConduzi-me de ambos os lados,\npara que meu pé não resvale!\nMas ensinai-me também aqui\na entoar vosso grande cântico do Santo\ne cantar gratidão ao Altíssimo!",
+          "en": "Stay, you angels, stay with me!\nGuide me on both sides,\nthat my foot may not slip!\nBut teach me also here\nto sing your great Holy\nand sing thanks to the Most High!"
+        },
+        {
+          "title": "Lasst uns das Angesicht",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A oração associa a companhia dos anjos à conduta dos fiéis.",
+          "listen": "Observe a imagem conclusiva do carro celestial.",
+          "de": "Lasst uns das Angesicht\nDer frommen Engel lieben\nUnd sie mit unsern Sünden nicht\nVertreiben oder auch betrüben.\nSo sein sie, wenn der Herr gebeut,\nDer Welt Valet zu sagen,\nZu unsrer Seligkeit\nAuch unser Himmelswagen.",
+          "pt": "Amemos a face\ndos anjos piedosos\ne não os afastemos nem entristeçamos\ncom nossos pecados.\nAssim, quando o Senhor ordenar\nque nos despeçamos do mundo,\npara nossa bem-aventurança\nserão também nosso carro celestial.",
+          "en": "Let us love the countenance\nof the devout angels\nand not drive them away or grieve them\nwith our sins.\nThus, when the Lord commands\nus to bid the world farewell,\nfor our blessedness\nthey shall also be our heavenly chariot."
+        },
+        {
+          "title": "Lass dein' Engel mit mir fahren",
+          "form": "Coral",
+          "voices": "SATB, trompetes, tímpanos, oboés, taille, cordas e contínuo",
+          "analysis": "A estrofe conclusiva reúne as imagens de Elias e Lázaro com a esperança da ressurreição.",
+          "listen": "Observe a volta da formação festiva.",
+          "de": "Lass dein' Engel mit mir fahren\nAuf Elias Wagen rot\nUnd mein Seele wohl bewahren,\nWie Lazrum nach seinem Tod.\nLass sie ruhn in deinem Schoß,\nErfüll sie mit Freud und Trost,\nBis der Leib kommt aus der Erde\nUnd mit ihr vereinigt werde.",
+          "pt": "Permite que teus anjos viajem comigo\nno carro vermelho de Elias\ne guardem bem minha alma,\ncomo a de Lázaro após sua morte.\nDeixa-a repousar em teu seio,\nenche-a de alegria e consolo,\naté que o corpo saia da terra\ne se reúna a ela.",
+          "en": "Let your angels travel with me\non Elijah's red chariot\nand keep my soul well,\nas Lazarus after his death.\nLet it rest in your bosom,\nfill it with joy and comfort,\nuntil the body comes out of the earth\nand is reunited with it."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
+          "description": "Página oficial de concerto localizada; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-19-es-erhub-sich-ein-streit/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/19.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/werke/bwv-19-es-erhub-sich-ein-streit/"
+        }
+      ]
+    }
+  }
+]

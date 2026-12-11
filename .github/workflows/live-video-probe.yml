@@ -1,0 +1,30 @@
+name: Amostra de reprodução real no navegador
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'tests/live_video_probe.py'
+      - '.github/workflows/live-video-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install playwright==1.52.0
+          .venv/bin/python -m playwright install --with-deps chromium
+      - run: PYTHONPATH=. .venv/bin/python tests/live_video_probe.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-video-probe
+          path: audit/live-video-probe.json
+          if-no-files-found: error
+          retention-days: 30

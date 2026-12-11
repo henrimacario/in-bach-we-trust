@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-09",
+  "baseline": "0de22ec60a442aa4ff7e37d56b0e3289eb6ac30b",
+  "scope": "Revisão editorial linguística interna de 13 movimentos das BWV 22 e 57, confrontados com o alemão já transcrito; não é certificação filológica ou revisão independente.",
+  "works": [
+    {
+      "id": 22,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada nesta passagem."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt",
+            "en",
+            "analysis",
+            "listen"
+          ],
+          "decision": "Ordem sintática portuguesa e inglesa; ligação entre súplica e narrativa."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt",
+            "en",
+            "analysis",
+            "listen"
+          ],
+          "decision": "beiderseits refere-se aos dois grupos, não aos lados físicos da fortaleza; explicitação da oposição bíblica."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt",
+            "en",
+            "analysis",
+            "listen"
+          ],
+          "decision": "Uniformização da imagem de seguir Cristo e do vocabulário devocional."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluidez sintática sem alterar o conteúdo; preservação da imagem bíblica do velho e novo homem."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada nesta passagem."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluidez e correspondência com as imagens do original."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada nesta passagem."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Formulação idiomática do encerramento da ameaça, sem alterar as vozes."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Reconstrução da oração relativa em português e inglês."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Diferenciação Gruft/Grab e melhor expressão do período condicional."
+        },
+        {
+          "number": 7,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada nesta passagem."
+        },
+        {
+          "number": 8,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Expressão mais natural da duração eterna e da promessa conclusiva."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,813 @@
+{
+  "source_run": 48146577166,
+  "source_job": 147762072548,
+  "scope": "Seleção preliminar por título e canal institucional, descoberta em páginas da obra. Não comprova duração, execução integral, disponibilidade regional nem reprodução.",
+  "works": 113,
+  "selected": [
+    {
+      "id": 8,
+      "video": "r6TELFuXwVE",
+      "title": "Bach - Cantata Liebster Gott, wenn werd ich sterben BWV 8 - Sato | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-8"
+    },
+    {
+      "id": 9,
+      "video": "zq1IAR_J0NI",
+      "title": "J.S. Bach - Cantata BWV 9 \"Es ist das Heil uns kommen her\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-9-es-ist-das-heil-uns-kommen-her/"
+    },
+    {
+      "id": 17,
+      "video": "D9NkXZJHIoU",
+      "title": "Bach - Cantata Wer Dank opfert, der preiset mich BWV 17 - Johanna Soller | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-17"
+    },
+    {
+      "id": 18,
+      "video": "MFftxZNUiew",
+      "title": "Bach - Cantata Gleichwie der Regen und Schnee... BWV 18 - Sato | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-18"
+    },
+    {
+      "id": 19,
+      "video": "ggPuYK2EPZI",
+      "title": "J.S. Bach - Cantata BWV 19 \"Es erhub sich ein Streit\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-19-es-erhub-sich-ein-streit/"
+    },
+    {
+      "id": 20,
+      "video": "vJX8hlCZC8M",
+      "title": "J.S. Bach - Cantata BWV 20 \"O Ewigkeit, du Donnerwort\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-20-o-ewigkeit-du-donnerwort-4/"
+    },
+    {
+      "id": 24,
+      "video": "ioHhbb2L0B0",
+      "title": "J.S. Bach - Cantata BWV 24 \"Ein ungefärbt Gemüte\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-24-ein-ungefaerbt-gemuete-4/"
+    },
+    {
+      "id": 25,
+      "video": "akBYjGWk1Nw",
+      "title": "J. S. Bach - Cantata BWV 25 \"Es ist nichts Gesundes an meinem Leibe\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-25-es-ist-nichts-gesundes-an-meinem-leibe-4/"
+    },
+    {
+      "id": 26,
+      "video": "Px_UReer1ww",
+      "title": "J.S. Bach - Cantata BWV 26 \"Ach wie flüchtig, ach wie nichtig\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-26-ach-wie-fluechtig-ach-wie-nichtig-4/"
+    },
+    {
+      "id": 27,
+      "video": "Ocm2z3BVkic",
+      "title": "J.S. Bach - Cantata BWV 27 \"Wer weiß, wie nahe mir mein Ende\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/wer-weiss-wie-nahe-mir-mein-ende/"
+    },
+    {
+      "id": 28,
+      "video": "k64wRdAbcFA",
+      "title": "J.S. Bach - Cantata BWV 28 \"Gottlob! nun geht das Jahr zu Ende\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-28-gottlob-nun-geht-das-jahr-zu-ende-2/"
+    },
+    {
+      "id": 29,
+      "video": "Ih51HIyTW0Q",
+      "title": "Bach - Cantata Wir danken dir... BWV 29 - Van Veldhoven | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-29"
+    },
+    {
+      "id": 30,
+      "video": "fr03JGD73e4",
+      "title": "J.S. Bach - Cantata BWV 30 \"Freue dich, erlöste Schar\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-30-freue-dich-erloeste-schar-4/"
+    },
+    {
+      "id": 32,
+      "video": "rsW74UWjKZQ",
+      "title": "Bach - Cantata Liebster Jesu, mein Verlangen BWV 32 - Van Veldhoven | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-32"
+    },
+    {
+      "id": 33,
+      "video": "GbwXyvlpcGw",
+      "title": "J.S. Bach - Cantata BWV 33 \"Allein zu dir, Herr Jesu Christ\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-33-allein-zu-dir-herr-jesu-christ-4/"
+    },
+    {
+      "id": 35,
+      "video": "oMclNxEre2M",
+      "title": "Bach - Cantata Geist und Seele wird verwirret BWV 35 - Van Veldhoven | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-35"
+    },
+    {
+      "id": 37,
+      "video": "bL-7fGt0JUQ",
+      "title": "J. S. Bach - Cantata BWV 37 \"Wer da gläubet und getauft wird\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-37-wer-da-glaeubet-und-getauft-wird/"
+    },
+    {
+      "id": 38,
+      "video": "8Mg4ZVQsOaM",
+      "title": "J.S. Bach - Cantata BWV 38 \"Aus tiefer Not schrei ich zu dir\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-38-aus-tiefer-not-schrei-ich-zu-dir-3/"
+    },
+    {
+      "id": 44,
+      "video": "2MqkELwZhxc",
+      "title": "Bach - Cantata Sie werden euch in den Bann tun BWV 44 - Van Veldhoven | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-44"
+    },
+    {
+      "id": 45,
+      "video": "oeS23-QD16I",
+      "title": "J.S. Bach - Cantata BWV 45 \"Es ist dir gesagt, Mensch, was gut ist\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-45-es-ist-dir-gesagt-mensch-was-gut-ist/"
+    },
+    {
+      "id": 46,
+      "video": "k_gyrnfrgEw",
+      "title": "J. S. Bach - Cantata BWV 46 \"Schauet doch und sehet\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-46-schauet-doch-und-sehet-ob-irgendein-schmerz-sei-3/"
+    },
+    {
+      "id": 47,
+      "video": "VfteJiBupwQ",
+      "title": "J.S. Bach - Cantata BWV 47 \"Wer sich selbst erhöhet\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-47-wer-sich-selbst-erhoehet-der-soll-erniedriget-werden/"
+    },
+    {
+      "id": 48,
+      "video": "uMs20CV4LjI",
+      "title": "J.S. Bach - Cantata BWV 48 \"Ich elender Mensch, wer wird mich erlösen\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-48-ich-elender-mensch-wer-wird-mich-erloesen/"
+    },
+    {
+      "id": 49,
+      "video": "f-zOGllVJzs",
+      "title": "Bach - Cantata Ich geh und suche mit Verlangen BWV 49 - Sato | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-49"
+    },
+    {
+      "id": 52,
+      "video": "M-Yhp9T8G3s",
+      "title": "J.S. Bach - Cantata BWV 52 \"Falsche Welt, dir trau ich nicht\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-52-falsche-welt-dir-trau-ich-nicht-3/"
+    },
+    {
+      "id": 56,
+      "video": "8P4pQK5dLGI",
+      "title": "J.S. Bach - Cantata BWV 56 \"Ich will den Kreuzstab gerne tragen\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-56-ich-will-den-kreuzstab-gerne-tragen/"
+    },
+    {
+      "id": 58,
+      "video": "BfQ141rrsrY",
+      "title": "Bach - Cantata Ach Gott, wie manches Herzeleid BWV 58 - Van Veldhoven | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-58"
+    },
+    {
+      "id": 59,
+      "video": "0Oorxqthffo",
+      "title": "J.S. Bach - Cantata BWV 59 \"Wer mich liebet, der wird mein Wort halten\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/wer-mich-liebet-der-wird-mein-wort-halten-2/"
+    },
+    {
+      "id": 60,
+      "video": "_oOl0aw5H8c",
+      "title": "Bach - Cantata O Ewigkeit, du Donnerwort BWV 60 - Sato | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-60"
+    },
+    {
+      "id": 68,
+      "video": "1BS4IAq31oU",
+      "title": "J. S. Bach - Cantata BWV 68 \"Also hat Gott die Welt geliebt\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-68-also-hat-gott-die-welt-geliebt-3/"
+    },
+    {
+      "id": 69,
+      "video": "LSyMRrJ55r8",
+      "title": "Bach - Cantata Lobe den Herrn, meine Seele BWV 69 - Dijkstra | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-69"
+    },
+    {
+      "id": 70,
+      "video": "PXaeE0J4pxg",
+      "title": "J.S. Bach - Cantata BWV 70 \"Wachet! betet! betet! wachet!\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-70-wachet-betet-betet-wachet-3/"
+    },
+    {
+      "id": 72,
+      "video": "1Y1Lrlgi-oI",
+      "title": "J.S. Bach - Cantata BWV 72 \"Alles nur nach Gottes Willen\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-72-alles-nur-nach-gottes-willen-en/"
+    },
+    {
+      "id": 73,
+      "video": "U-VpK6jl81g",
+      "title": "J.S. Bach - Cantata BWV 73 \"Herr, wie du willt, so schick's mit mir\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-73-herr-wie-du-willt-so-schicks-mit-mir-3/"
+    },
+    {
+      "id": 74,
+      "video": "gg1i5UuCUI8",
+      "title": "J. S. Bach - Cantata BWV 74 \"Wer mich liebet, der wird mein Wort halten\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/wer-mich-liebet-der-wird-mein-wort-halten/"
+    },
+    {
+      "id": 75,
+      "video": "98lSAZyJlSM",
+      "title": "J. S. Bach Cantata BWV 75 \"Die Elenden sollen essen\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-75-die-elenden-sollen-essen/"
+    },
+    {
+      "id": 76,
+      "video": "D6Xg8kh7Ybw",
+      "title": "J. S. Bach - Cantata BWV 76 \"Die Himmel erzählen die Ehre Gottes\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-76-die-himmel-erzaehlen-die-ehre-gottes/"
+    },
+    {
+      "id": 78,
+      "video": "n7xzz9ZIp3g",
+      "title": "J. S. Bach - Cantata BWV 78 \"Jesu, der du meine Seele\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-78-jesu-der-du-meine-seele-3/"
+    },
+    {
+      "id": 79,
+      "video": "l4kadpznOhc",
+      "title": "J.S. Bach - Cantata BWV 79 \"Gott der Herr ist Sonn und Schild\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-79-gott-der-herr-ist-sonn-und-schild/"
+    },
+    {
+      "id": 80,
+      "video": "fAt2LgpDnaA",
+      "title": "Bach - Cantata Ein feste Burg ist unser Gott BWV 80 - Sato | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-80"
+    },
+    {
+      "id": 87,
+      "video": "JIoRusggyhg",
+      "title": "J.S. Bach - Cantata BWV 87 \"Bisher habt ihr nichts gebeten in meinem Namen\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-87-bisher-habt-ihr-nichts-gebeten-in-meinem-namen/"
+    },
+    {
+      "id": 88,
+      "video": "og3I6Fu9wDg",
+      "title": "J. S. Bach - Cantata BWV 88 \"Siehe, ich will viel Fischer aussenden\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-88-siehe-ich-will-viel-fischer-aussenden-3/"
+    },
+    {
+      "id": 89,
+      "video": "J8sjbmTIMqI",
+      "title": "J.S. Bach - Cantata BWV 89 \"Was soll ich aus dir machen, Ephraim\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-89-was-soll-ich-aus-dir-machen-ephraim-3/"
+    },
+    {
+      "id": 92,
+      "video": "b_vjp2hGvDA",
+      "title": "J.S. Bach - Cantata BWV 92 \"Ich hab in Gottes Herz und Sinn\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-92-ich-hab-in-gottes-herz-und-sinn-3/"
+    },
+    {
+      "id": 93,
+      "video": "in5XDlJnrB8",
+      "title": "J.S. Bach - Cantata BWV 93 \"Wer nur den lieben Gott läßt walten\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-93-wer-nur-den-lieben-gott-laesst-walten-3/"
+    },
+    {
+      "id": 94,
+      "video": "UmtTuCgUeT4",
+      "title": "J.S. Bach - Cantata BWV 94 \"Was frag ich nach der Welt\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-94-was-frag-ich-nach-der-welt/"
+    },
+    {
+      "id": 95,
+      "video": "20w30XMdhtI",
+      "title": "J.S. Bach - Cantata BWV 95 \"Christus, der ist mein Leben\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-95-christus-der-ist-mein-leben-3/"
+    },
+    {
+      "id": 96,
+      "video": "v2wigx_NyZY",
+      "title": "J. S. Bach - Cantata BWV 96 \"Herr Christ, der einge Gottessohn\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-96-herr-christ-der-einge-gottessohn/"
+    },
+    {
+      "id": 97,
+      "video": "V8zPoLLoRZg",
+      "title": "Bach - Cantata In allen meinen Taten BWV 97 - Sato | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-97"
+    },
+    {
+      "id": 98,
+      "video": "91wWGA3nAlw",
+      "title": "J.S. Bach - Cantata BWV 98 \"Was Gott tut, das ist wohlgetan\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-98-was-gott-tut-das-ist-wohlgetan-3/"
+    },
+    {
+      "id": 99,
+      "video": "HEcMgrV1Vn4",
+      "title": "J.S. Bach - Cantata BWV 99 \"Was Gott tut, das ist wohlgetan\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-99-was-gott-tut-das-ist-wohlgetan-3/"
+    },
+    {
+      "id": 100,
+      "video": "0oS4clt71dU",
+      "title": "Bach - Cantata Was Gott tut, das ist wohlgetan BWV 100 - Van Veldhoven | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-100"
+    },
+    {
+      "id": 101,
+      "video": "S67N9W3wP6I",
+      "title": "J.S. Bach - Cantata BWV 101 \"Nimm von uns, Herr, du treuer Gott\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-101-nimm-von-uns-herr-du-treuer-gott-2/"
+    },
+    {
+      "id": 102,
+      "video": "9XF_jdizWJg",
+      "title": "J.S. Bach - Cantata BWV 102 \"Herr, deine Augen sehen nach dem Glauben\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/herr-deine-augen-sehen-nach-dem-glauben-en/"
+    },
+    {
+      "id": 103,
+      "video": "vgGmZUBEhDQ",
+      "title": "Bach - Cantata Ihr werdet weinen und heulen BWV 103 - Sato | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-103"
+    },
+    {
+      "id": 105,
+      "video": "hT3RlTfuTdk",
+      "title": "Bach - Cantata Herr, gehe nicht ins Gericht BWV 105 - Van Veldhoven | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-105"
+    },
+    {
+      "id": 105,
+      "video": "amuqUQs0aFg",
+      "title": "J.S. Bach - Cantata BWV 105 \"Herr, gehe nicht ins Gericht mit deinem Knecht\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-105-herr-gehe-nicht-ins-gericht-mit-deinem-knecht/"
+    },
+    {
+      "id": 107,
+      "video": "yHIL0UTuc7Y",
+      "title": "J. S. Bach - Cantata BWV 107 \"Was willst du dich betrüben\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-107-was-willst-du-dich-betrueben/"
+    },
+    {
+      "id": 108,
+      "video": "dqxKmFHmaAg",
+      "title": "J. S. Bach - Cantata BWV 108 \"Es ist euch gut, dass ich hingehe\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-108-es-ist-euch-gut-dass-ich-hingehe/"
+    },
+    {
+      "id": 109,
+      "video": "J0BE2k6kPOE",
+      "title": "J. S. Bach - Cantata BWV 109 \"Ich glaube, lieber Herr, hilf meinem Unglauben\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-109-ich-glaube-lieber-herr-hilf-meinem-unglauben-3/"
+    },
+    {
+      "id": 111,
+      "video": "CUkkevIEGT8",
+      "title": "J.S. Bach - Cantata BWV 111 \"Was mein Gott will, das g’scheh allzeit\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-111-was-mein-gott-will-das-gscheh-allzeit-3/"
+    },
+    {
+      "id": 114,
+      "video": "KXi-K8ef2CA",
+      "title": "J.S. Bach - Cantata BWV 114 \"Ach, lieben Christen, seid getrost\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-114-ach-lieben-christen-seid-getrost-3/"
+    },
+    {
+      "id": 115,
+      "video": "UFphzqQneSE",
+      "title": "J. S. Bach - Cantata BWV 115 \"Mache dich, mein Geist, bereit\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-115-mache-dich-mein-geist-bereit-3/"
+    },
+    {
+      "id": 116,
+      "video": "-EwuuvsSMS0",
+      "title": "J.S. Bach - Cantata BWV 116 \"Du Friedefürst, Herr Jesu Christ\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-116-du-friedefuerst-herr-jesu-christ-3/"
+    },
+    {
+      "id": 117,
+      "video": "CK-BI6AR15s",
+      "title": "Bach - Cantata Sei Lob und Ehr dem höchsten Gut BWV 117 - Sato | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-117"
+    },
+    {
+      "id": 119,
+      "video": "heQ81PSS9cY",
+      "title": "J.S. Bach - Cantata BWV 119 \"Preise, Jerusalem, den Herrn\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-119-preise-jerusalem-den-herrn-3/"
+    },
+    {
+      "id": 119,
+      "video": "aJAOE3d_YpI",
+      "title": "Bach - Cantata Preise Jerusalem den Herrn BWV 119 - Dijkstra | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-119"
+    },
+    {
+      "id": 120,
+      "video": "wUVwYQCwYKc",
+      "title": "Bach - Cantata Gott, man lobet dich in der Stille BWV 120 - Van Veldhoven | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-120"
+    },
+    {
+      "id": 122,
+      "video": "jFfll9DmwrA",
+      "title": "J.S. Bach - Cantata BWV 122 \"Das neugeborne Kindelein\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/das-neugeborne-kindelein/"
+    },
+    {
+      "id": 126,
+      "video": "ApF8AcWFdVk",
+      "title": "J.S. Bach - Cantata BWV 126 \"Erhalt uns, Herr, bei deinem Wort\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/erhalt-uns-herr-bei-deinem-wort-2/"
+    },
+    {
+      "id": 128,
+      "video": "qWGRlawxI2A",
+      "title": "J. S. Bach - Cantata BWV 128 \"Auf Christi Himmelfahrt allein\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-128-auf-christi-himmelfahrt-allein/"
+    },
+    {
+      "id": 129,
+      "video": "lgexOM0RrN4",
+      "title": "J.S. Bach - Cantata BWV 129 \"Gelobet sei der Herr, mein Gott\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-129-gelobet-sei-der-herr-mein-gott-3/"
+    },
+    {
+      "id": 130,
+      "video": "HCXfWbb5iVo",
+      "title": "J. S. Bach - Cantata BWV 130 \"Herr Gott, dich loben alle wir\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-130-herr-gott-dich-loben-alle-wir/"
+    },
+    {
+      "id": 131,
+      "video": "TMWDxIkl1fc",
+      "title": "Bach - Cantata Aus der Tiefen rufe ich... BWV 131 - Van Veldhoven | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-131"
+    },
+    {
+      "id": 137,
+      "video": "rNAxuzyDLzs",
+      "title": "Bach - Cantata Lobe den Herren... BWV 137 - Dijkstra | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-137"
+    },
+    {
+      "id": 138,
+      "video": "zAIgsGodzxo",
+      "title": "J. S. Bach - Cantata BWV 138 \"Warum betrübst du dich, mein Herz\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-138-warum-betruebst-du-dich-mein-herz-3/"
+    },
+    {
+      "id": 139,
+      "video": "NdzRRXBHXBc",
+      "title": "J. S. Bach - Cantata BWV 139 \"Wohl dem, der sich auf seinen Gott\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-139-wohl-dem-der-sich-auf-seinen-gott-3/"
+    },
+    {
+      "id": 146,
+      "video": "uXApNoaQd0s",
+      "title": "Bach - Cantata Wir müssen durch viel Trübsal... BWV 146 - Van Veldhoven | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-146"
+    },
+    {
+      "id": 148,
+      "video": "jSByxKuTDuc",
+      "title": "J. S. Bach - Cantata BWV 148 \"Bringet dem Herrn Ehre seines Namens\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-148-bringet-dem-herrn-ehre-seines-namens-2/"
+    },
+    {
+      "id": 149,
+      "video": "H8fRcH8CbPA",
+      "title": "J. S. Bach - Cantata BWV 149 \"Man singet mit Freuden vom Sieg\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-149-man-singet-mit-freuden-vom-sieg/"
+    },
+    {
+      "id": 150,
+      "video": "lC8UErdK_XE",
+      "title": "Bach - Cantata Nach dir, Herr, verlanget mich BWV 150 - Sato | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-150"
+    },
+    {
+      "id": 152,
+      "video": "g8vhLnDDtLU",
+      "title": "J. S. Bach - Cantata BWV 152 \"Tritt auf die Glaubensbahn\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-152-tritt-auf-die-glaubensbahn-2/"
+    },
+    {
+      "id": 153,
+      "video": "Du9sdms51W8",
+      "title": "J. S. Bach - Cantata BWV 153 \"Schau, lieber Gott, wie meine Feind\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-153-schau-lieber-gott-wie-meine-feind-2/"
+    },
+    {
+      "id": 154,
+      "video": "aaxMgDmuqG0",
+      "title": "J. S. Bach - Cantata BWV 154 \"Mein liebster Jesus ist verloren\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-154-mein-liebster-jesus-ist-verloren-2/"
+    },
+    {
+      "id": 157,
+      "video": "Dj-axjWCBDY",
+      "title": "J.S. Bach - Cantata BWV 157 \"Ich lasse dich nicht, du segnest mich denn\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-157-ich-lasse-dich-nicht-du-segnest-mich-denn-3/"
+    },
+    {
+      "id": 161,
+      "video": "_cSJB10S45U",
+      "title": "Bach - Cantata Komm, du süße Todesstunde BWV 161 - Johanna Soller | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-161"
+    },
+    {
+      "id": 162,
+      "video": "bNVdXs_kSGg",
+      "title": "J.S. Bach - Cantata BWV 162 \"Ach! Ich sehe, itzt, da ich zur Hochzeit gehe\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-162-ach-ich-sehe-itzt-da-ich-zur-hochzeit-gehe-3/"
+    },
+    {
+      "id": 163,
+      "video": "OPsdYZ-SzFo",
+      "title": "J.S. Bach - Cantata BWV 163 \"Nur jedem das Seine\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-163-nur-jedem-das-seine-3/"
+    },
+    {
+      "id": 165,
+      "video": "SqNVIF2Lkgo",
+      "title": "J.S. Bach - Cantata BWV 165 \"O heilges Geist- und Wasserbad\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-165-o-heilges-geist-und-wasserbad/"
+    },
+    {
+      "id": 166,
+      "video": "fkpRg1GguJI",
+      "title": "J.S. Bach - Cantata BWV 166 \"Wo gehest du hin?\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-166-wo-gehest-du-hin-3/"
+    },
+    {
+      "id": 168,
+      "video": "2hjYcVpCZjc",
+      "title": "J. S. Bach - Cantata BWV 168 \"Tue Rechnung, Donnerwort\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-168-tue-rechnung-donnerwort-3/"
+    },
+    {
+      "id": 169,
+      "video": "urh1YM1LSmk",
+      "title": "J.S. Bach - Cantata BWV 169 \"Gott soll allein mein Herze haben\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-169-gott-soll-allein-mein-herze-haben/"
+    },
+    {
+      "id": 170,
+      "video": "zQgOMClbGfc",
+      "title": "Bach - Cantata Vergnügte Ruh, beliebte Seelenlust BWV 170 - Van Veldhoven | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-170"
+    },
+    {
+      "id": 172,
+      "video": "DLEPfRxzX_s",
+      "title": "Bach - Cantata Erschallet, ihr Lieder BWV 172 - René Jacobs | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-172"
+    },
+    {
+      "id": 173,
+      "video": "e0m3wNp6CtA",
+      "title": "J.S. Bach - Cantata BWV 173 \"Erhöhtes Fleisch und Blut\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-173-erhoehtes-fleisch-und-blut-3/"
+    },
+    {
+      "id": 175,
+      "video": "dRShIu9Mc10",
+      "title": "J.S. Bach - Cantata BWV 175 \"Er rufet seinen Schafen mit Namen\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-175-er-rufet-seinen-schafen-mit-namen-3/"
+    },
+    {
+      "id": 176,
+      "video": "GHpIEf3rmFQ",
+      "title": "J.S. Bach - Cantata BWV 176 \"Es ist ein trotzig und verzagt Ding\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-176-es-ist-ein-trotzig-und-verzagt-ding-3/"
+    },
+    {
+      "id": 178,
+      "video": "WENhtN0--Ac",
+      "title": "J. S. Bach - Cantata BWV 178 \"Wo Gott der Herr nicht bei uns hält\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-178-wo-gott-der-herr-nicht-bei-uns-haelt/"
+    },
+    {
+      "id": 180,
+      "video": "M6MyWvS1Aao",
+      "title": "J. S. Bach - Cantata BWV 180 \"Schmücke dich, o liebe Seele\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-180-schmuecke-dich-o-liebe-seele/"
+    },
+    {
+      "id": 181,
+      "video": "xdIqBGk6PJ0",
+      "title": "J.S. Bach - Cantata BWV 181 \"Leichtgesinnte Flattergeister\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-181-leichtgesinnte-flattergeister-3/"
+    },
+    {
+      "id": 183,
+      "video": "4h6EfFnb2A0",
+      "title": "Cantata BWV 183 \"Sie werden euch in den Bann tun\"",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-183-sie-werden-euch-in-den-bann-tun-en/"
+    },
+    {
+      "id": 184,
+      "video": "ZvE5Qq852hI",
+      "title": "J.S. Bach - Cantata BWV 184 \"Erwünschtes Freudenlicht\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-184-erwuenschtes-freudenlicht-3/"
+    },
+    {
+      "id": 185,
+      "video": "gvK3bcnoCrk",
+      "title": "Bach - Cantata Barmherziges Herze der ewigen Liebe BWV 185 - Bernardini | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-185"
+    },
+    {
+      "id": 187,
+      "video": "aY-AzYJptVQ",
+      "title": "J.S. Bach - Cantata BWV 187 \"Es wartet alles auf dich\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-187-es-wartet-alles-auf-dich/"
+    },
+    {
+      "id": 188,
+      "video": "p0O5P1fdXVY",
+      "title": "J. S. Bach - Cantata BWV 188 \"Ich habe meine Zuversicht\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-188-ich-habe-meine-zuversicht-3/"
+    },
+    {
+      "id": 192,
+      "video": "quYd7qJzsAE",
+      "title": "Bach - Cantate Nun danket alle Gott BWV 192 - Sato | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-192"
+    },
+    {
+      "id": 195,
+      "video": "yoQI0StPCzM",
+      "title": "J. S. Bach - BWV 195 \"Dem Gerechten muss das Licht\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-195-dem-gerechten-muss-das-licht-2/"
+    },
+    {
+      "id": 199,
+      "video": "v9ow2SGHI94",
+      "title": "Bach - Cantata Mein Herze schwimmt in Blut BWV 199 - Bernardini | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-199"
+    },
+    {
+      "id": 202,
+      "video": "874txGMTwoQ",
+      "title": "Bach - Cantata Weichet nur, betrübte Schatten BWV 202 - Yamagata | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-202"
+    },
+    {
+      "id": 205,
+      "video": "2xf0TS6BUWM",
+      "title": "J. S. Bach - Cantata BWV 205 \"Zerreißet, zersprenget, zertrümmert die Gruft\" (J. S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-205-zerreisset-zersprenget-zertruemmert-die-gruft-2/"
+    },
+    {
+      "id": 206,
+      "video": "fk3zx7LpzZc",
+      "title": "Bach - Cantata Schleicht, spielende Wellen... BWV 206 - Van Veldhoven | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-206"
+    },
+    {
+      "id": 209,
+      "video": "sFuxzAELAJU",
+      "title": "J.S. Bach - Cantata BWV 209  \"Non sa che sia dolore\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/non-sa-che-sia-dolore/"
+    },
+    {
+      "id": 211,
+      "video": "B6Loyexw3uk",
+      "title": "Bach - Schweigt stille, plaudert nicht, 'Kaffeekantate' BWV 211 - Sato | Netherlands Bach Society",
+      "author": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-211"
+    },
+    {
+      "id": 214,
+      "video": "ov3dYGnMY0Q",
+      "title": "J.S. Bach - Cantata BWV 214 \"Tönet, ihr Pauken! Erschallet, Trompeten!\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/en/werke/bwv-214-toenet-ihr-pauken-erschallet-trompeten-3/"
+    },
+    {
+      "id": 215,
+      "video": "8da0KuW3SE0",
+      "title": "J.S. Bach - Cantata BWV 215 \"Preise dein Glücke\" (J.S. Bach Foundation)",
+      "author": "Bachstiftung",
+      "source": "https://bachipedia.org/werke/bwv-215-preise-dein-gluecke-gesegnetes-sachsen/"
+    }
+  ]
+}

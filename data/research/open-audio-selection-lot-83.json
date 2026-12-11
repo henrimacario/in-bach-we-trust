@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-10",
+  "selected": [
+    {
+      "bwv": 147,
+      "movement": 10,
+      "scope": "partial",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Bach%2C_BWV_147%2C_10._Jesus_bleibet_meine_Freude.ogg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bach,_BWV_147,_10._Jesus_bleibet_meine_Freude.ogg",
+      "type": "audio/ogg",
+      "credit": "Orchestra Gli Armonici · Musopen",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha1": "42f9cd90c3228fa480ada72ba17040339e3aa8ba",
+      "bytes": 3726571,
+      "duration": 202.266
+    }
+  ],
+  "candidates": [
+    {
+      "bwv": 110,
+      "source": "https://commons.wikimedia.org/wiki/File:Unser_Mund_sei_voll_Lachens,_BWV_110.mp3",
+      "reason": "Gravação de 1961 indicada como CC0; confirmar autorização da gravação e checksum antes de publicar."
+    },
+    {
+      "bwv": 125,
+      "source": "https://commons.wikimedia.org/wiki/File:J.S._Bach_-_Mit_Fried_und_Freud_ich_fahr_dahin,_BWV_125_(Herreweghe).ogg",
+      "reason": "Origem em YouTube e revisão de licença pendente; não incorporar."
+    },
+    {
+      "bwv": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "source": "https://commons.wikimedia.org/wiki/Category:Audio_files_of_cantatas_by_Johann_Sebastian_Bach",
+      "reason": "Renderizações de partituras/MIDI; não classificar como performances vocais reais."
+    }
+  ]
+}

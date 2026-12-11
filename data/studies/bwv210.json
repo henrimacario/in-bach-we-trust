@@ -1,0 +1,188 @@
+[
+  {
+    "id": 210,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/210.html"
+      },
+      {
+        "title": "All of Bach — Sayuri Yamagata",
+        "url": "https://www.youtube.com/watch?v=Lg2Sv_D6-Q4"
+      }
+    ],
+    "study": {
+      "subtitle": "Ó dia amável, tempo desejado",
+      "facts": [
+        [
+          "Datação",
+          "c. 1740–1750; data e noivos incertos"
+        ],
+        [
+          "Movimentos",
+          "10"
+        ],
+        [
+          "Libreto",
+          "Autor desconhecido"
+        ],
+        [
+          "Ocasião",
+          "Casamento"
+        ]
+      ],
+      "overview_title": "O casamento e a defesa da arte musical",
+      "overview": [
+        "Cantata nupcial para soprano solo que adapta material da BWV 210a. A poesia debate se a música convém ao amor conjugal, passando da objeção à defesa de seu valor espiritual e social.",
+        "A variedade instrumental e a exigência da parte vocal fazem da obra um exemplo de cantata de câmara elaborada."
+      ],
+      "highlight": "Compare as árias que pedem silêncio à música com a presença dos instrumentos obbligati.",
+      "sections": [
+        [
+          "História",
+          "Versão matrimonial tardia, derivada da BWV 210a."
+        ],
+        [
+          "Texto",
+          "Poesia de casamento e elogio do patrono; alusões a Romanos 12:15, Cântico dos Cânticos 8:6 e Apocalipse 19:9."
+        ],
+        [
+          "Forma",
+          "Cinco pares de recitativo e ária."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, flauta transversal, oboé d'amore, cordas e contínuo."
+        ],
+        [
+          "Relações musicais",
+          "BWV 210a — O angenehme Melodei."
+        ],
+        [
+          "Escuta",
+          "Observe a ironia entre as palavras que pedem silêncio e a riqueza musical que as expressa."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "O holder Tag, erwünschte Zeit,",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano; Cordas e contínuo",
+          "analysis": "A saudação inicial estabelece o ambiente matrimonial. Observe as exclamações.",
+          "listen": "Observe as exclamações.",
+          "de": "O holder Tag, erwünschte Zeit,\nWillkommen, frohe Stunden!\nIhr bringt ein Fest, das uns erfreut.\nWeg, Schwermut, weg, weg, Traurigkeit!\nDer Himmel, welcher vor uns wachet,\nHat euch zu unsrer Lust gemachet:\nDrum lasst uns fröhlich sein!\nWir sind von Gott darzu verbunden,\nUns mit den Frohen zu erfreun.",
+          "pt": "Ó dia amável, tempo desejado,\nbem-vindas, horas alegres!\nTrazeis uma festa que nos alegra.\nFora, melancolia, fora, tristeza!\nO céu, que vela por nós,\nvos fez para nosso prazer:\nalegremo-nos, portanto!\nDeus nos incumbe\nde nos alegrarmos com os alegres.",
+          "en": "O lovely day, desired time,\nwelcome, joyful hours!\nYou bring a feast that delights us.\nAway, melancholy, away, sorrow!\nHeaven, which watches over us,\nhas made you for our delight:\ntherefore let us rejoice!\nWe are bound by God\nto rejoice with the joyful."
+        },
+        {
+          "title": "Spielet, ihr beseelten Lieder,",
+          "form": "Ária",
+          "voices": "Soprano; Oboé d'amore, cordas e contínuo",
+          "analysis": "O texto pede que a música comova e reanime o ouvinte. Observe o contraste entre languidez e energia.",
+          "listen": "Observe o contraste entre languidez e energia.",
+          "de": "Spielet, ihr beseelten Lieder,\nWerfet die entzückte Brust\nIn die Ohnmacht sanfte nieder!\nAber durch der Saiten Lust\nStärket und erholt sie wieder!",
+          "pt": "Tocai, canções animadas,\nlançai o coração extasiado\nsuavemente no desmaio!\nMas pelo prazer das cordas\nfortalecei-o e reanimai-o!",
+          "en": "Play, animated songs,\ncast the enraptured heart\ngently into a swoon!\nBut through the delight of the strings\nstrengthen and revive it again!"
+        },
+        {
+          "title": "Doch, haltet ein,",
+          "form": "Recitativo",
+          "voices": "Soprano; Contínuo",
+          "analysis": "A música é questionada como distração da vida conjugal. Siga a oposição entre som exterior e canto interior.",
+          "listen": "Siga a oposição entre som exterior e canto interior.",
+          "de": "Doch, haltet ein,\nIhr muntern Saiten;\nDenn bei verliebten Eheleuten\nSoll's stille sein.\nIhr harmoniert nicht mit der Liebe;\nDenn eure angebornen Triebe\nVerleiten uns zur Eitelkeit,\nUnd dieses schickt sich nicht zur Zeit.\nEin frommes Ehepaar\nWill lieber zu dem Dankaltar\nMit dem Gemüte treten\nUnd ein beseeltes Abba beten;\nEs ist vielmehr im Geist bemüht\nUnd dichtet in der Brust ein angenehmes Lied.",
+          "pt": "Mas cessai,\ncordas alegres;\npois entre esposos apaixonados\ndeve haver silêncio.\nNão harmonizais com o amor,\npois vossos impulsos naturais\nnos seduzem à vaidade,\ne isso não convém à ocasião.\nUm casal piedoso\nprefere aproximar-se do altar de gratidão\ncom o coração\ne orar um Abba cheio de alma;\nempenha-se antes em espírito\ne compõe no peito uma canção agradável.",
+          "en": "But cease,\nmerry strings;\nfor among loving spouses\nthere should be silence.\nYou do not harmonise with love,\nfor your innate impulses\nentice us to vanity,\nand that is not fitting now.\nA devout married couple\nwould rather approach the altar of thanks\nwith the heart\nand pray a heartfelt Abba;\nit strives rather in spirit\nand composes a pleasant song within the breast."
+        },
+        {
+          "title": "Ruhet hie, matte Töne,",
+          "form": "Ária",
+          "voices": "Soprano; Oboé d'amore, violino e contínuo",
+          "analysis": "O pedido de repouso dos sons cria um paradoxo musical. Escute a textura reduzida.",
+          "listen": "Escute a textura reduzida.",
+          "de": "Ruhet hie, matte Töne,\nMatte Töne, ruhet hie!\nEure zarte Harmonie\nIst vor die beglückte Eh'\nNicht die wahre Panacee.",
+          "pt": "Repousai aqui, sons fatigados,\nsons fatigados, repousai aqui!\nVossa delicada harmonia\nnão é para o feliz matrimônio\na verdadeira panaceia.",
+          "en": "Rest here, weary sounds,\nweary sounds, rest here!\nYour delicate harmony\nis not for a happy marriage\nthe true panacea."
+        },
+        {
+          "title": "So glaubt man denn, dass die Musik verführe",
+          "form": "Recitativo",
+          "voices": "Soprano; Contínuo",
+          "analysis": "O argumento se inverte: a música é defendida como arte capaz de elevar o espírito. Observe a pergunta retórica inicial e a resposta.",
+          "listen": "Observe a pergunta retórica inicial e a resposta.",
+          "de": "So glaubt man denn, dass die Musik verführe\nUnd gar nicht mit der Liebe harmoniere?\nO nein! Wer wollte denn nicht ihren Wert betrachten,\nAuf den so hohe Gönner achten?\nGewiss, die gütige Natur\nZieht uns von ihr auf eine höhre Spur.\nSie ist der Liebe gleich, ein großes Himmelskind,\nNur, dass sie nicht, als wie die Liebe, blind.\nSie schleicht in alle Herzen ein\nUnd kann bei Hoh' und Niedern sein.\nSie lockt den Sinn\nZum Himmel hin\nUnd kann verliebten Seelen\nDes Höchsten Ruhm erzählen.\nJa, heißt die Liebe sonst weit stärker als der Tod,\nWer leugnet? die Musik stärkt uns in Todes Not.\nO wundervolles Spiel!\nDich, dich verehrt man viel.\nDoch, was erklingt dort vor ein Klagelied,\nDas den geschwinden Ton beliebter Saiten flieht?",
+          "pt": "Crê-se então que a música seduz\ne não harmoniza de modo algum com o amor?\nOh, não! Quem não consideraria seu valor,\nque tão elevados patronos estimam?\nCertamente a natureza benigna\nnos conduz por ela a um caminho mais elevado.\nÉ como o amor, grande filha do céu,\nmas não é cega como o amor.\nInsinua-se em todos os corações\ne pode estar entre grandes e pequenos.\nAtrai o pensamento\nrumo ao céu\ne pode contar às almas apaixonadas\na glória do Altíssimo.\nSim, se o amor é chamado muito mais forte que a morte,\nquem negará que a música nos fortalece na angústia da morte?\nÓ jogo maravilhoso!\nMuito te veneram.\nMas que canto de lamento ressoa ali,\nfugindo do som veloz das amadas cordas?",
+          "en": "Does one then believe that music seduces\nand does not harmonise at all with love?\nO no! Who would not consider its worth,\nesteemed by such eminent patrons?\nSurely kindly nature\ndraws us through it to a higher path.\nIt is like love, a great child of heaven,\nexcept that it is not blind as love is.\nIt steals into every heart\nand can dwell among high and low.\nIt draws the mind\ntowards heaven\nand can tell loving souls\nthe glory of the Most High.\nYes, if love is called far stronger than death,\nwho denies that music strengthens us in death's distress?\nO wondrous play!\nYou are much revered.\nBut what lament sounds there,\nfleeing the swift sound of beloved strings?"
+        },
+        {
+          "title": "Schweigt, ihr Flöten, schweigt, ihr Töne,",
+          "form": "Ária",
+          "voices": "Soprano; Flauta transversal e contínuo",
+          "analysis": "O pedido para que as flautas se calem é enunciado com flauta obbligata. Observe as pausas e a dinâmica retórica.",
+          "listen": "Observe as pausas e a dinâmica retórica.",
+          "de": "Schweigt, ihr Flöten, schweigt, ihr Töne,\nDenn ihr klingt dem Neid nicht schöne,\nEilt durch die geschwärzte Luft,\nBis man euch zu Grabe ruft!",
+          "pt": "Calai-vos, flautas, calai-vos, sons,\npois vossos sons não agradam à inveja;\napressai-vos pelo ar escurecido\naté que vos chamem à sepultura!",
+          "en": "Be silent, flutes, be silent, sounds,\nfor you sound not beautiful to envy;\nhasten through the darkened air\nuntil you are called to the grave!"
+        },
+        {
+          "title": "Was Luft? was Grab?",
+          "form": "Recitativo",
+          "voices": "Soprano; Contínuo",
+          "analysis": "O elogio aos patronos responde à ameaça de silêncio. Acompanhe a mudança da indignação ao convite para cantar.",
+          "listen": "Acompanhe a mudança da indignação ao convite para cantar.",
+          "de": "Was Luft? was Grab?\nSoll die Musik verderben,\nDie uns so großen Nutzen gab?\nSoll so ein Himmelskind ersterben,\nUnd zwar für eine Höllenbrut?\nO nein!\nDas kann nicht sein.\nDrum auf, erfrische deinen Mut!\nDie Liebe kann vergnügte Saiten\nGar wohl vor ihrem Throne leiden.\nIndessen lass dich nur den blassen Neid verlachen,\nWas wird sich dein Gesang aus Satans Kindern machen?\nGenug, dass dich der Himmel schützt,\nWenn sich ein Feind auf dich erhitzt.\nGetrost, es leben noch Patronen,\nDie gern bei deiner Anmut wohnen.\nUnd einen solchen Mäzenat\nSollst du auch itzo in der Tat\nAn seinem Hochzeitfest verehren.\nWohlan, lass deine Stimme hören!",
+          "pt": "Que ar? Que sepultura?\nDeve perecer a música\nque tanto benefício nos trouxe?\nDeve morrer tal filha do céu\npor uma prole infernal?\nOh, não!\nIsso não pode ser.\nErgue-te, pois, renova teu ânimo!\nO amor bem pode acolher\ncordas alegres diante de seu trono.\nDeixa, entretanto, que a pálida inveja zombe de ti;\nque importam ao teu canto os filhos de Satanás?\nBasta que o céu te proteja\nquando um inimigo se inflama contra ti.\nCoragem, ainda vivem patronos\nque gostam de habitar junto de tua graça.\nE a um tal mecenas\ndeves agora de fato\nhomenagear em sua festa nupcial.\nPois bem, faze ouvir tua voz!",
+          "en": "What air? What grave?\nShall music perish,\nwhich has brought us such benefit?\nShall such a child of heaven die,\nfor a brood of hell?\nO no!\nThat cannot be.\nUp then, refresh your courage!\nLove can quite well bear\njoyful strings before its throne.\nMeanwhile let pale envy mock you;\nwhat should your song care for Satan's children?\nEnough that heaven protects you\nwhen an enemy grows heated against you.\nTake heart, patrons still live\nwho gladly dwell with your grace.\nAnd such a patron\nyou shall now indeed honour\nat his wedding feast.\nCome then, let your voice be heard!"
+        },
+        {
+          "title": "Großer Gönner, dein Vergnügen",
+          "form": "Ária",
+          "voices": "Soprano; Oboé d'amore, dois violinos e contínuo",
+          "analysis": "A homenagem musical dirige-se diretamente ao patrono. Escute o diálogo entre sopro e cordas.",
+          "listen": "Escute o diálogo entre sopro e cordas.",
+          "de": "Großer Gönner, dein Vergnügen\nMuss auch unsern Klang besiegen,\nDenn du verehrst uns deine Gunst.\nUnter deinen Weisheitsschätzen\nKann dich nichts so sehr ergötzen\nAls der süßen Töne Kunst.",
+          "pt": "Grande patrono, teu prazer\ndeve superar também nosso som,\npois nos honras com teu favor.\nEntre teus tesouros de sabedoria\nnada pode deleitar-te tanto\nquanto a arte dos doces sons.",
+          "en": "Great patron, your delight\nmust also surpass our sound,\nfor you honour us with your favour.\nAmong your treasures of wisdom\nnothing can delight you so much\nas the art of sweet sounds."
+        },
+        {
+          "title": "Hochteurer Mann, so fahre ferner fort,",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano; Flauta, oboé d'amore, cordas e contínuo",
+          "analysis": "O conjunto completo reforça os votos de prosperidade e a preparação da conclusão. Observe a ampliação instrumental.",
+          "listen": "Observe a ampliação instrumental.",
+          "de": "Hochteurer Mann, so fahre ferner fort,\nDer edlen Harmonie wie itzt geneigt zu bleiben;\nSo wird sie dir dereinst die Traurigkeit vertreiben.\nSo wird an manchem Ort\nDein wohlverdientes Lob erschallen.\nDein Ruhm wird wie ein Demantstein,\nJa wie ein fester Stahl beständig sein,\nBis dass er in der ganzen Welt erklinge.\nIndessen gönne mir,\nDass ich bei deiner Hochzeit Freude\nEin wünschend Opfer zubereite\nUnd nach Gebühr\nDein künftig Glück und Wohl besinge.",
+          "pt": "Homem estimadíssimo, continua, pois,\na favorecer a nobre harmonia como agora;\nassim ela um dia afastará tua tristeza.\nAssim em muitos lugares\nressoará teu louvor merecido.\nTua fama será como diamante,\nsim, constante como aço firme,\naté ressoar no mundo inteiro.\nEntretanto, permite-me\nque na alegria de teu casamento\nprepare uma oferenda de bons votos\ne, como convém,\ncante tua futura felicidade e bem-estar.",
+          "en": "Most esteemed man, continue then\nto favour noble harmony as now;\nthus it will one day drive away your sorrow.\nThus in many places\nyour well-deserved praise will resound.\nYour fame will be like a diamond,\nindeed steadfast as hard steel,\nuntil it rings throughout the world.\nMeanwhile grant me\nthat in the joy of your wedding\nI prepare an offering of good wishes\nand, as is fitting,\nsing of your future happiness and welfare."
+        },
+        {
+          "title": "Seid beglückt, edle beide,",
+          "form": "Ária",
+          "voices": "Soprano; Flauta, oboé d'amore, cordas e contínuo",
+          "analysis": "A conclusão dirige a bênção aos dois noivos. Observe o retorno da formação completa e o caráter dançante.",
+          "listen": "Observe o retorno da formação completa e o caráter dançante.",
+          "de": "Seid beglückt, edle beide,\nEdle beide, seid beglückt!\nBeständige Lust\nErfülle die Wohnung, vergnüge die Brust,\nBis dass euch die Hochzeit des Lammes erquickt.",
+          "pt": "Sede felizes, nobre casal,\nnobre casal, sede felizes!\nAlegria constante\nencha a morada, contente o coração,\naté que as bodas do Cordeiro vos reconfortem.",
+          "en": "Be blessed, noble pair,\nnoble pair, be blessed!\nConstant delight\nfill your dwelling and gladden your hearts,\nuntil the wedding of the Lamb refreshes you."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Sayuri Yamagata",
+          "description": "Concerto oficial integral; reprodução incorporada não testada.",
+          "url": "https://www.youtube.com/watch?v=Lg2Sv_D6-Q4"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/210.html"
+        },
+        {
+          "title": "All of Bach — Sayuri Yamagata",
+          "url": "https://www.youtube.com/watch?v=Lg2Sv_D6-Q4"
+        }
+      ]
+    }
+  }
+]

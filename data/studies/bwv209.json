@@ -1,0 +1,139 @@
+[
+  {
+    "id": 209,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto italiano e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/209.html"
+      },
+      {
+        "title": "Bach Cantatas Website — discografia",
+        "url": "https://bach-cantatas.com/BWV209-Rec6.htm"
+      }
+    ],
+    "study": {
+      "subtitle": "Não sabe o que é a dor",
+      "facts": [
+        [
+          "Datação",
+          "Possivelmente após 1729; atribuição discutida"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Anônimo; trechos de Pietro Metastasio"
+        ],
+        [
+          "Ocasião",
+          "Despedida de um erudito rumo a Ansbach; destinatário incerto"
+        ]
+      ],
+      "overview_title": "Despedida, viagem e esperança",
+      "overview": [
+        "A cantata italiana apresenta uma despedida em tom erudito. A flauta ocupa papel concertante na sinfonia e nas duas árias.",
+        "A data e a atribuição a Bach são incertas; o original italiano é armazenado no campo de por compatibilidade."
+      ],
+      "highlight": "Compare a sinfonia e as duas árias com flauta.",
+      "sections": [
+        [
+          "História",
+          "Bischof propõe 1729 como possibilidade, não certeza."
+        ],
+        [
+          "Forma",
+          "Sinfonia, recitativo, ária, recitativo, ária."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, flauta transversal, cordas e contínuo."
+        ],
+        [
+          "Texto",
+          "Trechos relacionados a Galatea e Semiramide de Metastasio."
+        ],
+        [
+          "Escuta",
+          "Observe a transformação do lamento em esperança."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental",
+          "voices": "Flauta transversal, cordas e contínuo",
+          "analysis": "A escrita concertante destaca a flauta.",
+          "listen": "Compare os episódios solistas e tutti.",
+          "de": "Instrumentale — senza testo cantato.",
+          "pt": "Instrumental — sem texto cantado.",
+          "en": "Instrumental — no sung text."
+        },
+        {
+          "title": "Non sa che sia dolore",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano, cordas e contínuo",
+          "analysis": "A separação é comparada ao desamparo infantil; Minerva representa o saber.",
+          "listen": "Observe as mudanças expressivas da declamação.",
+          "de": "Non sa che sia dolore\nChi dall' amico suo parte e non more.\nIl fanciullin' che plora e geme\nEd allor che più ei teme,\nVien la madre a consolar.\nVa dunque a cenni del cielo,\nAdempi or di Minerva il zelo.",
+          "pt": "Não sabe o que é a dor\nquem se separa do amigo e não morre.\nA criancinha que chora e geme,\nquando mais teme,\na mãe vem consolar.\nVai, pois, segundo os sinais do céu,\ncumpre agora o zelo de Minerva.",
+          "en": "He knows not what sorrow is\nwho parts from his friend and does not die.\nThe little child who weeps and moans,\nwhen he fears most,\nhis mother comes to console.\nGo then at heaven's bidding;\nnow fulfil Minerva's zeal."
+        },
+        {
+          "title": "Parti pur e con dolore",
+          "form": "Ária",
+          "voices": "Soprano, flauta, cordas e contínuo",
+          "analysis": "A tristeza da despedida se transforma em votos de viagem favorável.",
+          "listen": "Escute a relação entre flauta e voz.",
+          "de": "Parti pur e con dolore\nLasci a noi dolente il core.\nLa patria goderai,\nA dover la servirai;\nVarchi or di sponda in sponda,\nPropizi vedi il vento e l'onda.",
+          "pt": "Parte, pois, e com dor\nnos deixas o coração aflito.\nDesfrutarás da pátria,\nservi-la-ás como deves;\natravessa agora de margem a margem,\nvê como te são favoráveis o vento e as ondas.",
+          "en": "Go then, and with sorrow\nyou leave our hearts grieving.\nYou will enjoy your homeland,\nyou will serve it as you ought;\ncross now from shore to shore,\nsee the wind and waves favourable."
+        },
+        {
+          "title": "Tuo saver al tempo e l'età constrasta",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "O texto elogia o saber do destinatário e menciona Ansbach.",
+          "listen": "Observe a referência geográfica ao final.",
+          "de": "Tuo saver al tempo e l'età constrasta,\nVirtù e valor solo a vincer basta;\nMa chi gran ti farà più che non fusti\nAnsbaca, piena di tanti Augusti.",
+          "pt": "Teu saber desafia o tempo e a idade,\nvirtude e valor bastam para vencer;\nmas quem te fará maior que antes\né Ansbach, repleta de tantos ilustres.",
+          "en": "Your learning defies time and age,\nvirtue and courage suffice to prevail;\nbut what shall make you greater than before\nis Ansbach, full of so many illustrious people."
+        },
+        {
+          "title": "Ricetti gramezza e pavento",
+          "form": "Ária",
+          "voices": "Soprano, flauta, cordas e contínuo",
+          "analysis": "A imagem do navegante confiante encerra a despedida.",
+          "listen": "Escute a pulsação animada do final.",
+          "de": "Ricetti gramezza e pavento,\nQual nocchier, placato il vento,\nPiù non teme o si scolora,\nMa contento in su la prora\nVa cantando in faccia al mar.",
+          "pt": "Rejeita tristeza e temor,\ncomo o timoneiro que, depois de acalmado o vento,\nnão teme nem empalidece mais,\nmas contente na proa\nvai cantando diante do mar.",
+          "en": "Cast away sorrow and fear,\nlike a helmsman who, when the wind is calm,\nno longer fears or turns pale,\nbut content upon the prow\ngoes singing in the face of the sea."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página institucional identificada pelo título e número BWV; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/non-sa-che-sia-dolore/"
+        },
+        {
+          "performer": "Gustav Leonhardt — referência discográfica",
+          "description": "Consultar o catálogo de gravações; reprodução não testada.",
+          "url": "https://bach-cantatas.com/BWV209-Rec6.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto italiano e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/209.html"
+        },
+        {
+          "title": "Bach Cantatas Website — discografia",
+          "url": "https://bach-cantatas.com/BWV209-Rec6.htm"
+        }
+      ]
+    }
+  }
+]

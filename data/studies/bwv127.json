@@ -1,0 +1,156 @@
+[
+  {
+    "id": 127,
+    "status": "draft",
+    "mood": "Paixão e esperança",
+    "video": [
+      "M1A6dq4kK6k",
+      "Netherlands Bach Society — Hans-Christoph Rademann"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=M1A6dq4kK6k",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e formação",
+        "url": "https://webdocs.cs.ualberta.ca/~wfb/cantatas/127.html"
+      },
+      {
+        "title": "All of Bach — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-127"
+      },
+      {
+        "title": "Bach Cantatas Website — comentário",
+        "url": "https://www.bach-cantatas.com/Guide/BWV127-Guide.htm"
+      },
+      {
+        "title": "Netherlands Bach Society — vídeo integral",
+        "url": "https://www.youtube.com/watch?v=M1A6dq4kK6k"
+      }
+    ],
+    "study": {
+      "subtitle": "Senhor Jesus Cristo, verdadeiro homem e Deus · Leipzig, 1725",
+      "facts": [
+        [
+          "Primeira execução",
+          "11/02/1725"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Paul Eber; paráfrase anônima"
+        ],
+        [
+          "Ocasião",
+          "Estomihi"
+        ]
+      ],
+      "overview_title": "A paixão de Cristo e a esperança diante da morte.",
+      "overview": [
+        "O hino de Paul Eber associa a paixão de Jesus à esperança de que o fiel encontre nele amparo na hora da morte e diante do juízo.",
+        "O primeiro movimento combina a melodia do hino com a do Agnus Dei; a ária de soprano contempla a morte em confiança, enquanto a intervenção do trompete no quarto movimento evoca o juízo final."
+      ],
+      "highlight": "Compare os sinos fúnebres sugeridos pelas cordas na ária de soprano com o trompete do juízo na cena de baixo.",
+      "sections": [
+        [
+          "1. História",
+          "Executada em Leipzig em 11 de fevereiro de 1725, no ciclo de cantatas corais. O hino de Eber data de 1562."
+        ],
+        [
+          "2. Bíblia",
+          "Lucas 18:31–43 anuncia a paixão; João 5:24 e 8:51 iluminam a promessa de vida eterna; a trombeta do juízo evoca 1 Coríntios 15:52."
+        ],
+        [
+          "3. Forma",
+          "Fantasia coral, recitativo, ária, recitativo e ária combinados, coral. Traduções editoriais próprias."
+        ],
+        [
+          "4. Instrumentação",
+          "Duas flautas doces, dois oboés, trompete, cordas e contínuo; soprano, tenor, baixo e coro SATB."
+        ],
+        [
+          "5. Escuta",
+          "Observe as melodias corais na abertura, o diálogo do oboé com a soprano e os contrastes dramáticos do quarto movimento. Compare BWV 23 e 159."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Herr Jesu Christ, wahr' Mensch und Gott",
+          "form": "Coro",
+          "voices": "SATB, duas flautas doces, dois oboés, cordas e contínuo",
+          "analysis": "A fantasia coral envolve a melodia do hino com outras referências corais, particularmente o Agnus Dei instrumental.",
+          "listen": "Distinga a melodia sustentada do soprano das linhas instrumentais.",
+          "de": "Herr Jesu Christ, wahr' Mensch und Gott,\nDer du littst Marter, Angst und Spott,\nFür mich am Kreuz auch endlich starbst\nUnd mir deins Vaters Huld erwarbst,\nIch bitt durchs bittre Leiden dein:\nDu wollst mir Sünder gnädig sein.",
+          "pt": "Senhor Jesus Cristo, verdadeiro homem e Deus,\nque sofreste tormento, angústia e escárnio,\ne por mim enfim morreste na cruz,\nconquistando-me o favor de teu Pai,\nrogo-te por teu amargo sofrimento:\nsê misericordioso para comigo, pecador.",
+          "en": "Lord Jesus Christ, true man and God,\nwho suffered torment, anguish and mockery,\nand finally died for me upon the cross,\nand won for me your Father's favour,\nI pray through your bitter suffering:\nbe gracious to me, a sinner."
+        },
+        {
+          "title": "Wenn alles sich zur letzten Zeit entsetzet",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A descrição corporal da morte se transforma em afirmação de confiança na presença de Jesus.",
+          "listen": "Escute a transição da ansiedade à segurança expressa na segunda metade.",
+          "de": "Wenn alles sich zur letzten Zeit entsetzet,\nUnd wenn ein kalter Todesschweiß\nDie schon erstarrten Glieder netzet,\nWenn meine Zunge nichts, als nur durch Seufzer spricht\nUnd dieses Herze bricht:\nGenug, dass da der Glaube weiß,\nDass Jesus bei mir steht,\nDer mit Geduld zu seinem Leiden geht\nUnd diesen schweren Weg auch mich geleitet\nUnd mir die Ruhe zubereitet.",
+          "pt": "Quando tudo se aterrorizar na última hora,\ne um suor frio de morte\numedecer os membros já enrijecidos,\nquando minha língua falar apenas por suspiros\ne este coração se romper:\nbasta que então a fé saiba\nque Jesus está junto de mim,\nele que com paciência caminha ao seu sofrimento,\ntambém me guia por esse caminho difícil\ne me prepara o repouso.",
+          "en": "When all is terrified at the final hour,\nand cold sweat of death\nmoistens limbs already stiffened,\nwhen my tongue speaks only through sighs\nand this heart breaks:\nit is enough that faith then knows\nthat Jesus stands beside me,\nwho patiently goes to his suffering,\nand guides me along this difficult road\nand prepares rest for me."
+        },
+        {
+          "title": "Die Seele ruht in Jesu Händen",
+          "form": "Ária",
+          "voices": "Soprano, duas flautas doces, oboé, cordas e contínuo",
+          "analysis": "A delicada linha do oboé e os sons breves das cordas sugerem repouso e sinos fúnebres, sem converter a morte em desespero.",
+          "listen": "Identifique o pizzicato associado aos sinos.",
+          "de": "Die Seele ruht in Jesu Händen,\nWenn Erde diesen Leib bedeckt.\nAch ruft mich bald, ihr Sterbeglocken,\nIch bin zum Sterben unerschrocken,\nWeil mich mein Jesus wieder weckt.",
+          "pt": "A alma repousa nas mãos de Jesus\nquando a terra cobre este corpo.\nAh, chamai-me logo, sinos da morte,\nnão tenho medo de morrer,\npois meu Jesus me despertará novamente.",
+          "en": "The soul rests in Jesus' hands\nwhen earth covers this body.\nAh, call me soon, you funeral bells,\nI am unafraid of dying,\nfor my Jesus will awaken me again."
+        },
+        {
+          "title": "Wenn einstens die Posaunen schallen",
+          "form": "Recitativo e ária",
+          "voices": "Baixo, trompete, cordas e contínuo",
+          "analysis": "A cena do juízo alterna temor, oração e promessa. O trompete e a escrita instrumental dão relevo ao contraste.",
+          "listen": "Distinga o início dramático da promessa introduzida por Fürwahr.",
+          "de": "Wenn einstens die Posaunen schallen,\nUnd wenn der Bau der Welt\nNebst denen Himmelsfesten\nZerschmettert wird zerfallen,\nSo denke mein, mein Gott, im besten;\nWenn sich dein Knecht einst vors Gerichte stellt,\nDa die Gedanken sich verklagen,\nSo wollest du allein,\nO Jesu, mein Fürsprecher sein\nUnd meiner Seele tröstlich sagen:\nFürwahr, fürwahr, euch sage ich:\nWenn Himmel und Erde im Feuer vergehen,\nSo soll doch ein Gläubiger ewig bestehen.\nEr wird nicht kommen ins Gericht\nUnd den Tod ewig schmecken nicht.\nNur halte dich,\nMein Kind, an mich:\nIch breche mit starker und helfender Hand\nDes Todes gewaltig geschlossenes Band.",
+          "pt": "Quando um dia soarem as trombetas,\ne a estrutura do mundo,\njunto às abóbadas celestes,\nse despedaçar e desmoronar,\nlembra-te de mim com bondade, meu Deus;\nquando teu servo comparecer ao juízo,\nonde os pensamentos se acusam mutuamente,\nque somente tu,\nó Jesus, sejas meu advogado\ne digas à minha alma, para consolá-la:\nEm verdade, em verdade vos digo:\nquando céu e terra perecerem no fogo,\no crente permanecerá eternamente.\nNão entrará em juízo\nnem provará a morte eternamente.\nApega-te apenas,\nmeu filho, a mim:\neu rompo com mão forte e auxiliadora\nos poderosos grilhões da morte.",
+          "en": "When one day the trumpets sound,\nand the structure of the world,\ntogether with the vaults of heaven,\nis shattered and falls apart,\nremember me kindly, my God;\nwhen your servant stands before judgment,\nwhere thoughts accuse one another,\nmay you alone,\nO Jesus, be my advocate\nand say to my soul in consolation:\nTruly, truly, I say to you:\nwhen heaven and earth perish in fire,\na believer shall endure forever.\nHe shall not come into judgment\nnor taste death eternally.\nOnly cling,\nmy child, to me:\nwith a strong and helping hand I break\nthe tightly closed, mighty bonds of death."
+        },
+        {
+          "title": "Ach, Herr, vergib all unsre Schuld",
+          "form": "Coral",
+          "voices": "SATB, flautas doces, oboés, cordas e contínuo",
+          "analysis": "O coral retoma a melodia principal e encerra a obra com oração por perdão, paciência e perseverança.",
+          "listen": "Compare a simplicidade desta harmonização com a abertura.",
+          "de": "Ach, Herr, vergib all unsre Schuld,\nHilf, dass wir warten mit Geduld,\nBis unser Stündlein kömmt herbei,\nAuch unser Glaub stets wacker sei,\nDein'm Wort zu trauen festiglich,\nBis wir einschlafen seliglich.",
+          "pt": "Ah, Senhor, perdoa toda nossa culpa,\najuda-nos a esperar com paciência\naté que chegue nossa hora;\nque nossa fé permaneça vigilante,\nconfiando firmemente em tua palavra,\naté que adormeçamos em bem-aventurança.",
+          "en": "Ah, Lord, forgive all our guilt,\nhelp us to wait with patience\nuntil our hour arrives;\nmay our faith remain ever watchful,\ntrusting firmly in your word,\nuntil we fall asleep in blessedness."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Hans-Christoph Rademann",
+          "description": "Concerto integral e contexto na página oficial; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-127"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e formação",
+          "url": "https://webdocs.cs.ualberta.ca/~wfb/cantatas/127.html"
+        },
+        {
+          "title": "All of Bach — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-127"
+        },
+        {
+          "title": "Bach Cantatas Website — comentário",
+          "url": "https://www.bach-cantatas.com/Guide/BWV127-Guide.htm"
+        },
+        {
+          "title": "Netherlands Bach Society — vídeo integral",
+          "url": "https://www.youtube.com/watch?v=M1A6dq4kK6k"
+        }
+      ]
+    }
+  }
+]

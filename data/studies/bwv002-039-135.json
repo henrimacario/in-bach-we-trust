@@ -1,0 +1,453 @@
+[
+  {
+    "id": 2,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/2.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — gravação",
+        "url": "https://www.youtube.com/watch?v=ttY4ecpJjBw"
+      }
+    ],
+    "video": [
+      "ttY4ecpJjBw",
+      "J. S. Bach-Stiftung"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=ttY4ecpJjBw",
+    "study": {
+      "subtitle": "Ah Deus, olha do céu",
+      "facts": [
+        [
+          "Primeira execução",
+          "18/06/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Martin Luther; paráfrase anônima"
+        ],
+        [
+          "Ocasião",
+          "2º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "A verdade da Palavra e o consolo dos aflitos.",
+      "overview": [
+        "O segundo trabalho do ciclo coral de 1724–25 utiliza o hino de Luther baseado no Salmo 12.",
+        "A abertura em estilo motetístico contrasta com o caráter concertante das árias; a linguagem de controvérsia religiosa pertence ao contexto confessional do século XVIII."
+      ],
+      "highlight": "Identifique o cantus firmus no contralto da abertura e o contraste entre os trombones e o violino solista.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 18/06/1724; 2º domingo após a Trindade."
+        ],
+        [
+          "Bíblia",
+          "Salmo 12; Mateus 23:27; Lucas 14:16–24. A crítica da doutrina não deve ser convertida em hostilidade a grupos atuais."
+        ],
+        [
+          "Forma",
+          "Coro, Recitativo, Ária, Recitativo acompanhado, Ária, Coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "SATB, contralto, tenor, baixo, quatro trombones, dois oboés, violino solo, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Identifique o cantus firmus no contralto da abertura e o contraste entre os trombones e o violino solista."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ach Gott, vom Himmel sieh darein",
+          "form": "Coro",
+          "voices": "SATB, quatro trombones, oboés, cordas e contínuo",
+          "analysis": "O estilo motetístico sustenta a melodia coral no contralto.",
+          "listen": "Siga o cantus firmus entre as vozes.",
+          "de": "Ach Gott, vom Himmel sieh darein\nUnd lass dich's doch erbarmen!\nWie wenig sind der Heilgen dein,\nVerlassen sind wir Armen;\nDein Wort man nicht lässt haben wahr,\nDer Glaub ist auch verloschen gar\nBei allen Menschenkindern.",
+          "pt": "Ah Deus, olha do céu\ne tem misericórdia!\nQuão poucos são teus santos,\nabandonados estamos nós, pobres;\nnão permitem que tua Palavra seja tida por verdadeira,\ne a fé também se apagou inteiramente\nentre todos os filhos dos homens.",
+          "en": "Ah God, look down from heaven\nand have mercy!\nHow few are your holy ones,\nwe poor ones are forsaken;\nyour word is not allowed to stand as true,\nand faith is quite extinguished\namong all the children of humankind."
+        },
+        {
+          "title": "Sie lehren eitel falsche List",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "O texto denuncia a substituição da Escritura por invenções humanas.",
+          "listen": "Observe a imagem dos sepulcros.",
+          "de": "Sie lehren eitel falsche List,\nWas wider Gott und seine Wahrheit ist;\nUnd was der eigen Witz erdenket,\n- O Jammer! der die Kirche schmerzlich kränket -\nDas muss anstatt der Bibel stehn.\nDer eine wählet dies, der andre das,\nDie törichte Vernunft ist ihr Kompass;\nSie gleichen denen Totengräbern\nDie, ob sie zwar von außen schön,\nNur Stank und Moder in sich fassen\nUnd lauter Unflat sehen lassen.",
+          "pt": "Ensinam apenas mentiras e artimanhas,\no que é contrário a Deus e à sua verdade;\ne o que a própria inteligência inventa\n— ó miséria que dolorosamente fere a Igreja —\ndeve ocupar o lugar da Bíblia.\nUm escolhe isto, outro aquilo,\na razão insensata é sua bússola;\nassemelham-se aos sepulcros\nque, embora belos por fora,\ncontêm apenas fedor e podridão\ne deixam ver somente imundície.",
+          "en": "They teach nothing but false deceit,\nwhat is contrary to God and his truth;\nand whatever their own wit devises\n— O misery that painfully wounds the church —\nmust stand in place of the Bible.\nOne chooses this, another that,\nfoolish reason is their compass;\nthey resemble graves\nwhich, though beautiful outside,\ncontain only stench and decay\nand reveal nothing but filth."
+        },
+        {
+          "title": "Tilg, o Gott, die Lehren",
+          "form": "Ária",
+          "voices": "Contralto, violino solo e contínuo",
+          "analysis": "A figuração do violino dá energia à súplica por preservação da Palavra.",
+          "listen": "Escute o caráter incisivo do solo.",
+          "de": "Tilg, o Gott, die Lehren,\nSo dein Wort verkehren!\nWehre doch der Ketzerei\nUnd allen Rottengeistern;\nDenn sie sprechen ohne Scheu:\nTrotz dem, der uns will meistern!",
+          "pt": "Elimina, ó Deus, os ensinamentos\nque deturpam tua Palavra!\nDetém a heresia\ne todos os espíritos facciosos;\npois dizem sem receio:\ndesafiamos aquele que quer dominar-nos!",
+          "en": "Erase, O God, the teachings\nthat distort your word!\nRestrain heresy\nand all divisive spirits;\nfor they say without fear:\ndefiance to whoever would master us!"
+        },
+        {
+          "title": "Die Armen sind verstört",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A palavra de socorro divina emerge da descrição dos aflitos.",
+          "listen": "Observe a mudança em Darum spricht Gott.",
+          "de": "Die Armen sind verstört,\nIhr seufzend Ach, ihr ängstlich Klagen\nBei soviel Kreuz und Not,\nWodurch die Feinde fromme Seelen plagen,\nDringt in das Gnadenohr des Allerhöchsten ein.\nDarum spricht Gott: Ich muss ihr Helfer sein!\nIch hab ihr Flehn erhört,\nDer Hilfe Morgenrot,\nDer reinen Wahrheit heller Sonnenschein\nSoll sie mit neuer Kraft,\nDie Trost und Leben schafft,\nErquicken und erfreun.\nIch will mich ihrer Not erbarmen,\nMein heilsam Wort soll sein die Kraft der Armen.",
+          "pt": "Os pobres estão perturbados,\nseus suspiros, seus lamentos angustiados,\nem meio a tanta cruz e aflição,\ncom que os inimigos atormentam as almas piedosas,\nchegam ao ouvido misericordioso do Altíssimo.\nPor isso Deus diz: devo ser seu auxiliador!\nOuvi sua súplica;\na aurora do socorro,\no claro sol da verdade pura,\nhá de revigorá-los e alegrá-los\ncom nova força,\nque cria consolo e vida.\nCompadecer-me-ei de sua aflição,\nminha Palavra salvadora será a força dos pobres.",
+          "en": "The poor are distressed;\ntheir sighing cries, their anxious laments\namid so much cross and trouble,\nwith which enemies torment devout souls,\npenetrate the gracious ear of the Most High.\nTherefore God says: I must be their helper!\nI have heard their pleading;\nthe dawn of help,\nthe bright sunshine of pure truth,\nshall refresh and gladden them\nwith new strength\nthat creates comfort and life.\nI will have mercy on their distress;\nmy saving word shall be the strength of the poor."
+        },
+        {
+          "title": "Durchs Feuer wird das Silber rein",
+          "form": "Ária",
+          "voices": "Tenor, oboés, cordas e contínuo",
+          "analysis": "A purificação da prata serve de metáfora para a provação.",
+          "listen": "Ouça o contraste entre a figura do fogo e a paciência.",
+          "de": "Durchs Feuer wird das Silber rein,\nDurchs Kreuz das Wort bewährt erfunden.\nDrum soll ein Christ zu allen Stunden\nIm Kreuz und Not geduldig sein.",
+          "pt": "Pelo fogo a prata é purificada,\npela cruz comprova-se a Palavra.\nPor isso o cristão deve a toda hora\nser paciente na cruz e na aflição.",
+          "en": "Through fire silver is purified,\nthrough the cross the word is found proven.\nTherefore a Christian should at all times\nbe patient amid cross and distress."
+        },
+        {
+          "title": "Das wollst du, Gott, bewahren rein",
+          "form": "Coral",
+          "voices": "SATB, trombones, oboés, cordas e contínuo",
+          "analysis": "O hino encerra a súplica pela preservação da Palavra.",
+          "listen": "Compare a melodia com a abertura.",
+          "de": "Das wollst du, Gott, bewahren rein\nFür diesem arg'n Geschlechte;\nUnd lass uns dir befohlen sein,\nDass sichs in uns nicht flechte.\nDer gottlos Hauf sich umher findt,\nWo solche lose Leute sind\nIn deinem Volk erhaben.",
+          "pt": "Queiras tu, Deus, conservá-la pura\ncontra esta geração perversa;\ne deixa-nos entregues aos teus cuidados,\npara que esta geração não se entrelace conosco.\nA multidão ímpia encontra-se por toda parte\nonde tais pessoas sem princípios\nsão exaltadas em teu povo.",
+          "en": "May you, God, preserve it pure\nagainst this wicked generation;\nand let us be entrusted to your care,\nso that it does not become entangled in us.\nThe godless multitude is found everywhere\nwhere such unprincipled people\nare exalted among your people."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência de execução integral; reprodução incorporada não testada.",
+          "url": "https://www.youtube.com/watch?v=ttY4ecpJjBw"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/2.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — gravação",
+          "url": "https://www.youtube.com/watch?v=ttY4ecpJjBw"
+        }
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/39.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Shunske Sato — gravação",
+        "url": "https://www.youtube.com/watch?v=Uie1DZbhleo"
+      }
+    ],
+    "video": [
+      "Uie1DZbhleo",
+      "Netherlands Bach Society — Shunske Sato"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=Uie1DZbhleo",
+    "study": {
+      "subtitle": "Reparte teu pão com o faminto",
+      "facts": [
+        [
+          "Primeira execução",
+          "23/06/1726"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Isaías 58:7–8; Hebreus 13:16; David Denicke"
+        ],
+        [
+          "Ocasião",
+          "1º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "A misericórdia concretizada no cuidado com o próximo.",
+      "overview": [
+        "O texto vincula os dons recebidos à responsabilidade de servir. A cantata de duas partes coloca uma passagem profética na abertura e uma exortação apostólica no centro.",
+        "O contraste entre a grande construção coral e as árias de câmara permite contemplar a passagem da responsabilidade comunitária à ação pessoal."
+      ],
+      "highlight": "Observe as figuras repartidas entre os grupos instrumentais no início e o contraste da ária de soprano com duas flautas doces.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 23/06/1726; 1º domingo após a Trindade."
+        ],
+        [
+          "Bíblia",
+          "Isaías 58:7–8; Lucas 16:19–31; Hebreus 13:16; Mateus 5:7."
+        ],
+        [
+          "Forma",
+          "Coro — parte I, Recitativo, Ária, Ária — parte II, Ária, Recitativo acompanhado, Coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "SATB, soprano, contralto, baixo, duas flautas doces, dois oboés, violino solo, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Observe as figuras repartidas entre os grupos instrumentais no início e o contraste da ária de soprano com duas flautas doces."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Brich dem Hungrigen dein Brot",
+          "form": "Coro — parte I",
+          "voices": "SATB, flautas doces, oboés, cordas e contínuo",
+          "analysis": "Os motivos breves repartidos entre instrumentos dão expressão ao gesto de repartir o pão; o coro desenvolve diferentes seções do texto profético.",
+          "listen": "Perceba as pausas da abertura e a transformação na imagem da aurora.",
+          "de": "Brich dem Hungrigen dein Brot und die, so in Elend sind, führe ins Haus! So du einen nackend siehest, so kleide ihn und entzeuch dich nicht von deinem Fleisch.\nAlsdenn wird dein Licht herfürbrechen wie die Morgenröte, und deine Besserung wird schnell wachsen, und deine Gerechtigkeit wird für dir hergehen, und die Herrlichkeit des Herrn wird dich zu sich nehmen.",
+          "pt": "Reparte teu pão com o faminto e acolhe em casa os que estão na miséria! Quando vires alguém nu, veste-o e não te esquives daquele que é tua própria carne.\nEntão tua luz irromperá como a aurora, tua recuperação avançará depressa, tua justiça irá adiante de ti e a glória do Senhor te acolherá.",
+          "en": "Share your bread with the hungry and bring those in misery into your house! When you see someone naked, clothe them and do not hide from your own flesh.\nThen your light will break forth like the dawn, your healing will grow swiftly, your righteousness will go before you, and the glory of the Lord will take you in."
+        },
+        {
+          "title": "Der reiche Gott wirft seinen Überfluss",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A metáfora do empréstimo e dos juros apresenta os bens como responsabilidade diante de Deus.",
+          "listen": "Observe a conclusão sobre a misericórdia.",
+          "de": "Der reiche Gott wirft seinen Überfluss\nAuf uns, die wir ohn ihn auch nicht den Odem haben.\nSein ist es, was wir sind; er gibt nur den Genuss,\nDoch nicht, dass uns allein\nNur seine Schätze laben.\nSie sind der Probestein,\nWodurch er macht bekannt,\nDass er der Armut auch die Notdurft ausgespendet,\nAls er mit milder Hand,\nWas jener nötig ist, uns reichlich zugewendet.\nWir sollen ihm für sein gelehntes Gut\nDie Zinsen nicht in seine Scheuren bringen;\nBarmherzigkeit, die auf dem Nächsten ruht,\nKann mehr als alle Gab ihm an das Herze dringen.",
+          "pt": "O Deus rico derrama sua abundância\nsobre nós, que sem ele nem sequer temos alento.\nDele é o que somos; concede-nos o usufruto,\nmas não para que somente nós\nsejamos revigorados por seus tesouros.\nEles são a pedra de toque\npela qual manifesta\nque também destinou aos pobres o necessário,\nquando com mão generosa\nnos concedeu abundantemente aquilo de que precisam.\nNão devemos levar aos seus celeiros\nos juros dos bens que nos emprestou;\na misericórdia exercida para com o próximo\npode tocar seu coração mais que toda oferta.",
+          "en": "The rich God pours his abundance\nupon us, who without him have not even breath.\nWhat we are is his; he grants us enjoyment,\nbut not so that we alone\nmay be refreshed by his treasures.\nThey are the touchstone\nthrough which he makes known\nthat he has also allotted necessities to the poor,\nwhen with generous hand\nhe abundantly granted us what they need.\nWe should not bring to his barns\nthe interest on the goods he lent us;\nmercy bestowed upon our neighbour\ncan touch his heart more than every gift."
+        },
+        {
+          "title": "Seinem Schöpfer noch auf Erden",
+          "form": "Ária",
+          "voices": "Contralto, violino solo, oboé e contínuo",
+          "analysis": "O trio instrumental e vocal sustenta a imagem da semeadura do bem.",
+          "listen": "Escute as relações entre violino, oboé e contralto.",
+          "de": "Seinem Schöpfer noch auf Erden\nNur im Schatten ähnlich werden,\nIst im Vorschmack selig sein.\nSein Erbarmen nachzuahmen,\nStreuet hier des Segens Samen,\nDen wir dorten bringen ein.",
+          "pt": "Assemelhar-se ao Criador ainda na terra,\nmesmo que apenas como sombra,\né experimentar antecipadamente a bem-aventurança.\nImitar sua misericórdia\nespalha aqui a semente da bênção,\nque colheremos lá.",
+          "en": "To become like one's Creator while still on earth,\neven only in shadow,\nis to taste blessedness in advance.\nImitating his mercy\nscatters here the seed of blessing\nwhich we shall harvest there."
+        },
+        {
+          "title": "Wohlzutun und mitzuteilen vergesset nicht",
+          "form": "Ária — parte II",
+          "voices": "Baixo e contínuo",
+          "analysis": "A citação de Hebreus ganha destaque por sua formação reduzida.",
+          "listen": "Observe as repetições do imperativo.",
+          "de": "Wohlzutun und mitzuteilen vergesset nicht; denn solche Opfer gefallen Gott wohl.",
+          "pt": "Não vos esqueçais de fazer o bem e repartir, pois tais sacrifícios agradam a Deus.",
+          "en": "Do not forget to do good and to share, for such sacrifices please God."
+        },
+        {
+          "title": "Höchster, was ich habe",
+          "form": "Ária",
+          "voices": "Soprano, duas flautas doces e contínuo",
+          "analysis": "O timbre delicado dos sopros acompanha a confissão de que tudo é recebido.",
+          "listen": "Escute as flautas em uníssono.",
+          "de": "Höchster, was ich habe,\nIst nur deine Gabe.\nWenn vor deinem Angesicht\nIch schon mit dem meinen\nDankbar wollt erscheinen,\nWillt du doch kein Opfer nicht.",
+          "pt": "Altíssimo, o que possuo\né apenas teu dom.\nAinda que diante de tua face\nquisesse apresentar-me agradecido\ncom aquilo que é meu,\ntu não desejas tal sacrifício.",
+          "en": "Most High, what I possess\nis only your gift.\nEven if before your face\nI wished to appear gratefully\nwith what is mine,\nyet you desire no such sacrifice."
+        },
+        {
+          "title": "Wie soll ich dir, o Herr",
+          "form": "Recitativo acompanhado",
+          "voices": "Contralto, cordas e contínuo",
+          "analysis": "A pergunta sobre retribuir a Deus encontra resposta no serviço ao próximo.",
+          "listen": "Observe a enumeração das formas de entrega.",
+          "de": "Wie soll ich dir, o Herr, denn sattsamlich vergelten,\nWas du an Leib und Seel mir hast zugutgetan?\nJa, was ich noch empfang, und solches gar nicht selten,\nWeil ich mich jede Stund noch deiner rühmen kann?\nIch hab nichts als den Geist, dir eigen zu ergeben,\nDem Nächsten die Begierd, dass ich ihm dienstbar werd,\nDer Armut, was du mir gegönnt in diesem Leben,\nUnd, wenn es dir gefällt, den schwachen Leib der Erd.\nIch bringe, was ich kann, Herr, lass es dir behagen,\nDass ich, was du versprichst, auch einst davon mög tragen.",
+          "pt": "Como poderei, Senhor, retribuir-te suficientemente\no bem que fizeste a meu corpo e minha alma?\nE o que ainda recebo, e não raramente,\npois a cada hora ainda posso gloriar-me em ti?\nNada tenho senão o espírito, para entregar-te, pois a ti pertence;\nao próximo, o desejo de servi-lo;\naos pobres, aquilo que me concedeste nesta vida;\ne, se te aprouver, à terra meu corpo frágil.\nTrago o que posso, Senhor, que isso te agrade,\npara que um dia receba também o que prometes.",
+          "en": "How shall I, O Lord, adequately repay you\nfor the good you have done to body and soul?\nIndeed, for what I still receive, and not rarely,\nfor every hour I can still glory in you?\nI have nothing but my spirit, to surrender to you as your own;\nto my neighbour, the desire to serve them;\nto the poor, what you granted me in this life;\nand, if it pleases you, my weak body to the earth.\nI bring what I can, Lord, may it please you,\nso that one day I may also receive what you promise."
+        },
+        {
+          "title": "Selig sind, die aus Erbarmen",
+          "form": "Coral",
+          "voices": "SATB, flautas doces, oboés, cordas e contínuo",
+          "analysis": "A estrofe de Denicke sintetiza a caridade em conselho, oração e ação.",
+          "listen": "Ouça a conclusão comunitária.",
+          "de": "Selig sind, die aus Erbarmen\nSich annehmen fremder Not,\nSind mitleidig mit den Armen,\nBitten treulich für sie Gott.\nDie behülflich sind mit Rat,\nAuch, womöglich, mit der Tat,\nWerden wieder Hülf empfangen\nUnd Barmherzigkeit erlangen.",
+          "pt": "Bem-aventurados os que por misericórdia\nse empenham em aliviar a aflição alheia,\ncompadecem-se dos pobres\ne por eles suplicam fielmente a Deus.\nOs que ajudam com conselho\ne também, quando possível, com ação,\nreceberão auxílio por sua vez\ne alcançarão misericórdia.",
+          "en": "Blessed are those who out of mercy\ncare for another's distress,\nhave compassion for the poor,\nand faithfully pray to God for them.\nThose who help with counsel\nand also, when possible, with deeds,\nshall receive help in return\nand obtain mercy."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Shunske Sato",
+          "description": "Referência de execução integral; reprodução incorporada não testada.",
+          "url": "https://www.youtube.com/watch?v=Uie1DZbhleo"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/39.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Shunske Sato — gravação",
+          "url": "https://www.youtube.com/watch?v=Uie1DZbhleo"
+        }
+      ]
+    }
+  },
+  {
+    "id": 135,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/135.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Shunske Sato — gravação",
+        "url": "https://www.youtube.com/watch?v=z2DiqpeWhtA"
+      }
+    ],
+    "video": [
+      "z2DiqpeWhtA",
+      "Netherlands Bach Society — Shunske Sato"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=z2DiqpeWhtA",
+    "study": {
+      "subtitle": "Ah Senhor, pobre pecador que sou",
+      "facts": [
+        [
+          "Primeira execução",
+          "25/06/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Cyriakus Schneegaß; paráfrase anônima"
+        ],
+        [
+          "Ocasião",
+          "3º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Da súplica penitencial ao consolo.",
+      "overview": [
+        "O hino de 1597 parafraseia o Salmo 6. A obra preserva as estrofes extremas e reelabora as intermediárias.",
+        "A melodia coral no baixo da fantasia inicial e a mudança de caráter da ária final articulam o percurso da aflição à confiança."
+      ],
+      "highlight": "Siga o cantus firmus no baixo e compare as árias de tenor e baixo.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 25/06/1724; 3º domingo após a Trindade."
+        ],
+        [
+          "Bíblia",
+          "Salmo 6; Lucas 15:1–10."
+        ],
+        [
+          "Forma",
+          "Coro, Recitativo, Ária, Recitativo, Ária, Coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "SATB, contralto, tenor, baixo, corneta, trombone, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Siga o cantus firmus no baixo e compare as árias de tenor e baixo."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ach Herr, mich armen Sünder",
+          "form": "Coro",
+          "voices": "SATB, trombone, oboés, cordas e contínuo",
+          "analysis": "O cantus firmus grave sustenta as súplicas das vozes superiores.",
+          "listen": "Identifique a melodia coral no baixo.",
+          "de": "Ach Herr, mich armen Sünder\nStraf nicht in deinem Zorn,\nDein' ernsten Grimm doch linder,\nSonst ist's mit mir verlorn.\nAch Herr, wollst mir vergeben\nMein Sünd und gnädig sein,\nDass ich mag ewig leben,\nEntfliehn der Höllenpein.",
+          "pt": "Ah Senhor, pobre pecador que sou,\nnão me castigues em tua ira,\nabranda teu severo furor,\nsenão estarei perdido.\nAh Senhor, perdoa-me\nmeu pecado e sê misericordioso,\npara que eu possa viver eternamente,\nescapando ao tormento infernal.",
+          "en": "Ah Lord, poor sinner that I am,\ndo not punish me in your wrath,\nsoften your earnest anger,\notherwise I am lost.\nAh Lord, forgive me\nmy sin and be gracious,\nthat I may live eternally,\nescaping hell's torment."
+        },
+        {
+          "title": "Ach heile mich, du Arzt der Seelen",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A linguagem da doença e das lágrimas torna pessoal o salmo penitencial.",
+          "listen": "Observe a pergunta final.",
+          "de": "Ach heile mich, du Arzt der Seelen,\nIch bin sehr krank und schwach;\nMan möchte die Gebeine zählen,\nSo jämmerlich hat mich mein Ungemach,\nMein Kreuz und Leiden zugericht;\nDas Angesicht Ist ganz von Tränen aufgeschwollen,\nDie, schnellen Fluten gleich, von Wangen abwärts rollen.\nDer Seele ist von Schrecken angst und bange;\nAch, du Herr, wie so lange?",
+          "pt": "Ah, cura-me, médico das almas,\nestou muito doente e fraco;\npoder-se-iam contar meus ossos,\ntão miseravelmente me deixaram a adversidade,\nminha cruz e sofrimento;\nmeu rosto está todo inchado de lágrimas,\nque como rápidas correntes rolam pelas faces.\nA alma estremece de angústia e temor;\nah Senhor, até quando?",
+          "en": "Ah, heal me, physician of souls,\nI am very sick and weak;\none could count my bones,\nso wretchedly have adversity,\nmy cross and suffering afflicted me;\nmy face is swollen with tears,\nwhich like swift floods roll down my cheeks.\nThe soul is anxious and fearful with terror;\nah Lord, how long?"
+        },
+        {
+          "title": "Tröste mir, Jesu, mein Gemüte",
+          "form": "Ária",
+          "voices": "Tenor, dois oboés e contínuo",
+          "analysis": "Os oboés acompanham a oração pela restauração da alma.",
+          "listen": "Ouça a súplica repetida Hilf mir.",
+          "de": "Tröste mir, Jesu, mein Gemüte,\nSonst versink ich in den Tod,\nHilf mir, hilf mir durch deine Güte\nAus der großen Seelennot!\nDenn im Tod ist alles stille,\nDa gedenkt man deiner nicht.\nLiebster Jesu, ist's dein Wille,\nSo erfreu mein Angesicht!",
+          "pt": "Consola, Jesus, minha alma,\nsenão afundo na morte;\nsocorre-me, socorre-me por tua bondade,\nda grande aflição da alma!\nPois na morte tudo está silencioso,\nali não se faz memória de ti.\nAmado Jesus, se é tua vontade,\nalegra meu semblante!",
+          "en": "Comfort my soul, Jesus,\notherwise I sink into death;\nhelp me, help me through your goodness\nout of the great distress of my soul!\nFor in death all is silent,\nthere one does not remember you.\nDearest Jesus, if it is your will,\nmake my countenance joyful!"
+        },
+        {
+          "title": "Ich bin von Seufzen müde",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A declamação traduz a fadiga do lamento.",
+          "listen": "Escute as imagens da noite e das lágrimas.",
+          "de": "Ich bin von Seufzen müde,\nMein Geist hat weder Kraft noch Macht,\nWeil ich die ganze Nacht\nOft ohne Seelenruh und Friede\nIn großem Schweiß und Tränen liege.\nIch gräme mich fast tot und bin vor Trauern alt,\nDenn meine Angst ist mannigfalt.",
+          "pt": "Estou cansado de suspirar,\nmeu espírito não tem força nem poder,\npois toda a noite\nmuitas vezes sem repouso da alma nem paz\njazo banhado em suor e lágrimas.\nAflijo-me quase até a morte e envelheço de tristeza,\npois minha angústia é múltipla.",
+          "en": "I am weary of sighing,\nmy spirit has neither strength nor power,\nfor all night long\noften without rest of soul or peace\nI lie in great sweat and tears.\nI grieve almost to death and grow old with sorrow,\nfor my anguish is manifold."
+        },
+        {
+          "title": "Weicht, all ihr Übeltäter",
+          "form": "Ária",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A energia das cordas acompanha a mudança do temor à confiança.",
+          "listen": "Observe a imagem do sol da alegria.",
+          "de": "Weicht, all ihr Übeltäter,\nMein Jesus tröstet mich!\nEr lässt nach Tränen und nach Weinen\nDie Freudensonne wieder scheinen;\nDas Trübsalswetter ändert sich,\nDie Feinde müssen plötzlich fallen\nUnd ihre Pfeile rückwärts prallen.",
+          "pt": "Retirai-vos, todos os malfeitores,\nmeu Jesus me consola!\nDepois das lágrimas e do pranto\nfaz o sol da alegria brilhar novamente;\na tempestade da tribulação se transforma,\nos inimigos devem cair subitamente\ne suas flechas voltar contra eles.",
+          "en": "Depart, all you evildoers,\nmy Jesus comforts me!\nAfter tears and weeping\nhe makes the sun of joy shine again;\nthe storm of tribulation changes,\nthe enemies must suddenly fall\nand their arrows rebound."
+        },
+        {
+          "title": "Ehr sei ins Himmels Throne",
+          "form": "Coral",
+          "voices": "SATB, corneta, oboés, cordas e contínuo",
+          "analysis": "A doxologia converte a súplica em louvor trinitário.",
+          "listen": "Compare a melodia com a fantasia inicial.",
+          "de": "Ehr sei ins Himmels Throne\nMit hohem Ruhm und Preis\nDem Vater und dem Sohne\nUnd auch zu gleicher Weis\nDem Heilgen Geist mit Ehren\nIn alle Ewigkeit,\nDer woll uns all'n bescheren\nDie ewge Seligkeit.",
+          "pt": "Glória seja no trono celestial,\ncom elevado louvor e honra,\nao Pai e ao Filho\ne igualmente\nao Espírito Santo com honra,\npor toda a eternidade;\nque ele conceda a todos nós\na eterna bem-aventurança.",
+          "en": "Glory be on heaven's throne\nwith high praise and honour\nto the Father and the Son\nand likewise\nto the Holy Spirit with honour\nthroughout eternity;\nmay he bestow on us all\neternal blessedness."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Shunske Sato",
+          "description": "Referência de execução integral; reprodução incorporada não testada.",
+          "url": "https://www.youtube.com/watch?v=z2DiqpeWhtA"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/135.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Shunske Sato — gravação",
+          "url": "https://www.youtube.com/watch?v=z2DiqpeWhtA"
+        }
+      ]
+    }
+  }
+]

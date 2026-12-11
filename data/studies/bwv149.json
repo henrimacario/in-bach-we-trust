@@ -1,0 +1,154 @@
+[
+  {
+    "id": 149,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/149.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/werke/bwv-149-man-singet-mit-freuden-vom-sieg/"
+      }
+    ],
+    "study": {
+      "subtitle": "Canta-se com alegria a vitória",
+      "facts": [
+        [
+          "Primeira execução",
+          "29/09/1728 — provável"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Picander; Salmo 118:15–16; Martin Schalling"
+        ],
+        [
+          "Ocasião",
+          "São Miguel e todos os anjos"
+        ]
+      ],
+      "overview_title": "Vitória, gratidão e proteção",
+      "overview": [
+        "O salmo de vitória abre uma cantata que alterna louvor e confiança na proteção divina.",
+        "Bischof registra 29 de setembro de 1728; a Bachipedia trata a estreia nesse ano como provável. A formação das peças solistas contrasta com o conjunto festivo."
+      ],
+      "highlight": "Compare o baixo acompanhado pelo violone, a ária de soprano e o dueto com fagote.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, provavelmente 29 de setembro de 1728."
+        ],
+        [
+          "Bíblia",
+          "Salmo 118:15–16; Apocalipse 12:10–11; Salmo 91:11–12; Lucas 16:22."
+        ],
+        [
+          "Forma",
+          "Sete movimentos; coro, árias e recitativos, dueto e coral final."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, três trompetes, tímpanos, três oboés, fagote, violone, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Observe a mudança de formação entre as peças e a conclusão festiva."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Man singet mit Freuden vom Sieg",
+          "form": "Coro",
+          "voices": "SATB, três trompetes, tímpanos, três oboés, fagote, cordas e contínuo",
+          "analysis": "A proclamação do Salmo 118 é apresentada em formação festiva.",
+          "listen": "Siga a alternância entre ritornelos e entradas corais.",
+          "de": "Man singet mit Freuden vom Sieg in den Hütten der Gerechten: Die Rechte des Herrn behält den Sieg, die Rechte des Herrn ist erhöhet, die Rechte des Herrn behält den Sieg!",
+          "pt": "Canta-se com alegria a vitória nas tendas dos justos: a destra do Senhor conserva a vitória, a destra do Senhor é exaltada, a destra do Senhor conserva a vitória!",
+          "en": "They sing with joy of victory in the tents of the righteous: the right hand of the Lord retains the victory, the right hand of the Lord is exalted, the right hand of the Lord retains the victory!"
+        },
+        {
+          "title": "Kraft und Stärke sei gesungen",
+          "form": "Ária",
+          "voices": "Baixo, violone e contínuo",
+          "analysis": "A textura grave concentra a atenção no louvor ao Cordeiro.",
+          "listen": "Observe o diálogo entre a voz e o baixo instrumental.",
+          "de": "Kraft und Stärke sei gesungen\nGott, dem Lamme, das bezwungen\nUnd den Satanas verjagt,\nDer uns Tag und Nacht verklagt.\nEhr und Sieg ist auf die Frommen\nDurch des Lammes Blut gekommen.",
+          "pt": "Sejam cantados poder e força\na Deus, ao Cordeiro, que venceu\ne expulsou Satanás,\nque nos acusa dia e noite.\nHonra e vitória vieram aos piedosos\npelo sangue do Cordeiro.",
+          "en": "Let power and strength be sung\nto God, to the Lamb who conquered\nand drove away Satan,\nwho accuses us day and night.\nHonour and victory have come to the devout\nthrough the blood of the Lamb."
+        },
+        {
+          "title": "Ich fürchte mich",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A promessa de proteção responde ao temor dos inimigos.",
+          "listen": "Observe a imagem dos anjos ao redor do fiel.",
+          "de": "Ich fürchte mich\nVor tausend Feinden nicht,\nDenn Gottes Engel lagern sich\nUm meine Seiten her;\nWenn alles fällt, wenn alles bricht,\nSo bin ich doch in Ruhe.\nWie wär es möglich zu verzagen?\nGott schickt mir ferner Roß und Wagen\nUnd ganze Herden Engel zu.",
+          "pt": "Não temo\nmil inimigos,\npois os anjos de Deus acampam\na meu redor;\nquando tudo cai, quando tudo se rompe,\nainda assim permaneço em paz.\nComo seria possível desanimar?\nDeus ainda me envia cavalos e carros\ne multidões inteiras de anjos.",
+          "en": "I do not fear\na thousand enemies,\nfor God's angels encamp\naround my sides;\nwhen everything falls, when everything breaks,\nyet I remain at rest.\nHow could it be possible to despair?\nGod sends me further horses and chariots\nand whole hosts of angels."
+        },
+        {
+          "title": "Gottes Engel weichen nie",
+          "form": "Ária",
+          "voices": "Soprano, cordas e contínuo",
+          "analysis": "A presença constante dos anjos é expressa em uma linha vocal de caráter confiante.",
+          "listen": "Acompanhe as mudanças nas frases sobre dormir, andar e permanecer de pé.",
+          "de": "Gottes Engel weichen nie,\nSie sind bei mir allerenden.\nWenn ich schlafe, wachen sie,\nWenn ich gehe,\nWenn ich stehe,\nTragen sie mich auf den Händen.",
+          "pt": "Os anjos de Deus nunca se afastam,\nestão comigo em toda parte.\nQuando durmo, vigiam;\nquando caminho,\nquando permaneço de pé,\ncarregam-me nas mãos.",
+          "en": "God's angels never depart,\nthey are with me everywhere.\nWhen I sleep, they watch;\nwhen I walk,\nwhen I stand,\nthey carry me in their hands."
+        },
+        {
+          "title": "Ich danke dir",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A gratidão conduz à oração pelo arrependimento.",
+          "listen": "Observe a referência à alegria do anjo.",
+          "de": "Ich danke dir,\nMein lieber Gott, dafür;\nDabei verleihe mir,\nDass ich mein sündlich Tun bereue,\nDass sich mein Engel drüber freue,\nDamit er mich an meinem Sterbetage\nIn deinen Schoß zum Himmel trage.",
+          "pt": "Agradeço-te,\nmeu amado Deus, por isso;\nconcede-me também\nque me arrependa de minhas ações pecaminosas,\npara que meu anjo se alegre com isso,\ne no dia de minha morte\nme conduza ao céu, ao teu seio.",
+          "en": "I thank you,\nmy dear God, for this;\ngrant me also\nthat I repent of my sinful deeds,\nthat my angel may rejoice at this,\nand on the day of my death\nmay carry me to heaven, into your bosom."
+        },
+        {
+          "title": "Seid wachsam, ihr heiligen Wächter",
+          "form": "Dueto",
+          "voices": "Contralto, tenor, fagote e contínuo",
+          "analysis": "As duas vozes compartilham a oração dirigida aos guardiões celestes.",
+          "listen": "Distinga a linha obbligata do fagote.",
+          "de": "Seid wachsam, ihr heiligen Wächter,\nDie Nacht ist schier dahin.\nIch sehne mich und ruhe nicht,\nBis ich vor dem Angesicht\nMeines lieben Vaters bin.",
+          "pt": "Estai vigilantes, santos guardiões,\na noite está quase finda.\nAnseio e não descanso\naté estar diante da face\nde meu amado Pai.",
+          "en": "Be watchful, you holy guardians,\nthe night is almost gone.\nI yearn and do not rest\nuntil I am before the countenance\nof my dear Father."
+        },
+        {
+          "title": "Ach Herr, lass dein lieb Engelein",
+          "form": "Coral",
+          "voices": "SATB, trompetes, tímpanos, oboés, cordas, fagote e contínuo",
+          "analysis": "A estrofe de Schalling reúne as imagens do repouso e da ressurreição.",
+          "listen": "Observe a reunião das vozes e a volta dos metais na conclusão.",
+          "de": "Ach Herr, lass dein lieb Engelein\nAm letzten End die Seele mein\nIn Abrahams Schoß tragen,\nDen Leib in seim Schlafkämmerlein\nGar sanft ohn einge Qual und Pein\nRuhn bis am jüngsten Tage!\nAlsdenn vom Tod erwecke mich,\nDass meine Augen sehen dich\nIn aller Freud, o Gottes Sohn,\nMein Heiland und Genadenthron!\nHerr Jesu Christ, erhöre mich, erhöre mich,\nIch will dich preisen ewiglich!",
+          "pt": "Ah, Senhor, permite que teu amado anjinho,\nna hora derradeira, leve minha alma\npara o seio de Abraão,\ne que o corpo, em seu pequeno aposento de sono,\nrepouse suavemente, sem tormento nem dor,\naté o último dia!\nEntão desperta-me da morte,\npara que meus olhos te vejam\nem toda alegria, ó Filho de Deus,\nmeu Salvador e trono da graça!\nSenhor Jesus Cristo, ouve-me, ouve-me,\nquero louvar-te eternamente!",
+          "en": "Ah Lord, let your dear little angel\nat the final end carry my soul\ninto Abraham's bosom,\nand let the body in its little sleeping chamber\nrest very gently without torment or pain\nuntil the last day!\nThen awaken me from death,\nthat my eyes may see you\nin all joy, O Son of God,\nmy Saviour and throne of grace!\nLord Jesus Christ, hear me, hear me,\nI wish to praise you eternally!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de concerto localizada; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-149-man-singet-mit-freuden-vom-sieg/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/149.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/werke/bwv-149-man-singet-mit-freuden-vom-sieg/"
+        }
+      ]
+    }
+  }
+]

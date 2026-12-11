@@ -1,0 +1,286 @@
+[
+  {
+    "id": 46,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/46.html"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/bwv-46-schauet-doch-und-sehet-ob-irgendein-schmerz-sei-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Olhai e vede se há dor semelhante à minha",
+      "facts": [
+        [
+          "Primeira execução",
+          "01/08/1723"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Lamentações 1:12; Johann Matthäus Meyfart (atribuição incerta)"
+        ],
+        [
+          "Ocasião",
+          "10º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Lamento, advertência e misericórdia.",
+      "overview": [
+        "A leitura de Lucas sobre Jerusalém inspira uma cantata em que lamento e juízo dão lugar à imagem de Jesus como protetor.",
+        "O início do primeiro coro foi reelaborado no Qui tollis peccata mundi da Missa em si menor BWV 232. A interpretação cristã barroca da destruição de Jerusalém deve ser distinguida da história da conquista romana e não autoriza atribuir culpa coletiva aos judeus."
+      ],
+      "highlight": "Compare a primeira seção coral com BWV 232; observe o contraste entre a ária de baixo com trompete e a ária de contralto sem contínuo.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 01/08/1723; 10º domingo após a Trindade. O início do primeiro coro foi reelaborado no Qui tollis peccata mundi da Missa em si menor BWV 232. A interpretação cristã barroca da destruição de Jerusalém deve ser distinguida da história da conquista romana e não autoriza atribuir culpa coletiva aos judeus."
+        ],
+        [
+          "Bíblia",
+          "Lamentações 1:12; Lucas 19:41–48; Gênesis 19; Mateus 23:37. O quarto movimento dirige a advertência aos próprios ouvintes, não exclusivamente a Jerusalém."
+        ],
+        [
+          "Forma",
+          "Coro, Recitativo acompanhado, Ária, Recitativo, Ária, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Contralto, tenor, baixo, SATB, tromba ou corno da tirarsi, duas flautas doces, dois oboés da caccia, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a primeira seção coral com BWV 232; observe o contraste entre a ária de baixo com trompete e a ária de contralto sem contínuo."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Schauet doch und sehet",
+          "form": "Coro",
+          "voices": "SATB, flautas doces, tromba ou corno da tirarsi, oboés da caccia, cordas e contínuo",
+          "analysis": "O lamento inicial conduz a uma seção contrapontística mais agitada.",
+          "listen": "Compare a primeira seção com o Qui tollis da Missa em si menor.",
+          "de": "Schauet doch und sehet, ob irgendein Schmerz sei wie mein Schmerz, der mich troffen hat. Denn der Herr hat mich voll Jammers gemacht am Tage seines grimmigen Zorns.",
+          "pt": "Olhai e vede se há alguma dor como minha dor, que me atingiu. Pois o Senhor me encheu de aflição no dia de sua ardente ira.",
+          "en": "Look and see whether there is any sorrow like my sorrow that has struck me. For the Lord has filled me with misery on the day of his fierce wrath."
+        },
+        {
+          "title": "So klage du, zerstörte Gottesstadt",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, duas flautas doces, cordas e contínuo",
+          "analysis": "A declamação representa o lamento da cidade por meio da linguagem confessional da época.",
+          "listen": "Ouça a participação dos instrumentos na passagem das lágrimas às águas do juízo.",
+          "de": "So klage du, zerstörte Gottesstadt,\nDu armer Stein- und Aschenhaufen!\nLass ganze Bäche Tränen laufen,\nWeil dich betroffen hat\nEin unersetzlicher Verlust\nDer allerhöchsten Huld,\nSo du entbehren musst\nDurch deine Schuld.\nDu wurdest wie Gomorra zugerichtet,\nWiewohl nicht gar vernichtet.\nO besser! wärest du in Grund verstört,\nAls dass man Christi Feind jetzt in dir lästern hört.\nDu achtest Jesu Tränen nicht,\nSo achte nun des Eifers Wasserwogen,\nDie du selbst über dich gezogen,\nDa Gott, nach viel Geduld,\nDen Stab zum Urteil bricht.",
+          "pt": "Lamenta, pois, destruída cidade de Deus,\npobre montão de pedras e cinzas!\nDeixa correr rios inteiros de lágrimas,\npois te atingiu\numa perda irreparável\ndo favor do Altíssimo,\ndo qual estás privada\npor tua culpa.\nFoste tratada como Gomorra,\nembora não totalmente destruída.\nOh, melhor seria que estivesses arrasada até os fundamentos\nque ouvir agora em ti o inimigo de Cristo blasfemar.\nNão atendeste às lágrimas de Jesus;\natende agora às ondas do zelo,\nque atraíste sobre ti,\nquando Deus, após muita paciência,\nquebra o bastão para o juízo.",
+          "en": "Lament then, destroyed city of God,\npoor heap of stones and ashes!\nLet whole streams of tears flow,\nfor there has struck you\nan irreparable loss\nof the Most High's favour,\nwhich you must do without\nthrough your guilt.\nYou were treated like Gomorrah,\nalthough not utterly destroyed.\nO better if you had been razed to the ground\nthan now to hear Christ's enemy blaspheme within you.\nYou heed not Jesus' tears;\nheed now the waves of zeal\nwhich you have drawn upon yourself,\nas God, after much patience,\nbreaks the staff for judgment."
+        },
+        {
+          "title": "Dein Wetter zog sich auf von weiten",
+          "form": "Ária",
+          "voices": "Baixo, tromba ou corno da tirarsi, cordas e contínuo",
+          "analysis": "A parte dos metais e as figuras das cordas evocam a tempestade do juízo.",
+          "listen": "Ouça os contrastes rítmicos e a linha do instrumento de metal.",
+          "de": "Dein Wetter zog sich auf von weiten,\nDoch dessen Strahl bricht endlich ein\nUnd muss dir unerträglich sein,\nDa überhäufte Sünden\nDer Rache Blitz entzünden\nUnd dir den Untergang bereiten.",
+          "pt": "Tua tempestade armava-se ao longe,\nmas seu raio enfim irrompe\ne há de ser-te insuportável,\npois pecados acumulados\nacendem o relâmpago da vingança\ne preparam tua ruína.",
+          "en": "Your storm gathered from afar,\nyet its bolt finally breaks in\nand must be unbearable to you,\nsince accumulated sins\nkindle the lightning of vengeance\nand prepare your ruin."
+        },
+        {
+          "title": "Doch bildet euch, o Sünder, ja nicht ein",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A advertência é estendida a todos os ouvintes e corrige a ideia de culpa exclusiva da cidade.",
+          "listen": "Observe a mudança de destinatário.",
+          "de": "Doch bildet euch, o Sünder, ja nicht ein,\nEs sei Jerusalem allein\nVor andern Sünden voll gewesen!\nMan kann bereits von euch dies Urteil lesen:\nWeil ihr euch nicht bessert\nUnd täglich die Sünden vergrößert,\nSo müsset ihr alle so schrecklich umkommen.",
+          "pt": "Mas não imagineis, ó pecadores,\nque somente Jerusalém,\nmais que outros, estivesse cheia de pecados!\nJá se pode ler sobre vós esta sentença:\nporque não vos emendais\ne diariamente aumentais os pecados,\ntodos haveis de perecer tão terrivelmente.",
+          "en": "Yet do not imagine, O sinners,\nthat Jerusalem alone,\nmore than others, was full of sins!\nThis judgment can already be read concerning you:\nbecause you do not amend yourselves\nand daily increase your sins,\nyou all must perish so terribly."
+        },
+        {
+          "title": "Doch Jesus will auch bei der Strafe",
+          "form": "Ária",
+          "voices": "Contralto, duas flautas doces e dois oboés da caccia; sem contínuo",
+          "analysis": "Os quatro sopros formam uma textura delicada que contrasta com a tempestade anterior.",
+          "listen": "Distinga os registros das flautas e dos oboés; observe a ausência de contínuo.",
+          "de": "Doch Jesus will auch bei der Strafe\nDer Frommen Schild und Beistand sein,\nEr sammelt sie als seine Schafe,\nAls seine Küchlein liebreich ein;\nWenn Wetter der Rache die Sünder belohnen,\nHilft er, dass Fromme sicher wohnen.",
+          "pt": "Contudo Jesus quer, mesmo no castigo,\nser escudo e auxílio dos piedosos;\nreúne-os como suas ovelhas,\ncomo seus pintinhos, amorosamente;\nquando as tempestades da vingança retribuem aos pecadores seus atos,\nele ajuda para que os piedosos habitem seguros.",
+          "en": "Yet Jesus wishes, even in punishment,\nto be the shield and support of the devout;\nhe gathers them as his sheep,\nas his little chicks, lovingly;\nwhen storms of vengeance repay sinners,\nhe helps the devout to dwell securely."
+        },
+        {
+          "title": "O großer Gott von Treu",
+          "form": "Coral",
+          "voices": "SATB, flautas doces, tromba ou corno da tirarsi, cordas e contínuo",
+          "analysis": "A oração pede misericórdia com fundamento no sofrimento de Cristo.",
+          "listen": "Perceba a conclusão suplicante em lugar da linguagem de juízo.",
+          "de": "O großer Gott von Treu,\nWeil vor dir niemand gilt\nAls dein Sohn Jesus Christ,\nDer deinen Zorn gestillt,\nSo sieh doch an die Wunden sein,\nSein Marter, Angst und schwere Pein;\nUm seinetwillen schone,\nUns nicht nach Sünden lohne.",
+          "pt": "Ó grande e fiel Deus,\npois diante de ti ninguém prevalece\nsenão teu Filho Jesus Cristo,\nque aplacou tua ira,\ncontempla, pois, suas feridas,\nseu martírio, angústia e grave tormento;\npor amor dele, poupa-nos,\nnão nos retribuas segundo os pecados.",
+          "en": "O great God of faithfulness,\nsince no one avails before you\nexcept your Son Jesus Christ,\nwho has stilled your wrath,\nlook then upon his wounds,\nhis torment, anguish and grievous pain;\nfor his sake spare us,\ndo not repay us according to sins."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de referência; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-46-schauet-doch-und-sehet-ob-irgendein-schmerz-sei-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/46.html"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/bwv-46-schauet-doch-und-sehet-ob-irgendein-schmerz-sei-3/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 168,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/168.html"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/bwv-168-tue-rechnung-donnerwort-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Presta contas! Palavra de trovão",
+      "facts": [
+        [
+          "Primeira execução",
+          "29/07/1725 — provável"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Salomo Franck (1715); Bartholomäus Ringwaldt"
+        ],
+        [
+          "Ocasião",
+          "9º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "A responsabilidade pelos dons recebidos.",
+      "overview": [
+        "A parábola do administrador conduz a uma reflexão sobre a prestação de contas, a redenção e o uso dos bens em favor do próximo.",
+        "O vocabulário de capital, juros, dívidas e quitação organiza a argumentação do libreto."
+      ],
+      "highlight": "Compare a energia da ária inicial com o dueto em textura reduzida; acompanhe a passagem do medo à solidariedade.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 29/07/1725 — provável; 9º domingo após a Trindade. O vocabulário de capital, juros, dívidas e quitação organiza a argumentação do libreto."
+        ],
+        [
+          "Bíblia",
+          "Lucas 16:1–9; Apocalipse 6:16; Colossenses 2:14; Lucas 12:33."
+        ],
+        [
+          "Forma",
+          "Ária, Recitativo acompanhado, Ária, Recitativo, Dueto, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Quatro solistas, SATB, dois oboés d’amore, cordas, fagote e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a energia da ária inicial com o dueto em textura reduzida; acompanhe a passagem do medo à solidariedade."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Tue Rechnung! Donnerwort",
+          "form": "Ária",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A abertura impetuosa torna musical a exigência de prestação de contas.",
+          "listen": "Observe o ritmo pontuado e as rápidas figurações das cordas.",
+          "de": "Tue Rechnung! Donnerwort,\nDas die Felsen selbst zerspaltet,\nWort, wovon mein Blut erkaltet!\nTue Rechnung! Seele, fort!\nAch, du musst Gott wiedergeben\nSeine Güter, Leib und Leben.\nTue Rechnung! Donnerwort!",
+          "pt": "Presta contas! Palavra de trovão,\nque fende as próprias rochas,\npalavra que me gela o sangue!\nPresta contas! Alma, avante!\nAh, tens de restituir a Deus\nseus bens, corpo e vida.\nPresta contas! Palavra de trovão!",
+          "en": "Render account! Word of thunder,\nthat splits the very rocks,\nword that chills my blood!\nRender account! Soul, onward!\nAh, you must return to God\nhis goods, body and life.\nRender account! Word of thunder!"
+        },
+        {
+          "title": "Es ist nur fremdes Gut",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, dois oboés d’amore e contínuo",
+          "analysis": "A metáfora da administração dos bens conduz ao exame da consciência.",
+          "listen": "Observe a passagem da enumeração dos dons ao temor do juízo.",
+          "de": "Es ist nur fremdes Gut,\nWas ich in diesem Leben habe;\nGeist, Leben, Mut und Blut\nUnd Amt und Stand ist meines Gottes Gabe,\nEs ist mir zum Verwalten\nUnd treulich damit hauszuhalten\nVon hohen Händen anvertraut.\nAch! aber ach! mir graut,\nWenn ich in mein Gewissen gehe\nUnd meine Rechnungen so voll Defekte sehe!\nIch habe Tag und Nacht\nDie Güter, die mir Gott verliehen,\nKaltsinnig durchgebracht!\nWie kann ich dir, gerechter Gott, entfliehen?\nIch rufe flehentlich:\nIhr Berge fallt! ihr Hügel decket mich\nVor Gottes Zorngerichte\nUnd vor dem Blitz von seinem Angesichte!",
+          "pt": "Tudo o que possuo nesta vida\nsão bens que não me pertencem;\nespírito, vida, ânimo e sangue,\nofício e condição são dons de meu Deus;\nforam-me confiados por mãos elevadas\npara que os administre\ne deles cuide fielmente.\nAh! Mas, ah! Tenho horror\nquando examino minha consciência\ne vejo minhas contas tão cheias de faltas!\nDia e noite dissipei friamente\nos bens que Deus me concedeu!\nComo posso fugir de ti, Deus justo?\nClamo suplicante:\nmontes, caí! Colinas, cobri-me\ndiante do juízo da ira de Deus\ne do relâmpago de sua face!",
+          "en": "It is only another's property\nthat I possess in this life;\nspirit, life, courage and blood,\noffice and station are gifts from my God;\nit has been entrusted to me by high hands\nto administer\nand to manage faithfully.\nAh! Yet alas! I dread it\nwhen I examine my conscience\nand see my accounts so full of deficiencies!\nDay and night I squandered coldly\nthe goods God granted me!\nHow can I flee from you, righteous God?\nI cry imploringly:\nmountains, fall! Hills, cover me\nbefore God's judgment of wrath\nand the lightning of his countenance!"
+        },
+        {
+          "title": "Kapital und Interessen",
+          "form": "Ária",
+          "voices": "Tenor, dois oboés d’amore e contínuo",
+          "analysis": "A escrita dos sopros acompanha a enumeração das dívidas.",
+          "listen": "Distinga o diálogo entre os dois oboés e o tenor.",
+          "de": "Kapital und Interessen,\nMeine Schulden groß und klein\nMüssen einst verrechnet sein.\nAlles, was ich schuldig blieben,\nIst in Gottes Buch geschrieben\nAls mit Stahl und Demantstein.",
+          "pt": "Capital e juros,\nminhas dívidas grandes e pequenas\num dia terão de ser contabilizadas.\nTudo o que fiquei devendo\nestá escrito no livro de Deus,\ncomo se gravado com aço e diamante.",
+          "en": "Capital and interest,\nmy debts great and small\nmust one day be accounted for.\nEverything I remained owing\nis written in God's book\nas though with steel and diamond."
+        },
+        {
+          "title": "Jedoch, erschrocknes Herz",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A imagem do fiador pago converte a angústia em confiança e responsabilidade social.",
+          "listen": "Observe a virada em Es ist bezahlt e a exortação a ajudar os pobres.",
+          "de": "Jedoch, erschrocknes Herz, leb und verzage nicht!\nTritt freudig vor Gericht!\nUnd überführt dich dein Gewissen,\nDu werdest hier verstummen müssen,\nSo schau den Bürgen an,\nDer alle Schulden abgetan!\nEs ist bezahlt und völlig abgeführt,\nWas du, o Mensch, in Rechnung schuldig blieben;\nDes Lammes Blut, o großes Lieben!\nHat deine Schuld durchstrichen\nUnd dich mit Gott verglichen.\nEs ist bezahlt, du bist quittiert!\nIndessen,\nWeil du weißt,\nDass du Haushalter seist,\nSo sei bemüht und unvergessen,\nDen Mammon klüglich anzuwenden,\nDen Armen wohlzutun,\nSo wirst du, wenn sich Zeit und Leben enden,\nIn Himmelshütten sicher ruhn.",
+          "pt": "Contudo, coração assustado, vive e não desanimes!\nComparece alegremente ao juízo!\nE se tua consciência te acusar,\nde modo que aqui tenhas de emudecer,\ncontempla o fiador\nque quitou todas as dívidas!\nEstá pago e inteiramente liquidado\no que tu, ó homem, ficaste devendo nas contas;\no sangue do Cordeiro, ó grande amor,\nriscou tua dívida\ne te reconciliou com Deus.\nEstá pago, estás quite!\nEntretanto,\nporque sabes\nque és administrador,\ntrata de não esquecer\nde empregar Mamon com prudência,\nfazendo bem aos pobres;\nassim, quando tempo e vida terminarem,\nrepousarás seguro nas moradas celestes.",
+          "en": "Yet, frightened heart, live and do not despair!\nCome joyfully before judgment!\nAnd if your conscience convinces you\nthat here you must fall silent,\nlook upon the guarantor\nwho has discharged all debts!\nIt is paid and fully settled,\nwhat you, O human being, remained owing on account;\nthe Lamb's blood, O great love,\nhas crossed out your debt\nand reconciled you with God.\nIt is paid, you are discharged!\nMeanwhile,\nbecause you know\nthat you are a steward,\nstrive and do not forget\nto use Mammon wisely,\nto do good to the poor;\nthen, when time and life come to an end,\nyou will rest securely in heavenly dwellings."
+        },
+        {
+          "title": "Herz, zerreiß des Mammons Kette",
+          "form": "Dueto",
+          "voices": "Soprano, contralto e contínuo",
+          "analysis": "As duas vozes compartilham a exortação a romper o domínio da riqueza.",
+          "listen": "Ouça as imitações sobre a base do contínuo.",
+          "de": "Herz, zerreiß des Mammons Kette,\nHände, streuet Gutes aus!\nMachet sanft mein Sterbebette,\nBauet mir ein festes Haus,\nDas im Himmel ewig bleibet,\nWenn der Erde Gut zerstäubet.",
+          "pt": "Coração, rompe a cadeia de Mamon,\nmãos, semeai o bem!\nTornai suave meu leito de morte,\nedificai para mim uma casa firme,\nque no céu permanece eternamente,\nquando os bens da terra se desfazem em pó.",
+          "en": "Heart, tear apart Mammon's chain,\nhands, scatter goodness abroad!\nMake my deathbed gentle,\nbuild me a firm house\nthat remains forever in heaven\nwhen earthly goods crumble to dust."
+        },
+        {
+          "title": "Stärk mich mit deinem Freudengeist",
+          "form": "Coral",
+          "voices": "SATB, oboés d’amore, cordas e contínuo",
+          "analysis": "A estrofe de Ringwaldt conclui a obra em súplica pela fé.",
+          "listen": "Observe a passagem do vocabulário contábil à oração.",
+          "de": "Stärk mich mit deinem Freudengeist,\nHeil mich mit deinen Wunden,\nWasch mich mit deinem Todesschweiß\nIn meiner letzten Stunden;\nUnd nimm mich einst, wenn dirs gefällt,\nIn wahrem Glauben von der Welt\nZu deinen Auserwählten.",
+          "pt": "Fortalece-me com teu Espírito de alegria,\ncura-me com tuas feridas,\nlava-me com o suor de tua agonia\nem minha última hora;\ne um dia, quando te aprouver,\nretira-me do mundo na verdadeira fé,\npara junto de teus escolhidos.",
+          "en": "Strengthen me with your spirit of joy,\nheal me with your wounds,\nwash me with your deathly sweat\nin my final hour;\nand one day, when it pleases you,\ntake me from the world in true faith\nto your chosen ones."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de referência; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-168-tue-rechnung-donnerwort-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/168.html"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/bwv-168-tue-rechnung-donnerwort-3/"
+        }
+      ]
+    }
+  }
+]

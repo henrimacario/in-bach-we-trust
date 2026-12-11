@@ -1,0 +1,168 @@
+[
+  {
+    "id": 204,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/204.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-204-ich-bin-in-mir-verguegt-2/"
+      }
+    ],
+    "study": {
+      "subtitle": "Estou contente em mim mesmo",
+      "facts": [
+        [
+          "Datação",
+          "1726–1727, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "8"
+        ],
+        [
+          "Libreto",
+          "Christian Friedrich Hunold, com adaptações e complementos de autoria incerta"
+        ],
+        [
+          "Ocasião",
+          "Desconhecida; cantata profana de conteúdo moral"
+        ]
+      ],
+      "overview_title": "A verdadeira riqueza do contentamento",
+      "overview": [
+        "A cantata alterna quatro recitativos e quatro árias para soprano, refletindo sobre a instabilidade da fortuna e a satisfação interior. A poesia moral contém imagens cristãs, embora a obra não esteja vinculada a uma ocasião litúrgica conhecida.",
+        "O contraste entre a riqueza instrumental e o elogio da simplicidade permite abordar a relação entre música, retórica e virtude."
+      ],
+      "highlight": "Compare os acompanhamentos das quatro árias: dois oboés, violino, flauta e conjunto completo.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 1726–1727; ocasião e destinatário desconhecidos."
+        ],
+        [
+          "Texto",
+          "Poemas de Hunold publicados em 1713 e complementos. Traduções próprias da leitura histórica de Bischof."
+        ],
+        [
+          "Forma",
+          "Quatro pares de recitativo e ária."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, flauta transversal, dois oboés, violino solo, cordas e contínuo."
+        ],
+        [
+          "Contexto",
+          "Poesia moral barroca sobre a satisfação interior, com referências ao Éden e à providência."
+        ],
+        [
+          "Escuta",
+          "Observe a progressão tímbrica entre as árias e o contraste com os longos recitativos."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ich bin in mir vergnügt,",
+          "form": "Recitativo",
+          "voices": "Soprano; Contínuo",
+          "analysis": "A voz estabelece a distinção entre riqueza exterior e satisfação interior, em versos de tom sentencioso.",
+          "listen": "Observe as antíteses entre trabalho, fortuna e domínio dos desejos.",
+          "de": "Ich bin in mir vergnügt,\nEin andrer mache Grillen,\nEr wird doch nicht damit\nDen Sack noch Magen füllen.\nBin ich nicht reich und groß,\nNur klein von Herrlichkeit,\nMacht doch Zufriedensein\nIn mir erwünschte Zeit.\nIch rühme nichts von mir:\nEin Narr rührt seine Schellen;\nIch bleibe still vor mich:\nVerzagte Hunde bellen.\nIch warte meines Tuns\nUnd lass auf Rosen gehn,\nDie müßig und darbei\nIn großem Glücke stehn.\nWas meine Wollust ist,\nIst, meine Lust zu zwingen;\nIch fürchte keine Not,\nFrag nichts nach eitlen Dingen.\nDer gehet nach dem Fall\nIn Eden wieder ein\nUnd kann in allem Glück\nAuch irdisch selig sein.",
+          "pt": "Estou contente em mim mesmo,\nque outro se entregue a preocupações,\npois com elas não encherá\nnem a bolsa nem o estômago.\nSe não sou rico e importante,\nse pouca glória possuo,\no contentamento ainda assim\nfaz nascer em mim o tempo desejado.\nNão me vanglorio:\num tolo agita seus guizos;\npermaneço quieto, recolhido em mim:\ncães medrosos ladram.\nCuido de minha tarefa\ne deixo caminhar sobre rosas\naqueles que, ociosos,\ngozam de grande fortuna.\nMeu prazer consiste\nem dominar meus desejos;\nnão temo a necessidade,\nnão me importo com coisas vãs.\nQuem assim procede retorna,\ndepois da queda, ao Éden,\ne pode, em toda felicidade,\nser bem-aventurado também na terra.",
+          "en": "I am content within myself;\nlet another indulge in worries,\nfor with them he will fill\nneither purse nor stomach.\nThough I am not rich or great,\nand possess but little splendour,\ncontentment nevertheless\nbrings the desired time within me.\nI boast of nothing in myself:\na fool shakes his bells;\nI remain quietly by myself:\ntimid dogs bark.\nI attend to my task\nand let those walk on roses\nwho live in idleness\nand enjoy great fortune.\nMy delight consists\nin mastering my desires;\nI fear no hardship,\ncare nothing for vain things.\nSuch a person returns after the fall\nto Eden again\nand in every happiness\ncan be blessed even on earth."
+        },
+        {
+          "title": "Ruhig und in sich zufrieden",
+          "form": "Ária",
+          "voices": "Soprano; Dois oboés e contínuo",
+          "analysis": "Os oboés dão expressão camerística à tese central: o contentamento vale mais que a posse.",
+          "listen": "Escute a relação imitativa dos oboés com a voz.",
+          "de": "Ruhig und in sich zufrieden\nIst der größte Schatz der Welt.\nNichts genießet, der genießet,\nWas der Erden Kreis umschließet,\nDer ein armes Herz behält.",
+          "pt": "Estar tranquilo e satisfeito consigo\né o maior tesouro do mundo.\nNada desfruta, ainda que desfrute\nde tudo quanto a terra encerra,\nquem conserva um coração pobre.",
+          "en": "To be calm and content within\nis the greatest treasure in the world.\nOne enjoys nothing, though one enjoys\nall that the earth encompasses,\nif one retains an impoverished heart."
+        },
+        {
+          "title": "Ihr Seelen, die ihr außer euch",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano; Cordas e contínuo",
+          "analysis": "A crítica ao desejo ilimitado utiliza a metáfora do comerciante e de sua insegurança. As cordas distinguem este recitativo dos demais.",
+          "listen": "Observe a intensificação na comparação com a falência.",
+          "de": "Ihr Seelen, die ihr außer euch\nStets in der Irre lauft\nUnd vor ein Gut, das schattenreich,\nDen Reichtum des Gemüts verkauft;\nDie der Begierden Macht gefangen hält:\nDurchsuchet nur die ganze Welt!\nIhr suchet, was ihr nicht könnt kriegen,\nUnd kriegt ihr's, kann's euch nicht vergnügen;\nVergnügt es, wird es euch betrügen\nUnd muss zuletzt wie Staub zerfliegen.\nWer seinen Schatz bei andern hat,\nIst einem Kaufmann gleich,\nAus andrer Glücke reich.\nBei dem hat Reichtum wenig statt:\nDer, wenn er nicht oft Bankerott erlebt,\nDoch solchen zu erleben in steten Sorgen schwebt.\nGeld, Wollust, Ehr\nSind nicht sehr\nIn dem Besitztum zu betrachten,\nAls tugendhaft sie zu verachten,\nIst unvergleichlich mehr.",
+          "pt": "Ó almas que fora de vós\nsempre andais errantes\ne por um bem fugaz como sombra\nvendeis a riqueza do espírito;\nvós que o poder dos desejos mantém cativas:\npercorrei o mundo inteiro!\nBuscais o que não podeis obter,\ne se o obtiverdes, não vos satisfará;\nse vos satisfizer, vos enganará\ne por fim se dispersará como pó.\nQuem tem seu tesouro em outros\nassemelha-se a um comerciante,\nrico pela fortuna alheia.\nNele a riqueza tem pouca estabilidade:\nse não sofre frequentes falências,\nvive sempre preocupado em sofrê-las.\nDinheiro, prazer e honra\nnão merecem tanta consideração\nenquanto posses;\ndesprezá-los virtuosamente\nvale incomparavelmente mais.",
+          "en": "You souls who outside yourselves\ncontinually wander astray\nand for a shadowy good\nsell the wealth of the mind;\nyou whom the power of desires holds captive:\nsearch the whole world!\nYou seek what you cannot obtain,\nand if you obtain it, it cannot satisfy you;\nif it satisfies you, it will deceive you\nand must finally scatter like dust.\nWhoever has his treasure in others\nis like a merchant,\nrich through others' fortune.\nWith him wealth has little stability:\nif he does not often experience bankruptcy,\nhe lives in constant fear of experiencing it.\nMoney, pleasure and honour\nare not so greatly to be valued\nin their possession;\nto disdain them virtuously\nis incomparably more."
+        },
+        {
+          "title": "Die Schätzbarkeit der weiten Erden",
+          "form": "Ária",
+          "voices": "Soprano; Violino solo e contínuo",
+          "analysis": "A parte concertante do violino contrasta com o ideal de serenidade, dando movimento à meditação sobre a riqueza na pobreza.",
+          "listen": "Siga a linha do violino em relação à soprano.",
+          "de": "Die Schätzbarkeit der weiten Erden\nLass meine Seele ruhig sein.\nBei dem kehrt stets der Himmel ein,\nDer in der Armut reich kann werden.",
+          "pt": "Que os bens preciosos da vasta terra\ndeixem minha alma em repouso.\nO céu sempre visita aquele\nque pode tornar-se rico na pobreza.",
+          "en": "Let the precious things of the wide earth\nleave my soul at peace.\nHeaven always visits the one\nwho can become rich in poverty."
+        },
+        {
+          "title": "Schwer ist es zwar, viel Eitles zu besitzen",
+          "form": "Recitativo",
+          "voices": "Soprano; Contínuo",
+          "analysis": "A metáfora da concha e da pérola desloca a busca do tesouro para a interioridade iluminada por Deus.",
+          "listen": "Observe a passagem da crítica ao desejo para a imagem da pérola.",
+          "de": "Schwer ist es zwar, viel Eitles zu besitzen\nUnd nicht aus Liebe drauf, die strafbar, zu erhitzen;\nDoch schwerer ist es noch,\nDass nicht Verdruss und Sorgen Zentnern gleicht,\nEh ein Vergnügen, welches leicht\nIst zu erlangen,\nUnd hört es auf,\nSo wie der Welt und ihrer Schönheit Lauf,\nSo folgen Zentner Grillen drauf.\nIn sich gegangen,\nIn sich gesucht,\nUnd sonder des Gewissens Brand\nGen Himmel sein Gesicht gewandt,\nDa ist mein ganz Vergnügen,\nDer Himmel wird es fügen.\nDie Muscheln öffnen sich, wenn Strahlen darauf schießen,\nUnd zeigen dann in sich die Perlenfrucht:\nSo suche nur dein Herz dem Himmel aufzuschließen,\nSo wirst du durch sein göttlich Licht\nEin Kleinod auch empfangen,\nDas aller Erden Schätze nicht\nVermögen zu erlangen.",
+          "pt": "É difícil, certamente, possuir muitas vaidades\nsem arder por elas em amor censurável;\nmas mais difícil ainda\né evitar que desgostos e preocupações pesem quintais,\nantes de alcançar um prazer\nque é fácil de obter;\ne quando ele termina,\ncomo tudo no mundo e sua beleza,\nseguem-se quintais de inquietação.\nVoltar-se para dentro,\nbuscar dentro de si,\ne sem o ardor da consciência culpada\nvoltar o rosto para o céu:\nnisso está todo meu prazer,\no céu o concederá.\nAs conchas abrem-se quando raios incidem sobre elas\ne então revelam em si o fruto da pérola;\nprocura, pois, abrir teu coração ao céu,\ne por sua luz divina\nreceberás também uma joia\nque todos os tesouros da terra\nnão conseguem alcançar.",
+          "en": "It is indeed difficult to possess much vanity\nwithout becoming inflamed with blameworthy love for it;\nyet it is harder still\nto keep vexation and cares from weighing hundredweights\nbefore obtaining a pleasure\nwhich is easy to attain;\nand when it ceases,\nas the world and its beauty pass,\nhundredweights of worries follow.\nTo go within oneself,\nto search within oneself,\nand without the burning of a guilty conscience\nturn one's face to heaven:\nthere lies all my delight,\nheaven will bring it about.\nShells open when rays strike them\nand then reveal within themselves the fruit of the pearl;\ntherefore seek to open your heart to heaven,\nand through its divine light\nyou too will receive a jewel\nwhich all the treasures of the earth\nare unable to obtain."
+        },
+        {
+          "title": "Meine Seele sei vergnügt,",
+          "form": "Ária",
+          "voices": "Soprano; Flauta transversal e contínuo",
+          "analysis": "A flauta obbligato dá leveza à reflexão sobre o mar do mundo e as pérolas do contentamento.",
+          "listen": "Acompanhe o diálogo da flauta com a voz.",
+          "de": "Meine Seele sei vergnügt,\nWie es Gott auch immer fügt.\nDieses Weltmeer zu ergründen,\nIst Gefahr und Eitelkeit,\nIn sich selber muss man finden\nPerlen der Zufriedenheit.",
+          "pt": "Que minha alma esteja contente,\nseja como Deus dispuser.\nSondar este mar do mundo\né perigo e vaidade;\ndentro de si mesmo é preciso encontrar\nas pérolas do contentamento.",
+          "en": "Let my soul be content,\nhowever God disposes things.\nTo fathom this ocean of the world\nis danger and vanity;\nwithin oneself one must find\nthe pearls of contentment."
+        },
+        {
+          "title": "Ein edler Mensch ist Perlenmuscheln gleich,",
+          "form": "Recitativo",
+          "voices": "Soprano; Contínuo",
+          "analysis": "Uma sequência de estrofes contrapõe o refúgio divino à fragilidade da posição social, do dinheiro e das amizades interesseiras.",
+          "listen": "Observe o encadeamento das máximas até a reflexão sobre a transitoriedade.",
+          "de": "Ein edler Mensch ist Perlenmuscheln gleich,\nIn sich am meisten reich,\nDer nichts fragt nach hohem Stande\nUnd der Welt Ehr mannigfalt;\nHab ich gleich kein Gut im Lande,\nIst doch Gott mein Aufenthalt.\nWas hilft's doch, viel Güter suchen\nUnd den teuren Kot, das Geld;\nWas ist's, auf sein' Reichtum pochen:\nBleibt doch alles in der Welt!\nWer will hoch in Lüfte fliehen?\nMein Sinn strebet nicht dahin;\nIch will nauf im Himmel ziehen,\nDas ist mein Teil und Gewinn.\nNichtes ist, auf Freunde bauen,\nIhrer viel gehn auf ein Lot.\nEh wollt ich den Winden trauen\nAls auf Freunde in der Not.\nSollte ich in Wollust leben\nNur zum Dienst der Eitelkeit,\nMüßt ich stets in Ängsten schweben\nUnd mir machen selbsten Leid.\nAlles Zeitliche verdirbet,\nDer Anfang das Ende zeigt;\nEines lebt, das andre stirbet,\nBald den Untergang erreicht.",
+          "pt": "Uma pessoa nobre assemelha-se às conchas de pérolas,\nmais rica dentro de si,\nque não procura posição elevada\nnem as muitas honras do mundo;\nainda que eu não possua bens na terra,\nDeus é meu refúgio.\nDe que serve buscar muitos bens\ne a preciosa lama, o dinheiro?\nDe que serve vangloriar-se da riqueza?\nTudo permanece no mundo!\nQuem deseja voar alto pelos ares?\nMeu pensamento não aspira a isso;\nquero subir ao céu,\nessa é minha parte e meu ganho.\nDe nada vale apoiar-se em amigos,\nmuitos deles não valem quase nada.\nAntes confiaria nos ventos\nque em amigos na necessidade.\nSe eu vivesse no prazer\napenas a serviço da vaidade,\nestaria sempre suspenso em angústias\ne causaria a mim mesmo sofrimento.\nTudo que é temporal perece,\no começo anuncia o fim;\num vive, outro morre,\nlogo alcança a ruína.",
+          "en": "A noble person resembles pearl oysters,\nrichest within himself,\nwho cares nothing for high station\nor the many honours of the world;\nthough I possess no property in the land,\nGod is nevertheless my refuge.\nWhat good is seeking many possessions\nand the precious mire, money?\nWhat good is boasting of one's wealth?\nEverything remains in the world!\nWho wishes to soar high into the air?\nMy mind does not aspire to that;\nI wish to ascend into heaven,\nthat is my portion and gain.\nIt is nothing to rely upon friends,\nmany of them weigh but a little.\nI would sooner trust the winds\nthan friends in distress.\nWere I to live in pleasure\nonly in the service of vanity,\nI would constantly hover in anxiety\nand cause myself suffering.\nAll temporal things perish,\nthe beginning points to the end;\none lives, another dies,\nsoon reaching destruction."
+        },
+        {
+          "title": "Himmlische Vergnügsamkeit,",
+          "form": "Ária",
+          "voices": "Soprano; Flauta transversal, dois oboés, cordas e contínuo",
+          "analysis": "O retorno de todo o conjunto sustenta a celebração do contentamento como verdadeira riqueza. O texto apresenta a virtude em duas invocações.",
+          "listen": "Compare a sonoridade integral com as árias de acompanhamento reduzido.",
+          "de": "Himmlische Vergnügsamkeit,\nWelches Herz sich dir ergibet,\nLebet allzeit unbetrübet\nUnd genießt der güldnen Zeit,\nHimmlische Vergnügsamkeit.\nGöttliche Vergnügsamkeit,\nDu, du machst die Armen reich\nUnd dieselben Fürsten gleich,\nMeine Brust bleibt dir geweiht.\nGöttliche Vergnügsamkeit.",
+          "pt": "Contentamento celestial,\no coração que a ti se entrega\nvive sempre sem tristeza\ne desfruta do tempo dourado,\ncontentamento celestial.\nContentamento divino,\ntu, tu tornas ricos os pobres\ne os igualas aos príncipes,\nmeu coração permanece consagrado a ti.\nContentamento divino.",
+          "en": "Heavenly contentment,\nthe heart that yields itself to you\nlives always untroubled\nand enjoys the golden time,\nheavenly contentment.\nDivine contentment,\nyou, you make the poor rich\nand equal them to princes,\nmy heart remains devoted to you.\nDivine contentment."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Vídeo de concerto integral oficial; reprodução incorporada não testada.",
+          "url": "https://www.youtube.com/watch?v=ib6S_95S2q4"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/204.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-204-ich-bin-in-mir-verguegt-2/"
+        }
+      ]
+    }
+  }
+]

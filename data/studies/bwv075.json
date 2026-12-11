@@ -1,0 +1,224 @@
+[
+  {
+    "id": 75,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/75.html"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/werke/bwv-75-die-elenden-sollen-essen/"
+      }
+    ],
+    "study": {
+      "subtitle": "Os aflitos comerão · Leipzig, 1723",
+      "facts": [
+        [
+          "Primeira execução",
+          "30/05/1723"
+        ],
+        [
+          "Movimentos",
+          "14 (7 + 7)"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Salmo 22:27 (numeração alemã); Samuel Rodigast"
+        ],
+        [
+          "Ocasião",
+          "1º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "A riqueza espiritual diante da pobreza e da abundância.",
+      "overview": [
+        "Primeira cantata apresentada por Bach no exercício de seu novo cargo em Leipzig. A primeira parte confronta a riqueza passageira com a confiança em Cristo; a segunda reflete sobre a pobreza espiritual e a graça.",
+        "O mesmo hino de Rodigast encerra ambas as partes, e sua melodia reaparece na sinfonia instrumental que abre a segunda."
+      ],
+      "highlight": "Reconheça a melodia do coral nos movimentos 7, 8 e 14; compare os dois coros com a abertura de caráter solene.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 30 de maio de 1723, no início do período como Thomaskantor. A divisão em duas partes corresponde à organização do culto em torno da pregação."
+        ],
+        [
+          "Bíblia",
+          "Salmo 22:26 na numeração de muitas Bíblias portuguesas; Lucas 16:19–31 (o rico e Lázaro); 1 Timóteo 6:17–19. A pobreza não é apresentada como obrigação de aceitar injustiças, mas como contraste entre bens terrenos e esperança espiritual."
+        ],
+        [
+          "Forma",
+          "Parte I: coro, recitativo, ária, recitativo, ária, recitativo e coral elaborado. Parte II: sinfonia, recitativo, ária, recitativo, ária, recitativo e coral elaborado. Traduções próprias."
+        ],
+        [
+          "Instrumentação",
+          "SATB, quatro solistas, trompete, dois oboés, oboé d’amore, fagote, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "A abertura emprega o caráter de abertura francesa; a sinfonia apresenta a melodia do hino no trompete. As duas conclusões compartilham música e usam estrofes diferentes."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Die Elenden sollen essen",
+          "form": "Coro — parte I",
+          "voices": "SATB, dois oboés, cordas, fagote e contínuo",
+          "analysis": "A solenidade da abertura valoriza a promessa dirigida aos necessitados; a escrita vocal passa da declamação ao contraponto.",
+          "listen": "Compare o ritmo pontuado com o trecho de entradas imitativas.",
+          "de": "Die Elenden sollen essen, dass sie satt werden, und die nach dem Herrn fragen, werden ihn preisen. Euer Herz soll ewiglich leben.",
+          "pt": "Os aflitos comerão até se fartarem, e os que buscam o Senhor o louvarão. Vosso coração viverá eternamente.",
+          "en": "The afflicted shall eat until they are satisfied, and those who seek the Lord shall praise him. Your heart shall live forever."
+        },
+        {
+          "title": "Was hilft des Purpurs Majestät",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "As perguntas contrastam a aparência da riqueza com sua transitoriedade.",
+          "listen": "Observe a sequência de perguntas.",
+          "de": "Was hilft des Purpurs Majestät,\nDa sie vergeht?\nWas hilft der größte Überfluss,\nWeil alles, so wir sehen,\nVerschwinden muss?\nWas hilft der Kitzel eitler Sinnen,\nDenn unser Leib muss selbst von hinnen?\nAch, wie geschwind ist es geschehen,\nDass Reichtum, Wollust, Pracht\nDen Geist zur Hölle macht!",
+          "pt": "De que serve a majestade da púrpura,\nse ela passa?\nDe que serve a maior abundância,\npois tudo o que vemos\ndeve desaparecer?\nDe que serve o estímulo dos sentidos vãos,\npois nosso próprio corpo deve partir daqui?\nAh, quão depressa acontece\nque riqueza, prazer e esplendor\nfaçam do espírito um inferno!",
+          "en": "What use is the majesty of purple,\nsince it passes away?\nWhat use is the greatest abundance,\nsince everything we see\nmust vanish?\nWhat use is the titillation of vain senses,\nwhen our very body must depart?\nAh, how quickly it happens\nthat wealth, pleasure and splendour\nmake the spirit a hell!"
+        },
+        {
+          "title": "Mein Jesus soll mein alles sein",
+          "form": "Ária",
+          "voices": "Tenor, oboé, cordas e contínuo",
+          "analysis": "O texto substitui os símbolos de luxo pela presença de Cristo.",
+          "listen": "Escute a pulsação dançante e o motivo inicial.",
+          "de": "Mein Jesus soll mein alles sein!\nMein Purpur ist sein teures Blut,\nEr selbst mein allerhöchstes Gut,\nUnd seines Geistes Liebesglut\nMein allersüß'ster Freudenwein.",
+          "pt": "Meu Jesus há de ser meu tudo!\nMinha púrpura é seu precioso sangue,\nele próprio meu bem supremo,\ne o ardor amoroso de seu Espírito,\nmeu dulcíssimo vinho de alegria.",
+          "en": "My Jesus shall be my all!\nMy purple is his precious blood,\nhe himself my highest good,\nand the loving fervour of his Spirit\nmy sweetest wine of joy."
+        },
+        {
+          "title": "Gott stürzet und erhöhet",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A inversão entre condição presente e futura remete à parábola de Lázaro.",
+          "listen": "Observe o contraste das últimas frases.",
+          "de": "Gott stürzet und erhöhet\nIn Zeit und Ewigkeit.\nWer in der Welt den Himmel sucht,\nWird dort verflucht.\nWer aber hier die Hölle überstehet,\nWird dort erfreut.",
+          "pt": "Deus abate e exalta\nno tempo e na eternidade.\nQuem procura no mundo o céu\nserá lá amaldiçoado.\nMas quem aqui atravessa o inferno\nlá encontrará alegria.",
+          "en": "God casts down and raises up\nin time and eternity.\nWhoever seeks heaven in the world\nwill be cursed there.\nBut whoever endures hell here\nwill rejoice there."
+        },
+        {
+          "title": "Ich nehme mein Leiden mit Freuden auf mich",
+          "form": "Ária",
+          "voices": "Soprano, oboé d’amore e contínuo",
+          "analysis": "A textura reduzida exprime a esperança em meio ao sofrimento.",
+          "listen": "Siga o diálogo entre o oboé d’amore e a voz.",
+          "de": "Ich nehme mein Leiden mit Freuden auf mich.\nWer Lazarus' Plagen\nGeduldig ertragen,\nDen nehmen die Engel zu sich.",
+          "pt": "Assumo meu sofrimento com alegria.\nQuem suportou pacientemente\nas aflições de Lázaro,\na esse os anjos acolhem junto de si.",
+          "en": "I take my suffering upon myself with joy.\nWhoever has patiently endured\nLazarus's afflictions,\nthe angels receive to themselves."
+        },
+        {
+          "title": "Indes schenkt Gott ein gut Gewissen",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A boa consciência é apresentada como riqueza independente dos bens materiais.",
+          "listen": "Escute a antecipação textual do coral.",
+          "de": "Indes schenkt Gott ein gut Gewissen,\nDabei ein Christe kann\nEin kleines Gut mit großer Lust genießen.\nJa, führt er auch durch lange Not\nZum Tod,\nSo ist es doch am Ende wohlgetan.",
+          "pt": "Entretanto Deus concede boa consciência,\ncom a qual o cristão pode\ndesfrutar um pequeno bem com grande alegria.\nSim, ainda que o conduza por longa aflição\naté a morte,\nao fim tudo terá sido bem-feito.",
+          "en": "Meanwhile God grants a good conscience,\nwith which a Christian can\nenjoy a small possession with great delight.\nIndeed, though he leads him through long distress\nto death,\nin the end it is well done."
+        },
+        {
+          "title": "Was Gott tut, das ist wohlgetan",
+          "form": "Coral elaborado",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A estrofe de Rodigast conclui a primeira parte, envolvida pelo movimento instrumental.",
+          "listen": "Reconheça a melodia que retornará na sinfonia.",
+          "de": "Was Gott tut, das ist wohlgetan;\nMuss ich den Kelch gleich schmecken,\nDer bitter ist nach meinem Wahn,\nLass ich mich doch nicht schrecken,\nWeil doch zuletzt\nIch werd ergötzt\nMit süßem Trost im Herzen;\nDa weichen alle Schmerzen.",
+          "pt": "O que Deus faz é bem-feito;\nainda que eu tenha de provar o cálice\nque me parece amargo,\nnão me deixo assustar,\npois afinal\nencontrarei alegria\ncom doce consolo no coração;\nentão todas as dores desaparecem.",
+          "en": "What God does is well done;\nthough I must taste the cup\nthat seems bitter to me,\nI shall not be frightened,\nfor at last\nI shall be delighted\nwith sweet comfort in my heart;\nthen all pains depart."
+        },
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental — parte II",
+          "voices": "Trompete, cordas e contínuo",
+          "analysis": "O trompete apresenta instrumentalmente o hino que concluiu a primeira parte.",
+          "listen": "Identifique o cantus firmus no trompete.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Nur eines kränkt",
+          "form": "Recitativo acompanhado",
+          "voices": "Contralto, cordas e contínuo",
+          "analysis": "A reflexão desloca o tema da carência material para a pobreza do espírito.",
+          "listen": "Observe a menção ao crescimento e ao fruto.",
+          "de": "Nur eines kränkt\nEin christliches Gemüte:\nWenn es an seines Geistes Armut denkt.\nEs gläubt zwar Gottes Güte,\nDie alles neu erschafft;\nDoch mangelt ihm die Kraft,\nDem überirdschen Leben\nDas Wachstum und die Frucht zu geben.",
+          "pt": "Somente uma coisa aflige\numa alma cristã:\nquando pensa na pobreza de seu espírito.\nEla crê na bondade de Deus,\nque tudo cria de novo;\nmas falta-lhe força\npara dar à vida que transcende a terra\ncrescimento e fruto.",
+          "en": "Only one thing grieves\na Christian soul:\nwhen it thinks of the poverty of its spirit.\nIt indeed believes in God's goodness,\nwhich creates everything anew;\nyet it lacks the strength\nto give the heavenly life\ngrowth and fruit."
+        },
+        {
+          "title": "Jesus macht mich geistlich reich",
+          "form": "Ária",
+          "voices": "Contralto, violino solo e contínuo",
+          "analysis": "O motivo instrumental acompanha a afirmação de riqueza espiritual.",
+          "listen": "Escute a linha independente do violino.",
+          "de": "Jesus macht mich geistlich reich.\nKann ich seinen Geist empfangen,\nWill ich weiter nichts verlangen;\nDenn mein Leben wächst zugleich.\nJesus macht mich geistlich reich.",
+          "pt": "Jesus me torna espiritualmente rico.\nSe posso receber seu Espírito,\nnada mais quero desejar;\npois com isso minha vida também cresce.\nJesus me torna espiritualmente rico.",
+          "en": "Jesus makes me spiritually rich.\nIf I can receive his Spirit,\nI wish to desire nothing more;\nfor my life grows likewise.\nJesus makes me spiritually rich."
+        },
+        {
+          "title": "Wer nur in Jesu bleibt",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A renúncia é relacionada ao amor divino e ao encontro de si mesmo.",
+          "listen": "Observe a conclusão reflexiva.",
+          "de": "Wer nur in Jesu bleibt,\nDie Selbstverleugnung treibt,\nDass er in Gottes Liebe\nSich gläubig übe,\nHat, wenn das Irdische verschwunden,\nSich selbst und Gott gefunden.",
+          "pt": "Quem permanece somente em Jesus,\npratica a renúncia de si mesmo,\npara exercitar-se na fé\nno amor de Deus,\nquando o terreno houver desaparecido,\nterá encontrado a si mesmo e a Deus.",
+          "en": "Whoever remains in Jesus alone,\npractises self-denial,\nso that in God's love\nhe exercises himself in faith,\nhas, when earthly things have vanished,\nfound himself and God."
+        },
+        {
+          "title": "Mein Herze glaubt und liebt",
+          "form": "Ária",
+          "voices": "Baixo, trompete, cordas e contínuo",
+          "analysis": "O trompete amplia o caráter afirmativo da confissão de fé e amor.",
+          "listen": "Compare a sonoridade do trompete com a sinfonia.",
+          "de": "Mein Herze glaubt und liebt.\nDenn Jesu süße Flammen,\nAus den' die meinen stammen,\nGehn über mich zusammen,\nWeil er sich mir ergibt.",
+          "pt": "Meu coração crê e ama.\nPois as doces chamas de Jesus,\ndas quais provêm as minhas,\nconvergem sobre mim,\nporque ele se entrega a mim.",
+          "en": "My heart believes and loves.\nFor Jesus' sweet flames,\nfrom which my own arise,\ncome together over me,\nbecause he gives himself to me."
+        },
+        {
+          "title": "O Armut, der kein Reichtum gleicht!",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "O paradoxo da pobreza que supera a riqueza prepara a conclusão.",
+          "listen": "Observe a súplica final.",
+          "de": "O Armut, der kein Reichtum gleicht!\nWenn aus dem Herzen\nDie ganze Welt entweicht\nUnd Jesus nur allein regiert.\nSo wird ein Christ zu Gott geführt!\nGib, Gott, dass wir es nicht verscherzen!",
+          "pt": "Ó pobreza à qual nenhuma riqueza se iguala!\nQuando do coração\ntodo o mundo se retira\ne somente Jesus reina.\nAssim o cristão é conduzido a Deus!\nConcede, Deus, que não percamos isso!",
+          "en": "O poverty that no wealth can equal!\nWhen from the heart\nthe whole world departs\nand Jesus alone reigns.\nThus a Christian is led to God!\nGrant, God, that we do not squander it!"
+        },
+        {
+          "title": "Was Gott tut, das ist wohlgetan",
+          "form": "Coral elaborado",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A música do sétimo movimento retorna com uma nova estrofe de confiança.",
+          "listen": "Compare o texto e a música das duas conclusões.",
+          "de": "Was Gott tut, das ist wohlgetan,\nDabei will ich verbleiben.\nEs mag mich auf die rauhe Bahn\nNot, Tod und Elend treiben;\nSo wird Gott mich\nGanz väterlich\nIn seinen Armen halten;\nDrum lass ich ihn nur walten.",
+          "pt": "O que Deus faz é bem-feito,\nnisso quero permanecer.\nAinda que pelo caminho áspero\nme levem aflição, morte e miséria,\nDeus me conservará\ncomo um pai\nem seus braços;\npor isso deixo tudo sob seu governo.",
+          "en": "What God does is well done,\nin this I will remain.\nThough distress, death and misery\ndrive me upon the rough path,\nGod will hold me\nwith fatherly care\nin his arms;\ntherefore I let him govern."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de concerto e contextualização; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/werke/bwv-75-die-elenden-sollen-essen/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/75.html"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/werke/bwv-75-die-elenden-sollen-essen/"
+        }
+      ]
+    }
+  }
+]

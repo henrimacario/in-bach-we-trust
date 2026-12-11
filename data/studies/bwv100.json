@@ -1,0 +1,148 @@
+[
+  {
+    "id": 100,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/100.html"
+      },
+      {
+        "title": "All of Bach — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-100"
+      }
+    ],
+    "study": {
+      "subtitle": "O que Deus faz é bem-feito",
+      "facts": [
+        [
+          "Datação",
+          "1732–1735, Leipzig; estreia desconhecida"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Samuel Rodigast, seis estrofes do hino de 1675"
+        ],
+        [
+          "Ocasião",
+          "Desconhecida"
+        ]
+      ],
+      "overview_title": "Seis estrofes de confiança na providência",
+      "overview": [
+        "A cantata conserva todas as estrofes do hino de Rodigast, sem recitativos. Cada movimento oferece uma perspectiva musical distinta sobre a mesma afirmação inicial.",
+        "As seções externas aproveitam material de cantatas anteriores, enquanto as quatro peças solísticas apresentam diferentes combinações de vozes e instrumentos."
+      ],
+      "highlight": "Compare as formações das quatro peças centrais e as relações musicais com BWV 99 e 75.",
+      "sections": [
+        [
+          "História",
+          "Bischof indica 1732; a Netherlands Bach Society situa a composição entre 1732 e 1735, sem ocasião confirmada."
+        ],
+        [
+          "Bíblia",
+          "Paralelos temáticos: Deuteronômio 32:4, Salmo 23:3–4 e Mateus 26:39."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, dueto, três árias e coral conclusivo."
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, duas trompas, tímpanos, flauta transversal, oboé d'amore, cordas e contínuo."
+        ],
+        [
+          "Relações musicais",
+          "BWV 98 e 99 utilizam o mesmo hino; a abertura deriva de BWV 99 e a conclusão de BWV 75."
+        ],
+        [
+          "Escuta",
+          "Observe como o mesmo incipit recebe seis tratamentos musicais distintos."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Was Gott tut, das ist wohlgetan — 1. Strophe",
+          "form": "Fantasia coral",
+          "voices": "SATB, duas trompas, tímpanos, flauta transversal, oboé d'amore, cordas e contínuo",
+          "analysis": "Bach adapta a abertura da BWV 99, ampliando sua sonoridade festiva com trompas e tímpanos. A melodia do hino na soprano oferece um ponto de referência à elaboração instrumental.",
+          "listen": "Compare a abertura com BWV 99 e siga o cantus firmus.",
+          "de": "Was Gott tut, das ist wohlgetan,\nEs bleibt gerecht sein Wille;\nWie er fängt meine Sachen an,\nWill ich ihm halten stille.\nEr ist mein Gott,\nDer in der Not\nMich wohl weiß zu erhalten;\nDrum lass ich ihn nur walten.",
+          "pt": "O que Deus faz é bem-feito,\nsua vontade permanece justa;\nseja como for que conduza meus assuntos,\nquero permanecer em silêncio diante dele.\nEle é meu Deus,\nque na aflição\nbem sabe sustentar-me;\npor isso deixo que ele governe.",
+          "en": "What God does is well done,\nhis will remains righteous;\nhowever he undertakes my affairs,\nI will remain still before him.\nHe is my God,\nwho in distress\nknows how to sustain me;\ntherefore I let him govern."
+        },
+        {
+          "title": "Was Gott tut, das ist wohlgetan — 2. Strophe",
+          "form": "Dueto",
+          "voices": "Contralto, tenor e contínuo",
+          "analysis": "A formação reduzida faz da segunda estrofe um diálogo de confiança. As linhas vocais exploram imitação e consonância sobre o baixo.",
+          "listen": "Escute como as duas vozes alternam e compartilham os motivos.",
+          "de": "Was Gott tut, das ist wohlgetan,\nEr wird mich nicht betrügen;\nEr führet mich auf rechter Bahn,\nSo lass ich mich begnügen\nAn seiner Huld\nUnd hab Geduld,\nEr wird mein Unglück wenden,\nEs steht in seinen Händen.",
+          "pt": "O que Deus faz é bem-feito,\nele não me enganará;\nconduz-me pelo caminho certo,\npor isso contento-me\ncom seu favor\ne tenho paciência;\nele há de reverter meu infortúnio,\nque está em suas mãos.",
+          "en": "What God does is well done,\nhe will not deceive me;\nhe leads me along the right path,\nso I am content\nwith his favour\nand remain patient;\nhe will turn my misfortune around,\nfor it rests in his hands."
+        },
+        {
+          "title": "Was Gott tut, das ist wohlgetan — 3. Strophe",
+          "form": "Ária",
+          "voices": "Soprano, flauta transversal solo, violoncelo e contínuo",
+          "analysis": "A extensa figuração da flauta contrasta com a linha vocal mais sustentada. A imagem do médico divino exprime a confiança na providência.",
+          "listen": "Acompanhe simultaneamente a ornamentação da flauta e a estabilidade da melodia vocal.",
+          "de": "Was Gott tut, das ist wohlgetan,\nEr wird mich wohl bedenken;\nEr, als mein Arzt und Wundermann,\nWird mir nicht Gift einschenken\nVor Arzenei.\nGott ist getreu,\nDrum will ich auf ihn bauen\nUnd seiner Gnade trauen.",
+          "pt": "O que Deus faz é bem-feito,\nele cuidará bem de mim;\ncomo meu médico e realizador de maravilhas,\nnão me servirá veneno\nem lugar de remédio.\nDeus é fiel,\npor isso nele quero edificar\ne confiar em sua graça.",
+          "en": "What God does is well done,\nhe will take good care of me;\nas my physician and worker of wonders,\nhe will not serve me poison\nin place of medicine.\nGod is faithful,\ntherefore I shall build on him\nand trust in his grace."
+        },
+        {
+          "title": "Was Gott tut, das ist wohlgetan — 4. Strophe",
+          "form": "Ária",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A escrita para cordas e baixo vocal confere um novo perfil à quarta estrofe. A alternância entre alegria e sofrimento é reunida pela confiança.",
+          "listen": "Observe o movimento rítmico das cordas e as inflexões da frase In Freud und Leid.",
+          "de": "Was Gott tut, das ist wohlgetan,\nEr ist mein Licht, mein Leben,\nDer mir nichts Böses gönnen kann,\nIch will mich ihm ergeben\nIn Freud und Leid!\nEs kommt die Zeit,\nDa öffentlich erscheinet,\nWie treulich er es meinet.",
+          "pt": "O que Deus faz é bem-feito,\nele é minha luz, minha vida,\nque não pode desejar-me mal;\na ele quero entregar-me\nna alegria e na dor!\nVirá o tempo\nem que se manifestará claramente\ncom quanta fidelidade ele age.",
+          "en": "What God does is well done,\nhe is my light, my life,\nwho can wish me no evil;\nI will yield myself to him\nin joy and sorrow!\nThe time will come\nwhen it will be openly revealed\nhow faithfully he means it."
+        },
+        {
+          "title": "Was Gott tut, das ist wohlgetan — 5. Strophe",
+          "form": "Ária",
+          "voices": "Contralto, oboé d'amore, violoncelo, violone e contínuo",
+          "analysis": "A sonoridade mais recolhida e a imagem do cálice amargo estabelecem o principal contraste afetivo do conjunto. O texto conduz da aflição ao consolo.",
+          "listen": "Escute as suspensões e o diálogo entre oboé e contralto.",
+          "de": "Was Gott tut, das ist wohlgetan,\nMuss ich den Kelch gleich schmecken,\nDer bitter ist nach meinem Wahn,\nLass ich mich doch nicht schrecken,\nWeil doch zuletzt\nIch werd ergötzt\nMit süßem Trost im Herzen;\nDa weichen alle Schmerzen.",
+          "pt": "O que Deus faz é bem-feito,\nainda que deva provar o cálice\nque me parece amargo,\nnão me deixo atemorizar,\npois afinal\nhei de alegrar-me\ncom doce consolo no coração;\nentão cedem todas as dores.",
+          "en": "What God does is well done,\nthough I must taste the cup\nthat seems bitter to me,\nI will not let myself be frightened,\nfor in the end\nI shall be cheered\nby sweet consolation in my heart;\nthen all pains will yield."
+        },
+        {
+          "title": "Was Gott tut, das ist wohlgetan — 6. Strophe",
+          "form": "Coral conclusivo",
+          "voices": "SATB, duas trompas, tímpanos, flauta transversal, oboé d'amore, cordas e contínuo",
+          "analysis": "A formação festiva retorna na última estrofe. O encerramento adapta o coral final da BWV 75, associando a melodia comunitária a um acompanhamento elaborado.",
+          "listen": "Compare a conclusão com a BWV 75 e a fantasia inicial.",
+          "de": "Was Gott tut, das ist wohlgetan,\nDerbei will ich verbleiben.\nEs mag mich auf die rauhe Bahn\nNot, Tod und Elend treiben,\nSo wird Gott mich\nGanz väterlich\nIn seinen Armen halten;\nDrum lass ich ihn nur walten.",
+          "pt": "O que Deus faz é bem-feito,\nnisso permanecerei.\nAinda que pelo caminho áspero\nme conduzam aflição, morte e miséria,\nDeus há de\npaternalmente\nsustentar-me em seus braços;\npor isso deixo tudo sob seu governo.",
+          "en": "What God does is well done,\nto this I will remain faithful.\nThough distress, death and misery\nmay drive me along the rough path,\nGod will hold me\nwith fatherly care\nin his arms;\ntherefore I let him govern."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Grote Kerk, Naarden, 07/02/2015; publicada em 08/01/2016. Página oficial; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-100"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/100.html"
+        },
+        {
+          "title": "All of Bach — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-100"
+        }
+      ]
+    }
+  }
+]

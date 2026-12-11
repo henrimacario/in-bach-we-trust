@@ -1,0 +1,136 @@
+{
+  "id": 211,
+  "status": "research_only",
+  "title": "Schweigt stille, plaudert nicht",
+  "occasion": "Cantata do Café",
+  "date": "1734–1735, Leipzig",
+  "librettist": "Picander; dois últimos movimentos de autor desconhecido",
+  "instrumentation": "Soprano, tenor narrador, baixo, flauta transversal, cordas, cravo e contínuo.",
+  "sources": [
+    {
+      "title": "Walter F. Bischof — texto histórico",
+      "url": "https://sites.ualberta.ca/~wfb/cantatas/211.html",
+      "checked": "2026-12-08"
+    }
+  ],
+  "movements": [
+    {
+      "number": 1,
+      "form": "Recitativo",
+      "voices": "Tenor narrador e contínuo",
+      "summary": "O narrador apresenta o pai resmungão e a filha.",
+      "title": "Schweigt stille, plaudert nicht",
+      "analysis": "O narrador introduz a comédia com a imagem burlesca do pai resmungão. Observe a declamação teatral.",
+      "listen": "O narrador introduz a comédia com a imagem burlesca do pai resmungão. Observe a declamação teatral.",
+      "pt": "Silêncio, não converseis,\ne ouvi o que agora acontece:\nlá vem o senhor Schlendrian\ncom sua filha Liesgen;\nele resmunga como um urso à procura de mel;\nouvi vós mesmos o que ela lhe fez!",
+      "en": "Be quiet, do not chatter,\nand hear what is happening now:\nthere comes Mr Schlendrian\nwith his daughter Liesgen;\nhe growls like a bear seeking honey;\nhear for yourselves what she has done to him!"
+    },
+    {
+      "number": 2,
+      "form": "Ária",
+      "voices": "Baixo, cordas e contínuo",
+      "summary": "A escrita para cordas retrata sua frustração com a desobediência.",
+      "title": "Hat man nicht mit seinen Kindern",
+      "analysis": "A queixa paterna recebe uma escrita incisiva e repetitiva. Escute a insistência do ritmo.",
+      "listen": "A queixa paterna recebe uma escrita incisiva e repetitiva. Escute a insistência do ritmo.",
+      "pt": "Não temos com nossos filhos\ncem mil contrariedades?\nTudo o que digo todos os dias\nà minha filha Liesgen\npassa sem produzir fruto.",
+      "en": "Does one not have with one's children\na hundred thousand vexations?\nEverything I say each day\nto my daughter Liesgen\npasses without bearing fruit."
+    },
+    {
+      "number": 3,
+      "form": "Recitativo",
+      "voices": "Baixo, soprano e contínuo",
+      "summary": "O pai exige abstinência; a filha defende seu hábito.",
+      "title": "Du böses Kind, du loses Mädchen",
+      "analysis": "O diálogo opõe a autoridade do pai à defesa exagerada do café. Distinga as duas personagens.",
+      "listen": "O diálogo opõe a autoridade do pai à defesa exagerada do café. Distinga as duas personagens.",
+      "pt": "Pai: Menina má, moça travessa,\nah, quando alcançarei meu propósito?\nAbandona esse café!\nFilha: Senhor meu pai, não seja tão severo!\nSe três vezes por dia\nnão posso beber minha xicrinha de café,\npara meu tormento ficarei\ncomo um assado de cabrito ressequido.",
+      "en": "Father: Wicked child, mischievous girl,\nah, when shall I attain my purpose?\nGive up that coffee!\nDaughter: Dear father, do not be so severe!\nIf three times a day\nI may not drink my little cup of coffee,\nto my torment I shall become\nlike a dried-up little roast of goat."
+    },
+    {
+      "number": 4,
+      "form": "Ária",
+      "voices": "Soprano, flauta transversal e contínuo",
+      "summary": "A flauta obbligata acompanha o elogio cômico ao café.",
+      "title": "Ei! wie schmeckt der Coffee süße",
+      "analysis": "A flauta concertante dá à paixão pelo café uma expressão quase amorosa. Compare a melodia da flauta com a linha vocal.",
+      "listen": "A flauta concertante dá à paixão pelo café uma expressão quase amorosa. Compare a melodia da flauta com a linha vocal.",
+      "pt": "Ah, como é doce o sabor do café,\nmais agradável que mil beijos,\nmais suave que vinho moscatel.\nCafé, café, preciso de café,\ne se alguém quiser confortar-me,\nah, que me sirva café!",
+      "en": "Ah, how sweet coffee tastes,\nlovelier than a thousand kisses,\nmilder than muscat wine.\nCoffee, coffee, I must have coffee,\nand if anyone wishes to refresh me,\nah, let them pour me coffee!"
+    },
+    {
+      "number": 5,
+      "form": "Recitativo",
+      "voices": "Baixo, soprano e contínuo",
+      "summary": "Ameaças sucessivas sobre passeios e vestuário não funcionam.",
+      "title": "Wenn du mir nicht den Coffee lässt",
+      "analysis": "A sucessão de ameaças e respostas indiferentes estrutura a cena como uma escalada cômica.",
+      "listen": "A sucessão de ameaças e respostas indiferentes estrutura a cena como uma escalada cômica.",
+      "pt": "Pai: Se não abandonares o café por mim,\nnão irás a casamento algum,\nnem sairás a passear.\nFilha: Ah, sim!\nSó me deixe o café!\nPai: Agora apanhei a macaquinha!\nNão te darei uma saia de armação de barbatanas na largura da moda.\nFilha: Aceito isso facilmente.\nPai: Não te aproximarás da janela\nnem verás ninguém passar!\nFilha: Também aceito isso; apenas lhe peço\nque me deixe ficar com o café!\nPai: Tampouco receberás de minha mão\numa fita de prata ou ouro\npara tua touca!\nFilha: Sim, sim! Só me deixe meu prazer!\nPai: Liesgen travessa,\naceitas então tudo isso?",
+      "en": "Father: If you will not give up coffee for me,\nyou shall go to no wedding feast,\nnor go out for a walk.\nDaughter: Ah, yes!\nOnly leave me my coffee!\nFather: Now I have caught the little monkey!\nI shall not get you a whalebone skirt of the fashionable width.\nDaughter: I can easily accept that.\nFather: You shall not approach the window\nnor see anyone passing by!\nDaughter: That too; only I beg you\nto let me keep my coffee!\nFather: Nor shall you receive from my hand\na silver or golden ribbon\nfor your cap!\nDaughter: Yes, yes! Only leave me my pleasure!\nFather: Mischievous Liesgen,\ndo you then agree to all this?"
+    },
+    {
+      "number": 6,
+      "form": "Ária",
+      "voices": "Baixo e contínuo",
+      "summary": "Ele procura descobrir um meio mais eficaz de persuadi-la.",
+      "title": "Mädchen, die von harten Sinnen",
+      "analysis": "A redução ao contínuo concentra a reflexão estratégica do pai. Ouça o motivo vocal repetido.",
+      "listen": "A redução ao contínuo concentra a reflexão estratégica do pai. Ouça o motivo vocal repetido.",
+      "pt": "Moças de ânimo obstinado\nnão são fáceis de conquistar.\nMas, se acertarmos o ponto certo,\noh, então avançaremos com sucesso.",
+      "en": "Girls of stubborn disposition\nare not easily won.\nBut if one finds the right spot,\noh, then one makes successful progress."
+    },
+    {
+      "number": 7,
+      "form": "Recitativo",
+      "voices": "Baixo, soprano e contínuo",
+      "summary": "A proibição de casar produz uma aparente capitulação.",
+      "title": "Nun folge, was dein Vater spricht",
+      "analysis": "A ameaça de impedir o casamento muda a negociação; a aparente rendição prepara a reviravolta.",
+      "listen": "A ameaça de impedir o casamento muda a negociação; a aparente rendição prepara a reviravolta.",
+      "pt": "Pai: Obedece agora ao que teu pai diz!\nFilha: Em tudo, menos no café.\nPai: Pois bem! Então terás de aceitar\ntambém nunca tomar marido.\nFilha: Ah, sim, senhor meu pai, um marido!\nPai: Juro que isso não acontecerá.\nFilha: Até que eu consiga abandonar o café?\nEntão, café, fica aí para sempre!\nSenhor meu pai, ouça, não beberei mais nenhum.\nPai: Então finalmente terás um marido!",
+      "en": "Father: Now obey what your father says!\nDaughter: In everything except coffee.\nFather: Very well! Then you must agree\nnever to take a husband either.\nDaughter: Ah, yes, dear father, a husband!\nFather: I swear it will not happen.\nDaughter: Until I can give up coffee?\nThen, coffee, remain there forever!\nDear father, listen, I shall drink none.\nFather: Then at last you shall have a husband!"
+    },
+    {
+      "number": 8,
+      "form": "Ária",
+      "voices": "Soprano, cordas, cravo e contínuo",
+      "summary": "O desejo de marido substitui ostensivamente o café; o cravo ganha destaque.",
+      "title": "Heute noch",
+      "analysis": "A impaciência pelo casamento recebe uma ária animada; a parte de teclado ganha destaque. Compare com a ária do café.",
+      "listen": "A impaciência pelo casamento recebe uma ária animada; a parte de teclado ganha destaque. Compare com a ária do café.",
+      "pt": "Ainda hoje,\nquerido pai, faça isso!\nAh, um marido!\nVerdadeiramente, isso me agrada!\nAh, se logo acontecesse\nque enfim, em lugar de café,\nantes de ainda ir para a cama,\neu conseguisse um belo amado!",
+      "en": "This very day,\ndear father, do it!\nAh, a husband!\nTruly, that suits me!\nIf only it happened soon\nthat at last, in place of coffee,\nbefore I go to bed,\nI obtained a fine sweetheart!"
+    },
+    {
+      "number": 9,
+      "form": "Recitativo",
+      "voices": "Tenor narrador e contínuo",
+      "summary": "A filha condiciona o casamento ao direito de preparar café.",
+      "title": "Nun geht und sucht der alte Schlendrian",
+      "analysis": "O narrador revela a estratégia secreta da filha e a condição matrimonial. Observe a mudança do relato para a fala direta.",
+      "listen": "O narrador revela a estratégia secreta da filha e a condição matrimonial. Observe a mudança do relato para a fala direta.",
+      "pt": "Agora o velho Schlendrian vai procurar\ncomo para sua filha Liesgen\nlogo poderá arranjar um marido;\nmas Liesgen divulga secretamente:\nnenhum pretendente entre em minha casa\nse ele mesmo não me tiver prometido\ne também inserido no contrato matrimonial\nque me será permitido\npreparar café quando eu quiser.",
+      "en": "Now old Schlendrian goes to seek\nhow for his daughter Liesgen\nhe can soon procure a husband;\nbut Liesgen secretly spreads the word:\nlet no suitor enter my house\nunless he himself has promised me\nand also put it in the marriage contract\nthat I shall be permitted\nto make coffee whenever I wish."
+    },
+    {
+      "number": 10,
+      "form": "Trio",
+      "voices": "Soprano, tenor, baixo, flauta, cordas e contínuo",
+      "summary": "A conclusão ironiza o hábito familiar transmitido entre gerações.",
+      "title": "Die Katze lässt das Mausen nicht",
+      "analysis": "O trio conclusivo transforma a situação individual em provérbio cômico. Observe como o conjunto substitui o narrador.",
+      "listen": "O trio conclusivo transforma a situação individual em provérbio cômico. Observe como o conjunto substitui o narrador.",
+      "pt": "O gato não deixa de caçar ratos,\nas donzelas permanecem irmãs do café.\nA mãe também ama o costume do café,\na avó também o bebia;\nquem irá então censurar as filhas?",
+      "en": "The cat does not give up catching mice,\nthe maidens remain sisters of coffee.\nThe mother too loves the coffee custom,\nthe grandmother drank it as well;\nwho then will reproach the daughters?"
+    }
+  ],
+  "pending": [
+    "Incorporar texto original alemão conferido por movimento.",
+    "Validar traduções e gravação de referência, executar compilação."
+  ],
+  "recording": {
+    "url": "https://www.bachvereniging.nl/en/bwv/bwv-211",
+    "embedded_playback": "not_tested"
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-09",
+  "baseline": "a0b822a2fac0e286e0f5b3148891a253afcef345",
+  "scope": "Leitura comparativa interna DE/PT/EN de 28 movimentos das BWV 40,63,91,110; sem nova análise de partitura ou certificação independente.",
+  "works": [
+    {
+      "id": 40,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Kreis der Erden: extensão da terra; preservação do contraste rei/súdito e Senhor/servo."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Formulação mais natural da interpelação e do sentido de beglückt."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Restauração de alle e explicitação da imagem da descendência."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Uniformização da segunda pessoa do plural e preservação da metáfora dos Küchlein."
+        },
+        {
+          "number": 8,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Sich einer Person annehmen: cuidar de alguém."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Uniformização dos imperativos plurais com o registro das demais cantatas."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Verfügen como desígnio; ajuste da referência pessoal a Siló e da sintaxe condicional."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluidez do período inicial, conservando a passagem da segunda para a terceira pessoa."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Uniformização da voz de exortação coletiva com o primeiro movimento."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Imperativos plurais e redução de calque sintático."
+        },
+        {
+          "number": 7,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Des como referência causal ao nascimento."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste da regência de revestir-se e preservação da relação com carne e sangue."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação de als em lugar de introduzir uma explicação causal."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza da metáfora do acolhimento interior."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Engelsherrlichkeiten: expressão da glória angelical, evitando tradução nominal pouco natural."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza da finalidade da encarnação; variante Gottes Kinder preservada."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente mantida."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Sintaxe de Seel und Geist / seinen Erben exige consulta filológica adicional; preservar e não certificar."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Aproximação semântica de Wohlgefallen sem substituir o texto por uma edição bíblica moderna."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Redução de calques e preservação da convocação do corpo e dos instrumentos."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Leitura exortativa de singen wir; preservação do Aleluia."
+        }
+      ]
+    }
+  ]
+}

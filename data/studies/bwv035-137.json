@@ -1,0 +1,286 @@
+[
+  {
+    "id": 35,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/35.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-35"
+      }
+    ],
+    "study": {
+      "subtitle": "Espírito e alma ficam perplexos · Leipzig, 1726",
+      "facts": [
+        [
+          "Primeira execução",
+          "08/09/1726"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Georg Christian Lehms (1711)"
+        ],
+        [
+          "Ocasião",
+          "12º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "O assombro diante das maravilhas divinas.",
+      "overview": [
+        "Cantata solista para contralto, com órgão obbligato e duas aberturas instrumentais, uma em cada parte. A leitura do milagre narrado em Marcos orienta a reflexão sobre ouvir e louvar.",
+        "As sinfonias e a escrita concertante do órgão provavelmente reutilizam material anterior; o fragmento de concerto BWV 1059 pode estar relacionado a parte desse material, sem que a origem seja inteiramente certa."
+      ],
+      "highlight": "Compare as duas sinfonias e a ária central acompanhada apenas por órgão e contínuo. Escute o contraste entre a dança lenta inicial e a energia da última ária.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 8 de setembro de 1726, em duas partes (4 + 3), antes e depois da pregação. Não há coro nem coral final."
+        ],
+        [
+          "Bíblia",
+          "Marcos 7:31–37; Isaías 35:5–6. Hephata remete à palavra de Jesus no evangelho, Effatá, isto é, abre-te; o libreto aplica o episódio à disposição espiritual."
+        ],
+        [
+          "Forma",
+          "Instrumental — parte I, Ária, Recitativo, Ária, Instrumental — parte II, Recitativo, Ária. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Contralto solo, dois oboés, taille, cordas, órgão obbligato e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare as duas sinfonias e a ária central acompanhada apenas por órgão e contínuo. Escute o contraste entre a dança lenta inicial e a energia da última ária."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental — parte I",
+          "voices": "Dois oboés, taille, cordas, órgão obbligato e contínuo",
+          "analysis": "A escrita concertante coloca o órgão em primeiro plano, em diálogo com o conjunto.",
+          "listen": "Observe as alternâncias entre solo e conjunto.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Geist und Seele wird verwirret",
+          "form": "Ária",
+          "voices": "Contralto, dois oboés, taille, cordas, órgão obbligato e contínuo",
+          "analysis": "O ritmo de dança lenta envolve a expressão do espanto; o órgão mantém uma linha concertante.",
+          "listen": "Escute a relação entre a voz e o órgão.",
+          "de": "Geist und Seele wird verwirret,\nWenn sie dich, mein Gott, betracht'.\nDenn die Wunder, so sie kennet\nUnd das Volk mit Jauchzen nennet,\nHat sie taub und stumm gemacht.",
+          "pt": "Espírito e alma ficam perplexos\nquando te contemplam, meu Deus.\nPois as maravilhas que conhecem\ne que o povo proclama com júbilo\ndeixaram-nos surdos e mudos.",
+          "en": "Spirit and soul are bewildered\nwhen they contemplate you, my God.\nFor the wonders they know\nand which the people proclaim with rejoicing\nhave made them deaf and mute."
+        },
+        {
+          "title": "Ich wundre mich",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "O texto enumera as curas narradas nos evangelhos e apresenta o espanto como resposta à ação divina.",
+          "listen": "Observe as exclamações e a passagem da contemplação à enumeração.",
+          "de": "Ich wundre mich;\nDenn alles, was man sieht,\nMuss uns Verwundrung geben.\nBetracht ich dich,\nDu teurer Gottessohn,\nSo flieht\nVernunft und auch Verstand davon.\nDu machst es eben,\nDass sonst ein Wunderwerk vor dir was Schlechtes ist.\nDu bist\nDem Namen, Tun und Amte nach erst wunderreich,\nDir ist kein Wunderding auf dieser Erde gleich.\nDen Tauben gibst du das Gehör,\nDen Stummen ihre Sprache wieder,\nJa, was noch mehr,\nDu öffnest auf ein Wort die blinden Augenlider.\nDies, dies sind Wunderwerke,\nUnd ihre Stärke\nIst auch der Engel Chor nicht mächtig auszusprechen.",
+          "pt": "Admiro-me;\npois tudo o que se vê\ndeve causar-nos admiração.\nQuando te contemplo,\nprecioso Filho de Deus,\na razão\ne também o entendimento se afastam.\nTu fazes\ncom que aquilo que de outro modo seria um milagre seja coisa simples diante de ti.\nTu és,\npelo nome, pela ação e pelo ofício, verdadeiramente abundante em maravilhas;\nnenhuma maravilha desta terra se iguala a ti.\nAos surdos concedes a audição,\naos mudos restituis a fala,\nsim, e mais ainda,\ncom uma palavra abres as pálpebras dos cegos.\nEstas, estas são maravilhas,\ne seu poder\nnem o coro dos anjos consegue expressar.",
+          "en": "I marvel;\nfor everything one sees\nmust fill us with wonder.\nWhen I contemplate you,\nprecious Son of God,\nreason\nand understanding alike flee away.\nYou make\nwhat would otherwise be a miracle a simple thing before you.\nYou are,\nin name, deed and office, truly rich in wonders;\nno wonder on this earth is like you.\nTo the deaf you grant hearing,\nto the mute you restore speech,\nyes, and still more,\nwith a word you open the eyelids of the blind.\nThese, these are works of wonder,\nand their power\nnot even the choir of angels can express."
+        },
+        {
+          "title": "Gott hat alles wohlgemacht",
+          "form": "Ária",
+          "voices": "Contralto, órgão obbligato e contínuo",
+          "analysis": "A formação reduzida destaca a linha móvel do órgão e o louvor da voz.",
+          "listen": "Distinga as figuras do órgão e as repetições da frase-título.",
+          "de": "Gott hat alles wohlgemacht.\nSeine Liebe, seine Treu\nWird uns alle Tage neu.\nWenn uns Angst und Kummer drücket,\nHat er reichen Trost geschicket,\nWeil er täglich für uns wacht.\nGott hat alles wohlgemacht.",
+          "pt": "Deus fez tudo bem.\nSeu amor, sua fidelidade\nrenovam-se para nós todos os dias.\nQuando angústia e tristeza nos oprimem,\nele envia abundante consolo,\npois diariamente vela por nós.\nDeus fez tudo bem.",
+          "en": "God has done all things well.\nHis love, his faithfulness\nare new to us every day.\nWhen anxiety and sorrow oppress us,\nhe sends abundant comfort,\nfor he watches over us daily.\nGod has done all things well."
+        },
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental — parte II",
+          "voices": "Dois oboés, taille, cordas, órgão obbligato e contínuo",
+          "analysis": "A segunda abertura restabelece a dimensão concertante antes da oração final.",
+          "listen": "Compare a pulsação e a escrita solista com a primeira sinfonia.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Ach, starker Gott, lass mich",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A palavra Effatá é reinterpretada no libreto como pedido de abertura do coração e disposição para louvar.",
+          "listen": "Observe a passagem do episódio evangélico à súplica pessoal.",
+          "de": "Ach, starker Gott, lass mich\nDoch dieses stets bedenken,\nSo kann ich dich\nVergnügt in meine Seele senken.\nLass mir dein süßes Hephata\nDas ganz verstockte Herz erweichen;\nAch! lege nur den Gnadenfinger in die Ohren,\nSonst bin ich gleich verloren.\nRühr auch das Zungenband\nMit deiner starken Hand,\nDamit ich diese Wunderzeichen\nIn heilger Andacht preise\nUnd mich als Erb und Kind erweise.",
+          "pt": "Ah, Deus poderoso, permite-me\nconsiderar sempre isto;\nassim poderei acolher-te\nalegremente em minha alma.\nQue teu doce Effatá\nabrande meu coração inteiramente endurecido;\nah, coloca o dedo da graça em meus ouvidos,\nsenão estarei perdido.\nToca também o freio da língua\ncom tua mão poderosa,\npara que eu louve estes sinais maravilhosos\nem santa devoção\ne me manifeste como herdeiro e filho.",
+          "en": "Ah, mighty God, let me\nalways reflect on this;\nthen I can receive you\njoyfully into my soul.\nLet your sweet Ephphatha\nsoften my utterly hardened heart;\nah, place your finger of grace in my ears,\notherwise I am lost.\nTouch also the bond of my tongue\nwith your mighty hand,\nthat I may praise these wondrous signs\nin holy devotion\nand show myself as heir and child."
+        },
+        {
+          "title": "Ich wünsche nur bei Gott zu leben",
+          "form": "Ária",
+          "voices": "Contralto, dois oboés, taille, cordas, órgão obbligato e contínuo",
+          "analysis": "O final combina a expectativa da vida celestial com uma escrita vocal e instrumental virtuosística. A linguagem de despedida pertence à tradição devocional barroca.",
+          "listen": "Ouça a energia do conjunto e o diálogo entre as coloraturas da voz e o órgão.",
+          "de": "Ich wünsche nur bei Gott zu leben,\nAch! wäre doch die Zeit schon da,\nEin fröhliches Halleluja\nMit allen Engeln anzuheben.\nMein liebster Jesu, löse doch\nDas jammerreiche Schmerzensjoch\nUnd lass mich bald in deinen Händen\nMein martervolles Leben enden.",
+          "pt": "Desejo somente viver junto de Deus;\nah, se já chegasse o tempo\nde entoar um alegre aleluia\ncom todos os anjos!\nMeu amado Jesus, desfaz\neste jugo de dores e aflições\ne permite que em breve, em tuas mãos,\ntermine minha vida de sofrimentos.",
+          "en": "I wish only to live with God;\nah, if only the time were already here\nto raise a joyful hallelujah\nwith all the angels!\nMy dearest Jesus, loosen\nthis grievous yoke of pain\nand let my life of suffering\nsoon end in your hands."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Concerto de referência no All of Bach; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-35"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/35.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-35"
+        }
+      ]
+    }
+  },
+  {
+    "id": 137,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/137.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Peter Dijkstra — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-137"
+      }
+    ],
+    "study": {
+      "subtitle": "Louva o Senhor, o poderoso Rei da glória · Leipzig, 1725",
+      "facts": [
+        [
+          "Primeira execução",
+          "19/08/1725"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Joachim Neander (1680)"
+        ],
+        [
+          "Ocasião",
+          "12º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "O louvor em cinco perspectivas musicais.",
+      "overview": [
+        "As cinco estrofes do hino de Neander são conservadas integralmente. Bach varia a presença da melodia coral e a formação instrumental em cada movimento.",
+        "A segunda peça foi reelaborada para órgão como BWV 650, um dos corais Schübler. O quarto movimento apresenta a melodia integral no instrumento de metal."
+      ],
+      "highlight": "Identifique as diferentes aparições do hino: no soprano do coro, no contralto ornamentado, nos motivos do dueto, no trompete e na harmonização final.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 19 de agosto de 1725. A cantata emprega o hino sem recitativos ou paráfrases, com formação festiva."
+        ],
+        [
+          "Bíblia",
+          "Salmos 103:1–5 e 150; Êxodo 19:4; a leitura dominical é Marcos 7:31–37."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Ária, Dueto, Ária com coral instrumental, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB, quatro solistas, três trompetes, tímpanos, dois oboés, violino solo, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Identifique as diferentes aparições do hino: no soprano do coro, no contralto ornamentado, nos motivos do dueto, no trompete e na harmonização final."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Lobe den Herren, den mächtigen König der Ehren",
+          "form": "Fantasia coral",
+          "voices": "SATB, três trompetes, tímpanos, dois oboés, cordas e contínuo",
+          "analysis": "A melodia do hino no soprano articula uma construção festiva com alternância entre conjunto vocal e instrumental.",
+          "listen": "Siga as frases longas do soprano entre as figuras das demais vozes.",
+          "de": "Lobe den Herren, den mächtigen König der Ehren,\nMeine geliebete Seele, das ist mein Begehren.\nKommet zu Hauf,\nPsalter und Harfen, wacht auf!\nLasset die Musicam hören.",
+          "pt": "Louva o Senhor, o poderoso Rei da glória,\nminha querida alma, este é meu desejo.\nReuni-vos,\nsaltérios e harpas, despertai!\nFazei ressoar a música!",
+          "en": "Praise the Lord, the mighty King of glory,\nmy beloved soul, this is my desire.\nCome together,\npsalteries and harps, awake!\nLet music be heard."
+        },
+        {
+          "title": "Lobe den Herren, der alles so herrlich regieret",
+          "form": "Ária",
+          "voices": "Contralto, violino solo e contínuo",
+          "analysis": "O contralto ornamenta a melodia coral, enquanto o violino desenvolve uma linha de grande mobilidade. O movimento deu origem ao coral de órgão BWV 650.",
+          "listen": "Distinga a melodia vocal do violino e compare com BWV 650.",
+          "de": "Lobe den Herren, der alles so herrlich regieret,\nDer dich auf Adelers Fittichen sicher geführet,\nDer dich erhält,\nWie es dir selber gefällt;\nHast du nicht dieses verspüret?",
+          "pt": "Louva o Senhor, que tudo governa tão gloriosamente,\nque te conduziu em segurança sobre asas de águia,\nque te sustenta\nsegundo o que te agrada;\nnão percebeste isso?",
+          "en": "Praise the Lord, who governs all things so gloriously,\nwho has led you safely on eagles' wings,\nwho sustains you\nas you yourself desire;\nhave you not perceived this?"
+        },
+        {
+          "title": "Lobe den Herren, der künstlich und fein dich bereitet",
+          "form": "Dueto",
+          "voices": "Soprano, baixo, dois oboés e contínuo",
+          "analysis": "As duas vozes e os dois oboés elaboram motivos derivados do começo do hino.",
+          "listen": "Identifique os motivos partilhados pelos quatro planos melódicos.",
+          "de": "Lobe den Herren, der künstlich und fein dich bereitet,\nDer dir Gesundheit verliehen, dich freundlich geleitet;\nIn wieviel Not\nHat nicht der gnädige Gott\nÜber dir Flügel gebreitet!",
+          "pt": "Louva o Senhor, que te formou com arte e delicadeza,\nque te concedeu saúde e te guiou bondosamente;\nem quantas aflições\nnão estendeu o Deus misericordioso\nsuas asas sobre ti!",
+          "en": "Praise the Lord, who fashioned you skilfully and finely,\nwho granted you health and guided you kindly;\nin how much distress\nhas the gracious God\nspread his wings over you!"
+        },
+        {
+          "title": "Lobe den Herren, der deinen Stand sichtbar gesegnet",
+          "form": "Ária com coral instrumental",
+          "voices": "Tenor, trompete e contínuo",
+          "analysis": "A voz desenvolve uma linha própria, enquanto o trompete apresenta a melodia coral.",
+          "listen": "Escute o hino no trompete separadamente da linha vocal.",
+          "de": "Lobe den Herren, der deinen Stand sichtbar gesegnet,\nDer aus dem Himmel mit Strömen der Liebe geregnet;\nDenke dran,\nWas der Allmächtige kann,\nDer dir mit Liebe begegnet.",
+          "pt": "Louva o Senhor, que visivelmente abençoou tua condição,\nque do céu derramou torrentes de amor;\nlembra-te\ndo que o Todo-Poderoso é capaz,\nque vem ao teu encontro com amor.",
+          "en": "Praise the Lord, who has visibly blessed your station,\nwho from heaven has poured streams of love;\nremember\nwhat the Almighty can do,\nwho meets you with love."
+        },
+        {
+          "title": "Lobe den Herren, was in mir ist, lobe den Namen!",
+          "form": "Coral",
+          "voices": "SATB, três trompetes, tímpanos, dois oboés, cordas e contínuo",
+          "analysis": "A harmonização final reúne a comunidade e a formação festiva em louvor.",
+          "listen": "Compare a exposição direta da melodia com os tratamentos anteriores.",
+          "de": "Lobe den Herren, was in mir ist, lobe den Namen!\nAlles, was Odem hat, lobe mit Abrahams Samen!\nEr ist dein Licht,\nSeele, vergiss es ja nicht;\nLobende, schließe mit Amen!",
+          "pt": "Louva o Senhor, tudo o que há em mim, louva seu nome!\nTudo o que respira louve com a descendência de Abraão!\nEle é tua luz,\nó alma, não o esqueças;\nlouvando, conclui com amém!",
+          "en": "Praise the Lord, all that is in me, praise his name!\nLet everything that has breath praise with Abraham's seed!\nHe is your light,\nO soul, do not forget it;\nclose your praise with amen!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Peter Dijkstra",
+          "description": "Concerto de referência no All of Bach; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-137"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/137.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Peter Dijkstra — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-137"
+        }
+      ]
+    }
+  }
+]

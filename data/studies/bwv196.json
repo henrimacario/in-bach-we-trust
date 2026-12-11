@@ -1,0 +1,142 @@
+[
+  {
+    "id": 196,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/196.html"
+      },
+      {
+        "title": "Netherlands Bach Society — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-196"
+      },
+      {
+        "title": "Bachipedia — história e análise",
+        "url": "https://bachipedia.org/en/werke/bwv-196-der-herr-denket-an-uns-2/"
+      }
+    ],
+    "study": {
+      "subtitle": "O Senhor lembra-se de nós",
+      "facts": [
+        [
+          "Datação",
+          "Provavelmente 1708–1709; primeira execução desconhecida"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Texto",
+          "Salmo 115:12–15"
+        ],
+        [
+          "Ocasião",
+          "Provável casamento religioso; casal não identificado com segurança"
+        ]
+      ],
+      "overview_title": "Uma bênção para a família e a comunidade",
+      "overview": [
+        "A obra pertence ao repertório vocal inicial de Bach e utiliza exclusivamente quatro versículos consecutivos do Salmo 115, além do Amém final.",
+        "A possível ligação com o casamento de Johann Lorenz Stauber e Regina Wedemann, em Dornheim, em 1708, é hipótese. A transmissão por cópias posteriores não permite estabelecer com certeza a primeira ocasião."
+      ],
+      "highlight": "Compare a fuga do segundo movimento com a elaboração contrapontística do Amém final.",
+      "sections": [
+        [
+          "História",
+          "Data aproximada de 1709 segundo Bischof; Bachipedia e All of Bach discutem a hipótese de 1708. A cópia de Johann Ludwig Dietel remonta a 1731–1732."
+        ],
+        [
+          "Bíblia",
+          "Salmo 115:12–15."
+        ],
+        [
+          "Forma",
+          "Sinfonia, coro, ária, dueto e coro; sem recitativos."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, tenor e baixo solistas; coro SATB, cordas e baixo contínuo com órgão."
+        ],
+        [
+          "Escuta",
+          "Observe o contraste entre o conjunto vocal completo e a redução da formação nas duas peças solísticas."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental",
+          "voices": "Dois violinos, viola, violoncelo, órgão e contínuo",
+          "analysis": "A introdução apresenta uma escrita de câmara para cordas, com motivos que circulam entre as partes e preparam a entrada vocal.",
+          "listen": "Observe a interação dos violinos e a transição para o coro.",
+          "de": "Instrumental — kein gesungener Text.",
+          "pt": "Instrumental — sem texto cantado.",
+          "en": "Instrumental — no sung text."
+        },
+        {
+          "title": "Der Herr denket an uns",
+          "form": "Coro",
+          "voices": "SATB, cordas, órgão e contínuo",
+          "analysis": "Uma primeira seção de caráter declamatório dá lugar à fuga sobre a bênção das casas de Israel e Aarão. O procedimento recorda a associação de prelúdio e fuga.",
+          "listen": "Compare a apresentação inicial do texto com as entradas imitativas da segunda seção.",
+          "de": "Der Herr denket an uns und segnet uns. Er segnet das Haus Israel, er segnet das Haus Aaron.",
+          "pt": "O Senhor lembra-se de nós e nos abençoa. Abençoa a casa de Israel, abençoa a casa de Aarão.",
+          "en": "The Lord remembers us and blesses us. He blesses the house of Israel; he blesses the house of Aaron."
+        },
+        {
+          "title": "Er segnet, die den Herrn fürchten",
+          "form": "Ária",
+          "voices": "Soprano, dois violinos, órgão e contínuo",
+          "analysis": "A redução da formação instrumental destaca a abrangência da bênção divina, destinada a pequenos e grandes.",
+          "listen": "Escute a linha dos violinos e a maneira como a soprano articula o contraste textual.",
+          "de": "Er segnet, die den Herrn fürchten, beide, Kleine und Große.",
+          "pt": "Ele abençoa os que temem o Senhor, tanto pequenos como grandes.",
+          "en": "He blesses those who fear the Lord, both small and great."
+        },
+        {
+          "title": "Der Herr segne euch je mehr und mehr",
+          "form": "Dueto",
+          "voices": "Tenor, baixo, dois violinos, viola, órgão e contínuo",
+          "analysis": "A bênção é dirigida aos ouvintes e a seus filhos. A escrita a duas vozes reforça o sentido comunitário do texto.",
+          "listen": "Acompanhe os momentos de imitação e de aproximação entre as duas linhas vocais.",
+          "de": "Der Herr segne euch je mehr und mehr, euch und eure Kinder.",
+          "pt": "O Senhor vos abençoe cada vez mais, a vós e a vossos filhos.",
+          "en": "May the Lord bless you more and more, you and your children."
+        },
+        {
+          "title": "Ihr seid die Gesegneten des Herrn",
+          "form": "Coro",
+          "voices": "SATB, dois violinos, viola, órgão e contínuo",
+          "analysis": "A bênção final relaciona a comunidade à criação do céu e da terra. O Amém encerra a obra com elaboração contrapontística.",
+          "listen": "Observe o retorno do conjunto vocal completo e o desenvolvimento do Amém.",
+          "de": "Ihr seid die Gesegneten des Herrn, der Himmel und Erde gemacht hat. Amen.",
+          "pt": "Sois os benditos do Senhor, que fez o céu e a terra. Amém.",
+          "en": "You are the blessed of the Lord, who made heaven and earth. Amen."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Gravação integral oficial All of Bach; reprodução incorporada não testada.",
+          "url": "https://www.youtube.com/watch?v=YNjAHgMMsFs"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/196.html"
+        },
+        {
+          "title": "Netherlands Bach Society — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-196"
+        },
+        {
+          "title": "Bachipedia — história e análise",
+          "url": "https://bachipedia.org/en/werke/bwv-196-der-herr-denket-an-uns-2/"
+        }
+      ]
+    }
+  }
+]

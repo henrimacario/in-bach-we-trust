@@ -1,0 +1,214 @@
+[
+  {
+    "id": 206,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/206.html"
+      },
+      {
+        "title": "RISM — manuscrito parcialmente autógrafo",
+        "url": "https://rism.online/sources/989003567"
+      },
+      {
+        "title": "Bachipedia — contexto e concerto",
+        "url": "https://bachipedia.org/en/werke/bwv-206-schleicht-spielende-wellen-2/"
+      },
+      {
+        "title": "All of Bach — concerto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-206"
+      }
+    ],
+    "study": {
+      "subtitle": "Deslizai, ondas brincalhonas",
+      "facts": [
+        [
+          "Primeira execução documentada",
+          "07/10/1736, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "11"
+        ],
+        [
+          "Libreto",
+          "Anônimo"
+        ],
+        [
+          "Ocasião",
+          "Aniversário de Augusto III; versão posterior para o onomástico em 1740"
+        ]
+      ],
+      "overview_title": "Quatro rios em busca de concórdia",
+      "overview": [
+        "Vístula, Elba, Danúbio e Pleiße representam as ligações geográficas e dinásticas do soberano. A disputa alegórica termina com a proposta conciliadora da ninfa de Leipzig.",
+        "A obra possivelmente foi planejada em 1734, mas sua execução documentada ocorreu em outubro de 1736. O discurso de pacificação representa a perspectiva da corte saxônica, não uma descrição neutra dos conflitos políticos."
+      ],
+      "highlight": "Acompanhe a sequência das quatro personagens e a imagem da concórdia no conjunto de três flautas.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 7 de outubro de 1736; outra versão em 3 de agosto de 1740."
+        ],
+        [
+          "Forma",
+          "Coro, quatro pares de recitativo e ária, recitativo coletivo e coro final."
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, três trompetes, tímpanos, três flautas transversais, dois oboés, oboés d'amore, cordas e contínuo."
+        ],
+        [
+          "Mitologia",
+          "Cocito, rio do mundo inferior; Alfeu, rio associado à Arcádia; Jano, divindade romana; Tritões e náiades, figuras aquáticas."
+        ],
+        [
+          "Escuta",
+          "Compare os diferentes timbres associados a cada personagem e o gesto ondulante do primeiro coro."
+        ],
+        [
+          "Estado editorial",
+          "Original histórico recuperado de Bischof (SHA256 b0c4c3e27c387db2d57c1a99fdef99fe87ae17d5893ef026d1d331907632197a); traduções próprias e análise preliminares. Revisão especializada e reprodução individual pendentes."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Schleicht, spielende Wellen, und murmelt gelinde!",
+          "form": "Coro",
+          "voices": "SATB e conjunto completo",
+          "analysis": "O início contrasta o murmúrio contido das águas com a celebração expansiva; a figuração orquestral sugere ondulação.",
+          "listen": "Escute a mudança entre o convite ao murmúrio e a ordem de ressoar.",
+          "de": "Schleicht, spielende Wellen, und murmelt gelinde!\nNein, rauschet geschwinde,\nDass Ufer und Klippe zum öftern erklingt!\nDie Freude, die unsere Fluten erreget,\nDie jegliche Welle zum Rauschen beweget,\nDurchreißet die Dämme,\nWorein sie Verwundrung und Schüchternheit zwingt.",
+          "pt": "Deslizai, ondas brincalhonas, e murmurai suavemente!\nNão, ressoai depressa,\npara que margem e rocha ecoem repetidamente!\nA alegria que agita nossas águas,\nque impele cada onda a bramir,\nrompe os diques\nem que a prendem o espanto e a timidez.",
+          "en": "Glide, playful waves, and murmur gently!\nNo, rush forth swiftly,\nso that bank and cliff echo again and again!\nThe joy that stirs our waters,\nthat moves each wave to roar,\nbreaks through the dykes\nin which wonder and timidity confine it."
+        },
+        {
+          "title": "O glückliche Veränderung!",
+          "form": "Recitativo",
+          "voices": "Baixo (Vístula) e contínuo",
+          "analysis": "A referência ao Cocito e ao Alfeu transforma a imagem do rio de luto em paisagem de paz. O texto exprime a propaganda cortesã após a disputa sucessória polonesa.",
+          "listen": "Observe a transição da descrição sombria ao elogio do soberano.",
+          "de": "O glückliche Veränderung!\nMein Fluss, der neulich dem Cocytus gliche,\nWeil er von toten Leichen\nUnd ganz zerstückten Körpern langsam schliche,\nWird nun nicht dem Alpheus weichen,\nDer das gesegnete Arkadien benetzte.\nDes Rostes mürber Zahn\nFrisst die verworfnen Waffen an,\nDie jüngst des Himmels harter Schluss\nAuf meiner Völker Nacken wetzte.\nWer bringt mir aber dieses Glücke?\nAugust,\nDer Untertanen Lust,\nDer Schutzgott seiner Lande,\nVor dessen Szepter ich mich bücke,\nUnd dessen Huld für mich alleine wacht,\nBringt dieses Werk zustande.\nDrum singt ein jeder, der mein Wasser trinkt:",
+          "pt": "Ó feliz transformação!\nMeu rio, que há pouco se assemelhava ao Cocito,\npois passava lentamente entre cadáveres\ne corpos dilacerados,\nnão ficará agora atrás do Alfeu,\nque banhava a abençoada Arcádia.\nO dente corrosivo da ferrugem\nconsome as armas abandonadas,\nque recentemente o duro decreto do céu\nafiou contra a nuca de meus povos.\nMas quem me traz essa felicidade?\nAugusto,\nalegria dos súditos,\nprotetor de suas terras,\ndiante de cujo cetro me inclino\ne cujo favor vela por mim,\nrealiza esta obra.\nPor isso canta todo aquele que bebe de minha água:",
+          "en": "O happy transformation!\nMy river, which lately resembled Cocytus,\nsince it flowed slowly past dead bodies\nand bodies torn apart,\nshall now not yield to Alpheus,\nwhich watered blessed Arcadia.\nThe crumbling tooth of rust\ngnaws at the discarded weapons\nwhich recently heaven's harsh decree\nsharpened against the necks of my peoples.\nBut who brings me this happiness?\nAugustus,\nthe delight of his subjects,\nthe guardian of his lands,\nbefore whose sceptre I bow\nand whose favour watches over me alone,\nbrings this work to pass.\nTherefore everyone who drinks my water sings:"
+        },
+        {
+          "title": "Schleuß des Janustempels Türen,",
+          "form": "Ária",
+          "voices": "Baixo (Vístula) e conjunto instrumental",
+          "analysis": "A imagem das portas do templo de Jano fechadas remete à paz romana; a submissão política é apresentada como gratidão.",
+          "listen": "Acompanhe a oposição retórica entre portas fechadas e corações abertos.",
+          "de": "Schleuß des Janustempels Türen,\nUnsre Herzen öffnen wir.\nNächst den dir getanen Schwüren\nTreibt allein, Herr, deine Güte\nUnser reuiges Gemüte\nZum Gehorsam gegen dir.",
+          "pt": "Fecha as portas do templo de Jano,\nabrimos nossos corações para ti.\nAlém dos juramentos que te fizemos,\nsomente tua bondade, senhor,\nmove nossos corações arrependidos\nà obediência para contigo.",
+          "en": "Close the doors of Janus' temple;\nwe open our hearts to you.\nBesides the oaths sworn to you,\nonly your kindness, lord,\nmoves our repentant hearts\nto obedience towards you."
+        },
+        {
+          "title": "So recht! beglückter Weichselstrom!",
+          "form": "Recitativo e arioso",
+          "voices": "Tenor (Elba) e contínuo",
+          "analysis": "O Elba reivindica o vínculo saxão do rei; a declamação se expande em arioso para intensificar o juramento.",
+          "listen": "Identifique a passagem para a escrita mais cantabile.",
+          "de": "So recht! beglückter Weichselstrom!\nDein Schluss ist lobenswert,\nWenn deine Treue nur mit meinen Wünschen stimmt,\nUnd nicht etwann mir gar den König nimmt.\nGeborgt ist nicht geschenkt:\nDu hast den gütigsten August von mir begehrt,\nDes holde Mienen\nDas Bild des großen Vaters weisen,\nDen hab ich dir geliehn,\nVerehren und bewundern sollst du ihn,\nNicht gar aus meinem Schoß und Armen reißen.\nDies schwör ich,\nO Herr! bei deines Vaters Asche,\nBei deinen Siegs- und Ehrenbühnen.\nEh sollen meine Wasser sich\nNoch mit dem reichen Ganges mischen\nUnd ihren Ursprung nicht mehr wissen.\nEh soll der Malabar\nAn meinen Ufern fischen,\nEh ich will ganz und gar\nDich, teuerster Augustus, missen.",
+          "pt": "Muito bem, afortunado Vístula!\nTua decisão é digna de louvor,\ncontanto que tua fidelidade concorde com meus desejos\ne não me tires de todo o rei.\nEmprestar não é dar:\npediste-me o bondoso Augusto,\ncujas amáveis feições\nrevelam a imagem do grande pai;\neu o emprestei a ti.\nDeves venerá-lo e admirá-lo,\nnão arrancá-lo inteiramente de meu seio e braços.\nJuro isto,\nó senhor, pelas cinzas de teu pai,\npor teus palcos de vitória e honra.\nAntes minhas águas\nse misturem às do caudaloso Ganges\ne esqueçam sua origem.\nAntes pesque o habitante de Malabar\nem minhas margens,\nque eu venha a perder inteiramente\na ti, caríssimo Augusto.",
+          "en": "Quite right, fortunate Vistula!\nYour conclusion is praiseworthy,\nprovided your loyalty agrees with my wishes\nand you do not take the king away from me entirely.\nA loan is not a gift:\nyou desired the kindly Augustus from me,\nwhose gracious features\nreveal the image of his great father;\nI lent him to you.\nYou should honour and admire him,\nnot tear him entirely from my bosom and arms.\nThis I swear,\nO lord, by your father's ashes,\nby the scenes of your victories and honours.\nSooner shall my waters\nmingle with the mighty Ganges\nand forget their origin.\nSooner shall the Malabarian\nfish upon my banks\nthan I shall wholly lose\nyou, dearest Augustus."
+        },
+        {
+          "title": "Jede Woge meiner Wellen",
+          "form": "Ária",
+          "voices": "Tenor (Elba), violino solo e contínuo",
+          "analysis": "As ondas e ecos são imagens centrais; o violino participa da representação sonora do rio.",
+          "listen": "Siga a figuração do violino e as repetições do nome Augusto.",
+          "de": "Jede Woge meiner Wellen\nRuft das goldne Wort August!\nSeht, Tritonen, muntre Söhne,\nWie von nie gespürter Lust\nMeines Reiches Fluten schwellen,\nWenn in dem Zurückeprallen\nDieses Namens süße Töne\nHundertfältig widerschallen.",
+          "pt": "Cada uma de minhas ondas\nclama a palavra dourada Augusto!\nVede, Tritões, filhos alegres,\ncomo de prazer jamais sentido\nas águas de meu reino se avolumam,\nquando, ao repercutirem,\nos doces sons desse nome\nressoam cem vezes.",
+          "en": "Every surge of my waves\ncalls out the golden word Augustus!\nSee, Tritons, merry sons,\nhow with delight never before felt\nthe waters of my realm swell,\nwhen, rebounding,\nthe sweet sounds of this name\necho a hundredfold."
+        },
+        {
+          "title": "Ich nehm zugleich an deiner Freude teil,",
+          "form": "Recitativo",
+          "voices": "Contralto (Danúbio) e contínuo",
+          "analysis": "O Danúbio evoca os Habsburgos e o casamento de Maria Josefa, vinculando a homenagem à diplomacia dinástica.",
+          "listen": "Observe as alusões a Carlos VI, Salomão e Trajano.",
+          "de": "Ich nehm zugleich an deiner Freude teil,\nBetagter Vater vieler Flüsse!\nDenn wisse,\nDass ich ein großes Recht auch mit an deinem Helden habe.\nZwar blick ich nicht dein Heil,\nSo dir dein Salomo gebiert,\nMit scheelen Augen an,\nWeil Karlens Hand,\nDes Himmels seltne Gabe,\nBei uns den Reichsstab führt.\nWem aber ist wohl unbekannt,\nWie noch die Wurzel jener Lust,\nDie deinem gütigsten Trajan\nVon dem Genuss der holden Josephine\nAllein bewusst,\nAn meinen Ufern grüne?",
+          "pt": "Também participo de tua alegria,\nvenerável pai de muitos rios!\nPois sabe\nque também tenho grande direito sobre teu herói.\nÉ verdade que não olho com inveja\npara a felicidade que teu Salomão te proporciona,\npois a mão de Carlos,\nraro dom do céu,\nempunha entre nós o cetro imperial.\nMas a quem é desconhecido\nque ainda verdeja em minhas margens\na raiz daquela alegria\nque somente teu bondoso Trajano conhece\npor desfrutar da amável Josefa?",
+          "en": "I too share in your joy,\naged father of many rivers!\nFor know\nthat I too have a great claim upon your hero.\nIndeed I do not look with envy\nupon the welfare your Solomon brings you,\nsince Charles's hand,\na rare gift of heaven,\nholds the imperial sceptre among us.\nBut who does not know\nthat on my banks there still flourishes\nthe root of that delight\nwhich your kindly Trajan alone knows\nthrough enjoying the lovely Josephine?"
+        },
+        {
+          "title": "Reis von Habsburgs hohem Stamme,",
+          "form": "Ária",
+          "voices": "Contralto (Danúbio), dois oboés d'amore e contínuo",
+          "analysis": "O elogio à rainha associa os ramos da linhagem Habsburgo ao loureiro fecundo.",
+          "listen": "Escute a relação entre as duas linhas de sopro e a voz.",
+          "de": "Reis von Habsburgs hohem Stamme,\nDeiner Tugend helle Flamme\nKennt, bewundert, rühmt mein Strand.\nDu stammst von den Lorbeerzweigen,\nDrum muss deiner Ehe Band\nAuch den fruchtbarn Lorbeern gleichen.",
+          "pt": "Rebento da elevada linhagem de Habsburgo,\na chama luminosa de tua virtude\nminha margem conhece, admira e louva.\nDescendes dos ramos de loureiro,\npor isso o vínculo de teu matrimônio\ndeve assemelhar-se aos loureiros fecundos.",
+          "en": "Scion of Habsburg's noble stem,\nthe bright flame of your virtue\nmy shore knows, admires and praises.\nYou descend from branches of laurel,\ntherefore the bond of your marriage\nmust resemble fruitful laurels."
+        },
+        {
+          "title": "Verzeiht,",
+          "form": "Recitativo",
+          "voices": "Soprano (Pleiße) e contínuo",
+          "analysis": "A ninfa de Leipzig resolve a disputa entre rios por meio de um acordo de convivência.",
+          "listen": "Acompanhe a passagem da cortesia inicial à proposta concreta.",
+          "de": "Verzeiht,\nBemooste Häupter starker Ströme,\nWenn eine Nymphe euren Streit\nUnd euer Reden störet.\nDer Streit ist ganz gerecht,\nDie Sache groß und kostbar, die ihn nähret.\nMir ist ja wohl Lust\nAnnoch bewusst,\nUnd meiner Nymphen frohes Scherzen,\nSo wir bei unsers Siegeshelden Ankunft spürten,\nDer da verdient,\nDass alle Untertanen ihre Herzen,\nDenn Hekatomben sind zu schlecht,\nIhm her zu einem Opfer führten.\nDoch hört, was sich mein Mund erkühnt,\nEuch vorzusagen:\nDu, dessen Flut der Inn und Lech vermehren,\nDu sollt mit uns dies Königspaar verehren,\nDoch uns dasselbe gänzlich überlassen.\nIhr beiden andern sollt euch brüderlich vertragen\nUnd, müßt ihr diese doppelte Regierungssonne\nAuf eine Zeit, doch wechselsweis, entbehren,\nEuch in Geduld und Hoffnung fassen.",
+          "pt": "Perdoai,\ncabeças musgosas de rios poderosos,\nse uma ninfa interrompe vossa disputa\ne vossa conversa.\nA disputa é muito justa,\ngrande e preciosa a causa que a alimenta.\nAinda me recordo bem da alegria\ne das brincadeiras felizes de minhas ninfas,\nque sentimos à chegada de nosso herói vitorioso,\nque merece que todos os súditos tragam\nseus corações em sacrifício a ele,\npois hecatombes são demasiado pouco.\nMas ouvi o que minha boca ousa\npropor-vos:\ntu, cujas águas o Inn e o Lech aumentam,\ndeves conosco venerar esse casal real,\nmas deixá-lo inteiramente conosco.\nVós outros dois deveis conciliar-vos fraternalmente\ne, se tiverdes de privar-vos desse duplo sol governante\npor algum tempo, alternadamente,\nconservar-vos em paciência e esperança.",
+          "en": "Forgive me,\nmoss-covered heads of mighty rivers,\nif a nymph interrupts your dispute\nand your speech.\nThe dispute is altogether just,\nthe cause that sustains it great and precious.\nI still recall the delight\nand the merry play of my nymphs,\nwhich we felt on the arrival of our victorious hero,\nwho deserves that all his subjects bring\ntheir hearts as an offering to him,\nfor hecatombs are far too little.\nBut hear what my mouth dares\nto propose to you:\nyou whose waters the Inn and Lech increase,\nshall honour this royal pair with us,\nbut leave them entirely to us.\nYou other two shall agree as brothers,\nand if you must be deprived of this double ruling sun\nfor a time, each in turn,\ncompose yourselves in patience and hope."
+        },
+        {
+          "title": "Hört doch! der sanften Flöten Chor",
+          "form": "Ária",
+          "voices": "Soprano (Pleiße), três flautas transversais e contínuo",
+          "analysis": "O conjunto de flautas é a própria imagem musical da concórdia mencionada pelo texto.",
+          "listen": "Distinga a união das três flautas e a resposta da voz.",
+          "de": "Hört doch! der sanften Flöten Chor\nErfreut die Brust, ergötzt das Ohr.\nDer unzertrennten Eintracht Stärke\nMacht diese nette Harmonie\nUnd tut noch größre Wunderwerke,\nDies merkt und stimmt doch auch wie sie!",
+          "pt": "Ouvi! O coro das suaves flautas\nalegra o peito, deleita o ouvido.\nA força da concórdia inseparável\nproduz essa bela harmonia\ne realiza maravilhas ainda maiores;\nnotai isso e entrai também em harmonia como elas!",
+          "en": "Listen! The choir of gentle flutes\ndelights the heart and pleases the ear.\nThe strength of unbroken concord\nmakes this lovely harmony\nand works yet greater wonders;\nobserve this and be in harmony like them!"
+        },
+        {
+          "title": "Ich muss, ich will gehorsam sein.",
+          "form": "Recitativo",
+          "voices": "Baixo, tenor, contralto, soprano e contínuo",
+          "analysis": "As quatro personagens aceitam o compromisso, preparando a celebração conjunta do aniversário.",
+          "listen": "Identifique a resposta de cada rio e a passagem ao coro.",
+          "de": "Bass\nIch muss, ich will gehorsam sein.\nTenor\nMir geht die Trennung bitter ein,\nDoch meines Königs Wink gebietet meinen Willen.\nAlt\nUnd ich bin fertig, euren Wunsch,\nSo viel mir möglich, zu erfüllen.\nSopran\nSo krönt die Eintracht euren Schluss. Doch schaut,\nWie kommt's, dass man an eueren Gestaden\nSo viel Altäre heute baut?\nWas soll das Tanzen der Najaden?\nAch! irr ich nicht,\nSo sieht man heut das längst gewünschte Licht\nIn frohem Glanze glühen,\nDas unsre Lust,\nDen gütigsten August,\nDer Welt und uns geliehen.\nEi! nun wohlan!\nDa uns Gelegenheit und Zeit\nDie Hände beut,\nSo stimmt mit mir noch einmal an:",
+          "pt": "Vístula: Devo e quero obedecer.\nElba: A separação me é amarga,\nmas o sinal de meu rei governa minha vontade.\nDanúbio: E estou pronto a cumprir vosso desejo,\ntanto quanto me for possível.\nPleiße: Assim a concórdia coroa vossa decisão. Mas vede,\npor que se erguem hoje tantos altares\nem vossas margens?\nQue significa a dança das náiades?\nAh, se não me engano,\nvê-se hoje brilhar com alegre esplendor\na luz há muito desejada,\nque emprestou ao mundo e a nós\nnossa alegria,\no bondoso Augusto.\nPois bem!\nJá que a ocasião e o tempo\nnos oferecem as mãos,\ncantai comigo mais uma vez:",
+          "en": "Vistula: I must and will obey.\nElbe: The separation is bitter to me,\nyet my king's sign commands my will.\nDanube: And I am ready to fulfil your wish,\nas far as I am able.\nPleisse: Thus concord crowns your decision. But look,\nwhy are so many altars built today\non your banks?\nWhat means the dancing of the naiads?\nAh, if I am not mistaken,\ntoday shines in joyful splendour\nthe long-desired light\nthat lent to the world and to us\nour delight,\nthe kindly Augustus.\nCome then!\nSince occasion and time\noffer us their hands,\njoin me once again in singing:"
+        },
+        {
+          "title": "Die himmlische Vorsicht der ewigen Güte",
+          "form": "Coro",
+          "voices": "SATB e conjunto completo",
+          "analysis": "A conclusão transforma a água de cada rio em metáfora de incontáveis votos de felicidade.",
+          "listen": "Compare a aclamação conjunta com a abertura ondulante.",
+          "de": "Die himmlische Vorsicht der ewigen Güte\nBeschirme dein Leben, durchlauchter August!\nSo viel sich nur Tropfen in heutigen Stunden\nIn unsern bemoosten Kanälen befunden,\nUmfange beständig dein hohes Gemüte\nVergnügen und Lust!",
+          "pt": "Que a providência celestial da bondade eterna\nproteja tua vida, ilustre Augusto!\nTantas quantas forem as gotas encontradas hoje\nem nossos canais musgosos,\nassim envolvam constantemente teu elevado ânimo\ncontentamento e alegria!",
+          "en": "May the heavenly providence of eternal goodness\nprotect your life, illustrious Augustus!\nAs many as the drops found today\nin our mossy channels,\nmay contentment and delight\nconstantly surround your noble spirit!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society",
+          "description": "Concerto integral na página oficial de All of Bach; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-206"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/206.html"
+        },
+        {
+          "title": "RISM — manuscrito parcialmente autógrafo",
+          "url": "https://rism.online/sources/989003567"
+        },
+        {
+          "title": "Bachipedia — contexto e concerto",
+          "url": "https://bachipedia.org/en/werke/bwv-206-schleicht-spielende-wellen-2/"
+        },
+        {
+          "title": "All of Bach — concerto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-206"
+        }
+      ]
+    }
+  }
+]

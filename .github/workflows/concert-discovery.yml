@@ -1,0 +1,26 @@
+name: Localizar concertos institucionais
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'discover_concerts.py'
+      - '.github/workflows/concert-discovery.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Identificar candidatos sem modificar catálogo
+        run: python3 discover_concerts.py --output audit/concert-candidates.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: concert-candidates
+          path: audit/concert-candidates.json
+          retention-days: 30
+          if-no-files-found: error

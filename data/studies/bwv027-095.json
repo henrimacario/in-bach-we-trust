@@ -1,0 +1,296 @@
+[
+  {
+    "id": 27,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/27.html"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/wer-weiss-wie-nahe-mir-mein-ende/"
+      }
+    ],
+    "study": {
+      "subtitle": "Quem sabe quão próximo está meu fim?",
+      "facts": [
+        [
+          "Primeira execução",
+          "06/10/1726"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Ämilie Juliane von Schwarzburg-Rudolstadt; Erdmann Neumeister; Johann Georg Albinus"
+        ],
+        [
+          "Ocasião",
+          "16º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Quem sabe quão próximo está meu fim?",
+      "overview": [
+        "O primeiro movimento intercala um coral e três recitativos para representar a incerteza da hora da morte. O texto pertence à tradição de meditação sobre a finitude.",
+        "O coral final tem cinco vozes, em contraste com a formação habitual de quatro partes. O estudo preserva os interlocutores do início."
+      ],
+      "highlight": "Escute as intervenções solistas na abertura, o órgão da ária de contralto e as cinco vozes da conclusão.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 06/10/1726. O coral final tem cinco vozes, em contraste com a formação habitual de quatro partes. O estudo preserva os interlocutores do início."
+        ],
+        [
+          "Bíblia",
+          "Lucas 7:11–17; Filipenses 1:23; Salmo 90:12."
+        ],
+        [
+          "Forma",
+          "Coro e recitativos, Recitativo, Ária, Recitativo acompanhado, Ária, Coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, trompa, dois oboés, oboé da caccia, órgão obbligato, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Escute as intervenções solistas na abertura, o órgão da ária de contralto e as cinco vozes da conclusão."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Wer weiß, wie nahe mir mein Ende?",
+          "form": "Coro e recitativos",
+          "voices": "SATB, soprano, contralto, tenor, trompa, oboés, cordas e contínuo",
+          "analysis": "O coral oferece uma moldura para três comentários pessoais sobre a finitude.",
+          "listen": "Distinga as intervenções dos solistas da melodia coral.",
+          "de": "Wer weiß, wie nahe mir mein Ende?\n[Sopran] Das weiß der liebe Gott allein,\nOb meine Wallfahrt auf der Erden\nKurz oder länger möge sein.\nHin geht die Zeit, her kommt der Tod,\n[Alt] Und endlich kommt es doch so weit,\nDass sie zusammentreffen werden.\nAch, wie geschwinde und behände\nKann kommen meine Todesnot!\n[Tenor] Wer weiß, ob heute nicht\nMein Mund die letzten Worte spricht.\nDrum bet ich alle Zeit:\nMein Gott, ich bitt durch Christi Blut,\nMachs nur mit meinem Ende gut!",
+          "pt": "Quem sabe quão próximo está meu fim?\n[Soprano] Somente o amado Deus sabe\nse minha peregrinação na terra\nserá breve ou mais longa.\nVai-se o tempo, vem a morte,\n[Contralto] e enfim chega o momento\nem que ambas se encontram.\nAh, quão depressa e prontamente\npode chegar minha aflição mortal!\n[Tenor] Quem sabe se hoje\nminha boca não pronuncia as últimas palavras.\nPor isso oro a todo tempo:\nmeu Deus, rogo pelo sangue de Cristo,\nfaze que meu fim seja bom!",
+          "en": "Who knows how near my end is?\n[Soprano] Dear God alone knows\nwhether my pilgrimage on earth\nmay be short or longer.\nTime passes, death approaches,\n[Alto] and at last the moment comes\nwhen they meet.\nAh, how swiftly and readily\nmy mortal distress may come!\n[Tenor] Who knows whether today\nmy mouth speaks its final words.\nTherefore I pray at all times:\nmy God, I ask through Christ's blood,\nmake my end good!"
+        },
+        {
+          "title": "Mein Leben hat kein ander Ziel",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A preparação para o fim é aplicada aos atos cotidianos.",
+          "listen": "Observe a máxima conclusiva.",
+          "de": "Mein Leben hat kein ander Ziel,\nAls dass ich möge selig sterben\nUnd meines Glaubens Anteil erben;\nDrum leb ich allezeit\nZum Grabe fertig und bereit,\nUnd was das Werk der Hände tut,\nIst gleichsam, ob ich sicher wüsste,\nDass ich noch heute sterben müßte:\nDenn Ende gut, macht alles gut!",
+          "pt": "Minha vida não tem outro fim\nsenão morrer bem-aventurado\ne herdar a porção de minha fé;\npor isso vivo sempre\npreparado e disposto para o túmulo,\ne o que minhas mãos realizam\né como se eu soubesse com certeza\nque ainda hoje deveria morrer:\npois bom fim torna tudo bom!",
+          "en": "My life has no other goal\nthan that I may die blessed\nand inherit my portion of faith;\ntherefore I live at all times\nready and prepared for the grave,\nand what the work of my hands does\nis as though I knew for certain\nthat I must die today:\nfor a good end makes all good!"
+        },
+        {
+          "title": "Willkommen! will ich sagen",
+          "form": "Ária",
+          "voices": "Contralto, oboé da caccia, órgão obbligato e contínuo",
+          "analysis": "Os instrumentos dialogam com a voz em uma representação da aceitação da finitude.",
+          "listen": "Escute as linhas independentes do órgão e do oboé.",
+          "de": "Willkommen! will ich sagen,\nWenn der Tod ans Bette tritt.\nFröhlich will ich folgen, wenn er ruft,\nIn die Gruft,\nAlle meine Plagen\nNehm ich mit.",
+          "pt": "Bem-vinda! Quero dizer,\nquando a morte chegar ao leito.\nAlegremente quero segui-la, quando chamar,\npara o túmulo;\ntodas as minhas aflições\nlevo comigo.",
+          "en": "Welcome! I shall say,\nwhen death approaches the bed.\nJoyfully I shall follow when it calls,\ninto the grave;\nall my afflictions\nI take with me."
+        },
+        {
+          "title": "Ach, wer doch schon im Himmel wär!",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano, cordas e contínuo",
+          "analysis": "As cordas dão relevo às exclamações sobre a esperança celestial.",
+          "listen": "Observe a imagem das asas.",
+          "de": "Ach, wer doch schon im Himmel wär!\nIch habe Lust zu scheiden\nUnd mit dem Lamm,\nDas aller Frommen Bräutigam,\nMich in der Seligkeit zu weiden.\nFlügel her!\nAch, wer doch schon im Himmel wär!",
+          "pt": "Ah, se já estivesse no céu!\nDesejo partir\ne com o Cordeiro,\nesposo de todos os piedosos,\nrepousar na bem-aventurança.\nDai-me asas!\nAh, se já estivesse no céu!",
+          "en": "Ah, if only I were already in heaven!\nI desire to depart\nand with the Lamb,\nwho is the bridegroom of all the devout,\nto pasture in blessedness.\nBring wings!\nAh, if only I were already in heaven!"
+        },
+        {
+          "title": "Gute Nacht, du Weltgetümmel!",
+          "form": "Ária",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A agitação instrumental contrasta com a serenidade desejada pela voz.",
+          "listen": "Compare as seções de despedida e de turbulência.",
+          "de": "Gute Nacht, du Weltgetümmel!\nJetzt mach ich mit dir Beschluss;\nIch steh schon mit einem Fuß\nBei dem lieben Gott im Himmel.",
+          "pt": "Boa noite, tumulto do mundo!\nAgora me despeço de ti;\njá estou com um pé\njunto do amado Deus no céu.",
+          "en": "Good night, tumult of the world!\nNow I take my leave of you;\nI already stand with one foot\nbeside dear God in heaven."
+        },
+        {
+          "title": "Welt, ade! ich bin dein müde",
+          "form": "Coral",
+          "voices": "SSATB, trompa, oboé, cordas e contínuo",
+          "analysis": "A harmonização a cinco vozes encerra a cantata com a oposição entre conflito e paz.",
+          "listen": "Distinga as duas partes de soprano.",
+          "de": "Welt, ade! ich bin dein müde,\nIch will nach dem Himmel zu,\nDa wird sein der rechte Friede\nUnd die ewge, stolze Ruh.\nWelt, bei dir ist Krieg und Streit,\nNichts denn lauter Eitelkeit,\nIn dem Himmel allezeit\nFriede, Freud und Seligkeit.",
+          "pt": "Mundo, adeus! Estou cansado de ti,\nquero dirigir-me ao céu,\nali estará a verdadeira paz\ne o eterno e magnífico repouso.\nMundo, junto de ti há guerra e conflito,\nnada senão pura vaidade;\nno céu há a todo tempo\npaz, alegria e bem-aventurança.",
+          "en": "World, farewell! I am weary of you,\nI wish to go towards heaven,\nthere will be true peace\nand eternal, splendid rest.\nWorld, with you there is war and strife,\nnothing but sheer vanity;\nin heaven at all times\npeace, joy and blessedness."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/wer-weiss-wie-nahe-mir-mein-ende/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/27.html"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/wer-weiss-wie-nahe-mir-mein-ende/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/95.html"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/bwv-95-christus-der-ist-mein-leben-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Cristo é minha vida",
+      "facts": [
+        [
+          "Primeira execução",
+          "12/09/1723"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Anônimo; hinos de autoria diversa, incluindo Martin Luther, Valerius Herberger e Nikolaus Herman"
+        ],
+        [
+          "Ocasião",
+          "16º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Cristo é minha vida",
+      "overview": [
+        "Quatro hinos diferentes articulam uma meditação sobre a ressurreição e a esperança cristã. A linguagem de despedida é parte da tradição devocional barroca.",
+        "A cantata antecede o ciclo coral de 1724 e experimenta maneiras de inserir melodias de hinos no discurso livre."
+      ],
+      "highlight": "Reconheça os dois hinos do primeiro movimento e os pizzicatos que evocam sinos na ária de tenor.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 12/09/1723. A cantata antecede o ciclo coral de 1724 e experimenta maneiras de inserir melodias de hinos no discurso livre."
+        ],
+        [
+          "Bíblia",
+          "Lucas 7:11–17; Filipenses 1:21; Lucas 2:29–32; João 10:27–28."
+        ],
+        [
+          "Forma",
+          "Coro e recitativo, Recitativo, Coral solista, Recitativo, Ária, Recitativo, Coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "SATB, soprano, tenor, baixo, trompa, dois oboés d’amore, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Reconheça os dois hinos do primeiro movimento e os pizzicatos que evocam sinos na ária de tenor."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Christus, der ist mein Leben",
+          "form": "Coro e recitativo",
+          "voices": "SATB, tenor, trompa, oboés d’amore, cordas e contínuo",
+          "analysis": "Dois hinos envolvem a intervenção do tenor, relacionando o tema paulino ao cântico de Simeão.",
+          "listen": "Distinga as duas melodias corais.",
+          "de": "Christus, der ist mein Leben,\nSterben ist mein Gewinn;\nDem tu ich mich ergeben,\nMit Freud fahr ich dahin.\nMit Freuden,\nJa mit Herzenslust\nWill ich von hinnen scheiden.\nUnd hieß es heute noch: Du musst!\nSo bin ich willig und bereit.\nDen armen Leib, die abgezehrten Glieder,\nDas Kleid der Sterblichkeit\nDer Erde wieder\nIn ihren Schoß zu bringen.\nMein Sterbelied ist schon gemacht;\nAch, dürft ichs heute singen!\nMit Fried und Freud ich fahr dahin,\nNach Gottes Willen,\nGetrost ist mir mein Herz und Sinn,\nSanft und stille.\nWie Gott mir verheißen hat:\nDer Tod ist mein Schlaf geworden.",
+          "pt": "Cristo é minha vida,\nmorrer é meu ganho;\na ele me entrego,\ncom alegria parto daqui.\nCom alegria,\nsim, com deleite do coração,\nquero partir daqui.\nE se ainda hoje se dissesse: deves partir!\nestou disposto e preparado\npara devolver o pobre corpo, os membros consumidos,\na veste da mortalidade,\nà terra,\na seu seio.\nMeu cântico de despedida já está composto;\nah, se hoje pudesse cantá-lo!\nCom paz e alegria parto daqui,\nsegundo a vontade de Deus,\nmeu coração e minha mente estão confiantes,\nserenos e tranquilos.\nComo Deus me prometeu:\na morte tornou-se meu sono.",
+          "en": "Christ is my life,\nto die is my gain;\nto him I surrender,\nwith joy I depart.\nWith joy,\nindeed with delight of heart,\nI wish to depart from here.\nAnd if even today it were said: you must!\nI am willing and ready\nto return the poor body, the wasted limbs,\nthe garment of mortality,\nto the earth,\ninto her bosom.\nMy song of death is already made;\nah, if I might sing it today!\nWith peace and joy I depart,\naccording to God's will;\nmy heart and mind are comforted,\ngentle and still.\nAs God promised me:\ndeath has become my sleep."
+        },
+        {
+          "title": "Nun, falsche Welt!",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "O texto contrapõe prazeres transitórios ao repouso esperado.",
+          "listen": "Observe as imagens de Babilônia e Sodoma.",
+          "de": "Nun, falsche Welt!\nNun habe ich weiter nichts mit dir zu tun;\nMein Haus ist schon bestellt,\nIch kann weit sanfter ruhn,\nAls da ich sonst bei dir,\nAn deines Babels Flüssen,\nDas Wollustsalz verschlucken müssen,\nWenn ich an deinem Lustrevier\nNur Sodomsäpfel konnte brechen.\nNein, nein! nun kann ich mit gelassnerm Mute sprechen:",
+          "pt": "Agora, mundo falso!\nNada mais tenho a tratar contigo;\nminha casa já está em ordem,\nposso repousar muito mais serenamente\nque outrora junto de ti,\nos rios de tua Babilônia,\nonde tive de engolir o sal dos prazeres,\nquando em teu reino de deleites\nsó podia colher maçãs de Sodoma.\nNão, não! Agora posso dizer com ânimo sereno:",
+          "en": "Now, false world!\nI have nothing more to do with you;\nmy house is already in order,\nI can rest much more gently\nthan formerly with you,\nby the rivers of your Babylon,\nwhere I had to swallow the salt of pleasure,\nwhen in your realm of delights\nI could pluck only Sodom's apples.\nNo, no! Now I can say with composed courage:"
+        },
+        {
+          "title": "Valet will ich dir geben",
+          "form": "Coral solista",
+          "voices": "Soprano, oboés d’amore e contínuo",
+          "analysis": "O hino assume caráter de câmara com os dois sopros.",
+          "listen": "Siga a melodia vocal.",
+          "de": "Valet will ich dir geben,\nDu arge, falsche Welt,\nDein sündlich böses Leben\nDurchaus mir nicht gefällt.\nIm Himmel ist gut wohnen,\nHinauf steht mein Begier.\nDa wird Gott ewig lohnen\nDem, der ihm dient allhier.",
+          "pt": "Quero despedir-me de ti,\nmundo perverso e falso,\ntua vida má e pecaminosa\nnão me agrada de modo algum.\nNo céu é bom habitar,\npara o alto se dirige meu desejo.\nAli Deus recompensará eternamente\naquele que aqui o serve.",
+          "en": "I wish to bid you farewell,\nyou wicked, false world;\nyour sinful, evil life\ndoes not please me at all.\nIn heaven it is good to dwell,\nupwards goes my desire.\nThere God will eternally reward\nthe one who serves him here."
+        },
+        {
+          "title": "Ach könnte mir doch bald so wohl geschehn",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A breve declamação prepara a imagem do toque das horas.",
+          "listen": "Observe a menção à contagem das horas.",
+          "de": "Ach könnte mir doch bald so wohl geschehn,\nDass ich den Tod,\nDas Ende aller Not,\nIn meinen Gliedern könnte sehn;\nIch wollte ihn zu meinem Leibgedinge wählen\nUnd alle Stunden nach ihm zählen.",
+          "pt": "Ah, se em breve me pudesse acontecer\nver a morte,\no fim de toda aflição,\nem meus membros;\neu a escolheria como meu quinhão vitalício\ne contaria todas as horas por ela.",
+          "en": "Ah, if it could soon be granted me\nto see death,\nthe end of all distress,\nin my limbs;\nI would choose it as my life's portion\nand count all hours by it."
+        },
+        {
+          "title": "Ach, schlage doch bald, selge Stunde",
+          "form": "Ária",
+          "voices": "Tenor, oboés d’amore, cordas e contínuo",
+          "analysis": "As cordas em pizzicato evocam o toque do relógio ou sino.",
+          "listen": "Ouça os ataques destacados da base instrumental.",
+          "de": "Ach, schlage doch bald, selge Stunde,\nDen allerletzten Glockenschlag!\nKomm, komm, ich reiche dir die Hände,\nKomm, mache meiner Not ein Ende,\nDu längst erseufzter Sterbenstag!",
+          "pt": "Ah, soa logo, hora bem-aventurada,\no derradeiro toque do sino!\nVem, vem, estendo-te as mãos,\nvem, põe fim à minha aflição,\ndia da morte por que há tanto suspiro!",
+          "en": "Ah, strike soon, blessed hour,\nthe very last stroke of the bell!\nCome, come, I stretch out my hands to you,\ncome, put an end to my distress,\nyou day of death so long sighed for!"
+        },
+        {
+          "title": "Denn ich weiß dies",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A imagem do pastor fundamenta a confiança na ressurreição.",
+          "listen": "Observe a pergunta sobre a ovelha perdida.",
+          "de": "Denn ich weiß dies\nUnd glaub es ganz gewiss,\nDass ich aus meinem Grabe\nGanz einen sichern Zugang zu dem Vater habe.\nMein Tod ist nur ein Schlaf.\nDadurch der Leib, der hier von Sorgen abgenommen,\nZur Ruhe kommen.\nSucht nun ein Hirte sein verlornes Schaf,\nWie sollte Jesus mich nicht wieder finden,\nDa er mein Haupt und ich sein Gliedmaß bin!\nSo kann ich nun mit frohen Sinnen\nMein selig Auferstehn auf meinen Heiland gründen.",
+          "pt": "Pois sei isto\ne creio com toda certeza:\nde meu túmulo\ntenho acesso seguro ao Pai.\nMinha morte é apenas um sono,\npor meio do qual o corpo, livre aqui das preocupações,\nchega ao repouso.\nSe um pastor busca sua ovelha perdida,\ncomo Jesus não me encontraria,\npois ele é a cabeça, e eu sou um de seus membros!\nAssim, com mente alegre,\nposso fundamentar no Salvador minha bem-aventurada ressurreição.",
+          "en": "For I know this\nand believe it quite certainly:\nfrom my grave\nI have secure access to the Father.\nMy death is only a sleep,\nthrough which the body, relieved of cares here,\ncomes to rest.\nIf a shepherd seeks his lost sheep,\nhow should Jesus not find me again,\nsince he is my head and I his member!\nThus with joyful mind\nI can ground my blessed resurrection in my Saviour."
+        },
+        {
+          "title": "Weil du vom Tod erstanden bist",
+          "form": "Coral",
+          "voices": "SATB, trompa, oboés d’amore, cordas e contínuo",
+          "analysis": "O hino final afirma a ressurreição como fundamento da esperança.",
+          "listen": "Ouça a linha independente do violino.",
+          "de": "Weil du vom Tod erstanden bist,\nWerd ich im Grab nicht bleiben;\nDein letztes Wort mein Auffahrt ist,\nTodsfurcht kannst du vertreiben.\nDenn wo du bist, da komm ich hin,\nDass ich stets bei dir leb und bin;\nDrum fahr ich hin mit Freuden.",
+          "pt": "Porque ressuscitaste da morte,\nnão permanecerei no túmulo;\ntua última palavra é minha ascensão,\npodes afastar o temor da morte.\nPois onde estás, ali chegarei,\npara sempre viver e estar contigo;\npor isso parto com alegria.",
+          "en": "Because you have risen from death,\nI shall not remain in the grave;\nyour last word is my ascent,\nyou can drive away fear of death.\nFor where you are, there I shall come,\nthat I may always live and be with you;\ntherefore I depart with joy."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-95-christus-der-ist-mein-leben-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/95.html"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/bwv-95-christus-der-ist-mein-leben-3/"
+        }
+      ]
+    }
+  }
+]

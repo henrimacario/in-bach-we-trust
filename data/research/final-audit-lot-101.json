@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-11",
+  "baseline": "f55e752b81fcf132914e3a17013f05bd55c9ed1e",
+  "validated": {
+    "workflows": "7/7",
+    "build_run": 48772965021,
+    "build_job": 149941539695,
+    "media": "12/12",
+    "bwv147": "download verificado da fonte original; recuperação da distribuição própria não foi utilizada",
+    "cache": "salvo com sucesso",
+    "native_audio": "8 movimentos com avanço real (BWV 140/1–7 e BWV 147/10)",
+    "chromium": "homologação aprovada",
+    "deploy": "ignorado na branch de trabalho",
+    "remote_video": {
+      "run": 48772965041,
+      "attempts": 6,
+      "advanced": 0,
+      "error150": 6,
+      "control_failed": true
+    }
+  },
+  "changes": [
+    "Alternativas institucionais e links diretos ao vídeo disponíveis antes de iniciar o player, nas fichas de gravações e na sala de audição; também em obras sem player quando houver fonte institucional.",
+    "Sem exigência de Spotify; sem alegar independência do YouTube nas fontes institucionais.",
+    "Proteção do diagnóstico quando a sessão é de áudio aberto ou a gravação não está selecionada.",
+    "Testes de interface acrescentados; execução CI pendente."
+  ],
+  "sources": [
+    {
+      "title": "All of Bach — Netherlands Bach Society",
+      "url": "https://www.bachvereniging.nl/en/allofbach",
+      "scope": "Projeto de acesso gratuito, pode usar YouTube."
+    },
+    {
+      "title": "Bachipedia — projeto",
+      "url": "https://bachipedia.org/en/project/",
+      "scope": "Gravações e material editorial gratuitos; reprodução individual não certificada."
+    }
+  ],
+  "pending": [
+    "Validar novos testes; avaliar fontes de áudio com autorização explícita e independente de YouTube.",
+    "Revisão linguística independente e obras complementares.",
+    "Publicação consolidada e hospedagem privada; não alterar visibilidade."
+  ]
+}
