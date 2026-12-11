@@ -363,6 +363,7 @@ with sync_playwright() as p:
     page.locator("#catalogSearch").fill("69a")
     expect(page.locator("#supplementaryCatalog a[href='#bwv/69a']")).to_be_visible()
     expect(page.locator("#supplementaryCatalog a[href='#bwv/11']")).to_have_count(0)
+    expect(page.locator("#catalogWorks")).not_to_contain_text("Nenhuma cantata encontrada")
     page.locator("#supplementaryCatalog a[href='#bwv/69a']").click()
     expect(page.locator("#detailBody h1")).to_contain_text("Lobe den Herrn")
     expect(page.locator("[data-supplementary-movement]")).to_have_count(6)
@@ -378,7 +379,11 @@ with sync_playwright() as p:
     for width in (320, 390, 1440):
         page.set_viewport_size({"width":width,"height":900})
         page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
+    page.goto(BASE + "#catalog", wait_until="domcontentloaded")
+    expect(page.locator("#catalogSearch")).to_be_visible()
     page.locator("#catalogSearch").fill("")
+    expect(page.locator("#supplementaryCatalog a[href='#bwv/11']")).to_be_visible()
+    expect(page.locator("#supplementaryCatalog a[href='#bwv/69a']")).to_be_visible()
     print("BWV 11 e 69a: 17 movimentos complementares, busca, rotas e layout verificados.",flush=True)
     # Concertos novos: verificação da ligação entre ficha, sala e fonte oficial.
     for bwv, video in [[71,"6LdC03ikkNI"],[191,"Zkx1vgl7RbU"],[194,"rN_6VqK-6hc"],[196,"YNjAHgMMsFs"],[197,"zk7TpLLIa5A"],[198,"DTPRzSV-zZg"],[203,"wWTbcp2ApCY"],[204,"ib6S_95S2q4"],[207,"xVGlNAkyZkc"],[208,"DKPUl1GdtTo"],[210,"Lg2Sv_D6-Q4"],[212,"KGMZaPYm-T4"],[213,"KEDllNTTQac"]]:

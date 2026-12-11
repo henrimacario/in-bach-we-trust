@@ -24,6 +24,7 @@ jobs:
           python3 -m unittest test_complete_pending -v
           python3 -m unittest test_media_cache -v
           python3 -m unittest test_published_media -v
+          python3 audit_supplementary.py
       - name: Restaurar gravação original
         run: cat media/original-part-* > media/bwv140-1.ogg
       - name: Calcular chave do manifesto de mídias
