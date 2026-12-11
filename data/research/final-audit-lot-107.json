@@ -1,0 +1,24 @@
+{
+  "baseline": "bcd2e250de4f1873baa3e5afeeb1df80daf3da8a",
+  "main": "fee4be827d89c3a97a5b88e03521a47ae88a2aa1",
+  "merge_base": "2ef84617a2a438600346372ccadb08337bc16a55",
+  "previous": {
+    "lot105": "7/7",
+    "lot106": "nenhuma execução localizada",
+    "pr30": "dirty",
+    "ahead": 231,
+    "behind": 6,
+    "main_only_files": [
+      ".github/workflows/pages.yml"
+    ]
+  },
+  "changes": [
+    "Preservar workflow de main integralmente; incorporar main somente na branch editorial.",
+    "Novo fluxo independente acionado em push editorial, sem deploy.",
+    "Quatro testes de empacotamento e verificação física do inventário."
+  ],
+  "pending": [
+    "Conferir mergeabilidade e execução do candidato.",
+    "Sem autorização para publicar em main; hospedagem privada, reprodução externa e revisão independente pendentes."
+  ]
+}

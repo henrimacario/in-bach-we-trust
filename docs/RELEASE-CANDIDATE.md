@@ -17,3 +17,6 @@ O site anterior está em GitHub Pages público; a branch de revisão não deve s
 - Informar a limitação persistente do YouTube (erro 150 inclusive no controle); alternativas institucionais e links externos sem certificação integral.
 - Preservar o aviso de traduções preliminares; revisão independente pendente.
 - Entregar URL apenas após verificação de acesso efetivamente restrito. Não substituir a versão pública sem autorização.
+
+## Lote 107 — separação dos fluxos
+A comparação entre main e editorial identificou seis commits exclusivos de main, todos no workflow pages.yml. O merge de main **na branch editorial** preserva seu workflow público exatamente como está e mantém os 207+2 estudos. O novo `candidate.yml` é acionado por push na branch editorial; realiza os testes e empacota o build, sem job de deploy. Não mesclar a PR #30 para main: a rotina pública existente foi desenhada para uma raiz estável e beta antiga e precisa de uma decisão explícita antes de qualquer futura alteração de publicação. O pacote não é privado. As quatro novas verificações de empacotamento ainda precisam de execução. Lote 106 não tinha execução encontrada para seu SHA; não atribuir aprovação a ele.

@@ -2,7 +2,6 @@
 import argparse
 import hashlib
 import json
-import shutil
 from pathlib import Path
 import zipfile
 
@@ -12,8 +11,16 @@ def package(dist, output, commit):
     media = json.loads((dist / "midias-status.json").read_text(encoding="utf-8"))
     if editorial["catalogued"] != 207 or editorial["movements"] != 1413:
         raise ValueError("Inventário principal divergente")
-    if len(media) != 12 or not all(item["verificado"] for item in media):
+    if len(media) != 12 or not all(item["verificado"] is True for item in media):
         raise ValueError("Mídias não verificadas")
+    expected_media = {"bwv140-"+str(i)+".ogg" for i in range(1,8)} | {"bwv1.jpg","bwv29.jpg","bwv56.jpg","bwv140.jpg","bwv147-10.ogg"}
+    if {item["arquivo"] for item in media} != expected_media:
+        raise ValueError("Inventário de arquivos de mídia divergente")
+    # O prepare.py já valida tamanho e SHA-1. Rejeitar um relatório sem os arquivos.
+    for name in expected_media:
+        path = dist / "media" / name
+        if not path.is_file() or path.is_symlink() or path.stat().st_size == 0:
+            raise ValueError("Mídia ausente: " + name)
     if not (dist / "index.html").is_file():
         raise ValueError("Site sem página inicial")
     output.mkdir(parents=True, exist_ok=True)
