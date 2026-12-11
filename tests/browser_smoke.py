@@ -129,6 +129,14 @@ with sync_playwright() as p:
     assert page.evaluate("freeListeningAlternatives(143).includes('data-direct-video')") is False
     assert page.evaluate("videoDiagnostic()") == ""
     print("Alternativas gratuitas visíveis antes da falha, links externos e estudo preservados; playback externo não certificado.",flush=True)
+    # Programas de rádio oficiais: duas obras no mesmo programa, links externos.
+    for bwv, program in [(61,123),(36,123),(33,110),(192,110),(62,72),(110,72)]:
+        page.goto(BASE + f"#listen/{bwv}", wait_until="domcontentloaded")
+        link = page.locator(f'#listenBody [data-free-listening-alternatives="{bwv}"] a[href*="beethovenfm.cl"][href$="programa-{program}/"]')
+        expect(link).to_be_visible()
+        expect(link).to_have_attribute("target", "_blank")
+        expect(page.locator('iframe[data-bach-video]')).to_have_count(0)
+    print("Seis obras com novas referências de rádio: navegação validada; áudio externo não certificado.", flush=True)
     # Simular os erros documentados pela API, sem gerar reproduções externas.
     page.evaluate("""() => {
         window.YT = {PlayerState:{PLAYING:1}, Player:class {

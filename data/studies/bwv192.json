@@ -101,6 +101,11 @@
           "performer": "Netherlands Bach Society — Shunske Sato",
           "description": "Philharmonie, Haarlem, 20/06/2022; publicada em 05/10/2023. Reconstrução da parte de tenor; reprodução incorporada não testada.",
           "url": "https://www.bachvereniging.nl/en/bwv/bwv-192"
+        },
+        {
+          "performer": "Bach Santiago · Felipe Ramos Taky · UC Radio Beethoven",
+          "description": "Programa de rádio 110, 30/08/2026. BWV 192: segunda cantata do programa; gravação de 2022. Áudio na página da emissora; não requer iniciar o vídeo incorporado. Reprodução integral ainda não testada.",
+          "url": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-110/"
         }
       ],
       "sources": [
@@ -111,6 +116,10 @@
         {
           "title": "All of Bach — concerto, reconstrução e créditos",
           "url": "https://www.bachvereniging.nl/en/bwv/bwv-192"
+        },
+        {
+          "title": "UC Radio Beethoven — programa Bach Santiago",
+          "url": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-110/"
         }
       ]
     }

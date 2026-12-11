@@ -131,6 +131,11 @@
           "performer": "J. S. Bach-Stiftung",
           "description": "Referência oficial de concerto; reprodução incorporada não testada.",
           "url": "https://bachipedia.org/en/werke/bwv-33-allein-zu-dir-herr-jesu-christ-4/"
+        },
+        {
+          "performer": "Bach Santiago · Felipe Ramos Taky · UC Radio Beethoven",
+          "description": "Programa de rádio 110, 30/08/2026. BWV 33: primeira cantata do programa; gravação de 2020. Áudio na página da emissora; não requer iniciar o vídeo incorporado. Reprodução integral ainda não testada.",
+          "url": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-110/"
         }
       ],
       "sources": [
@@ -145,6 +150,10 @@
         {
           "title": "Eduard van Hengel — data de 1724 e análise",
           "url": "https://www.eduardvanhengel.nl/werken/BWV_33"
+        },
+        {
+          "title": "UC Radio Beethoven — programa Bach Santiago",
+          "url": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-110/"
         }
       ]
     }
