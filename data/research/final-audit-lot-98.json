@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-11",
+  "baseline": "6f6a40aaa3f193723813eaebd975825f5d79d619",
+  "coverage": {
+    "catalog": 207,
+    "movements": 1413,
+    "lot96_workflows": "7/7",
+    "lot97_workflows": "7/7"
+  },
+  "historical": {
+    "run": 48609067029,
+    "job": 149376074015,
+    "works_normalized_match": 160,
+    "works_review_required": 47,
+    "movements": {
+      "normalized_match": 1342,
+      "minor_difference": 35,
+      "instrumental_review": 25,
+      "presentation_match": 5,
+      "review_required": 5,
+      "documented_lacuna": 1
+    }
+  },
+  "media": {
+    "run": 48609067451,
+    "job": 149376076355,
+    "external_attempts": 6,
+    "advanced": 0,
+    "error150": 6,
+    "sample": [
+      1,
+      140
+    ],
+    "control": "M7lc1UVf-VE",
+    "hosts": [
+      "www.youtube.com",
+      "www.youtube-nocookie.com"
+    ],
+    "interpretation": "Falha também no controle; não permite distinguir restrição específica da gravação e ambiente. Não classificar todas as mídias como indisponíveis.",
+    "native": {
+      "build_job": 149376076458,
+      "bwv140": "7 movimentos com avanço real",
+      "bwv147": "movimento 10 com avanço real e escuta contínua",
+      "public_beta": "movimento 1 BWV 140 confirmado na URL pública",
+      "deploy": "skipped; versão revisada não publicada por esse fluxo"
+    }
+  },
+  "sample_consistency": {
+    "checked_files": 8,
+    "group": [
+      {
+        "id": 98,
+        "movement": 1
+      },
+      {
+        "id": 99,
+        "movement": 1
+      },
+      {
+        "id": 100,
+        "movement": 1
+      }
+    ],
+    "change": {
+      "id": 100,
+      "movement": 1,
+      "before": "bem sabe conservar-me;",
+      "after": "bem sabe sustentar-me;"
+    },
+    "method": "Original completo idêntico; ajuste da tradução sem alteração do alemão."
+  },
+  "scope_candidates": [
+    {
+      "id": "11",
+      "classification": "Oratório da Ascensão, também classificado como cantata pela Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-11",
+      "decision": "Preparar ficha separada; não incluir automaticamente na contagem até revisar escopo e pipeline."
+    },
+    {
+      "id": "69a",
+      "classification": "Versão anterior de 1723, retomada em 1727; distinta da versão cívica BWV 69",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-69",
+      "decision": "Planejar representação de variantes sem colidir com identificador numérico 69."
+    }
+  ],
+  "pending": [
+    "Relatório automatizado integral de consistência: implementação nesta alteração; execução CI ainda não confirmada.",
+    "Revisão especializada das diferenças históricas, traduções e variantes.",
+    "Investigar outras obras com sufixo e limites de escopo.",
+    "Reprodução externa e publicação da versão consolidada; hospedagem privada não comprovada."
+  ]
+}

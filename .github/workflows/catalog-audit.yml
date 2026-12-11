@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - 'audit_catalog.py'
+      - 'audit_translation_consistency.py'
+      - 'test_audit_translation_consistency.py'
       - '.github/workflows/catalog-audit.yml'
       - 'data/studies/**'
       - 'index.html'
@@ -20,6 +22,10 @@ jobs:
         run: python3 audit_catalog.py --expect-count 207 --output audit/catalog.json
       - name: Comparar textos com fonte histórica
         run: python3 audit_catalog.py --expect-count 207 --historical --output audit/historical.json
+      - name: Testar auditoria de traduções repetidas
+        run: python3 -m unittest test_audit_translation_consistency
+      - name: Gerar relatório de consistência textual
+        run: python3 audit_translation_consistency.py --output audit/translation-consistency.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
