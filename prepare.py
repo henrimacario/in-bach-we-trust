@@ -6,6 +6,7 @@ from urllib.request import Request, urlopen
 from urllib.parse import urlparse
 from urllib.error import HTTPError
 from media_cache import read_verified, store_verified
+from published_media import recover
 ROOT=Path(__file__).resolve().parent
 p=argparse.ArgumentParser()
 p.add_argument('--offline',action='store_true')
@@ -38,6 +39,12 @@ def obtain(pair):
         (out/'media'/key).write_bytes(data)
         return key,True,'cache verificado'
     if args.offline:return key,False,'modo offline'
+    recovered=recover(key,m)
+    if recovered is not None:
+        data,origin=recovered
+        store_verified(cache,m,data)
+        (out/'media'/key).write_bytes(data)
+        return key,True,'cópia da distribuição do projeto verificada: '+origin
     if rate_limited:return key,False,'download suspenso após HTTP 429; usar cache ou tentar em execução posterior'
     for attempt in range(3):
         try:
