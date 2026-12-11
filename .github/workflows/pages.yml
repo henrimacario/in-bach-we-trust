@@ -101,6 +101,15 @@ jobs:
           name: layout-desktop-mobile
           path: test-screenshots/
           if-no-files-found: ignore
+      - name: Preparar pacote consolidado para distribuição
+        run: python3 package_candidate.py --dist dist --output candidate --commit "$(git rev-parse HEAD)"
+      - name: Disponibilizar pacote de homologação (não é hospedagem privada)
+        uses: actions/upload-artifact@v4
+        with:
+          name: in-bach-we-trust-candidato
+          path: candidate/
+          if-no-files-found: error
+          retention-days: 30
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
