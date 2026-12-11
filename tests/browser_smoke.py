@@ -358,6 +358,28 @@ with sync_playwright() as p:
         page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
         expect(page.locator("#weeklyContent .weekly-card")).to_be_visible()
     print("Cantata da Semana: seleção determinística, mudança semanal, notas históricas, links e layout aprovados.",flush=True)
+    # Estudos complementares: não colidem com IDs numéricos e não alteram o catálogo principal.
+    page.goto(BASE + "#catalog", wait_until="domcontentloaded")
+    page.locator("#catalogSearch").fill("69a")
+    expect(page.locator("#supplementaryCatalog a[href='#bwv/69a']")).to_be_visible()
+    expect(page.locator("#supplementaryCatalog a[href='#bwv/11']")).to_have_count(0)
+    page.locator("#supplementaryCatalog a[href='#bwv/69a']").click()
+    expect(page.locator("#detailBody h1")).to_contain_text("Lobe den Herrn")
+    expect(page.locator("[data-supplementary-movement]")).to_have_count(6)
+    expect(page.locator("[data-supplementary-movement='1']")).to_contain_text("Louva ao Senhor")
+    expect(page.locator("#detailBody a[href='#bwv/69']")).to_be_visible()
+    page.locator("#detailBody a[href='#bwv/69']").click()
+    expect(page.locator("#detailBody a[href='#bwv/69a']")).to_be_visible()
+    page.goto(BASE + "#bwv/11", wait_until="domcontentloaded")
+    expect(page.locator("[data-supplementary-movement]")).to_have_count(11)
+    expect(page.locator("#detailBody h1")).to_contain_text("Lobet Gott")
+    assert page.evaluate("W.length") == 207
+    assert page.evaluate("SUPPLEMENTARY_WORKS.every(w=>w.movement_studies.every(m=>m.en&&m.pt&&m.de))")
+    for width in (320, 390, 1440):
+        page.set_viewport_size({"width":width,"height":900})
+        page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
+    page.locator("#catalogSearch").fill("")
+    print("BWV 11 e 69a: 17 movimentos complementares, busca, rotas e layout verificados.",flush=True)
     # Concertos novos: verificação da ligação entre ficha, sala e fonte oficial.
     for bwv, video in [[71,"6LdC03ikkNI"],[191,"Zkx1vgl7RbU"],[194,"rN_6VqK-6hc"],[196,"YNjAHgMMsFs"],[197,"zk7TpLLIa5A"],[198,"DTPRzSV-zZg"],[203,"wWTbcp2ApCY"],[204,"ib6S_95S2q4"],[207,"xVGlNAkyZkc"],[208,"DKPUl1GdtTo"],[210,"Lg2Sv_D6-Q4"],[212,"KGMZaPYm-T4"],[213,"KEDllNTTQac"]]:
         page.goto(BASE + f"#listen/{bwv}", wait_until="domcontentloaded")
