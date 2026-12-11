@@ -4,7 +4,8 @@ from editorial import compile_catalog
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlparse
-from concurrent.futures import ThreadPoolExecutor
+from urllib.error import HTTPError
+from media_cache import read_verified, store_verified
 ROOT=Path(__file__).resolve().parent
 p=argparse.ArgumentParser()
 p.add_argument('--offline',action='store_true')
@@ -22,14 +23,22 @@ shutil.rmtree(out,ignore_errors=True)
 (out/'media').mkdir(parents=True)
 def valid(data,m):
     return len(data)==m['bytes'] and hashlib.sha1(data).hexdigest()==m['sha1']
+cache=ROOT/'.media-cache'
+rate_limited=False
 def obtain(pair):
+    global rate_limited
     key,m=pair
     assert Path(key).name==key and urlparse(m['url']).hostname=='upload.wikimedia.org'
     local=ROOT/'media'/key
     if local.is_file() and valid(local.read_bytes(),m):
         shutil.copyfile(local,out/'media'/key)
         return key,True,'original fornecido e verificado'
+    data=read_verified(cache,m)
+    if data is not None:
+        (out/'media'/key).write_bytes(data)
+        return key,True,'cache verificado'
     if args.offline:return key,False,'modo offline'
+    if rate_limited:return key,False,'download suspenso após HTTP 429; usar cache ou tentar em execução posterior'
     for attempt in range(3):
         try:
             req=Request(m['url'],headers={'User-Agent':'InBachWeTrust/0.1 (educational prototype; https://github.com/henrimacario/in-bach-we-trust)'})
@@ -38,14 +47,22 @@ def obtain(pair):
                     raise ValueError('origem inesperada')
                 data=response.read(m['bytes']+1)
             if not valid(data,m):raise ValueError('tamanho ou SHA-1 divergente')
+            store_verified(cache,m,data)
             (out/'media'/key).write_bytes(data)
             return key,True,'download verificado'
+        except HTTPError as e:
+            error=str(e)
+            if e.code == 429:
+                rate_limited=True
+                return key,False,error+'; sem novas tentativas nesta execução'
+            if 400 <= e.code < 500:
+                return key,False,error
+            time.sleep(attempt+1)
         except Exception as e:
             error=str(e)
             time.sleep(attempt+1)
     return key,False,error
-with ThreadPoolExecutor(max_workers=2) as pool:
-    results=list(pool.map(obtain,manifest.items()))
+results=[obtain(pair) for pair in manifest.items()]
 local={k:'media/'+k for k,ok,msg in results if ok}
 a,b,_=read_const('LOCAL_MEDIA')
 html=html[:a]+json.dumps(local)+html[b:]

@@ -61,6 +61,9 @@ def main():
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({k:v for k,v in result.items() if k != "repeated"}, ensure_ascii=False))
+    for group in result["repeated"]:
+        if group["status"] == "review_required":
+            print("TRANSLATION_REVIEW " + json.dumps({"incipit": group["incipit"], "occurrences": [{"id": r["id"], "movement": r["movement"]} for r in group["occurrences"]]}, ensure_ascii=False))
 
 if __name__ == "__main__":
     main()

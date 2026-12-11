@@ -22,10 +22,34 @@ jobs:
           python3 -m unittest test_audit_libretti -v
           python3 -m unittest test_complete_bwv147 -v
           python3 -m unittest test_complete_pending -v
+          python3 -m unittest test_media_cache -v
       - name: Restaurar gravação original
         run: cat media/original-part-* > media/bwv140-1.ogg
+      - name: Calcular chave do manifesto de mídias
+        id: media-key
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import hashlib, json
+          from pathlib import Path
+          from editorial import read_const
+          _, _, manifest = read_const(Path('index.html').read_text(encoding='utf-8'), 'MEDIA_MANIFEST')
+          print('digest=' + hashlib.sha256(json.dumps(manifest, sort_keys=True).encode()).hexdigest())
+          PY
+      - name: Restaurar cache de mídias autorizadas
+        id: media-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .media-cache
+          key: media-verified-v1-${{ steps.media-key.outputs.digest }}
+          restore-keys: media-verified-v1-
       - name: Preparar site e verificar mídias
         run: python3 prepare.py --strict
+      - name: Salvar cache verificado
+        if: steps.media-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .media-cache
+          key: ${{ steps.media-key.outputs.digest && format('media-verified-v1-{0}', steps.media-key.outputs.digest) }}
       - name: Instalar navegador de homologação
         run: |
           python3 -m venv .venv
