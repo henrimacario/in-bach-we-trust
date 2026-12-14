@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-14",
+  "baseline_audit": {
+    "run": 49357072182,
+    "job": 151893696955
+  },
+  "scope": "Triagem interna das 35 divergências menores registradas no log. Não representa revisão independente de tradução ou partitura; algumas decisões são provisórias.",
+  "counts": {
+    "presentation": 20,
+    "orthography": 9,
+    "variants_preserved": 5,
+    "corrected": 1
+  },
+  "cases": {
+    "presentation": [
+      [
+        3,
+        2
+      ],
+      [
+        18,
+        3
+      ],
+      [
+        21,
+        7
+      ],
+      [
+        21,
+        8
+      ],
+      [
+        32,
+        4
+      ],
+      [
+        32,
+        5
+      ],
+      [
+        49,
+        3
+      ],
+      [
+        49,
+        5
+      ],
+      [
+        49,
+        6
+      ],
+      [
+        60,
+        1
+      ],
+      [
+        60,
+        2
+      ],
+      [
+        60,
+        4
+      ],
+      [
+        66,
+        4
+      ],
+      [
+        73,
+        1
+      ],
+      [
+        103,
+        1
+      ],
+      [
+        106,
+        5
+      ],
+      [
+        148,
+        6
+      ],
+      [
+        172,
+        5
+      ],
+      [
+        190,
+        2
+      ],
+      [
+        214,
+        9
+      ]
+    ],
+    "orthography": [
+      [
+        36,
+        6
+      ],
+      [
+        36,
+        7
+      ],
+      [
+        40,
+        6
+      ],
+      [
+        40,
+        8
+      ],
+      [
+        140,
+        1
+      ],
+      [
+        140,
+        5
+      ],
+      [
+        140,
+        7
+      ],
+      [
+        145,
+        5
+      ],
+      [
+        172,
+        7
+      ]
+    ],
+    "variants_preserved": [
+      [
+        63,
+        7
+      ],
+      [
+        82,
+        1
+      ],
+      [
+        91,
+        4
+      ],
+      [
+        132,
+        6
+      ],
+      [
+        157,
+        4
+      ]
+    ],
+    "corrected": [
+      [
+        110,
+        2
+      ]
+    ]
+  },
+  "notes": {
+    "63/7": "Artigo der ausente/presente em fontes diferentes; Bachipedia e comentário de Schulze sustentam leitura sem artigo; tradução inalterada.",
+    "82/1": "Repetição final editorial, sem nova estrofe. Manter por ora; conferir em partitura/edição de execução.",
+    "91/4": "Manter dich e vor, confirmados na edição/transcrição Bachdiskographie; aparentes erros de digitação da fonte comparativa.",
+    "110/2": "Alterado para Himmels Kinder (filhos do céu), sustentado por Schulze, Bischof, Bachipedia e Van Hengel; Gottes Kinder documentado como leitura de execução.",
+    "132/6": "Preservar all Begehrden, corroborado por Bachipedia e NBS; música original do coral não preservada.",
+    "157/4": "Preservar geh como leitura de trabalho; discrepância geb na repetição em Bischof requer conferência na edição, sem modificar tradução neste lote.",
+    "103/1 e 106/5": "Rubricas presentes na fonte e ausentes na transcrição; revisar apresentação vocal na próxima revisão de interface editorial."
+  },
+  "sources": [
+    "https://iopn.library.illinois.edu/scalar/bachcantatas/bwv110bca10",
+    "https://www.eduardvanhengel.nl/werken/BWV_110",
+    "https://www.bachvereniging.nl/en/bwv/bwv-110",
+    "https://bachipedia.org/en/werke/bwv-110-unser-mund-sei-voll-lachens-3/",
+    "https://bachipedia.org/werke/bwv-63-christen-aetzet-diesen-tag/",
+    "https://www.bachdiskographie.de/textkangeist/bwv91text.html",
+    "https://bachipedia.org/werke/bwv-132-bereitet-die-wege-bereitet-die-bahn/",
+    "https://sites.ualberta.ca/~wfb/cantatas/157.html"
+  ],
+  "pending": "25 instrumentais; conferência específica das decisões provisórias; testes; revisão independente. Sem alteração de layout ou publicação."
+}
