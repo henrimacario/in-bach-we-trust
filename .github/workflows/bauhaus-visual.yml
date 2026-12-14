@@ -56,7 +56,7 @@ jobs:
                   page.screenshot(path=out/f'calendar-{width}.png', full_page=True)
                   page.goto(base+'#bwv/140', wait_until='domcontentloaded')
                   expect(page.locator('#detail.active')).to_be_visible()
-                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), 'Detail horizontal overflow'
+                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'Detail horizontal overflow at {width}: '+str(page.evaluate("""() => [...document.querySelectorAll('#detail *')].filter(e=>e.getBoundingClientRect().right>innerWidth+2).slice(0,15).map(e=>[e.tagName,e.className,Math.round(e.getBoundingClientRect().right)])"""))
                   page.screenshot(path=out/f'detail-{width}.png', full_page=True)
                   for route, theme in (('catalog','yellow'),('listen/140','black'),('intro','red')):
                       page.goto(base+'#'+route, wait_until='domcontentloaded')
@@ -114,11 +114,11 @@ jobs:
                   page.locator('#closeLocaleVideo').click()
                   expect(page.locator('#localeVideoDock')).to_be_hidden()
                   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'{lang} study horizontal overflow'
-                  for bwv in (36,61,62,91):
+                  for bwv, movements in ((36,8),(61,6),(62,6),(91,6),(110,7)):
                       page.goto(base+'?lang='+lang+f'#bwv/{bwv}/text/1', wait_until='domcontentloaded')
                       expect(page.locator(f'[data-seasonal-study="{bwv}"]')).to_be_visible()
-                      expect(page.locator('.locale-movement a')).to_have_count(8 if bwv==36 else 6)
-                      for n in range(8 if bwv==36 else 6):
+                      expect(page.locator('.locale-movement a')).to_have_count(movements)
+                      for n in range(movements):
                           page.locator('.locale-movement a').nth(n).click()
                           expect(page.locator('.locale-movement a').nth(n)).to_have_attribute('aria-current','true')
                           if lang in ('es','ja'):
