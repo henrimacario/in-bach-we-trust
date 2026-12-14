@@ -104,6 +104,13 @@ jobs:
                   page.locator('#closeLocaleVideo').click()
                   expect(page.locator('#localeVideoDock')).to_be_hidden()
                   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'{lang} study horizontal overflow'
+                  page.goto(base+'?lang='+lang+'#intro', wait_until='domcontentloaded')
+                  expect(page.locator('#localePreview .locale-intro-grid article')).to_have_count(4)
+                  page.goto(base+'?lang='+lang+'#bwv/140/sources', wait_until='domcontentloaded')
+                  expect(page.locator('#localePreview .locale-sources-grid')).to_be_visible()
+                  expect(page.locator('#localePreview .locale-sources-grid ol li').first).to_be_visible()
+                  expect(page.locator('#localePreview .locale-score-figure a')).to_be_visible()
+                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'{lang} sources horizontal overflow'
                   page.close()
               browser.close()
           PY
