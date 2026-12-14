@@ -418,6 +418,13 @@ with sync_playwright() as p:
         expect(radio).to_have_attribute("target","_blank")
     page.goto(BASE + "#bwv/186/recordings", wait_until="domcontentloaded")
     expect(page.locator("[data-shared-concert='186'] a")).to_have_attribute("href","https://www.youtube.com/watch?v=sJBvr0p0An0&t=2170s")
+    for route in ["#listen/143", "#bwv/143/recordings"]:
+        page.goto(BASE + route, wait_until="domcontentloaded")
+        source = page.locator("[data-shared-concert='143'] a")
+        expect(source).to_be_visible()
+        expect(source).to_have_attribute("href","https://www.youtube.com/watch?v=Qle1e05m-MA")
+        expect(source).to_have_attribute("target","_blank")
+        expect(page.locator("[data-shared-concert='143']")).to_contain_text("14:06")
     assert page.evaluate("[143,179,186].every(id=>!canListen(id))")
     print("Fontes parciais 179 e concerto compartilhado 186: vínculo e escopo verificados, sem certificar reprodução.",flush=True)
     # Lote institucional: testar todos os vínculos selecionados sem disparar 115 players externos.
