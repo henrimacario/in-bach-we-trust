@@ -1,0 +1,85 @@
+name: Preparar prévia Bauhaus e validar mídia (sem publicar)
+on:
+  push:
+    branches: [design/bauhaus-cultural]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bauhaus-preview-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validar e compilar o acervo
+        run: |
+          python -m unittest discover -s tests -p test_editorial.py -v
+          cat media/original-part-* > media/bwv140-1.ogg
+          python prepare.py --offline
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('dist')
+          report=json.loads((p/'acervo-status.json').read_text())
+          assert report['catalogued']==report['studies_preliminary']==207, report
+          assert not report['pending'], report
+          html=(p/'index.html').read_text()
+          assert 'Bauhaus Cultural' in html and 'localizedHomeBlocks' in html
+          assert 'noindex,nofollow' in html
+          PY
+      - name: Instruções para abrir a prévia
+        run: |
+          cat > dist/LEIA-ME.txt <<'EOF'
+          IN BACH WE TRUST — PRÉVIA BAUHAUS CULTURAL
+          Esta distribuição é uma prévia de desenvolvimento, não uma publicação definitiva.
+          Extraia todos os arquivos em uma pasta. Para navegar, abra index.html.
+          Para testar via HTTP local, com Python instalado, abra o terminal nesta pasta:
+          python -m http.server 8000 --bind 127.0.0.1
+          Acesse http://127.0.0.1:8000/
+          Português, inglês, espanhol, alemão e japonês: seletor de idioma no cabeçalho.
+          Parte das traduções ainda está em revisão. Vídeos externos dependem de Internet.
+          O pacote offline contém apenas mídias locais verificadas; consulte midias-status.json.
+          EOF
+      - uses: actions/upload-artifact@v4
+        with:
+          name: in-bach-we-trust-bauhaus-preview
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
+  media:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: cat media/original-part-* > media/bwv140-1.ogg
+      - run: python prepare.py --strict
+      - run: pip install playwright==1.52.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Testar áudio real e continuidade durante estudo
+        run: |
+          python -m http.server 8000 --bind 127.0.0.1 --directory dist &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8000/ -o /dev/null; then break; fi
+            sleep 1
+          done
+          python tests/browser_smoke.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bauhaus-media-diagnostics
+          path: |
+            dist/midias-status.json
+            dist/acervo-status.json
+            test-screenshots/
+          if-no-files-found: ignore
