@@ -30,6 +30,10 @@
       {
         "title": "Gravadora Deutsche Grammophon / Universal — BWV 179, movimento 6",
         "url": "https://www.youtube.com/watch?v=-oSpezLiU6I"
+      },
+      {
+        "title": "Emmanuel Music — notas sobre a Missa em sol maior BWV 236 e a reelaboração do Quoniam",
+        "url": "https://www.emmanuelmusic.org/bach-notes/bwv-236"
       }
     ],
     "study": {
@@ -55,9 +59,9 @@
       "overview_title": "A sinceridade interior e a humildade.",
       "overview": [
         "A parábola do fariseu e do publicano orienta a reflexão sobre a diferença entre a aparência religiosa e a disposição interior. A crítica do libreto dirige-se aos próprios cristãos; o fariseu é uma personagem da narrativa, não um juízo coletivo sobre o judaísmo.",
-        "A fuga inicial foi reelaborada no Kyrie da Missa BWV 236; a ária de soprano serviu de modelo ao Qui tollis da BWV 234."
+        "Bach reelaborou três movimentos desta cantata nas missas breves: o coro inicial no Kyrie da BWV 236, a ária de tenor no Quoniam da mesma missa e a ária de soprano no Qui tollis da BWV 234."
       ],
-      "highlight": "Compare a fuga de abertura com BWV 236/1 e a ária de soprano com BWV 234/4. Observe como a denúncia inicial se transforma em oração pessoal.",
+      "highlight": "Compare BWV 179/1 com BWV 236/1, BWV 179/3 com BWV 236/5 e BWV 179/5 com BWV 234/4. Observe como o mesmo material musical pode assumir sentidos distintos com um novo texto.",
       "sections": [
         [
           "História",
@@ -77,7 +81,7 @@
         ],
         [
           "Escuta",
-          "Observe o contraponto vocal da abertura, a textura dos oboés da caccia na quinta peça e a súplica do coral. Compare com as missas BWV 234 e 236."
+          "Observe o contraponto vocal da abertura, a textura dos oboés da caccia na quinta peça e a súplica do coral. Compare com as missas BWV 234 e 236. Na ária de tenor, compare também o tratamento do material musical na BWV 236/5."
         ]
       ],
       "movements": [
@@ -105,8 +109,8 @@
           "title": "Falscher Heuchler Ebenbild",
           "form": "Ária",
           "voices": "Tenor, dois oboés, cordas e contínuo",
-          "analysis": "O texto usa a imagem das maçãs de Sodoma, belas por fora e corrompidas por dentro.",
-          "listen": "Escute o motivo instrumental e a insistência da advertência.",
+          "analysis": "O texto usa a imagem das maçãs de Sodoma, belas por fora e corrompidas por dentro. Bach retomou material desta ária no Quoniam da Missa em sol maior BWV 236/5, com alterações substanciais.",
+          "listen": "Escute o motivo instrumental e a insistência da advertência. Depois compare com a versão mais lenta do Quoniam (BWV 236/5), percebendo como o novo texto litúrgico transforma o caráter musical.",
           "de": "Falscher Heuchler Ebenbild\nKönnen Sodomsäpfel heißen,\nDie mit Unflat angefüllt\nUnd von außen herrlich gleißen.\nHeuchler, die von außen schön,\nKönnen nicht vor Gott bestehn.",
           "pt": "As maçãs de Sodoma podem ser chamadas\nimagem dos falsos hipócritas:\ncheias de imundície\nmas exteriormente resplandecentes.\nHipócritas, belos por fora,\nnão podem subsistir diante de Deus.",
           "en": "The likeness of false hypocrites\nmay be called Sodom's apples,\nfilled with filth\nyet splendidly gleaming on the outside.\nHypocrites who are outwardly beautiful\ncannot stand before God."
@@ -191,6 +195,10 @@
         {
           "title": "Gravadora Deutsche Grammophon / Universal — BWV 179, movimento 6",
           "url": "https://www.youtube.com/watch?v=-oSpezLiU6I"
+        },
+        {
+          "title": "Emmanuel Music — notas sobre a Missa em sol maior BWV 236 e a reelaboração do Quoniam",
+          "url": "https://www.emmanuelmusic.org/bach-notes/bwv-236"
         }
       ]
     }
