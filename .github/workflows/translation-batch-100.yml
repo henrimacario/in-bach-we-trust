@@ -1,0 +1,153 @@
+name: Lote editorial de 100 cantatas (rascunho, sem publicar)
+on:
+  push:
+    branches: [design/bauhaus-cultural]
+    paths:
+      - scripts/translation_batch_100.py
+      - .github/workflows/translation-batch-100.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: translation-batch-100
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile and validate source corpus
+        run: |
+          python -m py_compile scripts/translation_batch_100.py
+          python -m unittest discover -s tests -p test_editorial.py -v
+          cat media/original-part-* > media/bwv140-1.ogg
+          python prepare.py --offline
+          python scripts/translation_batch_100.py plan --index dist/index.html --output translation-review/plan.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: batch-100-source-plan
+          path: translation-review/plan.json
+          if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        with:
+          name: batch-100-base-preview
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
+  translate:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [es, ja]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: batch-100-source-plan
+          path: translation-review/
+      - name: Install CPU translation dependencies
+        run: |
+          python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install transformers==4.49.0 sentencepiece==0.2.0 sacremoses==0.1.1
+      - name: Generate review drafts
+        env:
+          OMP_NUM_THREADS: '4'
+          TOKENIZERS_PARALLELISM: 'false'
+        run: |
+          python scripts/translation_batch_100.py translate --plan translation-review/plan.json --language ${{ matrix.language }} --output translation-review/${{ matrix.language }}.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: batch-100-drafts-${{ matrix.language }}
+          path: translation-review/${{ matrix.language }}.json
+          if-no-files-found: warn
+          retention-days: 14
+  review-preview:
+    needs: [plan, translate]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: batch-100-source-plan
+          path: translation-review/
+      - uses: actions/download-artifact@v4
+        with:
+          name: batch-100-drafts-es
+          path: translation-review/
+      - uses: actions/download-artifact@v4
+        with:
+          name: batch-100-drafts-ja
+          path: translation-review/
+      - uses: actions/download-artifact@v4
+        with:
+          name: batch-100-base-preview
+          path: dist/
+      - name: Attach only verified draft coverage to a separate preview
+        run: |
+          python scripts/translation_batch_100.py merge --plan translation-review/plan.json --spanish translation-review/es.json --japanese translation-review/ja.json --index dist/index.html --output dist/index.html
+          cat > dist/LEIA-ME-TRADUCOES.txt <<'EOF'
+          IN BACH WE TRUST — LOTE EXPERIMENTAL DE 100 CANTATAS
+          Traduções automáticas não revisadas: espanhol a partir do original alemão,
+          japonês a partir da tradução inglesa preliminar do projeto.
+          Modelos Helsinki-NLP/OPUS-MT (Apache-2.0).
+          As 22 cantatas anteriores não foram substituídas.
+          Introduções históricas adicionais não fazem parte deste lote automático.
+          Não é publicação definitiva nem edição crítica.
+          EOF
+      - name: Test machine-draft navigation and explicit warnings
+        run: |
+          python -m pip install playwright==1.52.0
+          python -m playwright install --with-deps chromium
+          python -m http.server 8000 --bind 127.0.0.1 --directory dist &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright, expect
+          report = json.loads(Path("dist/translation-batch-status.json").read_text())
+          assert report["works"] == 100 and report["movements"] == 665 and report["translations"] == 1330
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              for lang in ("es", "ja"):
+                  page = browser.new_page(viewport={"width": 390, "height": 844})
+                  page.goto("http://127.0.0.1:8000/?lang="+lang+"#bwv/1/text/1")
+                  expect(page.locator("[data-machine-draft]")).to_be_visible()
+                  for bwv in report["ids"]:
+                      page.evaluate("id => location.hash='bwv/'+id+'/text/1'", bwv)
+                      expect(page.locator("#localePreview h1")).to_contain_text("BWV "+str(bwv)+" ·")
+                      expect(page.locator("[data-machine-draft]")).to_be_visible()
+                      expect(page.locator("#localePreview .poem").last).not_to_be_empty()
+                  page.goto("http://127.0.0.1:8000/?lang="+lang+"#bwv/140/text/1")
+                  expect(page.locator("[data-machine-draft]")).to_have_count(0)
+                  page.close()
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: in-bach-we-trust-100-cantatas-rascunho
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
