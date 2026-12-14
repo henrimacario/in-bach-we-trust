@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-14",
+  "scope": "Triagem editorial interna, não revisão independente; similaridade mede disposição de texto, não exatidão da tradução.",
+  "audit": {
+    "run": 49357660678,
+    "job": 151895818320
+  },
+  "cases": [
+    {
+      "id": 66,
+      "movement": 5,
+      "decision": "Manter: desdobramento das falas simultâneas de Temor e Esperança já documentado.",
+      "source": "https://sites.ualberta.ca/~wfb/cantatas/66.html"
+    },
+    {
+      "id": 140,
+      "movement": 3,
+      "decision": "Revisado: identificação das vozes, retirada de repetição adicional na transcrição, traduções correspondentes.",
+      "source": "https://iopn.library.illinois.edu/scalar/bachcantatas/bwv140bca166"
+    },
+    {
+      "id": 140,
+      "movement": 6,
+      "decision": "Revisado: explicitar as duas linhas simultâneas, manter sein conforme fonte original relatada por Marissen/Melamed, distinguir emenda dein, traduzir e contextualizar a alusão a Romanos 8.",
+      "sources": [
+        "https://bachipedia.org/werke/bwv-140-wachet-auf-ruft-uns-die-stimme/",
+        "https://bachcantatatexts.org/BWV140.htm"
+      ]
+    },
+    {
+      "id": 145,
+      "movement": 3,
+      "decision": "Manter: falas desdobradas e grafia verschaffet documentadas na ficha; não normalizar por uma fonte única.",
+      "source": "https://sites.ualberta.ca/~wfb/cantatas/145.html"
+    },
+    {
+      "id": 146,
+      "movement": 8,
+      "decision": "Manter: texto final não transmitido; estrofe alternativa identificada como hipótese editorial, sem somar outra estrofe proposta.",
+      "sources": [
+        "https://sites.ualberta.ca/~wfb/cantatas/146.html",
+        "https://www.bach-chorales.com/BWV0146_8.htm"
+      ]
+    }
+  ],
+  "remaining": "35 diferenças menores e 25 movimentos instrumentais, revisão independente, testes mais recentes; discutir layout após estabilidade e triagem.",
+  "note": "Não alterada a classificação automática de similaridade; casos explicados podem continuar sinalizados. Sem deploy."
+}
