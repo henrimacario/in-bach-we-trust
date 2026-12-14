@@ -64,7 +64,15 @@ jobs:
                   expect(page.locator('#localePreview.active .newhero')).to_be_visible()
                   assert page.locator('html').get_attribute('lang').startswith(lang)
                   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'{lang} horizontal overflow'
+                  expect(page.locator('#localePreview .home-calendar-wheel path')).to_have_count(9)
+                  expect(page.locator('#localePreview .locale-weekly')).to_be_visible()
+                  assert page.locator('#localePreview .locale-weekly h3').get_attribute('lang') in ('de','la','it')
                   page.screenshot(path=out/f'home-{lang}.png', full_page=True)
+                  page.locator('#localePreview a.home-calendar').click()
+                  expect(page.locator('#localePreview .locale-season-row')).to_have_count(9)
+                  expect(page.locator('#localePreview .locale-season-row.current')).to_have_count(1)
+                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'{lang} calendar horizontal overflow'
+                  page.screenshot(path=out/f'calendar-{lang}.png', full_page=True)
                   page.close()
               browser.close()
           PY
