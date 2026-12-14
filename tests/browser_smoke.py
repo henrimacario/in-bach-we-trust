@@ -688,6 +688,29 @@ with sync_playwright() as p:
         locale_page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
         locale_page.goto(BASE + "?lang=" + code + "#bwv/140/text/2.5", wait_until="domcontentloaded")
         expect(locale_page.locator(".locale-movement a").first).to_have_attribute("aria-current", "true")
+    # Áudio real nas quatro edições internacionais; a mídia deve sobreviver à troca de rota.
+    for code in ("en", "es", "de", "ja"):
+        locale_page.goto(BASE + "?lang=" + code + "#listen/140", wait_until="domcontentloaded")
+        expect(locale_page.locator("[data-locale-audio]")).to_have_count(7)
+        locale_page.locator('[data-locale-audio="0"]').click()
+        locale_page.wait_for_function("""() => {
+            const a=document.querySelector('#localeNativeAudio');
+            return a && a.currentSrc.endsWith('/media/bwv140-1.ogg') && !a.paused && a.currentTime > 0.3 && !a.error;
+        }""", timeout=30000)
+        locale_page.evaluate("window.__localeAudio = document.querySelector('#localeNativeAudio')")
+        locale_page.locator('#localeVideoDock a[href^="#bwv/140/text/"]').click()
+        expect(locale_page.locator("#localePreview .locale-movement")).to_be_visible()
+        assert locale_page.evaluate("window.__localeAudio === document.querySelector('#localeNativeAudio') && !window.__localeAudio.paused")
+        before=locale_page.evaluate("window.__localeAudio.currentTime")
+        locale_page.wait_for_function("t => window.__localeAudio.currentTime > t", arg=before)
+        locale_page.locator("#localeAudioNext").click()
+        locale_page.wait_for_function("""() => {
+            const a=document.querySelector('#localeNativeAudio');
+            return a && a.currentSrc.endsWith('/media/bwv140-2.ogg') && !a.paused && a.currentTime > 0.3 && !a.error;
+        }""", timeout=30000)
+        locale_page.locator("#closeLocaleVideo").click()
+        expect(locale_page.locator("#localeVideoDock")).to_be_hidden()
+        print(f"Áudio internacional {code}: dois movimentos reais e continuidade durante estudo verificados.", flush=True)
     locale_page.goto(BASE + "?lang=ja#bwv/140/text/4", wait_until="domcontentloaded")
     locale_page.locator("#siteLocale").select_option("pt")
     expect(locale_page.locator("#detail")).to_be_visible()
