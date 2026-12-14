@@ -173,6 +173,20 @@ def main():
             result["historical"]=list(executor.map(fetch_compare,studies))
         result["historical_counts"]=dict(Counter(x["status"] for x in result["historical"]))
         result["movement_comparison_counts"]=dict(Counter(m["status"] for x in result["historical"] for m in x.get("movements",[])))
+        # Compact, actionable queue for the editorial finish; preserve distinctions
+        # between source variants, instrumental movements and missing material.
+        priority = {"review_required": 0, "count_mismatch": 0, "source_unavailable": 0,
+                    "minor_difference": 1, "instrumental_review": 2, "documented_lacuna": 3}
+        queue = []
+        for row in result["historical"]:
+            if row["status"] in ("count_mismatch", "source_unavailable"):
+                queue.append({"id": row["id"], "movement": None, "status": row["status"]})
+            for movement in row.get("movements", []):
+                if movement["status"] in priority:
+                    queue.append({"id": row["id"], **movement})
+        result["historical_review_queue"] = sorted(
+            queue, key=lambda x: (priority[x["status"]], x["id"], x["movement"] or 0))
+
     args.output.parent.mkdir(parents=True,exist_ok=True)
     args.output.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     summary={k:v for k,v in result.items() if k not in ("historical","recordings")}
