@@ -665,7 +665,7 @@ with sync_playwright() as p:
         locale_page.locator("#localeResults a").click()
         expect(locale_page.locator("#localePreview .poem").first).to_contain_text("Wachet auf")
         locale_page.locator(".locale-movement a").nth(3).click()
-        expect(locale_page.locator("#localePreview h2")).to_contain_text(movement + " 4")
+        expect(locale_page.locator("#localePreview > h2")).to_contain_text(movement + " 4")
         expect(locale_page.locator(".locale-movement a").nth(3)).to_have_attribute("aria-current", "true")
         if missing:
             expect(locale_page.locator("#localePreview")).to_contain_text(missing)
