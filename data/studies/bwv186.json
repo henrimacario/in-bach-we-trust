@@ -22,6 +22,22 @@
       {
         "title": "UC Radio Beethoven — entrevista do regente e programa do concerto 43",
         "url": "https://www.beethovenfm.cl/recomendado/miguel-angel-castro-las-cantatas-son-una-especie-de-laboratorio-de-bach-y-por-lo-tanto-son-el-reflejo-de-todas-sus-grandes-virtudes-como-compositor/"
+      },
+      {
+        "title": "University of Illinois — Hans-Joachim Schulze, comentário e nota crítica sobre BWV3",
+        "url": "https://iopn.library.illinois.edu/scalar/bachcantatas/bwv186bca108"
+      },
+      {
+        "title": "Julian Mincham — análise dos movimentos BWV 186",
+        "url": "https://www.jsbachcantatas.com/documents/chapter-9-bwv-186/"
+      },
+      {
+        "title": "Bach Cantatas Website — concordância da melodia Es ist das Heil uns kommen her",
+        "url": "https://www.bach-cantatas.com/CM/Es-ist-das-Heil.htm"
+      },
+      {
+        "title": "Carus — reconstrução moderna de Diethard Hellmann, BWV 186a",
+        "url": "https://www.carus-verlag.com/musiknoten-und-aufnahmen/johann-sebastian-bach-diethard-hellmann-arr-aergre-dich-o-seele-nicht-3118600.html"
       }
     ],
     "study": {
@@ -46,14 +62,14 @@
       ],
       "overview_title": "Reconhecer Cristo na humildade e confiar em sua Palavra.",
       "overview": [
-        "A cantata amplia a obra de Advento BWV 186a, de Weimar (1716), para a celebração do sétimo domingo após a Trindade em Leipzig. Novos recitativos e dois corais articulam a versão em duas partes.",
+        "A BWV 186 foi apresentada em Leipzig em 11 de julho de 1723, para o sétimo domingo após a Trindade. Tradicionalmente associada à suposta cantata de Advento BWV 186a, de Weimar, a obra emprega versos de Salomo Franck publicados em 1717. A existência de uma composição anterior não é segura: o catálogo BWV, terceira edição, questiona essa hipótese. Quatro recitativos e dois corais articulam a versão preservada em duas partes.",
         "A primeira parte enfrenta a dúvida provocada pela condição humilde de Cristo. A segunda relaciona a alimentação da multidão ao sustento espiritual pela Palavra."
       ],
-      "highlight": "Compare os corais que encerram as duas partes e o contraste entre a ária de baixo com contínuo e o dueto final.",
+      "highlight": "Compare a escrita coral ampliada de BWV 186/6 e 11 com os tratamentos da mesma melodia em BWV 9/1 e 7, BWV 86/6 e BWV 155/5. Observe também o contraste entre a ária de baixo com contínuo e o dueto final.",
       "sections": [
         [
           "História",
-          "A versão de Leipzig foi executada em 11 de julho de 1723, reelaborando a cantata de Advento de 13 de dezembro de 1716, BWV 186a. O material de Weimar não se preservou integralmente."
+          "A execução de Leipzig em 11 de julho de 1723 é documentada. A tradição situava uma versão de Advento em 13 de dezembro de 1716, mas a partitura dessa suposta versão não sobreviveu e a terceira edição do BWV questiona sua própria existência, com base na cronologia, no estilo e no autógrafo. O libreto de Franck foi impresso em 1717. Reconstruções modernas da BWV 186a devem ser identificadas como tais."
         ],
         [
           "Bíblia",
@@ -69,7 +85,7 @@
         ],
         [
           "Escuta",
-          "Observe a alternância de texturas e o retorno da música coral em ambas as partes. Compare o primeiro coral com BWV 9/7 e o último com BWV 86/6."
+          "Os dois corais retomam a mesma música com estrofes diferentes de Es ist das Heil uns kommen her, de Paul Speratus. Compare a melodia nas BWV 9/1, 9/7, 86/6 e 155/5; o prelúdio para órgão BWV 638 oferece outra perspectiva. A melodia comum não implica identidade de harmonização ou texto."
         ]
       ],
       "movements": [
@@ -77,8 +93,8 @@
           "title": "Ärgre dich, o Seele, nicht",
           "form": "Coro — parte I",
           "voices": "SATB, oboés, taille, fagote, cordas e contínuo",
-          "analysis": "A abertura repete a advertência contra o escândalo diante da humildade de Cristo, envolvendo-a em escrita contrapontística.",
-          "listen": "Observe a repetição da frase inicial.",
+          "analysis": "Após a introdução instrumental, as entradas vocais exploram dissonâncias e contraponto para apresentar a advertência inicial. As demais frases do texto contrastam com a insistência desse motivo.",
+          "listen": "Observe a articulação entre introdução instrumental, entradas vocais e episódios contrastantes.",
           "de": "Ärgre dich, o Seele, nicht,\nDass das allerhöchste Licht,\nGottes Glanz und Ebenbild,\nSich in Knechtsgestalt verhüllt,\nÄrgre dich, o Seele, nicht!",
           "pt": "Não te escandalizes, ó alma,\nporque a luz suprema,\nesplendor e imagem de Deus,\nse oculta sob a forma de servo;\nnão te escandalizes, ó alma!",
           "en": "Do not take offence, O soul,\nthat the highest light,\nGod's radiance and image,\nconceals itself in the form of a servant;\ndo not take offence, O soul!"
@@ -116,9 +132,9 @@
         {
           "title": "Mein Heiland lässt sich merken",
           "form": "Ária",
-          "voices": "Tenor, oboé e contínuo",
-          "analysis": "O diálogo com o oboé sustenta a afirmação de que Cristo alimenta corpo e espírito.",
-          "listen": "Escute as frases de voz e oboé.",
+          "voices": "Tenor, oboé, violino e contínuo (a relação entre os instrumentos apresenta questões de edição)",
+          "analysis": "A linha instrumental dialoga com o tenor e envolve a afirmação de que Cristo alimenta corpo e espírito. A indicação de oboé e violino na partitura preservada suscita questões de execução e registro.",
+          "listen": "Acompanhe a linha instrumental e sua relação com o canto, lembrando que a escolha dos instrumentos pode variar conforme a edição.",
           "de": "Mein Heiland lässt sich merken\nIn seinen Gnadenwerken.\nDa er sich kräftig weist,\nDen schwachen Geist zu lehren,\nDen matten Leib zu nähren,\nDies sättigt Leib und Geist.",
           "pt": "Meu Salvador se faz reconhecer\nem suas obras de graça.\nEle manifesta seu poder\nensinando o espírito fraco\ne nutrindo o corpo fatigado;\nassim sacia corpo e espírito.",
           "en": "My Saviour makes himself known\nin his works of grace.\nAs he shows his power\nto teach the weak spirit,\nto nourish the weary body,\nthis satisfies body and spirit."
@@ -127,8 +143,8 @@
           "title": "Ob sichs anließ, als wollt er nicht",
           "form": "Coral elaborado",
           "voices": "SATB, oboés, cordas e contínuo",
-          "analysis": "A estrofe de Speratus encerra a primeira parte com confiança na promessa, envolvida pelo acompanhamento instrumental.",
-          "listen": "Compare o texto com o último coral da BWV 9.",
+          "analysis": "O coral apresenta a melodia de Es ist das Heil uns kommen her numa elaboração ampla, com intervenções instrumentais e contraponto vocal; não é uma harmonização simples.",
+          "listen": "Reconheça a melodia coral no soprano e compare seu tratamento com BWV 9/7 e BWV 155/5, que empregam outras estrofes.",
           "de": "Ob sichs anließ, als wollt er nicht,\nLass dich es nicht erschrecken;\nDenn wo er ist am besten mit,\nDa will ers nicht entdecken.\nSein Wort lass dir gewisser sein,\nUnd ob dein Herz spräch lauter Nein,\nSo lass dir doch nicht grauen.",
           "pt": "Ainda que pareça que ele não queira,\nnão te deixes assustar;\npois, quando mais nos favorece,\nnão quer revelá-lo.\nQue sua Palavra te seja mais certa,\ne ainda que teu coração diga somente não,\nnão te deixes dominar pelo temor.",
           "en": "Though it seem as if he were unwilling,\ndo not let it frighten you;\nfor where his intentions are best,\nhe does not wish to reveal them.\nLet his word be more certain to you,\nand though your heart say nothing but no,\nlet yourself not be afraid."
@@ -177,8 +193,8 @@
           "title": "Die Hoffnung wart' der rechten Zeit",
           "form": "Coral elaborado",
           "voices": "SATB, oboés, cordas e contínuo",
-          "analysis": "A música do primeiro coral retorna com outra estrofe de Speratus, reforçando a confiança no tempo divino.",
-          "listen": "Compare as duas conclusões e o coral de BWV 86.",
+          "analysis": "A música do sexto movimento retorna com outra estrofe de Speratus, agora centrada na esperança e na confiança no tempo divino.",
+          "listen": "Compare as duas conclusões e a mesma melodia em BWV 86/6. A tradição textual comum não significa que as harmonizações sejam idênticas.",
           "de": "Die Hoffnung wart' der rechten Zeit,\nWas Gottes Wort zusaget.\nWenn das geschehen soll zur Freud,\nSetzt Gott kein g'wisse Tage.\nEr weiß wohl, wenn's am besten ist,\nUnd braucht an uns kein arge List,\nDes solln wir ihm vertrauen.",
           "pt": "A esperança aguarda o tempo certo\ndaquilo que a Palavra de Deus promete.\nQuando isso acontecerá para nossa alegria,\nDeus não fixa uma data certa.\nEle bem sabe quando é melhor\ne não usa conosco engano malicioso;\npor isso devemos confiar nele.",
           "en": "Hope awaits the proper time\nfor what God's word promises.\nWhen it shall happen for our joy,\nGod appoints no fixed day.\nHe knows well when it is best\nand practises no wicked deceit upon us;\ntherefore we should trust him."
@@ -234,6 +250,22 @@
         {
           "title": "UC Radio Beethoven — entrevista do regente e programa do concerto 43",
           "url": "https://www.beethovenfm.cl/recomendado/miguel-angel-castro-las-cantatas-son-una-especie-de-laboratorio-de-bach-y-por-lo-tanto-son-el-reflejo-de-todas-sus-grandes-virtudes-como-compositor/"
+        },
+        {
+          "title": "University of Illinois — Hans-Joachim Schulze, comentário e nota crítica sobre BWV3",
+          "url": "https://iopn.library.illinois.edu/scalar/bachcantatas/bwv186bca108"
+        },
+        {
+          "title": "Julian Mincham — análise dos movimentos BWV 186",
+          "url": "https://www.jsbachcantatas.com/documents/chapter-9-bwv-186/"
+        },
+        {
+          "title": "Bach Cantatas Website — concordância da melodia Es ist das Heil uns kommen her",
+          "url": "https://www.bach-cantatas.com/CM/Es-ist-das-Heil.htm"
+        },
+        {
+          "title": "Carus — reconstrução moderna de Diethard Hellmann, BWV 186a",
+          "url": "https://www.carus-verlag.com/musiknoten-und-aufnahmen/johann-sebastian-bach-diethard-hellmann-arr-aergre-dich-o-seele-nicht-3118600.html"
         }
       ]
     }
