@@ -73,6 +73,20 @@ jobs:
                   expect(page.locator('#localePreview .locale-season-row.current')).to_have_count(1)
                   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'{lang} calendar horizontal overflow'
                   page.screenshot(path=out/f'calendar-{lang}.png', full_page=True)
+                  page.route('https://www.youtube-nocookie.com/**', lambda route: route.abort())
+                  page.goto(base+'?lang='+lang+'#listen/140', wait_until='domcontentloaded')
+                  expect(page.locator('#localeListenSelect')).to_be_visible()
+                  expect(page.locator('[data-locale-video]').first).to_be_visible()
+                  page.locator('[data-locale-video]').first.click()
+                  expect(page.locator('#localeVideoDock iframe')).to_be_visible()
+                  page.evaluate("window.__localeTestFrame=document.querySelector('#localeVideoDock iframe')")
+                  page.locator('#localeVideoDock a[href^="#bwv/"]').click()
+                  expect(page.locator('#localePreview .locale-movement')).to_be_visible()
+                  assert page.evaluate("window.__localeTestFrame===document.querySelector('#localeVideoDock iframe')")
+                  expect(page.locator('#localeVideoDock a[target="_blank"]')).to_be_visible()
+                  page.locator('#closeLocaleVideo').click()
+                  expect(page.locator('#localeVideoDock')).to_be_hidden()
+                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'{lang} study horizontal overflow'
                   page.close()
               browser.close()
           PY
