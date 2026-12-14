@@ -227,6 +227,11 @@ with sync_playwright() as p:
     groups = [
         [(9,1),(9,7),(86,6),(155,5),(186,6),(186,11),(117,1),(117,4),(117,9)],
         [(12,7),(75,7),(75,8),(75,14),(98,1),(99,1),(99,6),(100,1),(100,6),(144,3)],
+        [(36,2),(36,6),(36,8),(61,1),(62,1),(62,6)],
+        [(12,6),(64,8),(81,7),(87,7)],
+        [(1,1),(1,6),(36,4),(37,3),(49,6),(61,6),(172,6)],
+        [(140,1),(140,4),(140,7)],
+        [(55,5),(146,8),(147,6),(147,10),(154,3)],
     ]
     assert page.evaluate("CHORALE_COMPARISONS.every(g=>g.members.every(([b,m])=>!!W.find(w=>w.id===b)?.study?.movements?.[m-1]))")
     for group in groups:
@@ -246,7 +251,7 @@ with sync_playwright() as p:
     assert page.evaluate("location.hash") == "#bwv/9/movements/7"
     page.goto(BASE + "#bwv/186/movements/3", wait_until="domcontentloaded")
     expect(page.locator("#tabContent [data-chorale-comparison]")).to_have_count(0)
-    print("Escuta comparada: 19 movimentos, duas melodias e links recíprocos verificados.",flush=True)
+    print("Escuta comparada: 44 movimentos, sete melodias e links recíprocos verificados.",flush=True)
     # Links diretos inválidos devem recuar ao primeiro movimento, sem travar.
     for suffix in ["0", "999", "abc", "2.5"]:
         page.goto(BASE + "#bwv/147/text/" + suffix, wait_until="domcontentloaded")
