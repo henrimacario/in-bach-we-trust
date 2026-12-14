@@ -18,7 +18,9 @@ jobs:
       - run: python -m playwright install --with-deps chromium
       - name: Validar versão local e registrar capturas
         run: |
-          python -m http.server 8000 --bind 127.0.0.1 &
+          cat media/original-part-* > media/bwv140-1.ogg
+          python prepare.py --offline
+          python -m http.server 8000 --bind 127.0.0.1 --directory dist &
           server=$!
           trap 'kill "$server" 2>/dev/null || true' EXIT
           for i in $(seq 1 20); do
@@ -33,7 +35,7 @@ jobs:
           base = 'http://127.0.0.1:8000/'
           with sync_playwright() as p:
               browser = p.chromium.launch()
-              for width in (390, 768, 1440):
+              for width in (320, 390, 768, 1440):
                   page = browser.new_page(viewport={'width':width,'height':900})
                   errors = []
                   page.on('pageerror', lambda error: errors.append(str(error)))
@@ -59,8 +61,11 @@ jobs:
                   for route, theme in (('catalog','yellow'),('listen/140','black'),('intro','red')):
                       page.goto(base+'#'+route, wait_until='domcontentloaded')
                       expect(page.locator(f'.page.active .section-masthead.masthead-{theme}')).to_be_visible()
-                      assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'{route} overflow at {width}'
-                      page.screenshot(path=out/f'{route.split("/")[0]}-{width}.png', full_page=True)
+                      if not page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'):
+                      page.screenshot(path=out/f'overflow-{route.split("/")[0]}-{width}.png')
+                      offenders=page.evaluate("""() => [...document.querySelectorAll('.page.active *')].map(e=>({tag:e.tagName,id:e.id,cls:String(e.className),right:Math.round(e.getBoundingClientRect().right),width:Math.round(e.getBoundingClientRect().width)})).filter(e=>e.right>innerWidth+2).slice(0,20)""")
+                      raise AssertionError(f'{route} overflow at {width}: {offenders}')
+                      page.screenshot(path=out/f'{route.split("/")[0]}-{width}.png', full_page=route!='catalog')
                   assert not errors, errors
                   page.close()
               for lang in ('en','es','de','ja'):
@@ -109,11 +114,11 @@ jobs:
                   page.locator('#closeLocaleVideo').click()
                   expect(page.locator('#localeVideoDock')).to_be_hidden()
                   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'{lang} study horizontal overflow'
-                  for bwv in (61,62):
+                  for bwv in (36,61,62):
                       page.goto(base+'?lang='+lang+f'#bwv/{bwv}/text/1', wait_until='domcontentloaded')
                       expect(page.locator(f'[data-seasonal-study="{bwv}"]')).to_be_visible()
-                      expect(page.locator('.locale-movement a')).to_have_count(6)
-                      for n in range(6):
+                      expect(page.locator('.locale-movement a')).to_have_count(8 if bwv==36 else 6)
+                      for n in range(8 if bwv==36 else 6):
                           page.locator('.locale-movement a').nth(n).click()
                           expect(page.locator('.locale-movement a').nth(n)).to_have_attribute('aria-current','true')
                           if lang in ('es','ja'):
