@@ -203,6 +203,26 @@ with sync_playwright() as p:
     page.locator("#closeVideo").click()
     expect(page.locator("#openExcerptAudio")).to_have_count(0)
     print("BWV 147/10: áudio aberto local avançou e permaneceu durante o estudo.",flush=True)
+    # Lote 120: a análise e a tradução oferecem a modalidade de escuta correta.
+    for bwv, movement, has_specific in [(140, 3, True), (147, 10, True), (179, 4, True), (179, 5, False), (143, 2, False), (186, 3, False), (1, 2, False)]:
+        page.goto(BASE + f"#bwv/{bwv}/movements/{movement}", wait_until="domcontentloaded")
+        panel = page.locator("#tabContent")
+        expect(panel.locator(".anatomy button").nth(movement - 1)).to_have_attribute("aria-pressed", "true")
+        if bwv == 140:
+            expect(panel.locator(f"[data-movement-audio='{movement}']")).to_be_visible()
+            expect(panel.locator("[data-whole-work-source]")).to_have_count(0)
+        else:
+            expect(panel.locator(f"[data-whole-work-source='{bwv}']")).to_have_attribute("href", f"#listen/{bwv}")
+            expect(panel).to_contain_text("A gravação integral não possui marcação confirmada para este movimento.")
+        specific = panel.locator("[data-movement-audio], [data-open-excerpt], [data-movement-source]")
+        expect(specific).to_have_count(1 if has_specific else 0)
+        panel.get_by_role("button", name="Ver texto e tradução", exact=False).click()
+        expect(panel).to_have_attribute("data-study-tab", "text")
+        expect(panel.locator(".anatomy button").nth(movement - 1)).to_have_attribute("aria-pressed", "true")
+        expect(specific).to_have_count(1 if has_specific else 0)
+        panel.get_by_role("button", name="Ver análise musical", exact=False).click()
+        expect(panel).to_have_attribute("data-study-tab", "movements")
+        assert page.evaluate("location.hash") == f"#bwv/{bwv}/movements/{movement}"
     # Links diretos inválidos devem recuar ao primeiro movimento, sem travar.
     for suffix in ["0", "999", "abc", "2.5"]:
         page.goto(BASE + "#bwv/147/text/" + suffix, wait_until="domcontentloaded")
