@@ -62,9 +62,9 @@ jobs:
                       page.goto(base+'#'+route, wait_until='domcontentloaded')
                       expect(page.locator(f'.page.active .section-masthead.masthead-{theme}')).to_be_visible()
                       if not page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'):
-                      page.screenshot(path=out/f'overflow-{route.split("/")[0]}-{width}.png')
-                      offenders=page.evaluate("""() => [...document.querySelectorAll('.page.active *')].map(e=>({tag:e.tagName,id:e.id,cls:String(e.className),right:Math.round(e.getBoundingClientRect().right),width:Math.round(e.getBoundingClientRect().width)})).filter(e=>e.right>innerWidth+2).slice(0,20)""")
-                      raise AssertionError(f'{route} overflow at {width}: {offenders}')
+                          page.screenshot(path=out/f'overflow-{route.split("/")[0]}-{width}.png')
+                          offenders=page.evaluate("""() => [...document.querySelectorAll('.page.active *')].map(e=>({tag:e.tagName,id:e.id,cls:String(e.className),right:Math.round(e.getBoundingClientRect().right),width:Math.round(e.getBoundingClientRect().width)})).filter(e=>e.right>innerWidth+2).slice(0,20)""")
+                          raise AssertionError(f'{route} overflow at {width}: {offenders}')
                       page.screenshot(path=out/f'{route.split("/")[0]}-{width}.png', full_page=route!='catalog')
                   assert not errors, errors
                   page.close()
