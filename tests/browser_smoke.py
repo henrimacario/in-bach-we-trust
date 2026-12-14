@@ -65,8 +65,21 @@ with sync_playwright() as p:
     page.locator("#nextTrack").click()
     page.wait_for_function("document.querySelector('#nativeAudio').currentSrc.endsWith('/media/bwv140-7.ogg') && document.querySelector('#nativeAudio').currentTime > 0.3")
     # O áudio real deve avançar mesmo ao trocar de abas de estudo.
+    expect(page.locator("#playerStudy")).to_have_attribute("href", "#bwv/140/text/7")
     page.locator("#playerStudy").click()
     expect(page.locator("#detail")).to_be_visible()
+    expect(page.locator("#tabContent")).to_have_attribute("data-study-tab", "text")
+    expect(page.locator("#tabContent .anatomy button").nth(6)).to_have_attribute("aria-pressed", "true")
+    page.get_by_role("tab", name="Movimentos", exact=True).click()
+    expect(page.locator("#tabContent .anatomy button").nth(6)).to_have_attribute("aria-pressed", "true")
+    page.locator("#tabContent .anatomy button").nth(2).click()
+    assert page.evaluate("location.hash") == "#bwv/140/movements/3"
+    page.get_by_role("tab", name="Texto & tradução", exact=True).click()
+    assert page.evaluate("location.hash") == "#bwv/140/text/3"
+    expect(page.locator("#tabContent .anatomy button").nth(2)).to_have_attribute("aria-pressed", "true")
+    assert audio.evaluate("(a) => !a.paused && a.currentSrc.endsWith('/media/bwv140-7.ogg')")
+    page.locator("#playerStudy").click()
+    expect(page.locator("#tabContent .anatomy button").nth(6)).to_have_attribute("aria-pressed", "true")
     audio_before = audio.evaluate("(a) => a.currentTime")
     for name in ["Estudo", "Movimentos", "Texto & tradução", "Fontes & partituras", "Gravações"]:
         page.get_by_role("tab", name=name, exact=True).click()
@@ -177,13 +190,27 @@ with sync_playwright() as p:
         const a=document.querySelector('#openExcerptAudio');
         return a && a.currentSrc.endsWith('/media/bwv147-10.ogg') && a.currentTime > .3 && !a.paused && !a.error;
     }""", timeout=30000)
+    expect(page.locator("#videoText")).to_have_attribute("href", "#bwv/147/text/10")
     page.locator("#videoText").click()
     expect(page.locator("#tabContent")).to_have_attribute("data-study-tab","text")
+    expect(page.locator("#tabContent .anatomy button").nth(9)).to_have_attribute("aria-pressed", "true")
+    expect(page.locator("#tabContent [data-open-excerpt='147']")).to_be_visible()
+    page.get_by_role("tab",name="Movimentos",exact=True).click()
+    expect(page.locator("#tabContent .anatomy button").nth(9)).to_have_attribute("aria-pressed", "true")
+    expect(page.locator("#tabContent [data-open-excerpt='147']")).to_be_visible()
     page.get_by_role("tab",name="Estudo",exact=True).click()
     assert page.locator("#openExcerptAudio").evaluate("(a)=>!a.paused")
     page.locator("#closeVideo").click()
     expect(page.locator("#openExcerptAudio")).to_have_count(0)
     print("BWV 147/10: áudio aberto local avançou e permaneceu durante o estudo.",flush=True)
+    # Links diretos inválidos devem recuar ao primeiro movimento, sem travar.
+    for suffix in ["0", "999", "abc", "2.5"]:
+        page.goto(BASE + "#bwv/147/text/" + suffix, wait_until="domcontentloaded")
+        expect(page.locator("#tabContent .anatomy button").first).to_have_attribute("aria-pressed", "true")
+        expect(page.locator("#tabContent [data-open-excerpt='147']")).to_have_count(0)
+    page.goto(BASE + "#bwv/147/movements/10", wait_until="domcontentloaded")
+    expect(page.locator("#tabContent .anatomy button").nth(9)).to_have_attribute("aria-pressed", "true")
+    expect(page.locator("#tabContent [data-open-excerpt='147']")).to_be_visible()
     # Percurso editorial Advento/Natal e nova ficha de estudo.
     page.goto(BASE + "#home", wait_until="domcontentloaded")
     expect(page.locator("#seasonalWorks .work")).to_have_count(8)
