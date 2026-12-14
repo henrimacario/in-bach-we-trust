@@ -223,6 +223,30 @@ with sync_playwright() as p:
         panel.get_by_role("button", name="Ver análise musical", exact=False).click()
         expect(panel).to_have_attribute("data-study-tab", "movements")
         assert page.evaluate("location.hash") == f"#bwv/{bwv}/movements/{movement}"
+    # Lote 125: concordâncias corais documentadas, sem modificar o player.
+    groups = [
+        [(9,1),(9,7),(86,6),(155,5),(186,6),(186,11),(117,1),(117,4),(117,9)],
+        [(12,7),(75,7),(75,8),(75,14),(98,1),(99,1),(99,6),(100,1),(100,6),(144,3)],
+    ]
+    assert page.evaluate("CHORALE_COMPARISONS.every(g=>g.members.every(([b,m])=>!!W.find(w=>w.id===b)?.study?.movements?.[m-1]))")
+    for group in groups:
+        for bwv, movement in group:
+            page.goto(BASE + f"#bwv/{bwv}/movements/{movement}", wait_until="domcontentloaded")
+            comparison = page.locator("#tabContent [data-chorale-comparison]")
+            expect(comparison).to_be_visible()
+            expect(comparison.locator("[data-related-movement]")).to_have_count(len(group)-1)
+            expect(comparison.locator(f"[data-related-movement='{bwv}/{movement}']")).to_have_count(0)
+            target_bwv, target_movement = next(x for x in group if x != (bwv,movement))
+            expect(comparison.locator(f"[data-related-movement='{target_bwv}/{target_movement}']")).to_have_attribute("href", f"#bwv/{target_bwv}/movements/{target_movement}")
+    page.goto(BASE + "#bwv/186/text/6", wait_until="domcontentloaded")
+    comparison = page.locator("#tabContent [data-chorale-comparison]")
+    expect(comparison).to_be_visible()
+    comparison.locator("[data-related-movement='9/7']").click()
+    expect(page.locator("#tabContent .anatomy button").nth(6)).to_have_attribute("aria-pressed", "true")
+    assert page.evaluate("location.hash") == "#bwv/9/movements/7"
+    page.goto(BASE + "#bwv/186/movements/3", wait_until="domcontentloaded")
+    expect(page.locator("#tabContent [data-chorale-comparison]")).to_have_count(0)
+    print("Escuta comparada: 19 movimentos, duas melodias e links recíprocos verificados.",flush=True)
     # Links diretos inválidos devem recuar ao primeiro movimento, sem travar.
     for suffix in ["0", "999", "abc", "2.5"]:
         page.goto(BASE + "#bwv/147/text/" + suffix, wait_until="domcontentloaded")
