@@ -104,6 +104,17 @@ jobs:
                   page.locator('#closeLocaleVideo').click()
                   expect(page.locator('#localeVideoDock')).to_be_hidden()
                   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'{lang} study horizontal overflow'
+                  for bwv in (61,62):
+                      page.goto(base+'?lang='+lang+f'#bwv/{bwv}/text/1', wait_until='domcontentloaded')
+                      expect(page.locator(f'[data-seasonal-study="{bwv}"]')).to_be_visible()
+                      expect(page.locator('.locale-movement a')).to_have_count(6)
+                      for n in range(6):
+                          page.locator('.locale-movement a').nth(n).click()
+                          expect(page.locator('.locale-movement a').nth(n)).to_have_attribute('aria-current','true')
+                          if lang in ('es','ja'):
+                              translated=page.locator('#localePreview .poem').last.inner_text()
+                              assert len(translated)>20
+                              assert translated not in ('Esta traducción todavía no está preparada.','この翻訳はまだ準備されていません。')
                   page.goto(base+'?lang='+lang+'#intro', wait_until='domcontentloaded')
                   expect(page.locator('#localePreview .locale-intro-grid article')).to_have_count(4)
                   page.goto(base+'?lang='+lang+'#bwv/140/sources', wait_until='domcontentloaded')
