@@ -407,7 +407,17 @@ with sync_playwright() as p:
     expect(page.locator("#tabContent [data-movement-source]")).to_have_count(0)
     page.goto(BASE + "#listen/186", wait_until="domcontentloaded")
     expect(page.locator("[data-shared-concert='186']")).to_contain_text("segunda obra")
-    expect(page.locator("[data-shared-concert='186'] a")).to_have_attribute("href","https://www.youtube.com/watch?v=sJBvr0p0An0")
+    expect(page.locator("[data-shared-concert='186'] a")).to_have_attribute("href","https://www.youtube.com/watch?v=sJBvr0p0An0&t=2170s")
+    expect(page.locator("[data-shared-concert='186'] a")).to_have_attribute("target","_blank")
+    expect(page.locator("[data-shared-concert='186']")).to_contain_text("36:10")
+    for route in ["#listen/179", "#bwv/179/recordings"]:
+        page.goto(BASE + route, wait_until="domcontentloaded")
+        radio = page.locator("[data-shared-concert='179'] a")
+        expect(radio).to_be_visible()
+        expect(radio).to_have_attribute("href","https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-108/")
+        expect(radio).to_have_attribute("target","_blank")
+    page.goto(BASE + "#bwv/186/recordings", wait_until="domcontentloaded")
+    expect(page.locator("[data-shared-concert='186'] a")).to_have_attribute("href","https://www.youtube.com/watch?v=sJBvr0p0An0&t=2170s")
     assert page.evaluate("[143,179,186].every(id=>!canListen(id))")
     print("Fontes parciais 179 e concerto compartilhado 186: vínculo e escopo verificados, sem certificar reprodução.",flush=True)
     # Lote institucional: testar todos os vínculos selecionados sem disparar 115 players externos.
