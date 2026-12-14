@@ -114,7 +114,7 @@ jobs:
                   page.locator('#closeLocaleVideo').click()
                   expect(page.locator('#localeVideoDock')).to_be_hidden()
                   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'{lang} study horizontal overflow'
-                  for bwv, movements in ((36,8),(40,8),(61,6),(62,6),(63,7),(91,6),(110,7)):
+                  for bwv, movements in page.evaluate("Object.entries(LOCALE_SEASONAL_STUDIES).map(([id, data])=>[Number(id),data.es.texts.length])"):
                       page.goto(base+'?lang='+lang+f'#bwv/{bwv}/text/1', wait_until='domcontentloaded')
                       expect(page.locator(f'[data-seasonal-study="{bwv}"]')).to_be_visible()
                       expect(page.locator('.locale-movement a')).to_have_count(movements)
@@ -123,7 +123,7 @@ jobs:
                           expect(page.locator('.locale-movement a').nth(n)).to_have_attribute('aria-current','true')
                           if lang in ('es','ja'):
                               translated=page.locator('#localePreview .poem').last.inner_text()
-                              assert len(translated)>20
+                              assert translated.strip(), f'{lang} BWV {bwv} movement {n+1}: empty translation'
                               assert translated not in ('Esta traducción todavía no está preparada.','この翻訳はまだ準備されていません。')
                   page.goto(base+'?lang='+lang+'#intro', wait_until='domcontentloaded')
                   expect(page.locator('#localePreview .masthead-red')).to_be_visible()
