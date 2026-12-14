@@ -71,6 +71,13 @@ jobs:
                   page.locator('#localePreview a.home-calendar').click()
                   expect(page.locator('#localePreview .locale-season-row')).to_have_count(9)
                   expect(page.locator('#localePreview .locale-season-row.current')).to_have_count(1)
+                  expect(page.locator('#localeCalendarDates .locale-date-item').first).to_be_visible()
+                  page.locator('[data-locale-season="1"]').click()
+                  expect(page.locator('[data-locale-season="1"]')).to_have_attribute('aria-pressed','true')
+                  expect(page.locator('#localeCalendarDates a[href^="#bwv/"]').first).to_be_visible()
+                  page.locator('[data-locale-season="0"]').click()
+                  expect(page.locator('[data-locale-season="0"]')).to_have_attribute('aria-pressed','true')
+                  expect(page.locator('[data-locale-season][aria-pressed="true"]')).to_have_count(1)
                   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'{lang} calendar horizontal overflow'
                   page.screenshot(path=out/f'calendar-{lang}.png', full_page=True)
                   page.route('https://www.youtube-nocookie.com/**', lambda route: route.abort())
