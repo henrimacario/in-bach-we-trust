@@ -644,6 +644,43 @@ with sync_playwright() as p:
     assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 2")
     mobile.wait_for_function("parseFloat(getComputedStyle(document.body).paddingBottom) >= document.querySelector('#player').offsetHeight - 1")
     mobile.locator("#closePlayer").click()
+    # Lote 135: edições independentes, idioma do documento e navegação do libreto.
+    locale_page = browser.new_page(viewport={"width": 390, "height": 844})
+    locale_page.on("pageerror", lambda error: errors.append(str(error)))
+    for code, home, catalog, movement, missing in [
+        ("en", "Home", "Cantata library", "Movement", "English working translation"),
+        ("es", "Inicio", "Biblioteca de cantatas", "Movimiento", "Esta traducción todavía no está preparada."),
+        ("de", "Startseite", "Kantatenbibliothek", "Satz", None),
+        ("ja", "ホーム", "カンタータ作品目録", "楽章", "この翻訳はまだ準備されていません。"),
+    ]:
+        locale_page.goto(BASE + "?lang=" + code + "#catalog", wait_until="domcontentloaded")
+        expect(locale_page.locator("html")).to_have_attribute("lang", code)
+        expect(locale_page.locator("#siteLocale")).to_have_value(code)
+        expect(locale_page.locator("#localePreview")).to_be_visible()
+        expect(locale_page.locator("#catalog")).to_be_hidden()
+        expect(locale_page.locator(".navlinks a").first).to_have_text(home)
+        expect(locale_page.locator("#localePreview h1")).to_have_text(catalog)
+        locale_page.locator("#localeSearch").fill("BWV 140")
+        expect(locale_page.locator("#localeResults article")).to_have_count(1)
+        locale_page.locator("#localeResults a").click()
+        expect(locale_page.locator("#localePreview .poem").first).to_contain_text("Wachet auf")
+        locale_page.locator(".locale-movement a").nth(3).click()
+        expect(locale_page.locator("#localePreview h2")).to_contain_text(movement + " 4")
+        expect(locale_page.locator(".locale-movement a").nth(3)).to_have_attribute("aria-current", "true")
+        if missing:
+            expect(locale_page.locator("#localePreview")).to_contain_text(missing)
+        else:
+            expect(locale_page.locator("#localePreview .poem-box")).to_have_count(1)
+        locale_page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
+        locale_page.goto(BASE + "?lang=" + code + "#bwv/140/text/2.5", wait_until="domcontentloaded")
+        expect(locale_page.locator(".locale-movement a").first).to_have_attribute("aria-current", "true")
+    locale_page.goto(BASE + "?lang=ja#bwv/140/text/4", wait_until="domcontentloaded")
+    locale_page.locator("#siteLocale").select_option("pt")
+    expect(locale_page.locator("#detail")).to_be_visible()
+    expect(locale_page.locator("html")).to_have_attribute("lang", "pt-BR")
+    expect(locale_page.locator("#tabContent .anatomy button").nth(3)).to_have_attribute("aria-pressed", "true")
+    locale_page.close()
+    print("Idiomas: edições preliminares EN/ES/DE/JA, catálogo, libreto, ausência de tradução e retorno PT verificados.", flush=True)
     assert not errors, errors
     browser.close()
 print("Homologação Chromium concluída: navegação, 7 áudios reais, player e estrutura do vídeo.")
