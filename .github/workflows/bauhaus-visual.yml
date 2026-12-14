@@ -114,7 +114,7 @@ jobs:
                   page.locator('#closeLocaleVideo').click()
                   expect(page.locator('#localeVideoDock')).to_be_hidden()
                   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'{lang} study horizontal overflow'
-                  for bwv in (36,61,62):
+                  for bwv in (36,61,62,91):
                       page.goto(base+'?lang='+lang+f'#bwv/{bwv}/text/1', wait_until='domcontentloaded')
                       expect(page.locator(f'[data-seasonal-study="{bwv}"]')).to_be_visible()
                       expect(page.locator('.locale-movement a')).to_have_count(8 if bwv==36 else 6)
