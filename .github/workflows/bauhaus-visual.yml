@@ -1,0 +1,76 @@
+name: Validar layout Bauhaus (sem publicar)
+on:
+  push:
+    branches: [design/bauhaus-cultural]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  visual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.52.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Validar versão local e registrar capturas
+        run: |
+          python -m http.server 8000 --bind 127.0.0.1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8000/ -o /dev/null; then break; fi
+            sleep 1
+          done
+          python - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright, expect
+          out = Path('bauhaus-screenshots')
+          out.mkdir(exist_ok=True)
+          base = 'http://127.0.0.1:8000/'
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              for width in (390, 768, 1440):
+                  page = browser.new_page(viewport={'width':width,'height':900})
+                  errors = []
+                  page.on('pageerror', lambda error: errors.append(str(error)))
+                  page.goto(base+'#home', wait_until='domcontentloaded')
+                  expect(page.locator('#homeCalendarWheel svg')).to_be_visible()
+                  expect(page.locator('#homeCalendarWheel path')).to_have_count(9)
+                  expect(page.locator('#homeCalendarSeason')).not_to_have_text('')
+                  expect(page.locator('#weeklyContent .weekly-card')).to_be_visible()
+                  assert page.locator('#home .bach-cutout').evaluate('(img) => img.complete && img.naturalWidth > 0')
+                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), 'Home horizontal overflow'
+                  page.screenshot(path=out/f'home-{width}.png', full_page=True)
+                  page.locator('.home-calendar').click()
+                  expect(page.locator('#calendar.active')).to_be_visible()
+                  expect(page.locator('#calendarWheel .wheel-svg')).to_be_visible()
+                  page.locator('#seasonButtons button').first.click()
+                  expect(page.locator('#calendarPanel')).to_be_visible()
+                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), 'Calendar horizontal overflow'
+                  page.screenshot(path=out/f'calendar-{width}.png', full_page=True)
+                  page.goto(base+'#bwv/140', wait_until='domcontentloaded')
+                  expect(page.locator('#detail.active')).to_be_visible()
+                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), 'Detail horizontal overflow'
+                  page.screenshot(path=out/f'detail-{width}.png', full_page=True)
+                  assert not errors, errors
+                  page.close()
+              for lang in ('en','es','de','ja'):
+                  page = browser.new_page(viewport={'width':390,'height':844})
+                  page.goto(base+'?lang='+lang+'#home', wait_until='domcontentloaded')
+                  expect(page.locator('#localePreview.active .newhero')).to_be_visible()
+                  assert page.locator('html').get_attribute('lang').startswith(lang)
+                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'), f'{lang} horizontal overflow'
+                  page.screenshot(path=out/f'home-{lang}.png', full_page=True)
+                  page.close()
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bauhaus-screenshots
+          path: bauhaus-screenshots/
+          if-no-files-found: ignore
