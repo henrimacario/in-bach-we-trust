@@ -425,6 +425,29 @@ with sync_playwright() as p:
         expect(source).to_have_attribute("href","https://www.youtube.com/watch?v=Qle1e05m-MA")
         expect(source).to_have_attribute("target","_blank")
         expect(page.locator(region + " [data-shared-concert='143']")).to_contain_text("14:06")
+    # Lote 118: fontes de consulta separadas das gravações incorporadas.
+    extra_expected = {
+        143: {"educational": "https://bach-cantatas.com/Mus/BWV143-Mus.htm", "commercial": "https://www.challengerecords.com/products/1166022848136"},
+        179: {"commercial": "https://www.eclassical.com/eclassical/conductors/suzuki-masaaki/js-bach-cantatas-vol10-bwv-179-105-186"},
+        186: {"commercial": "https://www.eclassical.com/eclassical/conductors/suzuki-masaaki/js-bach-cantatas-vol10-bwv-179-105-186"},
+    }
+    for bwv, sources in extra_expected.items():
+        for route, region in [(f"#listen/{bwv}", "#listenBody"), (f"#bwv/{bwv}/recordings", "#tabContent")]:
+            page.goto(BASE + route, wait_until="domcontentloaded")
+            group = page.locator(f"{region} [data-extra-recordings='{bwv}']")
+            expect(group).to_be_visible()
+            expect(group).to_contain_text("sem player incorporado")
+            expect(group.locator("[data-reference-kind]")).to_have_count(len(sources))
+            for kind, url in sources.items():
+                card = group.locator(f"[data-reference-kind='{kind}']")
+                expect(card).to_contain_text("acesso integral gratuito não confirmado" if kind == "commercial" else "Reprodução não conferida", ignore_case=True)
+                link = card.locator("a")
+                expect(link).to_have_attribute("href", url)
+                expect(link).to_have_attribute("target", "_blank")
+                expect(link).to_have_attribute("rel", "noopener noreferrer")
+            expect(group.locator("audio, video, iframe")).to_have_count(0)
+    page.goto(BASE + "#listen/140", wait_until="domcontentloaded")
+    expect(page.locator("#listenBody [data-extra-recordings]")).to_have_count(0)
     assert page.evaluate("[143,179,186].every(id=>!canListen(id))")
     print("BWV 143/179/186: fontes externas verificadas em ambas as rotas, sem certificar reprodução.",flush=True)
     # Lote institucional: testar todos os vínculos selecionados sem disparar 115 players externos.
