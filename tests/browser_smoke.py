@@ -394,6 +394,22 @@ with sync_playwright() as p:
         page.goto(BASE + f"#bwv/{bwv}/recordings", wait_until="domcontentloaded")
         expect(page.locator("#tabContent [data-video-choice]").first).to_be_visible()
     print("13 novos concertos: ligação ficha/escuta/fonte original aprovada; reprodução externa não certificada.",flush=True)
+    # Fontes parciais não contam como player integral.
+    page.goto(BASE + "#listen/179", wait_until="domcontentloaded")
+    expect(page.locator("[data-partial-recordings='179']")).to_contain_text("Não é uma gravação integral")
+    expect(page.locator("[data-partial-recordings='179'] [data-movement-source]")).to_have_count(2)
+    page.goto(BASE + "#bwv/179/text", wait_until="domcontentloaded")
+    page.locator(".anatomy button").nth(3).click()
+    expect(page.locator("#tabContent [data-movement-source='4']")).to_have_attribute("href","https://www.youtube.com/watch?v=b8agDP5rz2I")
+    page.locator(".anatomy button").nth(5).click()
+    expect(page.locator("#tabContent [data-movement-source='6']")).to_have_attribute("href","https://www.youtube.com/watch?v=-oSpezLiU6I")
+    page.locator(".anatomy button").nth(0).click()
+    expect(page.locator("#tabContent [data-movement-source]")).to_have_count(0)
+    page.goto(BASE + "#listen/186", wait_until="domcontentloaded")
+    expect(page.locator("[data-shared-concert='186']")).to_contain_text("segunda obra")
+    expect(page.locator("[data-shared-concert='186'] a")).to_have_attribute("href","https://www.youtube.com/watch?v=sJBvr0p0An0")
+    assert page.evaluate("[143,179,186].every(id=>!canListen(id))")
+    print("Fontes parciais 179 e concerto compartilhado 186: vínculo e escopo verificados, sem certificar reprodução.",flush=True)
     # Lote institucional: testar todos os vínculos selecionados sem disparar 115 players externos.
     manifest = json.loads((ROOT / "data/research/institutional-concerts-selection.json").read_text(encoding="utf-8"))
     assert manifest["works"] == 113 and len(manifest["selected"]) == 115

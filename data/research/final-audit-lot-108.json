@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-14",
+  "baseline": "f8564c06ae2016fe139ffbd6c5be20937568b287",
+  "validated_previous": {
+    "run": 48799032426,
+    "artifact": 16629356249,
+    "archive_sha256": "f395d68ef3d7dbf76708f0a6ee13752fad8e6a6b1edf66a693a934f3f8aedf41"
+  },
+  "scope": "Curadoria de fontes parciais, sem publicação",
+  "excerpts": [
+    {
+      "id": 179,
+      "movement": 4,
+      "video": "b8agDP5rz2I",
+      "title": "Wer so von innen wie von außen ist",
+      "performer": "Stephan Loges · English Baroque Soloists · John Eliot Gardiner",
+      "rights": "Deutsche Grammophon / Universal Music Group · gravação de 2000",
+      "source": "https://www.youtube.com/watch?v=b8agDP5rz2I"
+    },
+    {
+      "id": 179,
+      "movement": 6,
+      "video": "-oSpezLiU6I",
+      "title": "Ich armer Mensch",
+      "performer": "Monteverdi Choir · English Baroque Soloists · John Eliot Gardiner",
+      "rights": "Deutsche Grammophon / Universal Music Group · gravação de 2000",
+      "source": "https://www.youtube.com/watch?v=-oSpezLiU6I"
+    }
+  ],
+  "concerts": [
+    {
+      "id": 186,
+      "source": "https://www.youtube.com/watch?v=sJBvr0p0An0",
+      "title": "Bach Santiago 43",
+      "performer": "Instituto de Música UC · Miguel Ángel Castro Reveco",
+      "note": "Concerto de 04/08/2024. A BWV 186 é a segunda obra do programa, após a BWV 101; minuto inicial não conferido."
+    }
+  ],
+  "missing_integral": [
+    143,
+    179,
+    186
+  ],
+  "notes": [
+    "BWV 179: Bachipedia ainda anuncia publicação futura dos vídeos do concerto de setembro de 2026.",
+    "BWV 143: fonte de partitura sincronizada localizada, porém direitos da gravação não comprovados; não incorporar.",
+    "BWV 186: programa oficial confirma ordem das obras, não o instante de início.",
+    "Não baixar gravações de terceiros; links abrem fontes originais. Testes de interface pendentes."
+  ]
+}
