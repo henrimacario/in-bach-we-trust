@@ -649,9 +649,9 @@ with sync_playwright() as p:
     locale_page.on("pageerror", lambda error: errors.append(str(error)))
     for code, home, catalog, movement, missing in [
         ("en", "Home", "Cantata library", "Movement", "English working translation"),
-        ("es", "Inicio", "Biblioteca de cantatas", "Movimiento", "Esta traducción todavía no está preparada."),
+        ("es", "Inicio", "Biblioteca de cantatas", "Movimiento", "Sion oye cantar a los vigías"),
         ("de", "Startseite", "Kantatenbibliothek", "Satz", None),
-        ("ja", "ホーム", "カンタータ作品目録", "楽章", "この翻訳はまだ準備されていません。"),
+        ("ja", "ホーム", "カンタータ作品目録", "楽章", "シオンは見張り人の歌を聞き"),
     ]:
         locale_page.goto(BASE + "?lang=" + code + "#catalog", wait_until="domcontentloaded")
         expect(locale_page.locator("html")).to_have_attribute("lang", code)
@@ -671,6 +671,20 @@ with sync_playwright() as p:
             expect(locale_page.locator("#localePreview")).to_contain_text(missing)
         else:
             expect(locale_page.locator("#localePreview .poem-box")).to_have_count(1)
+        expect(locale_page.locator("[data-locale-study='140']")).to_be_visible()
+        expect(locale_page.locator(".locale-pilot h3")).to_have_count(6)
+        expect(locale_page.locator(".locale-pilot li")).to_have_count(7)
+        for n in range(1, 8):
+            locale_page.locator(".locale-movement a").nth(n-1).click()
+            expect(locale_page.locator(".locale-movement a").nth(n-1)).to_have_attribute("aria-current", "true")
+            if code in ("es", "ja"):
+                translation = locale_page.locator("#localePreview .poem").last.inner_text()
+                assert len(translation) > 30, (code, n, translation)
+                assert translation not in ("Esta traducción todavía no está preparada.", "この翻訳はまだ準備されていません。"), (code, n)
+        if code in ("es", "ja"):
+            locale_page.goto(BASE + "?lang=" + code + "#bwv/1/text/1", wait_until="domcontentloaded")
+            expect(locale_page.locator("#localePreview .poem").last).to_have_text("Esta traducción todavía no está preparada." if code == "es" else "この翻訳はまだ準備されていません。")
+            expect(locale_page.locator("[data-locale-study='140']")).to_have_count(0)
         locale_page.wait_for_function("document.documentElement.scrollWidth <= innerWidth + 2")
         locale_page.goto(BASE + "?lang=" + code + "#bwv/140/text/2.5", wait_until="domcontentloaded")
         expect(locale_page.locator(".locale-movement a").first).to_have_attribute("aria-current", "true")
