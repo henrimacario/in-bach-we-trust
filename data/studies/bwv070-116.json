@@ -1,0 +1,336 @@
+[
+  {
+    "id": 116,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/116.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — Bachipedia",
+        "url": "https://bachipedia.org/en/werke/bwv-116-du-friedefuerst-herr-jesu-christ-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Tu, Príncipe da paz, Senhor Jesus Cristo",
+      "facts": [
+        [
+          "Primeira execução",
+          "26/11/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Jakob Ebert (1601); paráfrases anônimas"
+        ],
+        [
+          "Ocasião",
+          "25º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Tu, Príncipe da paz, Senhor Jesus Cristo",
+      "overview": [
+        "A oração por paz une o reconhecimento da fragilidade humana à confiança na misericórdia. A primeira e a última estrofes do hino são preservadas.",
+        "Cantata coral de 1724, muito anterior às guerras da Silésia iniciadas em 1740. A referência ao conflito não permite atribuir sua composição a essas guerras."
+      ],
+      "highlight": "Compare a abertura com o trio de soprano, tenor e baixo acompanhado apenas pelo contínuo.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 26/11/1724. Cantata coral de 1724, muito anterior às guerras da Silésia iniciadas em 1740. A referência ao conflito não permite atribuir sua composição a essas guerras."
+        ],
+        [
+          "Bíblia",
+          "Mateus 24:15–28; Isaías 9:6; João 14:27."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Ária, Recitativo, Trio, Recitativo acompanhado, Coral. Traduções editoriais próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, trompa, dois oboés d’amore, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a abertura com o trio de soprano, tenor e baixo acompanhado apenas pelo contínuo."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Du Friedefürst, Herr Jesu Christ",
+          "form": "Fantasia coral",
+          "voices": "SATB, trompa, dois oboés d’amore, cordas e contínuo",
+          "analysis": "A oração do hino é enunciada pelo soprano sobre a textura instrumental e as demais vozes.",
+          "listen": "Identifique o cantus firmus e o movimento das cordas.",
+          "de": "Du Friedefürst, Herr Jesu Christ,\nWahr' Mensch und wahrer Gott,\nEin starker Nothelfer du bist\nIm Leben und im Tod.\nDrum wir allein\nIm Namen dein\nZu deinem Vater schreien.",
+          "pt": "Tu, Príncipe da paz, Senhor Jesus Cristo,\nverdadeiro homem e verdadeiro Deus,\nés poderoso socorredor na aflição,\nna vida e na morte.\nPor isso somente\nem teu nome\nclamamos a teu Pai.",
+          "en": "You Prince of peace, Lord Jesus Christ,\ntrue human and true God,\nyou are a mighty helper in distress\nin life and in death.\nTherefore alone\nin your name\nwe cry to your Father."
+        },
+        {
+          "title": "Ach, unaussprechlich ist die Not",
+          "form": "Ária",
+          "voices": "Contralto, oboé d’amore solo e contínuo",
+          "analysis": "O diálogo com o oboé dá relevo à aflição e à súplica.",
+          "listen": "Observe as frases que retornam à palavra Not.",
+          "de": "Ach, unaussprechlich ist die Not\nUnd des erzürnten Richters Dräuen!\nKaum, dass wir noch in dieser Angst,\nWie du, o Jesu, selbst verlangst,\nZu Gott in deinem Namen schreien.",
+          "pt": "Ah, inexprimível é a aflição\ne a ameaça do juiz irado!\nMal conseguimos, em meio a esta angústia,\ncomo tu mesmo, ó Jesus, desejas,\nclamar a Deus em teu nome.",
+          "en": "Ah, indescribable is the distress\nand the angry judge's threatening!\nWe can scarcely still in this anguish,\nas you yourself, O Jesus, desire,\ncry to God in your name."
+        },
+        {
+          "title": "Gedenke doch",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "O título de Príncipe da paz fundamenta a súplica pela continuidade do auxílio.",
+          "listen": "Observe a interrogação final.",
+          "de": "Gedenke doch,\nO Jesu, dass du noch\nEin Fürst des Friedens heißest!\nAus Liebe wolltest du dein Wort uns senden.\nWill sich dein Herz auf einmal von uns wenden,\nDer du so große Hülfe sonst beweisest?",
+          "pt": "Lembra-te, pois,\nó Jesus, de que ainda\nés chamado Príncipe da paz!\nPor amor quiseste enviar-nos tua Palavra.\nQuererá teu coração de repente afastar-se de nós,\ntu que tantas vezes nos demonstraste tamanho auxílio?",
+          "en": "Remember, then,\nO Jesus, that you are still\ncalled a Prince of peace!\nOut of love you wished to send us your word.\nWill your heart suddenly turn away from us,\nyou who otherwise show such great help?"
+        },
+        {
+          "title": "Ach, wir bekennen unsre Schuld",
+          "form": "Trio",
+          "voices": "Soprano, tenor, baixo e contínuo",
+          "analysis": "As três vozes partilham a confissão e o pedido de paciência.",
+          "listen": "Acompanhe o entrelaçamento das linhas vocais.",
+          "de": "Ach, wir bekennen unsre Schuld\nUnd bitten nichts als um Geduld\nUnd um dein unermesslich Lieben.\nEs brach ja dein erbarmend Herz,\nAls der Gefallnen Schmerz\nDich zu uns in die Welt getrieben.",
+          "pt": "Ah, confessamos nossa culpa\ne nada pedimos senão paciência\ne teu amor imensurável.\nPois teu coração misericordioso se comoveu\nquando a dor dos caídos\nte impeliu a vir ao nosso mundo.",
+          "en": "Ah, we confess our guilt\nand ask for nothing but patience\nand your immeasurable love.\nYour merciful heart was moved\nwhen the suffering of the fallen\ndrove you to us in the world."
+        },
+        {
+          "title": "Ach, lass uns durch die scharfen Ruten",
+          "form": "Recitativo acompanhado",
+          "voices": "Contralto, cordas e contínuo",
+          "analysis": "A oração por uma terra atormentada culmina no pedido de paz duradoura.",
+          "listen": "Observe a intensificação das frases finais.",
+          "de": "Ach, lass uns durch die scharfen Ruten\nNicht allzu heftig bluten!\nO Gott, der du ein Gott der Ordnung bist,\nDu weißt, was bei der Feinde Grimm\nVor Grausamkeit und Unrecht ist.\nWohlan, so strecke deine Hand\nAuf ein erschreckt geplagtes Land,\nDie kann der Feinde Macht bezwingen\nUnd uns beständig Friede bringen!",
+          "pt": "Ah, não permitas que pelas varas severas\nsangremos excessivamente!\nÓ Deus, que és Deus de ordem,\nconheces a crueldade e a injustiça\npresentes na fúria dos inimigos.\nPois bem, estende tua mão\nsobre uma terra aterrorizada e atormentada,\nela pode subjugar o poder dos inimigos\ne trazer-nos paz duradoura!",
+          "en": "Ah, do not let us through the severe rods\nbleed too grievously!\nO God, who are a God of order,\nyou know what cruelty and injustice\nthere are in the enemies' fury.\nWell then, stretch out your hand\nupon a terrified, afflicted land,\nit can overcome the enemies' power\nand bring us lasting peace!"
+        },
+        {
+          "title": "Erleucht auch unser Sinn und Herz",
+          "form": "Coral",
+          "voices": "SATB, trompa, oboés d’amore, cordas e contínuo",
+          "analysis": "A estrofe final transforma o pedido de paz em oração pela iluminação interior.",
+          "listen": "Compare a melodia final com a abertura.",
+          "de": "Erleucht auch unser Sinn und Herz\nDurch den Geist deiner Gnad,\nDass wir nicht treiben draus ein Scherz,\nDer unsrer Seelen schad.\nO Jesu Christ,\nAllein du bist,\nDer solchs wohl kann ausrichten.",
+          "pt": "Ilumina também nossa mente e coração\npelo Espírito de tua graça,\npara que não façamos disso motivo de escárnio\nque prejudique nossas almas.\nÓ Jesus Cristo,\nsomente tu és\nquem pode realizar isso devidamente.",
+          "en": "Illuminate also our mind and heart\nthrough the Spirit of your grace,\nthat we may not make a mockery of it\nthat harms our souls.\nO Jesus Christ,\nyou alone are he\nwho can accomplish this well."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-116-du-friedefuerst-herr-jesu-christ-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/116.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — Bachipedia",
+          "url": "https://bachipedia.org/en/werke/bwv-116-du-friedefuerst-herr-jesu-christ-3/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/70.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — Bachipedia",
+        "url": "https://bachipedia.org/en/werke/bwv-70-wachet-betet-betet-wachet-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Vigiai! Orai! Orai! Vigiai!",
+      "facts": [
+        [
+          "Primeira execução",
+          "21/11/1723"
+        ],
+        [
+          "Movimentos",
+          "11"
+        ],
+        [
+          "Libreto",
+          "Salomo Franck (1717); ampliações anônimas; corais Freu dich sehr e Meinen Jesum lass ich nicht"
+        ],
+        [
+          "Ocasião",
+          "26º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Vigiai! Orai! Orai! Vigiai!",
+      "overview": [
+        "A vigilância e a expectativa do juízo final são contrapostas à consolação dos fiéis. A versão de Leipzig contém duas partes, separadas pela pregação.",
+        "Reelaboração de BWV 70a, composta em Weimar para o segundo domingo do Advento. A versão de 1723 acrescenta quatro recitativos e um coral intermediário; não se deve confundi-la com a versão anterior."
+      ],
+      "highlight": "Observe os sinais do trompete na abertura e no recitativo 9, a mudança do temor para a confiança e os dois corais que encerram as partes.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 21/11/1723. Reelaboração de BWV 70a, composta em Weimar para o segundo domingo do Advento. A versão de 1723 acrescenta quatro recitativos e um coral intermediário; não se deve confundi-la com a versão anterior."
+        ],
+        [
+          "Bíblia",
+          "Mateus 25:31–46; Lucas 21:25–36; Mateus 26:41; Lucas 21:28; Mateus 24:35."
+        ],
+        [
+          "Forma",
+          "Coro — parte I, Recitativo acompanhado, Ária, Recitativo, Ária, Recitativo, Coral — fim da parte I, Ária — parte II, Recitativo acompanhado, Ária, Coral — fim da parte II. Traduções editoriais próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, trompete, oboé, cordas, violoncelo obbligato, fagote e contínuo."
+        ],
+        [
+          "Escuta",
+          "Observe os sinais do trompete na abertura e no recitativo 9, a mudança do temor para a confiança e os dois corais que encerram as partes."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Wachet! betet! betet! wachet!",
+          "form": "Coro — parte I",
+          "voices": "SATB, trompete, oboé, cordas, fagote e contínuo",
+          "analysis": "A alternância das exortações e os motivos do trompete estabelecem o caráter vigilante.",
+          "listen": "Escute as entradas das vozes e os sinais instrumentais.",
+          "de": "Wachet! betet! betet! wachet!\nSeid bereit\nAllezeit,\nBis der Herr der Herrlichkeit\nDieser Welt ein Ende machet.",
+          "pt": "Vigiai! Orai! Orai! Vigiai!\nEstai preparados\na todo tempo,\naté que o Senhor da glória\nponha fim a este mundo.",
+          "en": "Watch! Pray! Pray! Watch!\nBe ready\nat all times,\nuntil the Lord of glory\nputs an end to this world."
+        },
+        {
+          "title": "Erschrecket, ihr verstockten Sünder!",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, trompete, oboé, cordas, fagote e contínuo",
+          "analysis": "A advertência inicial dá lugar à consolação dos fiéis.",
+          "listen": "Perceba a mudança em Doch euch.",
+          "de": "Erschrecket, ihr verstockten Sünder!\nEin Tag bricht an,\nVor dem sich niemand bergen kann:\nEr eilt mit dir zum strengen Rechte,\nO! sündliches Geschlechte,\nZum ewgen Herzeleide.\nDoch euch, erwählte Gotteskinder,\nIst er ein Anfang wahrer Freude.\nDer Heiland holet euch, wenn alles fällt und bricht,\nVor sein erhöhtes Angesicht;\nDrum zaget nicht!",
+          "pt": "Estremecei, pecadores obstinados!\nDespunta um dia\ndiante do qual ninguém pode esconder-se:\nele te leva depressa ao rigoroso juízo,\nó geração pecaminosa,\nà eterna aflição do coração.\nMas para vós, filhos escolhidos de Deus,\né princípio de verdadeira alegria.\nO Salvador vos recolhe, quando tudo cai e se rompe,\ndiante de sua face exaltada;\npor isso não desanimeis!",
+          "en": "Tremble, you hardened sinners!\nA day dawns\nfrom which no one can hide:\nit hastens with you to strict judgment,\nO sinful generation,\nto eternal heartache.\nYet for you, chosen children of God,\nit is a beginning of true joy.\nThe Saviour takes you, when all falls and breaks,\nbefore his exalted countenance;\ntherefore do not despair!"
+        },
+        {
+          "title": "Wenn kömmt der Tag, an dem wir ziehen",
+          "form": "Ária",
+          "voices": "Contralto, violoncelo obbligato, fagote e contínuo",
+          "analysis": "A imagem do êxodo exprime a expectativa da libertação.",
+          "listen": "Distinga o violoncelo da linha vocal.",
+          "de": "Wenn kömmt der Tag, an dem wir ziehen\nAus dem Ägypten dieser Welt?\nAch! lasst uns bald aus Sodom fliehen,\nEh uns das Feuer überfällt!\nWacht, Seelen, auf von Sicherheit\nUnd glaubt, es ist die letzte Zeit!",
+          "pt": "Quando virá o dia em que sairemos\ndo Egito deste mundo?\nAh, fujamos logo de Sodoma,\nantes que o fogo nos alcance!\nDespertai, almas, da falsa segurança\ne crede que chegaram os últimos tempos!",
+          "en": "When comes the day on which we depart\nfrom the Egypt of this world?\nAh, let us soon flee from Sodom,\nbefore the fire overtakes us!\nAwake, souls, from complacency\nand believe it is the final time!"
+        },
+        {
+          "title": "Auch bei dem himmlischen Verlangen",
+          "form": "Recitativo",
+          "voices": "Tenor, fagote e contínuo",
+          "analysis": "O texto reconhece a tensão entre a disposição do espírito e a fraqueza humana.",
+          "listen": "Observe a referência a Mateus 26:41.",
+          "de": "Auch bei dem himmlischen Verlangen\nHält unser Leib den Geist gefangen;\nEs legt die Welt durch ihre Tücke\nDen Frommen Netz und Stricke.\nDer Geist ist willig, doch das Fleisch ist schwach;\nDies presst uns aus ein jammervolles Ach!",
+          "pt": "Mesmo em meio ao desejo celestial,\nnosso corpo mantém o espírito cativo;\no mundo, por sua perfídia,\nestende redes e laços aos piedosos.\nO espírito está disposto, mas a carne é fraca;\nisso nos arranca um lamento de dor!",
+          "en": "Even amid heavenly longing\nour body holds the spirit captive;\nthe world through its malice\nlays nets and snares for the devout.\nThe spirit is willing, yet the flesh is weak;\nthis wrings from us a lamenting sigh!"
+        },
+        {
+          "title": "Lasst der Spötter Zungen schmähen",
+          "form": "Ária",
+          "voices": "Soprano, cordas, fagote e contínuo",
+          "analysis": "A confiança na promessa de Cristo responde ao escárnio.",
+          "listen": "Observe a repetição da primeira afirmação.",
+          "de": "Lasst der Spötter Zungen schmähen,\nEs wird doch und muss geschehen,\nDass wir Jesum werden sehen\nAuf den Wolken, in den Höhen.\nWelt und Himmel mag vergehen,\nChristi Wort muss fest bestehen.\nLasst der Spötter Zungen schmähen;\nEs wird doch und muss geschehen!",
+          "pt": "Deixai que as línguas dos escarnecedores insultem,\nainda assim acontecerá e deve acontecer\nque veremos Jesus\nsobre as nuvens, nas alturas.\nMundo e céu podem passar,\na Palavra de Cristo deve permanecer firme.\nDeixai que as línguas dos escarnecedores insultem;\nainda assim acontecerá e deve acontecer!",
+          "en": "Let the tongues of mockers revile,\nyet it will and must happen\nthat we shall see Jesus\non the clouds, in the heights.\nWorld and heaven may pass away,\nChrist's word must remain firm.\nLet the tongues of mockers revile;\nyet it will and must happen!"
+        },
+        {
+          "title": "Jedoch bei dem unartigen Geschlechte",
+          "form": "Recitativo",
+          "voices": "Tenor, fagote e contínuo",
+          "analysis": "A imagem da mão protetora introduz o coral da primeira parte.",
+          "listen": "Observe a referência ao Éden celestial.",
+          "de": "Jedoch bei dem unartigen Geschlechte\nDenkt Gott an seine Knechte,\nDass diese böse Art\nSie ferner nicht verletzet,\nIndem er sie in seiner Hand bewahrt\nUnd in ein himmlisch Eden setzet.",
+          "pt": "Contudo, em meio à geração perversa,\nDeus se lembra de seus servos,\npara que essa índole má\nnão mais os fira,\nguardando-os em sua mão\ne colocando-os num Éden celestial.",
+          "en": "Yet amid the unruly generation\nGod remembers his servants,\nso that this evil nature\nmay injure them no further,\npreserving them in his hand\nand placing them in a heavenly Eden."
+        },
+        {
+          "title": "Freu dich sehr, o meine Seele",
+          "form": "Coral — fim da parte I",
+          "voices": "SATB, trompete, oboé, cordas, fagote e contínuo",
+          "analysis": "O primeiro coral conclui a parte anterior à pregação em esperança.",
+          "listen": "Compare o caráter com a advertência inicial.",
+          "de": "Freu dich sehr, o meine Seele,\nUnd vergiss all Not und Qual,\nWeil dich nun Christus, dein Herre,\nRuft aus diesem Jammertal!\nSeine Freud und Herrlichkeit\nSollt du sehn in Ewigkeit,\nMit den Engeln jubilieren,\nIn Ewigkeit triumphieren.",
+          "pt": "Alegra-te muito, ó minha alma,\ne esquece toda aflição e tormento,\npois agora Cristo, teu Senhor,\nte chama para fora deste vale de lamentos!\nSua alegria e glória\ncontemplarás na eternidade,\njubilarás com os anjos,\ntriunfarás eternamente.",
+          "en": "Rejoice greatly, O my soul,\nand forget all distress and torment,\nfor now Christ, your Lord,\ncalls you out of this valley of misery!\nHis joy and glory\nyou shall see in eternity,\nrejoice with the angels,\ntriumph in eternity."
+        },
+        {
+          "title": "Hebt euer Haupt empor",
+          "form": "Ária — parte II",
+          "voices": "Tenor, oboé, cordas, fagote e contínuo",
+          "analysis": "A segunda parte começa com a exortação a erguer a cabeça, em alusão à redenção próxima.",
+          "listen": "Observe a direção ascendente e o caráter afirmativo.",
+          "de": "Hebt euer Haupt empor\nUnd seid getrost, ihr Frommen,\nZu eurer Seelen Flor!\nIhr sollt in Eden grünen,\nGott ewiglich zu dienen.",
+          "pt": "Erguei vossa cabeça\ne tende confiança, piedosos,\npara o florescimento de vossas almas!\nHaveis de vicejar no Éden,\npara servir a Deus eternamente.",
+          "en": "Raise your heads\nand take comfort, you devout,\nfor the flourishing of your souls!\nYou shall flourish in Eden,\nto serve God eternally."
+        },
+        {
+          "title": "Ach, soll nicht dieser große Tag",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, trompete, cordas, fagote e contínuo",
+          "analysis": "As figurações orquestrais representam o colapso do mundo; o trompete entoa a melodia de Es ist gewisslich an der Zeit. A segunda seção conduz ao consolo.",
+          "listen": "Escute o coral instrumental no trompete e a transformação expressiva após Jedoch.",
+          "de": "Ach, soll nicht dieser große Tag,\nDer Welt Verfall\nUnd der Posaunen Schall,\nDer unerhörte letzte Schlag,\nDes Richters ausgesprochne Worte,\nDes Höllenrachens offne Pforte\nIn meinem Sinn\nViel Zweifel, Furcht und Schrecken,\nDer ich ein Kind der Sünden bin,\nErwecken?\nJedoch, es gehet meiner Seelen\nEin Freudenschein, ein Licht des Trostes auf.\nDer Heiland kann sein Herze nicht verhehlen,\nSo vor Erbarmen bricht,\nSein Gnadenarm verlässt mich nicht.\nWohlan, so ende ich mit Freuden meinen Lauf.",
+          "pt": "Ah, não deverá este grande dia,\na ruína do mundo\ne o som das trombetas,\no inaudito golpe final,\nas palavras pronunciadas pelo juiz,\na porta aberta das fauces do inferno,\nem minha mente\ndespertar muitas dúvidas, temor e terror,\neu que sou filho dos pecados?\nContudo, nasce para minha alma\num raio de alegria, uma luz de consolo.\nO Salvador não pode ocultar seu coração,\nque se comove de misericórdia;\nseu braço de graça não me abandona.\nPois bem, assim termino com alegria meu percurso.",
+          "en": "Ah, should not this great day,\nthe world's collapse\nand the sound of trumpets,\nthe unheard-of final blow,\nthe judge's spoken words,\nthe open gate of hell's jaws,\nawaken in my mind\nmuch doubt, fear and terror,\nI who am a child of sins?\nYet for my soul there rises\na gleam of joy, a light of comfort.\nThe Saviour cannot conceal his heart,\nwhich breaks with mercy;\nhis arm of grace does not forsake me.\nWell then, I end my course with joy."
+        },
+        {
+          "title": "Seligster Erquickungstag",
+          "form": "Ária",
+          "voices": "Baixo, trompete, cordas, fagote e contínuo",
+          "analysis": "A justaposição de repouso e tumulto expressa a transformação do significado do dia do juízo.",
+          "listen": "Compare as passagens de serenidade e agitação instrumental.",
+          "de": "Seligster Erquickungstag,\nFühre mich zu deinen Zimmern!\nSchalle, knalle, letzter Schlag,\nWelt und Himmel, geht zu Trümmern!\nJesus führet mich zur Stille,\nAn den Ort, da Lust die Fülle.",
+          "pt": "Bem-aventurado dia de refrigério,\nconduze-me às tuas moradas!\nRessoa, estrondeia, golpe derradeiro,\nmundo e céu, desmoronai em ruínas!\nJesus conduz-me ao repouso,\nao lugar onde há plenitude de alegria.",
+          "en": "Most blessed day of refreshment,\nlead me to your chambers!\nResound, crash, final blow,\nworld and heaven, fall into ruins!\nJesus leads me to stillness,\nto the place where joy is in abundance."
+        },
+        {
+          "title": "Nicht nach Welt, nach Himmel nicht",
+          "form": "Coral — fim da parte II",
+          "voices": "SATB, trompete, oboé, cordas, fagote e contínuo",
+          "analysis": "O coral conclusivo afirma que o objeto da esperança é o próprio Cristo.",
+          "listen": "Compare a conclusão com o primeiro coral e o início da cantata.",
+          "de": "Nicht nach Welt, nach Himmel nicht\nMeine Seele wünscht und sehnet,\nJesum wünsch ich und sein Licht,\nDer mich hat mit Gott versöhnet,\nDer mich freiet vom Gericht,\nMeinen Jesum lass ich nicht.",
+          "pt": "Nem o mundo nem o céu\nminha alma deseja ou anseia;\ndesejo Jesus e sua luz,\nele que me reconciliou com Deus,\nque me livra do juízo;\nnão abandonarei meu Jesus.",
+          "en": "Neither for world nor for heaven\ndoes my soul wish and yearn;\nI desire Jesus and his light,\nwho has reconciled me with God,\nwho frees me from judgment;\nI shall not let go of my Jesus."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-70-wachet-betet-betet-wachet-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/70.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — Bachipedia",
+          "url": "https://bachipedia.org/en/werke/bwv-70-wachet-betet-betet-wachet-3/"
+        }
+      ]
+    }
+  }
+]

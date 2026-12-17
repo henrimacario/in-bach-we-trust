@@ -1,0 +1,309 @@
+[
+  {
+    "id": 86,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/86.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Shunske Sato — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-86"
+      },
+      {
+        "title": "Vídeo integral oficial",
+        "url": "https://www.youtube.com/watch?v=O6-PDe9wPLg"
+      }
+    ],
+    "study": {
+      "subtitle": "Em verdade, em verdade vos digo",
+      "facts": [
+        [
+          "Primeira execução",
+          "14/05/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Anônimo; João 16:23; Georg Grünwald; Paul Speratus"
+        ],
+        [
+          "Ocasião",
+          "Rogate"
+        ]
+      ],
+      "overview_title": "A oração e o tempo da promessa.",
+      "overview": [
+        "A palavra de Cristo abre uma meditação sobre a confiança na oração, mesmo quando a resposta parece tardar.",
+        "As rosas e os espinhos da primeira ária encontram expressão na escrita virtuosística do violino. O coral final põe a espera sob a perspectiva da providência."
+      ],
+      "highlight": "Compare a escrita contrapontística da abertura com as figurações do violino e a afirmação Gott hilft gewiss.",
+      "sections": [
+        [
+          "1. História",
+          "Leipzig, 14/05/1724; cantata destinada a Rogate."
+        ],
+        [
+          "2. Bíblia",
+          "João 16:23–30; o texto distingue confiança na promessa de uma garantia de resposta imediata."
+        ],
+        [
+          "3. Forma",
+          "Arioso, Ária, Coral solista, Recitativo, Ária, Coral. Traduções editoriais próprias a partir do texto histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "SATB, dois oboés d’amore, cordas e contínuo; violino solo na segunda peça."
+        ],
+        [
+          "5. Escuta",
+          "Compare a escrita contrapontística da abertura com as figurações do violino e a afirmação Gott hilft gewiss."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Wahrlich, wahrlich, ich sage euch",
+          "form": "Arioso",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A voz de Cristo integra um tecido polifônico de caráter motetístico.",
+          "listen": "Observe as entradas imitativas.",
+          "de": "Wahrlich, wahrlich, ich sage euch, so ihr den Vater etwas bitten werdet in meinem Namen, so wird er's euch geben.",
+          "pt": "Em verdade, em verdade vos digo: se pedirdes alguma coisa ao Pai em meu nome, ele vo-la dará.",
+          "en": "Truly, truly I tell you: if you ask the Father for anything in my name, he will give it to you."
+        },
+        {
+          "title": "Ich will doch wohl Rosen brechen",
+          "form": "Ária",
+          "voices": "Contralto, violino solo e contínuo",
+          "analysis": "As figurações do violino evocam rosas e espinhos, unindo confiança e adversidade.",
+          "listen": "Escute os acordes desdobrados do violino.",
+          "de": "Ich will doch wohl Rosen brechen,\nWenn mich gleich die Dornen stechen.\nDenn ich bin der Zuversicht,\nDass mein Bitten und mein Flehen\nGott gewiss zu Herzen gehen,\nweil es mir sein Wort verspricht.",
+          "pt": "Quero, sim, colher rosas,\nainda que os espinhos me firam.\nPois tenho a confiança\nde que meus pedidos e súplicas\ncertamente alcançarão o coração de Deus,\nporque sua palavra mo promete.",
+          "en": "I will indeed gather roses,\neven if the thorns prick me.\nFor I am confident\nthat my requests and pleading\nwill surely reach God's heart,\nbecause his word promises me this."
+        },
+        {
+          "title": "Und was der ewig gültig Gott",
+          "form": "Coral solista",
+          "voices": "Soprano, dois oboés d’amore e contínuo",
+          "analysis": "A melodia do hino contrasta com a mobilidade instrumental.",
+          "listen": "Distinga a linha coral das linhas dos oboés.",
+          "de": "Und was der ewig gültig Gott\nIn seinem Wort versprochen hat,\nGeschworn bei seinem Namen,\nDas hält und gibt er gwiß fürwahr.\nDer helf uns zu der Engel Schar\nDurch Jesum Christum, amen.",
+          "pt": "E o que o Deus eternamente fiel\nprometeu em sua palavra,\njurando por seu nome,\nele certamente cumpre e concede.\nQue nos ajude a chegar à multidão dos anjos\npor Jesus Cristo, amém.",
+          "en": "And whatever the eternally faithful God\nhas promised in his word,\nsworn by his name,\nhe surely keeps and grants.\nMay he lead us to the host of angels\nthrough Jesus Christ, amen."
+        },
+        {
+          "title": "Gott macht es nicht gleichwie die Welt",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A brevidade da declamação enfatiza a diferença entre promessa divina e promessa humana.",
+          "listen": "Ouça a oposição entre promete e cumpre.",
+          "de": "Gott macht es nicht gleichwie die Welt,\nDie viel verspricht und wenig hält;\nDenn was er zusagt, muss geschehen,\nDass man daran kann seine Lust und Freude sehen.",
+          "pt": "Deus não age como o mundo,\nque muito promete e pouco cumpre;\npois o que ele promete deve acontecer,\npara que nisso se possa encontrar prazer e alegria.",
+          "en": "God does not act like the world,\nwhich promises much and keeps little;\nfor what he pledges must come to pass,\nso that his pleasure and joy may be seen in it."
+        },
+        {
+          "title": "Gott hilft gewiss",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A frase afirmativa organiza uma meditação sobre a ajuda que pode tardar.",
+          "listen": "Reconheça o retorno da frase-título.",
+          "de": "Gott hilft gewiss;\nWird gleich die Hilfe aufgeschoben,\nWird sie doch drum nicht aufgehoben.\nDenn Gottes Wort bezeiget dies:\nGott hilft gewiss!",
+          "pt": "Deus certamente ajuda;\nainda que o auxílio seja adiado,\nnem por isso deixa de ser concedido.\nPois a palavra de Deus atesta isto:\nDeus certamente ajuda!",
+          "en": "God surely helps;\neven if help is postponed,\nit is not thereby cancelled.\nFor God's word bears witness to this:\nGod surely helps!"
+        },
+        {
+          "title": "Die Hoffnung wart' der rechten Zeit",
+          "form": "Coral",
+          "voices": "SATB; instrumentação não preservada",
+          "analysis": "A estrofe de Speratus conclui o argumento pela confiança no tempo divino.",
+          "listen": "Compare a serenidade do final com a tensão dos espinhos.",
+          "de": "Die Hoffnung wart' der rechten Zeit,\nWas Gottes Wort zusaget,\nWenn das geschehen soll zur Freud,\nSetzt Gott kein g'wisse Tage.\nEr weiß wohl, wenn's am besten ist,\nUnd braucht an uns kein arge List;\nDes solln wir ihm vertrauen.",
+          "pt": "A esperança aguarda o tempo certo\ndaquilo que a palavra de Deus promete;\nquando isso acontecerá para nossa alegria,\nDeus não fixa uma data certa.\nEle bem sabe quando é melhor\ne não usa conosco engano malicioso;\npor isso devemos confiar nele.",
+          "en": "Hope awaits the proper time\nfor what God's word promises;\nwhen it shall happen for our joy,\nGod appoints no fixed day.\nHe knows well when it is best\nand practises no wicked deceit upon us;\ntherefore we should trust him."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Shunske Sato",
+          "description": "Concerto e contextualização na página oficial; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-86"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/86.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Shunske Sato — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-86"
+        },
+        {
+          "title": "Vídeo integral oficial",
+          "url": "https://www.youtube.com/watch?v=O6-PDe9wPLg"
+        }
+      ]
+    },
+    "video": [
+      "O6-PDe9wPLg",
+      "Netherlands Bach Society — Shunske Sato"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=O6-PDe9wPLg"
+  },
+  {
+    "id": 87,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/87.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/werke/bwv-87-bisher-habt-ihr-nichts-gebeten-in-meinem-namen/"
+      }
+    ],
+    "study": {
+      "subtitle": "Até agora nada pedistes em meu nome",
+      "facts": [
+        [
+          "Primeira execução",
+          "06/05/1725"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Christiane Mariane von Ziegler; João 16:24,33; Heinrich Müller"
+        ],
+        [
+          "Ocasião",
+          "Rogate"
+        ]
+      ],
+      "overview_title": "Da penitência ao consolo.",
+      "overview": [
+        "Duas palavras de Cristo estruturam a cantata: a advertência inicial e a promessa de vitória sobre o mundo.",
+        "Entre ambas, a oração por perdão emprega o timbre escuro dos oboés da caccia. Depois da segunda palavra de Jesus, a obra encaminha-se à confiança."
+      ],
+      "highlight": "Compare os dois ariosos de baixo e a mudança de atitude na ária de tenor.",
+      "sections": [
+        [
+          "1. História",
+          "Leipzig, 06/05/1725; cantata destinada a Rogate."
+        ],
+        [
+          "2. Bíblia",
+          "João 16:24,33; a súplica por perdão aproxima-se de Mateus 6:12."
+        ],
+        [
+          "3. Forma",
+          "Arioso, Recitativo, Ária, Recitativo acompanhado, Arioso, Ária, Coral. Traduções editoriais próprias a partir do texto histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "Contralto, tenor, baixo e SATB; dois oboés, dois oboés da caccia, cordas e contínuo."
+        ],
+        [
+          "5. Escuta",
+          "Compare os dois ariosos de baixo e a mudança de atitude na ária de tenor."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Bisher habt ihr nichts gebeten in meinem Namen",
+          "form": "Arioso",
+          "voices": "Baixo, oboés, oboé da caccia, cordas e contínuo",
+          "analysis": "O tecido instrumental dá gravidade à breve advertência de Cristo.",
+          "listen": "Observe a repetição da palavra bíblica.",
+          "de": "Bisher habt ihr nichts gebeten in meinem Namen.",
+          "pt": "Até agora nada pedistes em meu nome.",
+          "en": "Until now you have asked nothing in my name."
+        },
+        {
+          "title": "O Wort, das Geist und Seel erschreckt",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A reação humana converte a advertência em chamado à penitência.",
+          "listen": "Escute a intensidade da interpelação.",
+          "de": "O Wort, das Geist und Seel erschreckt!\nIhr Menschen, merkt den Zuruf, was dahinter steckt!\nIhr habt Gesetz und Evangelium vorsätzlich übertreten;\nUnd dies möcht' ihr ungesäumt in Buß und Andacht beten.",
+          "pt": "Ó palavra que aterroriza espírito e alma!\nÓ homens, atentai para o chamado e para o que ele encerra!\nTransgredistes deliberadamente a lei e o evangelho;\ne por isso deveis orar sem demora, em penitência e devoção.",
+          "en": "O word that frightens spirit and soul!\nPeople, heed the call and what lies behind it!\nYou have deliberately transgressed law and gospel;\ntherefore pray without delay in repentance and devotion."
+        },
+        {
+          "title": "Vergib, o Vater, unsre Schuld",
+          "form": "Ária",
+          "voices": "Contralto, dois oboés da caccia e contínuo",
+          "analysis": "O registro grave dos sopros acompanha a súplica por perdão.",
+          "listen": "Siga a relação entre as duas linhas instrumentais e a voz.",
+          "de": "Vergib, o Vater, unsre Schuld\nUnd habe noch mit uns Geduld,\nWenn wir in Andacht beten\nUnd sagen: Herr, auf dein Geheiß,\nAch, rede nicht mehr sprichwortsweis,\nHilf uns vielmehr vertreten.",
+          "pt": "Perdoa, ó Pai, nossa culpa\ne tem ainda paciência conosco,\nquando oramos com devoção\ne dizemos: Senhor, conforme tua ordem,\nah, não fales mais por figuras,\nmas ajuda-nos, intercedendo por nós.",
+          "en": "Forgive, O Father, our guilt\nand still have patience with us,\nwhen we pray devoutly\nand say: Lord, at your command,\nah, speak no longer in figures,\nbut rather help by interceding for us."
+        },
+        {
+          "title": "Wenn unsre Schuld bis an den Himmel steigt",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "As cordas sustentam o pedido pessoal de consolo.",
+          "listen": "Perceba a mudança para a súplica final.",
+          "de": "Wenn unsre Schuld bis an den Himmel steigt,\nDu siehst und kennest ja mein Herz, das nichts vor dir verschweigt;\nDrum suche mich zu trösten!",
+          "pt": "Ainda que nossa culpa suba até o céu,\ntu vês e conheces meu coração, que nada te oculta;\npor isso procura consolar-me!",
+          "en": "Though our guilt rises to heaven,\nyou see and know my heart, which conceals nothing from you;\ntherefore seek to comfort me!"
+        },
+        {
+          "title": "In der Welt habt ihr Angst",
+          "form": "Arioso",
+          "voices": "Baixo e contínuo",
+          "analysis": "A palavra de Cristo responde diretamente à oração, em formação reduzida.",
+          "listen": "Compare com o peso instrumental da abertura.",
+          "de": "In der Welt habt ihr Angst; aber seid getrost, ich habe die Welt überwunden.",
+          "pt": "No mundo tendes angústia; mas tende bom ânimo, eu venci o mundo.",
+          "en": "In the world you have anguish; but take heart, I have overcome the world."
+        },
+        {
+          "title": "Ich will leiden, ich will schweigen",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A pulsação tranquila acompanha a decisão de perseverar na confiança.",
+          "listen": "Escute a passagem do sofrimento à expulsão das preocupações.",
+          "de": "Ich will leiden, ich will schweigen,\nJesus wird mir Hilf erzeigen,\nDenn er tröst' mich nach dem Schmerz.\nWeicht, ihr Sorgen, Trauer, Klagen,\nDenn warum sollt ich verzagen?\nFasse dich betrübtes Herz!",
+          "pt": "Quero suportar, quero calar-me,\nJesus me mostrará seu auxílio,\npois me consola após a dor.\nRetirai-vos, preocupações, tristeza, lamentos,\npor que deveria eu desanimar?\nRecobra a coragem, coração aflito!",
+          "en": "I will endure, I will be silent,\nJesus will show me help,\nfor he comforts me after pain.\nDepart, worries, grief and laments,\nfor why should I despair?\nTake courage, troubled heart!"
+        },
+        {
+          "title": "Muss ich sein betrübet?",
+          "form": "Coral",
+          "voices": "SATB, oboé, oboés da caccia, cordas e contínuo",
+          "analysis": "O coral transforma as imagens de amargura e doçura em confissão de confiança.",
+          "listen": "Observe o contraste textual entre dor e alegria.",
+          "de": "Muss ich sein betrübet?\nSo mich Jesus liebet,\nIst mir aller Schmerz\nÜber Honig süße,\nTausend Zuckerküsse\nDrücket er ans Herz.\nWenn die Pein sich stellet ein,\nSeine Liebe macht zur Freuden\nAuch das bittre Leiden.",
+          "pt": "Devo estar entristecido?\nSe Jesus me ama,\ntoda dor me é\nmais doce que o mel;\nmil beijos doces\nele imprime no coração.\nQuando sobrevém o tormento,\nseu amor transforma em alegria\naté o sofrimento amargo.",
+          "en": "Must I be sorrowful?\nIf Jesus loves me,\nall pain is to me\nsweeter than honey;\na thousand sugary kisses\nhe presses upon my heart.\nWhen torment arrives,\nhis love turns into joy\neven bitter suffering."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Concerto e contextualização na página oficial; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-87-bisher-habt-ihr-nichts-gebeten-in-meinem-namen/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/87.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/werke/bwv-87-bisher-habt-ihr-nichts-gebeten-in-meinem-namen/"
+        }
+      ]
+    }
+  }
+]

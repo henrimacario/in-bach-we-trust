@@ -1,0 +1,929 @@
+[
+  {
+    "id": 80,
+    "status": "research_only",
+    "title": "Ein feste Burg ist unser Gott",
+    "occasion": "Festa da Reforma",
+    "date": "Weimar, 1715; revisões em Leipzig, versão final provavelmente década de 1730",
+    "librettist": "Salomo Franck e Martinho Lutero",
+    "instrumentation": "Soli e coro SATB, oboés, cordas e contínuo. Trompetes e tímpanos de Wilhelm Friedemann Bach não pertencem à versão paterna.",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/80.html",
+        "checked": "2026-12-08"
+      }
+    ],
+    "movements": [
+      {
+        "number": 1,
+        "form": "Fantasia coral",
+        "voices": "Coro",
+        "summary": "A melodia do hino organiza uma construção contrapontística monumental; examine o cânone instrumental."
+      },
+      {
+        "number": 2,
+        "form": "Ária e coral",
+        "voices": "Baixo e soprano",
+        "summary": "A escrita ágil sobre a vitória espiritual é contraposta à melodia do hino, que atribui a vitória a Cristo."
+      },
+      {
+        "number": 3,
+        "form": "Recitativo",
+        "voices": "Baixo",
+        "summary": "O sacrifício de Cristo fundamenta uma exortação ao arrependimento."
+      },
+      {
+        "number": 4,
+        "form": "Ária",
+        "voices": "Soprano",
+        "summary": "O acompanhamento reduzido concentra a súplica pela renovação interior."
+      },
+      {
+        "number": 5,
+        "form": "Coral",
+        "voices": "Coro",
+        "summary": "O canto coletivo em uníssono contrasta com a movimentação dos instrumentos."
+      },
+      {
+        "number": 6,
+        "form": "Recitativo",
+        "voices": "Tenor",
+        "summary": "A vitória de Cristo sustenta a perseverança da alma."
+      },
+      {
+        "number": 7,
+        "form": "Dueto",
+        "voices": "Contralto e tenor",
+        "summary": "Oboé da caccia e violino dialogam com duas vozes; a confissão exterior é contrastada com a fé interior."
+      },
+      {
+        "number": 8,
+        "form": "Coral",
+        "voices": "Coro",
+        "summary": "A quarta estrofe afirma a permanência do reino divino; a instrumentação não está transmitida."
+      }
+    ],
+    "pending": [
+      "Conferir transcrição integral do libreto histórico e elaborar traduções PT/EN.",
+      "Completar análise musical e orientação de escuta com partitura; localizar gravação oficial e testar reprodução.",
+      "Importar para data/studies apenas após preencher e validar os campos obrigatórios."
+    ]
+  },
+  {
+    "id": 201,
+    "status": "research_only",
+    "title": "Geschwinde, ihr wirbelnden Winde",
+    "occasion": "Disputa musical entre Febo e Pã",
+    "date": "1729, Leipzig; ocasião desconhecida",
+    "librettist": "Picander",
+    "instrumentation": "Seis solistas, coro a seis partes, trompetes, tímpanos, flautas, oboés, cordas e contínuo.",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/201.html",
+        "checked": "2026-12-08"
+      }
+    ],
+    "movements": [
+      {
+        "number": 1,
+        "form": "Coro",
+        "voices": "Conjunto",
+        "summary": "Os ventos são convocados a se calar para a competição."
+      },
+      {
+        "number": 2,
+        "form": "Recitativo",
+        "voices": "Febo, Pã e Momo",
+        "summary": "A disputa opõe pretensões rivais de excelência artística."
+      },
+      {
+        "number": 3,
+        "form": "Ária",
+        "voices": "Momo",
+        "summary": "A sátira ridiculariza a presunção sem mérito."
+      },
+      {
+        "number": 4,
+        "form": "Recitativo",
+        "voices": "Mercúrio, Febo e Pã",
+        "summary": "São escolhidos Tmolo e Midas como juízes."
+      },
+      {
+        "number": 5,
+        "form": "Ária",
+        "voices": "Febo",
+        "summary": "O canto de amor a Jacinto explora expressão refinada e cordas com surdina."
+      },
+      {
+        "number": 6,
+        "form": "Recitativo",
+        "voices": "Momo e Pã",
+        "summary": "O competidor rústico prepara sua apresentação."
+      },
+      {
+        "number": 7,
+        "form": "Ária",
+        "voices": "Pã",
+        "summary": "A dança e a leveza deliberada contrastam com o estilo de Febo."
+      },
+      {
+        "number": 8,
+        "form": "Recitativo",
+        "voices": "Mercúrio e Tmolo",
+        "summary": "O primeiro juiz reconhece a superioridade de Febo."
+      },
+      {
+        "number": 9,
+        "form": "Ária",
+        "voices": "Tmolo",
+        "summary": "O oboé d'amore acompanha o elogio à arte de Febo."
+      },
+      {
+        "number": 10,
+        "form": "Recitativo",
+        "voices": "Pã e Midas",
+        "summary": "Midas prefere a facilidade de memorizar o canto de Pã."
+      },
+      {
+        "number": 11,
+        "form": "Ária",
+        "voices": "Midas",
+        "summary": "O julgamento equivocado é caracterizado por escrita cômica."
+      },
+      {
+        "number": 12,
+        "form": "Recitativo",
+        "voices": "Seis personagens",
+        "summary": "A decisão de Midas é contestada; ele recebe orelhas de asno."
+      },
+      {
+        "number": 13,
+        "form": "Ária",
+        "voices": "Mercúrio",
+        "summary": "Duas flautas acompanham uma sátira à ignorância presunçosa."
+      },
+      {
+        "number": 14,
+        "form": "Recitativo",
+        "voices": "Momo",
+        "summary": "O episódio torna-se crítica aos maus julgamentos artísticos."
+      },
+      {
+        "number": 15,
+        "form": "Coro",
+        "voices": "Conjunto",
+        "summary": "A conclusão defende arte e graça diante da zombaria."
+      }
+    ],
+    "pending": [
+      "Conferir transcrição integral do libreto histórico e elaborar traduções PT/EN.",
+      "Completar análise musical e orientação de escuta com partitura; localizar gravação oficial e testar reprodução.",
+      "Importar para data/studies apenas após preencher e validar os campos obrigatórios."
+    ]
+  },
+  {
+    "id": 205,
+    "status": "research_only",
+    "title": "Zerreißet, zersprenget, zertrümmert die Gruft",
+    "occasion": "Festa onomástica de August Friedrich Müller",
+    "date": "03/08/1725, Leipzig",
+    "librettist": "Picander",
+    "instrumentation": "SATB, três trompetes, tímpanos, duas trompas, flautas, oboés, cordas, viola d'amore, gamba e contínuo.",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/205.html",
+        "checked": "2026-12-08"
+      }
+    ],
+    "movements": [
+      {
+        "number": 1,
+        "form": "Coro",
+        "voices": "Ventos",
+        "summary": "A orquestra tumultuosa representa os ventos contidos."
+      },
+      {
+        "number": 2,
+        "form": "Recitativo acompanhado",
+        "voices": "Éolo",
+        "summary": "O soberano promete libertar os ventos após o verão."
+      },
+      {
+        "number": 3,
+        "form": "Ária",
+        "voices": "Éolo",
+        "summary": "O baixo exprime alegria grotesca diante da desordem; observe o riso musical."
+      },
+      {
+        "number": 4,
+        "form": "Recitativo",
+        "voices": "Zéfiro",
+        "summary": "O vento suave pede adiamento da tempestade."
+      },
+      {
+        "number": 5,
+        "form": "Ária",
+        "voices": "Zéfiro",
+        "summary": "Viola e gamba sustentam uma despedida melancólica."
+      },
+      {
+        "number": 6,
+        "form": "Recitativo",
+        "voices": "Éolo",
+        "summary": "A chegada de Pomona e Palas modifica a situação."
+      },
+      {
+        "number": 7,
+        "form": "Ária",
+        "voices": "Pomona",
+        "summary": "O oboé d'amore acompanha o pedido de proteção dos frutos."
+      },
+      {
+        "number": 8,
+        "form": "Recitativo",
+        "voices": "Pomona e Palas",
+        "summary": "Palas assume a tentativa de persuasão."
+      },
+      {
+        "number": 9,
+        "form": "Ária",
+        "voices": "Palas",
+        "summary": "O violino solo acompanha o desejo de brisas suaves."
+      },
+      {
+        "number": 10,
+        "form": "Recitativo",
+        "voices": "Palas e Éolo",
+        "summary": "A festa do professor Müller persuade Éolo."
+      },
+      {
+        "number": 11,
+        "form": "Ária",
+        "voices": "Éolo",
+        "summary": "Metais e tímpanos acompanham a ordem de conter os ventos."
+      },
+      {
+        "number": 12,
+        "form": "Recitativo",
+        "voices": "Palas, Pomona e Zéfiro",
+        "summary": "Os três celebram a concessão."
+      },
+      {
+        "number": 13,
+        "form": "Dueto",
+        "voices": "Pomona e Zéfiro",
+        "summary": "As flautas acompanham a oferta de frutos e brisas."
+      },
+      {
+        "number": 14,
+        "form": "Recitativo",
+        "voices": "Palas",
+        "summary": "Convite à celebração das Musas."
+      },
+      {
+        "number": 15,
+        "form": "Coro",
+        "voices": "Conjunto",
+        "summary": "Aclamação ao professor e votos de fecundidade de seu ensino."
+      }
+    ],
+    "pending": [
+      "Conferir transcrição integral do libreto histórico e elaborar traduções PT/EN.",
+      "Completar análise musical e orientação de escuta com partitura; localizar gravação oficial e testar reprodução.",
+      "Importar para data/studies apenas após preencher e validar os campos obrigatórios."
+    ]
+  },
+  {
+    "id": 206,
+    "status": "research_only",
+    "title": "Schleicht, spielende Wellen",
+    "occasion": "Aniversário de Augusto III",
+    "date": "Datação a confirmar; Bischof não indica data",
+    "librettist": "Anônimo",
+    "instrumentation": "SATB, trompetes, tímpanos, três flautas, oboés, oboés d'amore, cordas e contínuo.",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/206.html",
+        "checked": "2026-12-08"
+      }
+    ],
+    "movements": [
+      {
+        "number": 1,
+        "form": "Coro",
+        "voices": "Rios",
+        "summary": "A ondulação musical converte timidez em júbilo."
+      },
+      {
+        "number": 2,
+        "form": "Recitativo",
+        "voices": "Vístula",
+        "summary": "A narrativa de pacificação elogia o soberano."
+      },
+      {
+        "number": 3,
+        "form": "Ária",
+        "voices": "Vístula",
+        "summary": "O fechamento do templo de Jano simboliza a paz."
+      },
+      {
+        "number": 4,
+        "form": "Recitativo e arioso",
+        "voices": "Elba",
+        "summary": "O rio reivindica a ligação saxônica do rei."
+      },
+      {
+        "number": 5,
+        "form": "Ária",
+        "voices": "Elba",
+        "summary": "O violino concertante representa ondas e ecos."
+      },
+      {
+        "number": 6,
+        "form": "Recitativo",
+        "voices": "Danúbio",
+        "summary": "A reivindicação austríaca se apoia nos laços matrimoniais."
+      },
+      {
+        "number": 7,
+        "form": "Ária",
+        "voices": "Danúbio",
+        "summary": "Dois oboés d'amore acompanham a homenagem à linhagem Habsburgo."
+      },
+      {
+        "number": 8,
+        "form": "Recitativo",
+        "voices": "Pleiße",
+        "summary": "A ninfa de Leipzig propõe conciliação entre os rios."
+      },
+      {
+        "number": 9,
+        "form": "Ária",
+        "voices": "Pleiße",
+        "summary": "Três flautas oferecem uma metáfora musical da concordância."
+      },
+      {
+        "number": 10,
+        "form": "Recitativo",
+        "voices": "Quatro rios",
+        "summary": "A disputa termina com a aceitação de um acordo."
+      },
+      {
+        "number": 11,
+        "form": "Coro",
+        "voices": "Conjunto",
+        "summary": "Votos de proteção e prosperidade ao rei."
+      }
+    ],
+    "pending": [
+      "Conferir transcrição integral do libreto histórico e elaborar traduções PT/EN.",
+      "Completar análise musical e orientação de escuta com partitura; localizar gravação oficial e testar reprodução.",
+      "Importar para data/studies apenas após preencher e validar os campos obrigatórios."
+    ]
+  },
+  {
+    "id": 207,
+    "status": "research_only",
+    "title": "Vereinigte Zwietracht der wechselnden Saiten",
+    "occasion": "Posse acadêmica de Gottlieb Kortte",
+    "date": "Provavelmente 11/12/1726, Leipzig",
+    "librettist": "Anônimo",
+    "instrumentation": "SATB, trompetes, tímpanos, flautas, oboés d'amore, taille, cordas e contínuo.",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/207.html",
+        "checked": "2026-12-08"
+      }
+    ],
+    "movements": [
+      {
+        "number": 1,
+        "form": "Coro",
+        "voices": "Conjunto",
+        "summary": "A celebração reutiliza material do primeiro Concerto de Brandemburgo BWV 1046; confirmar a relação precisa na edição."
+      },
+      {
+        "number": 2,
+        "form": "Recitativo",
+        "voices": "Diligência",
+        "summary": "O esforço da juventude é associado à segurança na velhice."
+      },
+      {
+        "number": 3,
+        "form": "Ária",
+        "voices": "Diligência",
+        "summary": "Oboé d'amore e cordas acompanham a exortação à perseverança."
+      },
+      {
+        "number": 4,
+        "form": "Recitativo",
+        "voices": "Honra e Fortuna",
+        "summary": "As recompensas são prometidas aos que trabalham."
+      },
+      {
+        "number": 5,
+        "form": "Dueto e ritornello",
+        "voices": "Honra e Fortuna",
+        "summary": "O contínuo sustenta o diálogo; o ritornello relaciona-se ao BWV 1046."
+      },
+      {
+        "number": 6,
+        "form": "Recitativo",
+        "voices": "Gratidão",
+        "summary": "O professor homenageado exemplifica mérito acadêmico."
+      },
+      {
+        "number": 7,
+        "form": "Ária",
+        "voices": "Gratidão",
+        "summary": "Flautas e cordas em uníssono contrastam memória em pedra e legado nas ações."
+      },
+      {
+        "number": 8,
+        "form": "Recitativo",
+        "voices": "Quatro personagens",
+        "summary": "A trajetória de Kortte é elogiada por cada figura alegórica."
+      },
+      {
+        "number": 9,
+        "form": "Coro",
+        "voices": "Conjunto",
+        "summary": "Votos de honra e prosperidade ao professor."
+      }
+    ],
+    "pending": [
+      "Conferir transcrição integral do libreto histórico e elaborar traduções PT/EN.",
+      "Completar análise musical e orientação de escuta com partitura; localizar gravação oficial e testar reprodução.",
+      "Importar para data/studies apenas após preencher e validar os campos obrigatórios."
+    ]
+  },
+  {
+    "id": 208,
+    "status": "research_only",
+    "title": "Was mir behagt, ist nur die muntre Jagd",
+    "occasion": "Aniversário do duque Christian de Saxe-Weissenfels",
+    "date": "Provavelmente 23/02/1713",
+    "librettist": "Salomo Franck",
+    "instrumentation": "Duas sopranos, tenor, baixo, trompas de caça, flautas doces, oboés, taille, fagote, cordas e contínuo.",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/208.html",
+        "checked": "2026-12-08"
+      }
+    ],
+    "movements": [
+      {
+        "number": 1,
+        "form": "Recitativo",
+        "voices": "Diana",
+        "summary": "A deusa apresenta sua preferência pela caça."
+      },
+      {
+        "number": 2,
+        "form": "Ária",
+        "voices": "Diana",
+        "summary": "Duas trompas evocam a caça aristocrática."
+      },
+      {
+        "number": 3,
+        "form": "Recitativo",
+        "voices": "Endimião",
+        "summary": "O amante questiona a devoção exclusiva de Diana à caça."
+      },
+      {
+        "number": 4,
+        "form": "Ária",
+        "voices": "Endimião",
+        "summary": "A metáfora das redes de Amor contrapõe caça e afeto."
+      },
+      {
+        "number": 5,
+        "form": "Recitativo",
+        "voices": "Diana e Endimião",
+        "summary": "Os dois unem-se para homenagear o duque."
+      },
+      {
+        "number": 6,
+        "form": "Recitativo",
+        "voices": "Pã",
+        "summary": "O deus dos campos subordina seu cetro pastoral ao soberano."
+      },
+      {
+        "number": 7,
+        "form": "Ária",
+        "voices": "Pã",
+        "summary": "Os sopros acompanham a alegoria do governante como pastor."
+      },
+      {
+        "number": 8,
+        "form": "Recitativo",
+        "voices": "Pales",
+        "summary": "A deusa dos rebanhos junta-se à homenagem."
+      },
+      {
+        "number": 9,
+        "form": "Ária",
+        "voices": "Pales",
+        "summary": "Duas flautas doces sustentam a conhecida imagem das ovelhas em segurança."
+      },
+      {
+        "number": 10,
+        "form": "Recitativo",
+        "voices": "Diana",
+        "summary": "Convite à celebração coletiva."
+      },
+      {
+        "number": 11,
+        "form": "Coro",
+        "voices": "Conjunto",
+        "summary": "A aclamação reúne trompas e sopros."
+      },
+      {
+        "number": 12,
+        "form": "Dueto",
+        "voices": "Diana e Endimião",
+        "summary": "Violino solo acompanha os votos de alegria."
+      },
+      {
+        "number": 13,
+        "form": "Ária",
+        "voices": "Pales",
+        "summary": "A prosperidade dos rebanhos fundamenta novo elogio."
+      },
+      {
+        "number": 14,
+        "form": "Ária",
+        "voices": "Pã",
+        "summary": "O florescimento dos campos representa a prosperidade."
+      },
+      {
+        "number": 15,
+        "form": "Coro",
+        "voices": "Conjunto",
+        "summary": "A conclusão deseja felicidade ao duque."
+      }
+    ],
+    "pending": [
+      "Conferir transcrição integral do libreto histórico e elaborar traduções PT/EN.",
+      "Completar análise musical e orientação de escuta com partitura; localizar gravação oficial e testar reprodução.",
+      "Importar para data/studies apenas após preencher e validar os campos obrigatórios."
+    ]
+  },
+  {
+    "id": 211,
+    "status": "research_only",
+    "title": "Schweigt stille, plaudert nicht",
+    "occasion": "Cantata do Café",
+    "date": "1734–1735, Leipzig",
+    "librettist": "Picander; dois últimos movimentos de autor desconhecido",
+    "instrumentation": "Soprano, tenor narrador, baixo, flauta transversal, cordas, cravo e contínuo.",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/211.html",
+        "checked": "2026-12-08"
+      }
+    ],
+    "movements": [
+      {
+        "number": 1,
+        "form": "Recitativo",
+        "voices": "Narrador",
+        "summary": "O narrador apresenta o pai resmungão e a filha."
+      },
+      {
+        "number": 2,
+        "form": "Ária",
+        "voices": "Pai",
+        "summary": "A escrita para cordas retrata sua frustração com a desobediência."
+      },
+      {
+        "number": 3,
+        "form": "Recitativo",
+        "voices": "Pai e filha",
+        "summary": "O pai exige abstinência; a filha defende seu hábito."
+      },
+      {
+        "number": 4,
+        "form": "Ária",
+        "voices": "Filha",
+        "summary": "A flauta obbligata acompanha o elogio cômico ao café."
+      },
+      {
+        "number": 5,
+        "form": "Recitativo",
+        "voices": "Pai e filha",
+        "summary": "Ameaças sucessivas sobre passeios e vestuário não funcionam."
+      },
+      {
+        "number": 6,
+        "form": "Ária",
+        "voices": "Pai",
+        "summary": "Ele procura descobrir um meio mais eficaz de persuadi-la."
+      },
+      {
+        "number": 7,
+        "form": "Recitativo",
+        "voices": "Pai e filha",
+        "summary": "A proibição de casar produz uma aparente capitulação."
+      },
+      {
+        "number": 8,
+        "form": "Ária",
+        "voices": "Filha",
+        "summary": "O desejo de marido substitui ostensivamente o café; o cravo ganha destaque."
+      },
+      {
+        "number": 9,
+        "form": "Recitativo",
+        "voices": "Narrador",
+        "summary": "A filha condiciona o casamento ao direito de preparar café."
+      },
+      {
+        "number": 10,
+        "form": "Trio",
+        "voices": "Conjunto",
+        "summary": "A conclusão ironiza o hábito familiar transmitido entre gerações."
+      }
+    ],
+    "pending": [
+      "Conferir transcrição integral do libreto histórico e elaborar traduções PT/EN.",
+      "Completar análise musical e orientação de escuta com partitura; localizar gravação oficial e testar reprodução.",
+      "Importar para data/studies apenas após preencher e validar os campos obrigatórios."
+    ]
+  },
+  {
+    "id": 212,
+    "status": "research_only",
+    "title": "Mer hahn en neue Oberkeet",
+    "occasion": "Cantata dos Camponeses; homenagem a Carl Heinrich von Dieskau",
+    "date": "30/08/1742, Klein-Zschocher",
+    "librettist": "Picander",
+    "instrumentation": "Soprano e baixo, trompa, flauta transversal, cordas e contínuo.",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/212.html",
+        "checked": "2026-12-08"
+      }
+    ],
+    "movements": [
+      {
+        "number": 1,
+        "form": "Abertura",
+        "voices": "Instrumental",
+        "summary": "Medley de danças introduz o ambiente popular."
+      },
+      {
+        "number": 2,
+        "form": "Dueto",
+        "voices": "Camponeses",
+        "summary": "Os personagens celebram o novo administrador em dialeto saxão."
+      },
+      {
+        "number": 3,
+        "form": "Recitativo",
+        "voices": "Camponeses",
+        "summary": "Uma tentativa de beijo dá lugar à conversa sobre o senhor."
+      },
+      {
+        "number": 4,
+        "form": "Ária",
+        "voices": "Mieke",
+        "summary": "O afeto é descrito em imagens burlescas."
+      },
+      {
+        "number": 5,
+        "form": "Recitativo",
+        "voices": "Camponês",
+        "summary": "A crítica dirige-se ao funcionário arrecadador."
+      },
+      {
+        "number": 6,
+        "form": "Ária",
+        "voices": "Camponês",
+        "summary": "Pedido satírico de moderação na cobrança."
+      },
+      {
+        "number": 7,
+        "form": "Recitativo",
+        "voices": "Mieke",
+        "summary": "A defesa do senhor contrapõe-se à queixa anterior."
+      },
+      {
+        "number": 8,
+        "form": "Ária",
+        "voices": "Mieke",
+        "summary": "Elogio da afabilidade do administrador."
+      },
+      {
+        "number": 9,
+        "form": "Recitativo",
+        "voices": "Camponeses",
+        "summary": "Comentam recrutamento militar e tributos."
+      },
+      {
+        "number": 10,
+        "form": "Ária",
+        "voices": "Mieke",
+        "summary": "Referências locais e fiscais aparecem em estilo leve."
+      },
+      {
+        "number": 11,
+        "form": "Recitativo",
+        "voices": "Camponês",
+        "summary": "Elogio da esposa do senhor e de sua economia doméstica."
+      },
+      {
+        "number": 12,
+        "form": "Ária",
+        "voices": "Camponês",
+        "summary": "Uma perda monetária é recebida com humor resignado."
+      },
+      {
+        "number": 13,
+        "form": "Recitativo",
+        "voices": "Mieke",
+        "summary": "Ela anuncia uma homenagem mais séria antes da ida à taverna."
+      },
+      {
+        "number": 14,
+        "form": "Ária",
+        "voices": "Mieke",
+        "summary": "Flauta e cordas acompanham votos de bênção a Klein-Zschocher."
+      },
+      {
+        "number": 15,
+        "form": "Recitativo",
+        "voices": "Camponês",
+        "summary": "Contrasta o gosto rural com o estilo urbano."
+      },
+      {
+        "number": 16,
+        "form": "Ária",
+        "voices": "Camponês",
+        "summary": "A trompa acompanha votos exagerados de renda e vinho."
+      },
+      {
+        "number": 17,
+        "form": "Recitativo",
+        "voices": "Mieke",
+        "summary": "Ela critica a rusticidade do canto anterior."
+      },
+      {
+        "number": 18,
+        "form": "Ária",
+        "voices": "Mieke",
+        "summary": "Votos de descendência à família homenageada."
+      },
+      {
+        "number": 19,
+        "form": "Recitativo",
+        "voices": "Camponês",
+        "summary": "Aceita tentar cantar à maneira urbana."
+      },
+      {
+        "number": 20,
+        "form": "Ária",
+        "voices": "Camponês",
+        "summary": "Violino e contínuo acompanham o elogio mais refinado."
+      },
+      {
+        "number": 21,
+        "form": "Recitativo",
+        "voices": "Camponeses",
+        "summary": "A homenagem chega ao fim; surge a proposta de ir à taverna."
+      },
+      {
+        "number": 22,
+        "form": "Ária",
+        "voices": "Mieke",
+        "summary": "Convite cômico à bebida."
+      },
+      {
+        "number": 23,
+        "form": "Recitativo",
+        "voices": "Camponeses",
+        "summary": "Convidam outros participantes da festa."
+      },
+      {
+        "number": 24,
+        "form": "Dueto final",
+        "voices": "Camponeses",
+        "summary": "A música de caráter popular encerra os votos à casa Dieskau."
+      }
+    ],
+    "pending": [
+      "Conferir transcrição integral do libreto histórico e elaborar traduções PT/EN.",
+      "Completar análise musical e orientação de escuta com partitura; localizar gravação oficial e testar reprodução.",
+      "Importar para data/studies apenas após preencher e validar os campos obrigatórios."
+    ]
+  },
+  {
+    "id": 213,
+    "status": "research_only",
+    "title": "Lasst uns sorgen, lasst uns wachen",
+    "occasion": "A escolha de Hércules; aniversário do príncipe Friedrich",
+    "date": "05/09/1733, Leipzig",
+    "librettist": "Picander",
+    "instrumentation": "SATB, duas trompas, oboés, oboé d'amore, cordas e contínuo.",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/213.html",
+        "checked": "2026-12-08"
+      }
+    ],
+    "movements": [
+      {
+        "number": 1,
+        "form": "Coro",
+        "voices": "Conselho dos deuses",
+        "summary": "Os deuses decidem cuidar do destino de Hércules."
+      },
+      {
+        "number": 2,
+        "form": "Recitativo",
+        "voices": "Hércules",
+        "summary": "O jovem procura o caminho adequado à sua formação."
+      },
+      {
+        "number": 3,
+        "form": "Ária",
+        "voices": "Prazer",
+        "summary": "A sedução pelo repouso utiliza uma canção de ninar; modelo de BWV 248/19."
+      },
+      {
+        "number": 4,
+        "form": "Recitativo",
+        "voices": "Prazer e Virtude",
+        "summary": "As figuras alegóricas oferecem caminhos opostos."
+      },
+      {
+        "number": 5,
+        "form": "Ária",
+        "voices": "Hércules",
+        "summary": "O eco responde às dúvidas do herói; modelo de BWV 248/39."
+      },
+      {
+        "number": 6,
+        "form": "Recitativo",
+        "voices": "Virtude",
+        "summary": "A personagem reivindica a formação do jovem."
+      },
+      {
+        "number": 7,
+        "form": "Ária",
+        "voices": "Virtude",
+        "summary": "Oboé e violino evocam o voo da águia; modelo de BWV 248/41."
+      },
+      {
+        "number": 8,
+        "form": "Recitativo",
+        "voices": "Virtude",
+        "summary": "Advertência sobre os perigos da sedução."
+      },
+      {
+        "number": 9,
+        "form": "Ária",
+        "voices": "Hércules",
+        "summary": "O violino acompanha a rejeição do Prazer; modelo de BWV 248/4."
+      },
+      {
+        "number": 10,
+        "form": "Recitativo",
+        "voices": "Hércules e Virtude",
+        "summary": "O herói sela sua adesão ao caminho virtuoso."
+      },
+      {
+        "number": 11,
+        "form": "Dueto",
+        "voices": "Hércules e Virtude",
+        "summary": "Duas violas sustentam o compromisso mútuo; modelo de BWV 248/29."
+      },
+      {
+        "number": 12,
+        "form": "Recitativo",
+        "voices": "Mercúrio",
+        "summary": "A alegoria é aplicada à juventude do príncipe saxão."
+      },
+      {
+        "number": 13,
+        "form": "Coro e arioso",
+        "voices": "Musas e Mercúrio",
+        "summary": "A celebração deseja florescimento ao jovem Friedrich."
+      }
+    ],
+    "pending": [
+      "Conferir transcrição integral do libreto histórico e elaborar traduções PT/EN.",
+      "Completar análise musical e orientação de escuta com partitura; localizar gravação oficial e testar reprodução.",
+      "Importar para data/studies apenas após preencher e validar os campos obrigatórios."
+    ]
+  }
+]

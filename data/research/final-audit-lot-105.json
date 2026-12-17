@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "baseline": "27b5b38c93bb23835b017377accdebbe9122174c",
+  "previous": {
+    "lot103": "7/7",
+    "lot104": "6/7",
+    "build": 150000491800,
+    "run": 48789850942,
+    "media": "12/12",
+    "failure": "Locator.fill timeout; #catalogSearch hidden after opening #bwv/11"
+  },
+  "changes": [
+    "Retornar ao catálogo antes de limpar busca no teste; validar ambas as fichas após limpar.",
+    "Não mostrar mensagem de nenhum resultado quando apenas ficha complementar corresponde.",
+    "Distinguir contagem principal da seção complementar.",
+    "Auditoria estrutural das fichas e manifesto integrada à compilação."
+  ],
+  "pending": [
+    "Executar novo CI; revisão filológica independente; reprodução externa; publicação consolidada e privada."
+  ]
+}

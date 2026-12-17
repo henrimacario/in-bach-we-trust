@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-11",
+  "status": "draft_complementary_visible_on_editorial_branch",
+  "scope": "Estudos complementares preliminares, não incluídos nos 207 registros principais. Traduções próprias de trabalho em português e inglês, com cotejo textual e indicação de variantes; não certificação filológica.",
+  "works": [
+    {
+      "id": "11",
+      "title": "Lobet Gott in seinen Reichen",
+      "genre": "Oratório da Ascensão",
+      "occasion": "Ascensão",
+      "movements": 11,
+      "parts": 2,
+      "dating": "Tradicionalmente 1735; pesquisa posterior propõe 1738 para primeira execução. Conferir edição crítica antes de fixar data.",
+      "overview": "Narrativa da Ascensão entre recitativos bíblicos, árias contemplativas e coros festivos.",
+      "sources": [
+        {
+          "title": "Netherlands Bach Society — estudo e concerto Richard Egarr",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-11"
+        },
+        {
+          "title": "IMSLP — partitura e estrutura",
+          "url": "https://imslp.org/wiki/Ascension_Oratorio%2C_BWV_11_%28Bach%2C_Johann_Sebastian%29"
+        },
+        {
+          "title": "Bach Cantatas Website — detalhes e debate cronológico",
+          "url": "https://www.bach-cantatas.com/BWV11.htm"
+        },
+        {
+          "title": "Bischof — texto e formação dos movimentos",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/11.html"
+        },
+        {
+          "title": "Proveniência e debate cronológico",
+          "url": "https://bach-cantatas.com/Ref/BWV11-Ref.htm"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Richard Egarr",
+          "url": "https://www.youtube.com/watch?v=5hXUyuHVBAE",
+          "status": "reference_only_not_playback_tested"
+        },
+        {
+          "performer": "J. S. Bach-Stiftung · Rudolf Lutz",
+          "url": "https://www.youtube.com/watch?v=YoIV8ouBb2E",
+          "status": "official_reference_playback_not_tested"
+        }
+      ],
+      "pending": [
+        "Revisão filológica independente e conferência crítica da cronologia; reprodução externa não certificada."
+      ],
+      "numbering": "Bischof agrupa os recitativos 7a–c; neste estudo, os 11 movimentos são numerados sequencialmente, mantendo o índice de origem.",
+      "context": "O oratório articula Lucas 24, Atos 1 e Marcos 16 com poesia meditativa e dois corais. Os movimentos 1–6 e 7–11 formam duas partes. A exaltação de Cristo convive com o desejo humano de sua presença. A data tradicional de 19/05/1735 não é unânime; pesquisas recentes propõem 15/05/1738.",
+      "text_source": "https://sites.ualberta.ca/~wfb/cantatas/11.html",
+      "movement_studies": [
+        {
+          "number": 1,
+          "source_number": "1",
+          "form": "Coro",
+          "voices": "SATB, trompetes, tímpanos, flautas, oboés, cordas e contínuo",
+          "de": "Lobet Gott in seinen Reichen,\nPreiset ihn in seinen Ehren,\nRühmet ihn in seiner Pracht;\nSucht sein Lob recht zu vergleichen,\nWenn ihr mit gesamten Chören\nIhm ein Lied zu Ehren macht!",
+          "pt": "Louvai a Deus em seus reinos,\nexaltai-o em suas honras,\ncelebrai-o em seu esplendor;\nprocurai louvar-lhe dignamente,\nquando, com todos os coros,\nlhe entoardes um cântico de honra!",
+          "listen": "A fanfarra e a alternância entre conjunto instrumental e coro estabelecem a dimensão pública da celebração.",
+          "en": "Praise God in his realms,\nextol him in his honor,\ncelebrate him in his splendor;\nseek to praise him fittingly\nwhen, with all your choirs,\nyou make a song in his honor!"
+        },
+        {
+          "number": 2,
+          "source_number": "2",
+          "form": "Recitativo",
+          "voices": "Tenor (Evangelista), contínuo",
+          "de": "Der Herr Jesus hub seine Hände auf und segnete seine Jünger, und es geschah, da er sie segnete, schied er von ihnen.",
+          "pt": "O Senhor Jesus levantou as mãos e abençoou seus discípulos; e aconteceu que, enquanto os abençoava, separou-se deles.",
+          "listen": "A economia do recitativo desloca o foco do júbilo coletivo para a narrativa bíblica.",
+          "en": "The Lord Jesus raised his hands and blessed his disciples; and it happened that, while he blessed them, he parted from them."
+        },
+        {
+          "number": 3,
+          "source_number": "3",
+          "form": "Recitativo",
+          "voices": "Baixo, duas flautas e contínuo",
+          "de": "Ach, Jesu, ist dein Abschied schon so nah?\nAch, ist denn schon die Stunde da,\nDa wir dich von uns lassen sollen?\nAch, siehe, wie die heißen Tränen\nVon unsern blassen Wangen rollen,\nWie wir uns nach dir sehnen,\nWie uns fast aller Trost gebricht.\nAch, weiche doch noch nicht!",
+          "pt": "Ah, Jesus, já está tão próxima tua despedida?\nAh, já chegou a hora\nem que devemos deixar-te partir?\nAh, vê como as lágrimas ardentes\nrolam por nossas faces pálidas,\ncomo ansiamos por ti,\ncomo quase todo consolo nos falta.\nAh, não te afastes ainda!",
+          "listen": "Observe a mudança para uma meditação pessoal e a delicadeza das flautas.",
+          "en": "Ah, Jesus, is your departure already so near?\nAh, has the hour already come\nwhen we must let you go from us?\nAh, see how burning tears\nroll down our pale cheeks,\nhow we long for you,\nhow almost all comfort fails us.\nAh, do not leave us yet!"
+        },
+        {
+          "number": 4,
+          "source_number": "4",
+          "form": "Ária",
+          "voices": "Contralto, violinos em uníssono e contínuo",
+          "de": "Ach, bleibe doch, mein liebstes Leben,\nAch, fliehe nicht so bald von mir!\nDein Abschied und dein frühes Scheiden\nBringt mir das allergrößte Leiden,\nAch ja, so bleibe doch noch hier;\nSonst werd ich ganz von Schmerz umgeben.",
+          "pt": "Ah, permanece, minha vida tão amada,\nah, não fujas tão depressa de mim!\nTua despedida e tua partida tão cedo\ntrazem-me o maior sofrimento.\nAh, sim, permanece ainda aqui;\nsenão estarei inteiramente cercado de dor.",
+          "listen": "Compare a linha vocal suplicante com o material musical reaproveitado no Agnus Dei da Missa em si menor.",
+          "en": "Ah, stay, my dearest life,\nah, do not flee from me so soon!\nYour departure and your early parting\nbring me the greatest suffering.\nAh yes, stay here a little longer;\notherwise I shall be surrounded by pain."
+        },
+        {
+          "number": 5,
+          "source_number": "5",
+          "form": "Recitativo",
+          "voices": "Tenor, contínuo",
+          "de": "Und ward aufgehaben zusehends und fuhr auf gen Himmel, eine Wolke nahm ihn weg vor ihren Augen, und er sitzet zur rechten Hand Gottes.",
+          "pt": "E foi elevado à vista deles e subiu ao céu; uma nuvem o ocultou de seus olhos, e ele está sentado à direita de Deus.",
+          "listen": "A narrativa retorna à ação e reúne a ascensão visível e a exaltação de Cristo.",
+          "en": "And he was lifted up before their eyes and ascended into heaven; a cloud took him from their sight, and he sits at the right hand of God."
+        },
+        {
+          "number": 6,
+          "source_number": "6",
+          "form": "Coral",
+          "voices": "SATB, instrumentos dobrando vozes e contínuo",
+          "de": "Nun lieget alles unter dir,\nDich selbst nur ausgenommen;\nDie Engel müssen für und für\nDir aufzuwarten kommen.\nDie Fürsten stehn auch auf der Bahn\nUnd sind dir willig untertan;\nLuft, Wasser, Feuer, Erden\nMuss dir zu Dienste werden.",
+          "pt": "Agora tudo está sujeito a ti,\nexceto tu mesmo;\nos anjos devem continuamente\nvir servir-te.\nOs príncipes também estão no caminho\ne se submetem voluntariamente a ti;\nar, água, fogo e terra\ndevem pôr-se a teu serviço.",
+          "listen": "O coral contrapõe a confissão comunitária ao relato e à saudade dos movimentos anteriores.",
+          "en": "Now all things lie beneath you,\nwith only yourself excepted;\nthe angels must forever\ncome to attend upon you.\nThe princes also stand upon the path\nand willingly submit to you;\nair, water, fire and earth\nmust enter your service."
+        },
+        {
+          "number": 7,
+          "source_number": "7a",
+          "form": "Recitativo",
+          "voices": "Tenor e baixo, contínuo",
+          "de": "[Tenor] Und da sie ihm nachsahen gen Himmel fahren, siehe, da stunden bei ihnen zwei Männer in weißen Kleidern, welche auch sagten:\n[Ambos] Ihr Männer von Galiläa, was stehet ihr und sehet gen Himmel? Dieser Jesus, welcher von euch ist aufgenommen gen Himmel, wird kommen, wie ihr ihn gesehen habt gen Himmel fahren.",
+          "pt": "[Tenor] E enquanto o viam subir ao céu, eis que junto deles estavam dois homens vestidos de branco, que disseram:\n[Ambos] Homens da Galileia, por que estais olhando para o céu? Este Jesus, que dentre vós foi elevado ao céu, virá do mesmo modo como o vistes subir ao céu.",
+          "listen": "A alternância entre Evangelista e anúncio dos mensageiros transforma a despedida em promessa.",
+          "en": "[Tenor] And as they watched him ascend into heaven, behold, two men in white garments stood by them, who also said:\n[Both] Men of Galilee, why do you stand looking into heaven? This Jesus, who has been taken up from you into heaven, will come as you saw him ascend into heaven."
+        },
+        {
+          "number": 8,
+          "source_number": "7b",
+          "form": "Recitativo",
+          "voices": "Contralto, duas flautas e contínuo",
+          "de": "Ach ja! so komme bald zurück:\nTilg einst mein trauriges Gebärden,\nSonst wird mir jeder Augenblick\nVerhaßt und Jahren ähnlich werden.",
+          "pt": "Ah, sim! Volta logo:\napaga um dia minha triste expressão,\nsenão cada instante me será odioso\ne parecerá durar anos.",
+          "listen": "A brevidade do recitativo intensifica o contraste entre o tempo da espera e a esperança.",
+          "en": "Ah yes, come back soon:\none day wipe away my sorrowful bearing,\notherwise every moment will become\nhateful to me and seem like years."
+        },
+        {
+          "number": 9,
+          "source_number": "7c",
+          "form": "Recitativo",
+          "voices": "Tenor, contínuo",
+          "de": "Sie aber beteten ihn an, wandten um gen Jerusalem von dem Berge, der da heißet der Ölberg, welcher ist nahe bei Jerusalem und liegt einen Sabbater-Weg davon, und sie kehreten wieder gen Jerusalem mit großer Freude.",
+          "pt": "Eles, porém, o adoraram e voltaram para Jerusalém, do monte chamado das Oliveiras, que fica perto de Jerusalém, à distância de uma jornada de sábado; e regressaram a Jerusalém com grande alegria.",
+          "listen": "O relato termina em alegria, preparando a mudança afetiva da ária seguinte.",
+          "en": "But they worshiped him and turned back toward Jerusalem from the mountain called the Mount of Olives, which is near Jerusalem, a Sabbath day's journey away; and they returned to Jerusalem with great joy."
+        },
+        {
+          "number": 10,
+          "source_number": "8",
+          "form": "Ária",
+          "voices": "Soprano, duas flautas transversais, oboé, violinos e viola em uníssono, sem contínuo",
+          "de": "Jesu, deine Gnadenblicke\nKann ich doch beständig sehn.\nDeine Liebe bleibt zurücke,\nDass ich mich hier in der Zeit\nAn der künftgen Herrlichkeit\nSchon voraus im Geist erquicke,\nWenn wir einst dort vor dir stehn.",
+          "pt": "Jesus, teus olhares de graça\nposso contemplar continuamente.\nTeu amor permanece,\npara que aqui, no tempo,\neu me revigore já em espírito\nna glória futura,\nquando um dia estivermos diante de ti.",
+          "listen": "Escute a textura aguda sem baixo contínuo convencional: a esperança se distingue da gravidade da primeira ária.",
+          "en": "Jesus, your gracious gaze\nI can indeed behold continually.\nYour love remains behind,\nso that here in time\nI may already be refreshed in spirit\nby the glory to come,\nwhen one day we stand before you there."
+        },
+        {
+          "number": 11,
+          "source_number": "9",
+          "form": "Coral concertante",
+          "voices": "SATB, trompetes, tímpanos, flautas, oboés, cordas e contínuo",
+          "de": "Wenn soll es doch geschehen,\nWenn kömmt die liebe Zeit,\nDass ich ihn werde sehen,\nIn seiner Herrlichkeit?\nDu Tag, wenn wirst du sein,\nDass wir den Heiland grüßen,\nDass wir den Heiland küssen?\nKomm, stelle dich doch ein!",
+          "pt": "Quando acontecerá,\nquando virá o tempo querido\nem que eu o verei\nem sua glória?\nÓ dia, quando virás,\npara que saudemos o Salvador,\npara que beijemos o Salvador?\nVem, manifesta-te!",
+          "listen": "O texto ainda deseja o encontro futuro, enquanto a orquestra restitui a exuberância festiva do início.",
+          "en": "When will it finally happen,\nwhen will the dear time come\nwhen I shall see him\nin his glory?\nO day, when will you come,\nthat we may greet the Savior,\nthat we may kiss the Savior?\nCome, make your appearance!"
+        }
+      ]
+    },
+    {
+      "id": "69a",
+      "related_id": 69,
+      "title": "Lobe den Herrn, meine Seele",
+      "genre": "Cantata sacra, versão anterior",
+      "occasion": "12º domingo após a Trindade",
+      "dating": "15/08/1723; revisão posterior e adaptação cívica em 1748",
+      "overview": "A gratidão pelas obras de Deus liga-se ao evangelho da cura do surdo-mudo. A versão cívica substitui recitativos e coral final; não fundir os libretos.",
+      "sources": [
+        {
+          "title": "Bach Cantatas Website — BWV 69a",
+          "url": "https://www.bach-cantatas.com/BWV69a.htm"
+        },
+        {
+          "title": "Proveniência e versões",
+          "url": "https://www.bach-cantatas.com/Ref/BWV69-Ref.htm"
+        },
+        {
+          "title": "Texto histórico e comentário",
+          "url": "https://bach-cantatas.com/Texts/BWV69a-Eng3.htm"
+        },
+        {
+          "title": "Bischof — texto e formação dos movimentos",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/69a.html"
+        },
+        {
+          "title": "Bachipedia — versão textual e concerto",
+          "url": "https://bachipedia.org/en/werke/bwv-69a-lobe-den-herrn-meine-seele-3/"
+        }
+      ],
+      "pending": [
+        "Revisão filológica independente e conferência da instrumentação por versão; reprodução externa não certificada."
+      ],
+      "context": "A versão sacra de 15/08/1723 medita sobre Salmo 103:2 e Marcos 7:31–37. A adaptação cívica BWV 69 altera recitativos e coral final; a ária 3 apresenta diferenças de instrumentação conforme a versão.",
+      "text_source": "https://sites.ualberta.ca/~wfb/cantatas/69a.html",
+      "variant_source": "https://bachipedia.org/en/werke/bwv-69a-lobe-den-herrn-meine-seele-3/",
+      "variants": [
+        "Movimento 3: leitura singular Rühme/Lass conforme Bachipedia, em contraste com Rühmet/Lasst em Bischof.",
+        "Movimento 4: nie von deiner Liebe ruhst conforme Bachipedia, em contraste com nur na transcrição de Bischof.",
+        "Ortografia modernizada pontualmente; cotejar edição crítica."
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung · Rudolf Lutz",
+          "url": "https://www.youtube.com/watch?v=q6Zs4Gi_4DY",
+          "source": "https://bachipedia.org/en/werke/bwv-69a-lobe-den-herrn-meine-seele-3/",
+          "status": "official_reference_playback_not_tested"
+        }
+      ],
+      "movement_studies": [
+        {
+          "number": 1,
+          "source_number": "1",
+          "form": "Coro",
+          "voices": "SATB, trompetes, tímpanos, oboés, fagote, cordas e contínuo",
+          "de": "Lobe den Herrn, meine Seele, und vergiss nicht, was er dir Gutes getan hat!",
+          "pt": "Louva ao Senhor, minha alma, e não te esqueças de todo o bem que ele te fez!",
+          "listen": "As duas ideias do salmo — louvar e lembrar — organizam o amplo movimento contrapontístico.",
+          "en": "Praise the Lord, my soul, and do not forget the good he has done for you!"
+        },
+        {
+          "number": 2,
+          "source_number": "2",
+          "form": "Recitativo",
+          "voices": "Soprano, fagote e contínuo",
+          "de": "Ach, dass ich tausend Zungen hätte!\nAch wäre doch mein Mund\nVon eitlen Worten leer!\nAch, dass ich gar nichts redte,\nAls was zu Gottes Lob gerichtet wär!\nSo machte ich des Höchsten Güte kund;\nDenn er hat lebenslang so viel an mir getan,\nDass ich in Ewigkeit ihm nicht verdanken kann.",
+          "pt": "Ah, quem me dera ter mil línguas!\nAh, se minha boca estivesse\nlivre de palavras vãs!\nAh, se eu nada dissesse\nsenão o que se destinasse ao louvor de Deus!\nAssim anunciaria a bondade do Altíssimo;\npois ele fez tanto por mim durante toda a vida\nque nem na eternidade poderia agradecer-lhe o suficiente.",
+          "listen": "A voz individual reconhece a insuficiência humana diante da bondade divina.",
+          "en": "Ah, if only I had a thousand tongues!\nAh, if only my mouth\nwere free of vain words!\nAh, if only I said nothing\nbut what was directed toward God's praise!\nThen I would proclaim the goodness of the Most High;\nfor throughout my life he has done so much for me\nthat I could never thank him enough in eternity."
+        },
+        {
+          "number": 3,
+          "source_number": "3",
+          "form": "Ária",
+          "voices": "Tenor, flauta, oboé da caccia, fagote e contínuo (versão inicial)",
+          "de": "Meine Seele,\nAuf, erzähle,\nWas dir Gott erwiesen hat!\nRühme seine Wundertat,\nLass ein gottgefällig Singen\nDurch die frohen Lippen dringen!",
+          "pt": "Minha alma,\nvamos, conta\nquanto Deus fez por ti!\nCelebra sua obra maravilhosa,\ndeixa um canto agradável a Deus\nbrotar de teus lábios jubilosos!",
+          "listen": "A instrumentação e a voz desta ária variam entre as versões; ouvir a versão de tenor identificada na ficha.",
+          "en": "My soul,\ncome, tell\nwhat God has shown you!\nCelebrate his wondrous deed,\nlet a song pleasing to God\nissue from joyful lips!"
+        },
+        {
+          "number": 4,
+          "source_number": "4",
+          "form": "Recitativo",
+          "voices": "Contralto, fagote e contínuo",
+          "de": "Gedenk ich nur zurück,\nWas du, mein Gott, von zarter Jugend an\nBis diesen Augenblick\nAn mir getan,\nSo kann ich deine Wunder, Herr,\nSo wenig als die Sterne zählen.\nVor deine Huld, die du an meiner Seelen\nNoch alle Stunden tust,\nIndem du nie von deiner Liebe ruhst,\nVermag ich nicht vollkommnen Dank zu weihn.\nMein Mund ist schwach, die Zunge stumm\nZu deinem Preis und Ruhm.\nAch! sei mir nah\nUnd sprich dein kräftig Hephata,\nSo wird mein Mund voll Dankens sein.",
+          "pt": "Quando recordo\nquanto tu, meu Deus, desde minha tenra juventude\naté este instante\nfizeste por mim,\nnão posso contar tuas maravilhas, Senhor,\nassim como não posso contar as estrelas.\nPor tua benevolência, que ainda a cada hora\nmanifestas à minha alma,\npois jamais cessas de amar,\nnão consigo oferecer gratidão perfeita.\nMinha boca é fraca, minha língua muda\npara teu louvor e glória.\nAh! Aproxima-te de mim\ne pronuncia teu poderoso Efatá;\nentão minha boca se encherá de gratidão.",
+          "listen": "A palavra Efatá (abre-te) remete diretamente a Marcos 7:34, leitura litúrgica do domingo.",
+          "en": "When I look back\non what you, my God, from tender youth\nuntil this very moment\nhave done for me,\nI can no more count your wonders, Lord,\nthan I can count the stars.\nFor the kindness you show my soul\nevery hour still,\nsince you never rest from your love,\nI cannot offer perfect thanks.\nMy mouth is weak, my tongue is mute\nfor your praise and glory.\nAh, be near me\nand utter your mighty Ephphatha;\nthen my mouth shall be full of thanksgiving."
+        },
+        {
+          "number": 5,
+          "source_number": "5",
+          "form": "Ária",
+          "voices": "Baixo, oboé d’amore, cordas, fagote e contínuo",
+          "de": "Mein Erlöser und Erhalter,\nNimm mich stets in Hut und Wacht!\nSteh mir bei in Kreuz und Leiden,\nAlsdenn singt mein Mund mit Freuden:\nGott hat alles wohlgemacht!",
+          "pt": "Meu Redentor e Sustentador,\nmantém-me sempre sob tua guarda e proteção!\nAmpara-me na cruz e no sofrimento;\nentão minha boca cantará com alegria:\nDeus fez tudo bem!",
+          "listen": "A súplica confiante conserva a memória dos sofrimentos, sem dissolvê-los em otimismo fácil.",
+          "en": "My Redeemer and Sustainer,\nkeep me always in your care and watch!\nStand by me in cross and suffering;\nthen my mouth shall sing with joy:\nGod has done all things well!"
+        },
+        {
+          "number": 6,
+          "source_number": "6",
+          "form": "Coral",
+          "voices": "SATB, instrumentos e contínuo",
+          "de": "Was Gott tut, das ist wohlgetan,\nDabei will ich verbleiben.\nEs mag mich auf die raue Bahn\nNot, Tod und Elend treiben:\nSo wird Gott mich\nGanz väterlich\nIn seinen Armen halten.\nDrum lass ich ihn nur walten.",
+          "pt": "O que Deus faz é bem-feito,\nnisso quero permanecer.\nAinda que a aflição, a morte e a miséria\nme conduzam por um caminho áspero,\nDeus me acolherá\ncom amor paterno\nem seus braços.\nPor isso deixo que ele governe.",
+          "listen": "A estrofe final de Rodigast, relacionada ao coral da BWV 12, encerra esta versão sacra em confiança.",
+          "en": "What God does is well done;\nI will remain with this conviction.\nThough distress, death and misery\nmay drive me onto a rough path,\nGod will hold me\nwith fatherly care\nin his arms.\nTherefore I leave him to govern."
+        }
+      ],
+      "movements": 6
+    }
+  ]
+}

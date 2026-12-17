@@ -1,0 +1,161 @@
+[
+  {
+    "id": 22,
+    "status": "draft",
+    "mood": "Seguimento e renovação",
+    "video": [
+      "mhRtb-y5aqw",
+      "J. S. Bach-Stiftung"
+    ],
+    "video_reference": "https://whichbachcantata.be/bwv/22",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://webdocs.cs.ualberta.ca/~wfb/cantatas/22.html"
+      },
+      {
+        "title": "All of Bach — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-22"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/bwv-22-jesus-nahm-zu-sich-die-zwoelfe-4/"
+      },
+      {
+        "title": "Which Bach Cantata — índice de gravações",
+        "url": "https://whichbachcantata.be/bwv/22"
+      }
+    ],
+    "study": {
+      "subtitle": "Jesus tomou consigo os doze · Leipzig, 1723",
+      "facts": [
+        [
+          "Primeira execução",
+          "07/02/1723"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Lucas 18:31,34; Elisabeth Cruciger"
+        ],
+        [
+          "Ocasião",
+          "Estomihi"
+        ]
+      ],
+      "overview_title": "Seguir Jesus no caminho da cruz.",
+      "overview": [
+        "O anúncio da paixão confronta a incompreensão dos discípulos. O fiel pede que Cristo o atraia e transforme.",
+        "A obra foi apresentada com a BWV 23 na candidatura de Bach ao cargo de Thomaskantor."
+      ],
+      "highlight": "Distinga narrador, Cristo e coro na abertura; compare as duas árias.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 7 de fevereiro de 1723 como peça de prova."
+        ],
+        [
+          "Bíblia",
+          "Lucas 18:31,34; o contraste entre Tabor e Gólgota associa transfiguração e paixão. O coral evoca a renovação do velho homem, cf. Efésios 4:22–24."
+        ],
+        [
+          "Forma",
+          "Arioso e coro, ária, recitativo acompanhado, ária e coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "Oboé, cordas e contínuo; solistas contralto, tenor e baixo; coro SATB."
+        ],
+        [
+          "Escuta",
+          "O coro fugado representa a incompreensão; no coral final, a atividade instrumental envolve a melodia do hino. Compare BWV 159."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Jesus nahm zu sich die Zwölfe",
+          "form": "Arioso e coro",
+          "voices": "Tenor, baixo, SATB, oboé, cordas e contínuo",
+          "analysis": "O tenor narra; o baixo representa Cristo; o coro fugado representa os discípulos.",
+          "listen": "Siga as entradas das vozes.",
+          "de": "[Tenor] Jesus nahm zu sich die Zwölfe und sprach:\n[Bass] Sehet, wir gehn hinauf gen Jerusalem, und es wird alles vollendet werden, das geschrieben ist von des Menschen Sohn.\n[Chor] Sie aber vernahmen der keines und wussten nicht, was das gesaget war.",
+          "pt": "[Tenor] Jesus tomou consigo os doze e disse:\n[Baixo] Eis que subimos a Jerusalém, e se cumprirá tudo o que está escrito acerca do Filho do Homem.\n[Coro] Eles, porém, nada compreenderam e não sabiam o que fora dito.",
+          "en": "[Tenor] Jesus took the twelve aside and said:\n[Bass] Behold, we are going up to Jerusalem, and all that is written concerning the Son of Man shall be fulfilled.\n[Choir] But they understood none of it and did not know what had been said."
+        },
+        {
+          "title": "Mein Jesu, ziehe mich nach dir",
+          "form": "Ária",
+          "voices": "Contralto, oboé solo e contínuo",
+          "analysis": "A súplica pessoal responde à incompreensão dos discípulos no movimento anterior. O oboé e o contralto sustentam o caráter contemplativo da oração, que pede não a supressão do sofrimento, mas a compreensão de seu sentido.",
+          "listen": "Acompanhe a relação entre a frase do oboé e a entrada do contralto; observe como o pedido inicial se transforma em desejo de compreender a Paixão.",
+          "de": "Mein Jesu, ziehe mich nach dir,\nIch bin bereit, ich will von hier\nUnd nach Jerusalem zu deinen Leiden gehn.\nWohl mir, wenn ich die Wichtigkeit\nVon dieser Leid- und Sterbenszeit\nZu meinem Troste kann durchgehends wohl verstehn!",
+          "pt": "Meu Jesus, atrai-me após ti;\nestou pronto, quero partir daqui\ne ir a Jerusalém ao encontro de teus sofrimentos.\nFeliz de mim, se, para meu consolo,\npuder compreender plenamente a importância\ndeste tempo de sofrimento e morte!",
+          "en": "My Jesus, draw me after you;\nI am ready to leave this place\nand go to Jerusalem, to your sufferings.\nBlessed am I if, for my consolation,\nI can fully understand the significance\nof this time of suffering and death!"
+        },
+        {
+          "title": "Mein Jesu, ziehe mich",
+          "form": "Recitativo",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "As cordas acompanham um recitativo que contrapõe a glória da Transfiguração no Tabor à humilhação da Paixão no Gólgota. A expressão «carne e sangue» universaliza a incompreensão dos discípulos. O desfecho retoma o pedido de seguir Cristo e converte a narrativa bíblica em oração pessoal.",
+          "listen": "Compare a oposição verbal entre Tabor e Gólgota e a mudança de direção do discurso quando o baixo passa da descrição dos discípulos à súplica em primeira pessoa.",
+          "de": "Mein Jesu, ziehe mich, so werd ich laufen,\nDenn Fleisch und Blut verstehet ganz und gar,\nNebst deinen Jüngern nicht, was das gesaget war.\nEs sehnt sich nach der Welt und nach dem größten Haufen;\nSie wollen beiderseits, wenn du verkläret bist,\nZwar eine feste Burg auf Tabors Berge bauen;\nHingegen Golgatha, so voller Leiden ist,\nIn deiner Niedrigkeit mit keinem Auge schauen.\nAch! kreuzige bei mir in der verderbten Brust\nZuvörderst diese Welt und die verbotne Lust,\nSo werd ich, was du sagst, vollkommen wohl verstehen\nUnd nach Jerusalem mit tausend Freuden gehen.",
+          "pt": "Meu Jesus, atrai-me, e correrei,\npois carne e sangue, assim como teus discípulos,\nnada compreendem do que foi dito.\nAnseiam pelo mundo e pela multidão;\nuns e outros desejam, quando és transfigurado,\nedificar uma fortaleza sobre o monte Tabor;\nmas não querem sequer olhar o Gólgota,\ntão cheio de sofrimento, em tua humilhação.\nAh, crucifica em meu peito corrompido,\nantes de tudo, este mundo e o desejo proibido;\nassim entenderei perfeitamente o que dizes\ne irei a Jerusalém com mil alegrias.",
+          "en": "My Jesus, draw me and I shall run,\nfor flesh and blood, like your disciples,\nunderstand nothing of what was said.\nThey long for the world and the multitude;\nboth would, when you are transfigured,\nbuild a fortress on Mount Tabor;\nyet they would not even look upon Golgotha,\nfull of suffering, in your humiliation.\nAh, crucify within my corrupted breast,\nfirst of all, this world and forbidden desire;\nthen I shall fully comprehend your words\nand go to Jerusalem with a thousand joys."
+        },
+        {
+          "title": "Mein alles in allem, mein ewiges Gut",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A pulsação de dança dá expressão afirmativa ao pedido de renovação interior. A referência à mortificação espiritual prolonga a súplica do recitativo anterior; a última frase volta à ideia de ser atraído por Cristo.",
+          "listen": "Perceba a pulsação das cordas e a mudança de sentido entre os imperativos de transformação e a súplica final por paz.",
+          "de": "Mein alles in allem, mein ewiges Gut,\nVerbessre das Herze, verändre den Mut;\nSchlag alles darnieder,\nWas dieser Entsagung des Fleisches zuwider!\nDoch wenn ich nun geistlich ertötet da bin,\nSo ziehe mich nach dir in Friede dahin!",
+          "pt": "Meu tudo em tudo, meu bem eterno,\nrenova meu coração, transforma meu ânimo;\nderruba tudo\no que se opõe a esta renúncia da carne!\nE quando eu estiver aqui espiritualmente mortificado,\natrai-me após ti, em paz!",
+          "en": "My all in all, my eternal good,\nrenew my heart and change my disposition;\nstrike down everything\nthat opposes this renunciation of the flesh!\nAnd when I am spiritually put to death here,\ndraw me after you in peace!"
+        },
+        {
+          "title": "Ertöt uns durch dein Güte",
+          "form": "Coral",
+          "voices": "SATB, oboé, cordas e contínuo",
+          "analysis": "A estrofe de Cruciger torna comunitária a oração individual.",
+          "listen": "Siga a melodia coral e a atividade instrumental.",
+          "de": "Ertöt uns durch dein Güte,\nErweck uns durch dein Gnad;\nDen alten Menschen kränke,\nDass der neu' leben mag\nWohl hie auf dieser Erden,\nDen Sinn und all Begehren\nUnd G'danken hab'n zu dir.",
+          "pt": "Mortifica-nos por tua bondade,\ndesperta-nos por tua graça;\nenfraquece o velho homem,\npara que o novo possa viver\njá aqui nesta terra,\ncom o entendimento, todos os desejos\ne pensamentos voltados para ti.",
+          "en": "Put us to death through your goodness,\nraise us through your grace;\nweaken the old self,\nso that the new may live\nhere upon this earth,\nwith mind and all desires\nand thoughts directed toward you."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Sigiswald Kuijken",
+          "description": "Execução integral oficial; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-22"
+        },
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Concerto e comentário na página oficial.",
+          "url": "https://bachipedia.org/en/werke/bwv-22-jesus-nahm-zu-sich-die-zwoelfe-4/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://webdocs.cs.ualberta.ca/~wfb/cantatas/22.html"
+        },
+        {
+          "title": "All of Bach — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-22"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/bwv-22-jesus-nahm-zu-sich-die-zwoelfe-4/"
+        },
+        {
+          "title": "Which Bach Cantata — índice de gravações",
+          "url": "https://whichbachcantata.be/bwv/22"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,83 @@
+name: Preparar revisão dos libretos finais
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/editorial-review.yml'
+      - 'stage_libretti.py'
+      - 'stage_bischof.py'
+      - 'complete_pending.py'
+      - 'complete_bwv147.py'
+      - 'data/research/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar candidatos históricos
+        id: stage
+        continue-on-error: true
+        run: |
+          mkdir -p editorial-staging
+          ids=()
+          for id in 80 147 201 205 206 207 208 211 212 213; do
+            file=$(printf 'data/studies/bwv%03d.json' "$id")
+            if [ ! -f "$file" ]; then ids+=("$id"); fi
+          done
+          if [ "${#ids[@]}" -gt 0 ]; then
+            python3 stage_libretti.py --ids "${ids[@]}" --limit 10 --output editorial-staging
+          fi
+      - name: Buscar alternativa histórica
+        id: bischof
+        continue-on-error: true
+        run: python3 stage_bischof.py --output editorial-staging/bischof
+      - name: Preparar fichas para revisão humana
+        id: review
+        continue-on-error: true
+        run: |
+          ids=()
+          for id in 80 147 211; do
+            file=$(printf 'data/studies/bwv%03d.json' "$id")
+            if [ ! -f "$file" ]; then ids+=("$id"); fi
+          done
+          if [ "${#ids[@]}" -gt 0 ]; then
+            python3 complete_pending.py --candidates editorial-staging/bischof --ids "${ids[@]}"
+          else
+            echo "BWV 80, 147 e 211 já integradas ao acervo de rascunhos."
+          fi
+      - name: Exportar fichas candidatas para revisão
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          for p in sorted(Path("editorial-staging/bischof").glob("bwv-*.json")):
+              data = json.loads(p.read_text(encoding="utf-8"))
+              print("ORIGINAL_JSON " + json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+          for p in Path("editorial-staging/review").glob("review-bwv*.json"):
+              data = json.loads(p.read_text(encoding="utf-8"))
+              print("REVIEW_JSON " + json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+          PY
+      - name: Relatório de pesquisa
+        if: always()
+        run: |
+          if [ -f editorial-staging/report.json ]; then
+            cat editorial-staging/report.json
+          fi
+          find editorial-staging -type f -name '*.json' -print || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: editorial-review-candidates
+          path: editorial-staging/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Verificar conclusão das etapas
+        if: always()
+        run: |
+          test "${{ steps.bischof.outcome }}" = success
+          test "${{ steps.review.outcome }}" = success

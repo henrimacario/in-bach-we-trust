@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-10",
+  "baseline": "70dfc6efe75dec70727dac6c0bec268cf7c6623d",
+  "scope": "Segunda leitura linguística interna DE/PT/EN; sem revisão independente ou nova verificação de partitura. Inclui Ano-Novo, Epifania e primeiro domingo após a Epifania.",
+  "works": [
+    {
+      "id": 16,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Melhora da sintaxe da aclamação."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Heil em contexto de ação salvífica."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da oração comunitária."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Restituição de mit den Lippen."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Registro natural da invocação. Fluência da gratidão pela passagem do ano."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Imagem de dias inscritos na presença divina. Clareza do contraste Wohl/Leiden."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Expressão idiomática de zu unserm Schaden wacht. Coerência sintática da petição."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza da relação com a cruz."
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Tausendfaches como multiplicidade, sem precisão numérica."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "für und für como permanência; aproximação da redação alemã."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da petição de proteção."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Amt em contexto da função de príncipe da paz."
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da declaração de louvor."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Expressão idiomática de Geschenk zum neuen Jahr."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação da personificação de Lacht sein Nam."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Land no contexto de autoridades e comunidade política."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Referente de demselben: o nome divino."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Coerência de tratamento devocional. Explicitação da oposição entre coração e presentes materiais."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "zu schlecht exprime insuficiência de valor. Expressão idiomática de zu schlecht."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da expressão de entrega permanente."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza sintática, mantendo o sentido de entrega."
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da imagem de conservar Jesus."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Posição do advérbio schon."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Helfer é pessoa que socorre, não auxílio abstrato."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza do agente do desprezo."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Sollt como desejo e resolução, não mera previsão. Preservação da modalidade volitiva."
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Conservação explícita da metáfora Klettenweis."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Valor adversativo de doch."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "erst e sehnend: realização da expectativa."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Evitar atribuir ao fiel o poder de impedir o afastamento de Jesus. Correspondência com a profissão de fidelidade."
+        }
+      ]
+    },
+    {
+      "id": 154,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Perspectiva da personagem que lamenta a ausência. Perspectiva da personagem, sem sugerir perdição de Jesus."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Identificação de Heiland como referente da expressão afetiva."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza da imagem de ocultação."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência idiomática."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Expressão natural da alegria pelo reencontro."
+        },
+        {
+          "number": 8,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; tradução existente conservada."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "BWV 143: manter ressalva existente de atribuição; revisão de tradução não resolve autenticidade.",
+    "BWV 124/6 e 154/8: estrofes com incipits alemães distintos; manter diferenças em vez de uniformizar mecanicamente.",
+    "BWV 121/2 e 110/4 continuam a exigir consulta filológica especializada."
+  ]
+}

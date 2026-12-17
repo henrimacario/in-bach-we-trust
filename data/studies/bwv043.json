@@ -1,0 +1,213 @@
+[
+  {
+    "id": 43,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/43.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/werke/gott-faehret-auf-mit-jauchzen/"
+      }
+    ],
+    "study": {
+      "subtitle": "Deus sobe entre aclamações · Leipzig, 1726",
+      "facts": [
+        [
+          "Primeira execução",
+          "30/05/1726"
+        ],
+        [
+          "Movimentos",
+          "11 (duas partes: 5 + 6)"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Salmo 47:6–7 na numeração alemã; Marcos 16:19; Johannes Rist"
+        ],
+        [
+          "Ocasião",
+          "Ascensão de Cristo"
+        ]
+      ],
+      "overview_title": "A vitória de Cristo e a esperança de acompanhá-lo.",
+      "overview": [
+        "A composição celebra a Ascensão em duas partes: a primeira proclama o triunfo e a partida de Jesus; a segunda contempla o significado de sua vitória para o fiel.",
+        "O contraste entre o coro festivo e os solos de caráter contemplativo transforma o evento bíblico em uma esperança pessoal. O trompete da ária de baixo evoca a vitória conquistada pelo sofrimento."
+      ],
+      "highlight": "Compare o conjunto festivo da abertura com o trompete solo da sétima peça e acompanhe as três imagens de despedida nos movimentos 8–10.",
+      "sections": [
+        [
+          "1. História",
+          "Executada em Leipzig em 30 de maio de 1726. A divisão após o quinto movimento corresponde ao uso de duas partes em torno da pregação; a compilação exata do libreto não é conhecida com segurança."
+        ],
+        [
+          "2. Bíblia",
+          "Salmo 47:5–6 em muitas edições portuguesas e Marcos 16:19 são citados diretamente. Efésios 4:8 ilumina a imagem do cativeiro levado cativo; Isaías 63:3, o lagar pisado sozinho; João 14:2–3, a morada preparada."
+        ],
+        [
+          "3. Forma",
+          "Parte I: coro, recitativo, ária, recitativo, ária. Parte II: recitativo, ária, recitativo, ária, recitativo, coral de duas estrofes. Traduções próprias a partir do texto histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "SATB e quatro solistas, três trompetes, tímpanos, dois oboés, cordas e contínuo. Há adaptação posterior da parte de trompete solo para violino na sétima peça."
+        ],
+        [
+          "5. Escuta",
+          "Observe a abertura em grande formação, a escrita em uníssono dos violinos na terceira peça, o contraste de registros da segunda parte e a repetição da imagem Ich stehe hier am Weg. Compare com as BWV 37 e 128."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Gott fähret auf mit Jauchzen",
+          "form": "Coro — parte I",
+          "voices": "SATB, três trompetes, tímpanos, dois oboés, cordas e contínuo",
+          "analysis": "A abertura coral proclama a entronização divina mediante escrita festiva e contrastes entre vozes e instrumentos.",
+          "listen": "Observe a preparação instrumental e a expansão dos motivos de louvor.",
+          "de": "Gott fähret auf mit Jauchzen und der Herr mit heller Posaunen. Lobsinget, lobsinget Gott, lobsinget, lobsinget unserm Könige.",
+          "pt": "Deus sobe entre aclamações, e o Senhor ao som claro das trombetas. Cantai louvores, cantai louvores a Deus; cantai louvores, cantai louvores ao nosso Rei.",
+          "en": "God ascends with rejoicing, and the Lord with the clear sound of trumpets. Sing praises, sing praises to God; sing praises, sing praises to our King."
+        },
+        {
+          "title": "Es will der Höchste sich ein Siegsgepräng bereiten",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A imagem da procissão triunfal leva à identificação do exército celestial.",
+          "listen": "Ouça a sequência de perguntas e a resposta que as encerra.",
+          "de": "Es will der Höchste sich ein Siegsgepräng bereiten,\nDa die Gefängnisse er selbst gefangen führt.\nWer jauchzt ihm zu? Wer ists, der die Posaunen rührt?\nWer gehet ihm zur Seiten?\nIst es nicht Gottes Heer,\nDas seines Namens Ehr,\nHeil, Preis, Reich, Kraft und Macht mit lauter Stimme singet\nUnd ihm nun ewiglich ein Halleluja bringet.",
+          "pt": "O Altíssimo quer preparar para si uma celebração triunfal,\npois ele próprio leva cativo o cativeiro.\nQuem o aclama? Quem faz soar as trombetas?\nQuem caminha ao seu lado?\nNão é o exército de Deus,\nque canta em alta voz a honra de seu nome,\nsalvação, louvor, reino, força e poder,\ne agora lhe oferece um aleluia eterno?",
+          "en": "The Most High desires to prepare a triumphal celebration,\nfor he himself leads captivity captive.\nWho acclaims him? Who sounds the trumpets?\nWho walks beside him?\nIs it not God's host,\nwhich sings aloud the honour of his name,\nsalvation, praise, kingdom, strength and might,\nand now offers him an everlasting hallelujah?"
+        },
+        {
+          "title": "Ja tausend mal tausend begleiten den Wagen",
+          "form": "Ária",
+          "voices": "Tenor, violinos em uníssono e contínuo",
+          "analysis": "A linha conjunta dos violinos acompanha a imagem da multidão em movimento.",
+          "listen": "Escute a unidade da linha dos violinos e sua interação com o tenor.",
+          "de": "Ja tausend mal tausend begleiten den Wagen,\nDem König der Kön'ge lobsingend zu sagen,\nDass Erde und Himmel sich unter ihm schmiegt\nUnd was er bezwungen, nun gänzlich erliegt.",
+          "pt": "Sim, mil vezes mil acompanham o carro,\ncantando louvores ao Rei dos reis, para dizer\nque terra e céu se curvam diante dele\ne aquilo que ele venceu agora sucumbe inteiramente.",
+          "en": "Yes, thousands upon thousands accompany the chariot,\nsinging praises to the King of kings, declaring\nthat earth and heaven bow beneath him\nand what he has conquered now falls utterly before him."
+        },
+        {
+          "title": "Und der Herr, nachdem er mit ihnen geredet hatte",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A narrativa bíblica fornece o núcleo factual da celebração litúrgica.",
+          "listen": "Observe a simplicidade da declamação.",
+          "de": "Und der Herr, nachdem er mit ihnen geredet hatte, ward er aufgehaben gen Himmel und sitzet zur rechten Hand Gottes.",
+          "pt": "E o Senhor, depois de lhes ter falado, foi elevado ao céu e está sentado à direita de Deus.",
+          "en": "And the Lord, after he had spoken to them, was taken up into heaven and sits at the right hand of God."
+        },
+        {
+          "title": "Mein Jesus hat nunmehr",
+          "form": "Ária",
+          "voices": "Soprano, dois oboés, cordas e contínuo",
+          "analysis": "O retorno de Jesus ao Pai é apresentado como cumprimento de sua obra salvadora.",
+          "listen": "Siga a imagem dos céus que se abrem para acolher Cristo.",
+          "de": "Mein Jesus hat nunmehr\nDas Heilandwerk vollendet\nUnd nimmt die Wiederkehr\nZu dem, der ihn gesendet.\nEr schließt der Erde Lauf,\nIhr Himmel, öffnet euch\nUnd nehmt ihn wieder auf!",
+          "pt": "Meu Jesus agora\nconcluiu a obra da salvação\ne retorna\nàquele que o enviou.\nConclui sua jornada terrena;\nó céus, abri-vos\ne acolhei-o novamente!",
+          "en": "My Jesus has now\ncompleted the work of salvation\nand returns\nto him who sent him.\nHe concludes his earthly course;\nyou heavens, open\nand receive him again!"
+        },
+        {
+          "title": "Es kommt der Helden Held",
+          "form": "Recitativo acompanhado — parte II",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "O recitativo apresenta a vitória de Cristo sobre a morte como preparação da ária seguinte.",
+          "listen": "Escute a presença das cordas na proclamação do vencedor.",
+          "de": "Es kommt der Helden Held,\nDes Satans Fürst und Schrecken,\nDer selbst den Tod gefällt,\nGetilgt der Sünden Flecken,\nZerstreut der Feinde Hauf;\nIhr Kräfte, eilt herbei\nUnd holt den Sieger auf.",
+          "pt": "Vem o herói dos heróis,\nsenhor e terror de Satanás,\nque abateu a própria morte,\napagou as manchas dos pecados,\ndispersou a multidão dos inimigos;\nó potestades, apressai-vos\npara receber o vencedor no alto.",
+          "en": "Here comes the hero of heroes,\nlord and terror of Satan,\nwho has struck down death itself,\nerased the stains of sins,\nand scattered the host of enemies;\nyou powers, hasten here\nand receive the victor above."
+        },
+        {
+          "title": "Er ists, der ganz allein",
+          "form": "Ária",
+          "voices": "Baixo, trompete solo (violino em versão posterior) e contínuo",
+          "analysis": "O trompete associa o sofrimento solitário de Cristo à imagem de sua vitória. A exigência técnica da parte é parte importante da expressão musical.",
+          "listen": "Observe o diálogo entre o registro grave da voz e a linha do trompete.",
+          "de": "Er ists, der ganz allein\nDie Kelter hat getreten\nVoll Schmerzen, Qual und Pein,\nVerlorne zu erretten\nDurch einen teuren Kauf.\nIhr Thronen, mühet euch\nUnd setzt ihm Kränze auf!",
+          "pt": "É ele quem, inteiramente só,\npisou o lagar,\ncheio de dores, tormento e aflição,\npara salvar os perdidos\na um alto preço.\nÓ tronos, empenhai-vos\ne colocai-lhe coroas!",
+          "en": "It is he who, entirely alone,\ntrod the winepress,\nfull of pains, torment and distress,\nto rescue the lost\nat a costly price.\nYou thrones, exert yourselves\nand place wreaths upon him!"
+        },
+        {
+          "title": "Der Vater hat ihm ja",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "O texto passa da vitória de Cristo à perspectiva do fiel que o contempla partir.",
+          "listen": "Identifique a primeira ocorrência da imagem Ich stehe hier am Weg.",
+          "de": "Der Vater hat ihm ja\nEin ewig Reich bestimmet:\nNun ist die Stunde nah,\nDa er die Krone nimmet\nVor tausend Ungemach.\nIch stehe hier am Weg\nUnd schau ihm freudig nach.",
+          "pt": "O Pai lhe destinou\num reino eterno;\nagora está próxima a hora\nem que recebe a coroa\nem recompensa por mil adversidades.\nEstou aqui à beira do caminho\ne o acompanho com o olhar, alegremente.",
+          "en": "The Father has appointed for him\nan eternal kingdom;\nnow the hour is near\nwhen he receives the crown\nfor a thousand hardships.\nI stand here by the road\nand joyfully gaze after him."
+        },
+        {
+          "title": "Ich sehe schon im Geist",
+          "form": "Ária",
+          "voices": "Contralto, dois oboés e contínuo",
+          "analysis": "A textura reduzida acompanha a contemplação da vitória espiritual e do auxílio prometido aos fiéis.",
+          "listen": "Compare a conclusão textual com a do recitativo anterior.",
+          "de": "Ich sehe schon im Geist,\nWie er zu Gottes Rechten\nAuf seine Feinde schmeißt,\nZu helfen seinen Knechten\nAus Jammer, Not und Schmach.\nIch stehe hier am Weg\nUnd schau ihm sehnlich nach.",
+          "pt": "Já vejo em espírito\ncomo, à direita de Deus,\nele abate seus inimigos,\npara socorrer seus servos\nem miséria, aflição e afronta.\nEstou aqui à beira do caminho\ne o acompanho com o olhar, cheio de saudade.",
+          "en": "Already I see in spirit\nhow, at God's right hand,\nhe strikes down his enemies,\nto rescue his servants\nfrom misery, distress and disgrace.\nI stand here by the road\nand longingly gaze after him."
+        },
+        {
+          "title": "Er will mir neben sich",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A promessa de uma morada junto de Cristo converte a despedida em gratidão.",
+          "listen": "Escute a terceira ocorrência de Ich stehe hier am Weg e a mudança para dankbar.",
+          "de": "Er will mir neben sich\nDie Wohnung zubereiten,\nDamit ich ewiglich\nIhm stehe an der Seiten,\nBefreit von Weh und Ach!\nIch stehe hier am Weg\nUnd ruf ihm dankbar nach.",
+          "pt": "Ele quer preparar-me\numa morada junto de si,\npara que eternamente\neu permaneça ao seu lado,\nlivre de dor e lamentos!\nEstou aqui à beira do caminho\ne lhe clamo, agradecido, enquanto parte.",
+          "en": "He desires to prepare for me\na dwelling beside himself,\nso that eternally\nI may stand at his side,\nfreed from pain and lamentation!\nI stand here by the road\nand gratefully call after him."
+        },
+        {
+          "title": "Du Lebensfürst, Herr Jesu Christ",
+          "form": "Coral",
+          "voices": "SATB, trompetes, oboés, cordas e contínuo",
+          "analysis": "As duas estrofes de Rist encerram o percurso com louvor e oração para receber as asas da fé.",
+          "listen": "Observe a passagem do louvor ao pedido de acompanhar Cristo.",
+          "de": "Du Lebensfürst, Herr Jesu Christ,\nDer du bist aufgenommen\nGen Himmel, da dein Vater ist\nUnd die Gemein der Frommen,\nWie soll ich deinen großen Sieg,\nDen du durch einen schweren Krieg\nErworben hast, recht preisen\nUnd dir g'nug Ehr erweisen?\nZieh uns dir nach, so laufen wir,\nGib uns des Glaubens Flügel!\nHilf, dass wir fliehen weit von hier\nAuf Israelis Hügel!\nMein Gott! wenn fahr ich doch dahin,\nWoselbst ich ewig fröhlich bin?\nWenn werd ich vor dir stehen,\nDein Angesicht zu sehen?",
+          "pt": "Príncipe da vida, Senhor Jesus Cristo,\nque foste recebido\nno céu, onde está teu Pai\ne a comunidade dos piedosos,\ncomo louvarei devidamente tua grande vitória,\nque por árduo combate\nconquistaste,\ne como te prestarei honra suficiente?\nAtrai-nos após ti, e correremos;\ndá-nos as asas da fé!\nAjuda-nos a fugir para longe daqui,\nàs colinas de Israel!\nMeu Deus, quando partirei para lá,\nonde eternamente serei feliz?\nQuando estarei diante de ti,\npara contemplar tua face?",
+          "en": "Prince of life, Lord Jesus Christ,\nwho have been received\ninto heaven, where your Father is\nand the congregation of the devout,\nhow shall I rightly praise your great victory,\nwhich through an arduous battle\nyou have won,\nand show you sufficient honour?\nDraw us after you, and we shall run;\ngive us the wings of faith!\nHelp us fly far from here\nto the hills of Israel!\nMy God, when shall I depart for that place\nwhere I shall be eternally joyful?\nWhen shall I stand before you\nto behold your face?"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Concerto e contextualização na página oficial, incluindo informação sobre a versão alternativa da ária de baixo; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/gott-faehret-auf-mit-jauchzen/"
+        },
+        {
+          "performer": "Solomon’s Knot · Jonathan Sells",
+          "description": "Registro do concerto de 19/06/2026 em Nuremberg, por BR-Klassik. Vídeo dedicado à BWV 43; reprodução e integralidade a testar.",
+          "url": "https://www.br.de/fernsehen/ard-alpha/programmkalender/ausstrahlung-4116422.html"
+        },
+        {
+          "performer": "Solomon’s Knot · Jonathan Sells",
+          "description": "Página de programação da BR-KLASSIK referente às BWV 43 e 19. Não é confirmação de player ou reprise disponível.",
+          "url": "https://www.br-klassik.de/programm/fernsehen/ausstrahlung-4116422.html"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/43.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/werke/gott-faehret-auf-mit-jauchzen/"
+        },
+        {
+          "title": "Solomon’s Knot · Jonathan Sells — fonte de gravação",
+          "url": "https://www.br.de/fernsehen/ard-alpha/programmkalender/ausstrahlung-4116422.html"
+        }
+      ]
+    },
+    "video": [
+      "NDOLaMd3bPM",
+      "Solomon’s Knot · Jonathan Sells"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=NDOLaMd3bPM"
+  }
+]

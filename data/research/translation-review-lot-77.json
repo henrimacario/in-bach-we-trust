@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-10",
+  "baseline": "e88ee58c958ca0318cf955fca4756434d5e9ee81",
+  "scope": "Segunda leitura linguística interna de cantatas pré-quaresmais. Não equivale a certificação filológica, revisão externa ou nova análise da partitura.",
+  "works": [
+    {
+      "id": 144,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preserva a ordem de partir sem impor tom coloquial."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Formulação proverbial do coral. Sachen em contexto de entrega à providência."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Metáfora judicial preservada; sintaxe mais natural."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Harmonização da estrofe compartilhada com BWV 72/6 e 111/1; preservada a grafia do alemão."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação da imagem de crescimento em wachsend."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da metáfora agrícola. Kraft e conexão com a eficácia da Palavra. Preservação do teor histórico da ladainha, sem endossar suas acusações confessionais."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Reprodução mais idiomática da rejeição enfática."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Redução de redundância sintática."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Regência e fluência."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "verdienen em contraste com graça e dever."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Rearticulação da imagem do Lebensabend. Correspondência com a estrutura sintática alemã."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Expressão idiomática de machst du's ... gut."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência de umständlich e paralelismo coração/corpo."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Sentido de an ... teilhaben em contexto de súplica por cura."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação do referente de auf dich. Clareza sintática; leitura do referente ainda sujeita a conferência."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preserva a imagem cromática. Clareza da comparação bíblica. Sintaxe idiomática da metáfora de firmeza."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação da sequência expressiva."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Reorganização da oração para explicitar seu sentido."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Coerência com BWV 65/7, mantendo diferenças locais. Fluência de selig stillen."
+        },
+        {
+          "number": 8,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        },
+        {
+          "number": 9,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Continuidade sintática e zerstreuen."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Naturalidade da expressão wird wenig nützen. Einerlei Sinn como unidade de disposição."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "en"
+          ],
+          "decision": "Expressão idiomática da soberba."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Conexão da manifestação com o cuidado da igreja."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        }
+      ]
+    },
+    {
+      "id": 181,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação da reflexividade de rauben sich."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza da imagem do dano; leitura de glaubt sujeita a conferência."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência e paralelismo das duas imagens."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Lass uns ... em sentido de súplica pela permanência."
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da imagem física. Evitar repetição de conjunção."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente preservada."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Explicitação do reflexivo recíproco. Imagem de Band no contexto de romper o vínculo."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Registro coral e continuidade do tema."
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Imagem dos instrumentos preparados; preserva o conteúdo da Paixão."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Restituição explícita de Speichel."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Expressão idiomática de ich labe mich."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Rearticulação da sintaxe sem retirar a imagem da queda. Gute Nacht como despedida, coerente com BWV 64/8. Sentido de despedida."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Referência específica à Paixão de Cristo."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "BWV 18/1 instrumental; não contabilizar como tradução cantada.",
+    "BWV 18/3 e 126/1: referências confessionais e políticas de seu tempo; preservar a contextualização existente sem apresentar as acusações como fatos atuais.",
+    "BWV 23/3 e 181/2: manter questões de referente e construção registradas para conferência independente.",
+    "BWV 22 já revisada no lote 71, excluída da contagem nova."
+  ]
+}

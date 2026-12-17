@@ -1,0 +1,217 @@
+{
+  "checked": "2026-12-08",
+  "baseline": "238bc294d82408ed0fece27d81fba68855a5cdf3",
+  "scope": "Pesquisa de gravações para obras sem player. Nenhum candidato foi incorporado; confirmar metadados, integralidade, créditos, autorização de incorporação e reprodução no navegador.",
+  "validation": {
+    "workflow_runs": {
+      "build": 48151808731,
+      "recordings": 48151808620,
+      "catalog": 48151808763,
+      "discovery": 48151808616,
+      "libretti": 48151808667
+    },
+    "conclusion": "success",
+    "studies": 207,
+    "movements": 1413,
+    "embedded_works": 196,
+    "embedded_distinct_videos": 203,
+    "embedded_metadata_available": 203,
+    "distinct_urls": 428,
+    "http_available": 206,
+    "video_metadata_available": 222,
+    "embedded_title_bwv_unlabeled": [
+      190
+    ],
+    "local_audio_tested": "BWV 140, sete movimentos em Chromium",
+    "deploy": "skipped"
+  },
+  "missing_before": [
+    43,
+    83,
+    113,
+    124,
+    125,
+    143,
+    179,
+    186,
+    193,
+    200,
+    201
+  ],
+  "candidates": [
+    {
+      "id": 113,
+      "performer": "Gli Angeli Genève",
+      "source": "https://bach-chorale-cantatas.com/videos/13-herr-jesu-christ-du-hochstes-gut-bwv-113/",
+      "movements_documented": 8,
+      "note": "Página do projeto do intérprete lista os oito movimentos e créditos; ID do vídeo não confirmado."
+    },
+    {
+      "id": 124,
+      "performer": "Gli Angeli Genève",
+      "source": "https://bach-chorale-cantatas.com/videos/39-meinen-jesum-las-ich-nicht-bwv-124/",
+      "video": "t3RefsT_-Yo",
+      "movements_documented": 6,
+      "note": "ID extraído do link de incorporação na própria página; seis movimentos e créditos; gravação de 7/11/2022. Playback não testado."
+    },
+    {
+      "id": 125,
+      "performer": "J. S. Bach-Stiftung",
+      "source": "https://bachipedia.org/werke/bwv-125-mit-fried-und-freud-ich-fahr-dahin/",
+      "discovery": "https://whichbachcantata.be/de/bwv/125",
+      "video": "kG_1fbzSZdQ",
+      "note": "Link identificado no índice de vídeos pelo título e intérprete; confirmar diretamente metadados, sequência e reprodução."
+    },
+    {
+      "id": 83,
+      "performer": "Netherlands Bach Society",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-83",
+      "note": "Página oficial da execução localizada; recuperar vídeo integral, não confundir com árias isoladas."
+    },
+    {
+      "id": 200,
+      "performer": "James Hall / Academy of Ancient Music",
+      "source": "https://www.youtube.com/watch?v=eN3ka3A5jPI",
+      "video": "eN3ka3A5jPI",
+      "note": "A obra transmitida consiste em uma ária. Título e intérpretes identificados na página de vídeo; não confundir com execução parcial de uma cantata completa."
+    }
+  ],
+  "remaining_without_new_candidate": [
+    43,
+    143,
+    179,
+    186,
+    193,
+    201
+  ],
+  "pending": "Auditar os quatro novos vídeos, pesquisar as quatro obras restantes e revisar textos e traduções. A beta anterior está publicada com 199 obras; não equivale a playback certificado.",
+  "integrated_lot_66": [
+    {
+      "id": 83,
+      "video": "Rkj2IWR8C3A",
+      "performer": "Netherlands Bach Society · Shunske Sato",
+      "source": "https://www.bachvereniging.nl/en/bwv/bwv-83",
+      "description": "Execução institucional com os cinco movimentos documentados, sob direção de Shunske Sato; reprodução incorporada a testar."
+    },
+    {
+      "id": 124,
+      "video": "t3RefsT_-Yo",
+      "performer": "Gli Angeli Genève",
+      "source": "https://bach-chorale-cantatas.com/videos/39-meinen-jesum-las-ich-nicht-bwv-124/",
+      "description": "Vídeo com partitura e os seis movimentos documentados no projeto oficial; gravação de 7/11/2022; reprodução incorporada a testar."
+    },
+    {
+      "id": 200,
+      "video": "eN3ka3A5jPI",
+      "performer": "James Hall · Academy of Ancient Music",
+      "source": "https://www.youtube.com/watch?v=eN3ka3A5jPI",
+      "description": "Ária preservada, interpretada por James Hall com Academy of Ancient Music; adaptação de Stölzel, não uma cantata integral recuperada; reprodução incorporada a testar."
+    }
+  ],
+  "remaining_without_player": [
+    143,
+    179,
+    186,
+    193
+  ],
+  "additional_findings": [
+    {
+      "id": 113,
+      "source": "https://bach-chorale-cantatas.com/videos/13-herr-jesu-christ-du-hochstes-gut-bwv-113/",
+      "note": "Oito movimentos e créditos confirmados; sem ID de vídeo verificável nesta consulta."
+    },
+    {
+      "id": 125,
+      "source": "https://bachipedia.org/werke/bwv-125-mit-fried-und-freud-ich-fahr-dahin/",
+      "note": "Concerto completo documentado (15/02/2008); ID candidato não confirmado."
+    },
+    {
+      "id": 179,
+      "source": "https://bachipedia.org/werke/bwv-179-siehe-zu-dass-deine-gottesfurcht-nicht-heuchelei-sei/",
+      "note": "Concerto de 25/09/2026; página informa vídeo ainda a publicar."
+    },
+    {
+      "id": 43,
+      "source": "https://bachipedia.org/werke/gott-faehret-auf-mit-jauchzen/",
+      "note": "Página institucional localizada; confirmar identificação do vídeo integral."
+    }
+  ],
+  "integrated_lot_68": [
+    {
+      "id": 43,
+      "video": "NDOLaMd3bPM",
+      "performer": "Solomon’s Knot · Jonathan Sells",
+      "source": "https://www.br.de/fernsehen/ard-alpha/programmkalender/ausstrahlung-4116422.html",
+      "description": "Registro do concerto de 19/06/2026 em Nuremberg, por BR-Klassik. Vídeo dedicado à BWV 43; reprodução e integralidade a testar."
+    },
+    {
+      "id": 113,
+      "video": "aUpzGCXw5PQ",
+      "performer": "Gli Angeli Genève",
+      "source": "https://bach-chorale-cantatas.com/videos/13-herr-jesu-christ-du-hochstes-gut-bwv-113/",
+      "description": "Vídeo vinculado na página oficial do projeto, com partitura, oito movimentos e créditos das sessões de 2018 e 2024. Reprodução incorporada a testar."
+    },
+    {
+      "id": 125,
+      "video": "kG_1fbzSZdQ",
+      "performer": "J. S. Bach-Stiftung · Rudolf Lutz",
+      "source": "https://whichbachcantata.be/de/bwv/125",
+      "description": "Vídeo de concerto identificado no índice discográfico Which Bach Cantata (22/10/2018), complementado pela ficha institucional Bachipedia. Metadados e reprodução incorporada a testar."
+    },
+    {
+      "id": 201,
+      "video": "ORxbBLry6dE",
+      "performer": "Kay Johannsen · Stuttgarter Kantorei e Stiftsbarock Stuttgart",
+      "source": "https://www.youtube.com/watch?v=ORxbBLry6dE",
+      "description": "Publicação no canal oficial do regente, concerto Bach:vokal de 24/10/2014, Stiftskirche Stuttgart, duração anunciada 55:17. Reprodução incorporada a testar."
+    }
+  ],
+  "additional_candidates_lot_68": [
+    {
+      "id": 179,
+      "source": "https://bach-cantatas.com/BWV179.htm",
+      "note": "Residentie Bachkoor/Bachorkest sob Rodrigo Lluch, 31/08/2025, 15:20; ID independente ainda não recuperado."
+    },
+    {
+      "id": 186,
+      "source": "https://www.bach-cantatas.com/BWV186.htm",
+      "note": "Bach Santiago, 04/08/2024, concerto inclui BWV 101 e 186; verificar segmento e fonte independente antes de incorporar."
+    }
+  ],
+  "lot_69": {
+    "date": "2026-12-09",
+    "scope": "Triagem das quatro pendências; sem novos players. Distinguir identificação discográfica, origem da publicação e reprodução.",
+    "findings": [
+      {
+        "id": 143,
+        "source": "https://bach-cantatas.com/BWV143.htm",
+        "candidate": "Salamon Kamp / Lutherania, 04/01/2026, 14:06",
+        "note": "Concerto documentado; link direto institucional ainda não recuperado. Vídeo IAkxGNY1hI8 identifica a gravação Leonhardt e sete movimentos, mas é publicado por MusicArt61, terceiro sem autorização comprovada; não incorporar."
+      },
+      {
+        "id": 179,
+        "source": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-58/",
+        "candidate": "Bach Santiago, registro de 2023; programa 58",
+        "note": "Fonte universitária específica localizada e acrescentada; candidato Gardiner hP5zWviUyjM não verificável diretamente nesta consulta, não incorporar."
+      },
+      {
+        "id": 186,
+        "source": "https://www.youtube.com/watch?v=sJBvr0p0An0",
+        "candidate": "Bach Santiago 43, 04/08/2024, 66:24 segundo BCW",
+        "note": "Fonte com duas cantatas; acrescentada como referência de concerto, sem promover player até conferir início e identidade do segmento."
+      },
+      {
+        "id": 193,
+        "source": "https://www.challengerecords.com/products/1166022848133/complete-bach-cantatas-vol-19",
+        "candidate": "Ton Koopman, reconstrução",
+        "note": "Gravadora confirma edição; vídeo PyqzO3gT_n8 atribuído a Koopman em índice secundário, origem e autorização não confirmadas; não incorporar."
+      }
+    ],
+    "remaining": [
+      143,
+      179,
+      186,
+      193
+    ]
+  }
+}

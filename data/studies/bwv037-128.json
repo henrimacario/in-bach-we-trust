@@ -1,0 +1,276 @@
+[
+  {
+    "id": 37,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/37.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/werke/bwv-37-wer-da-glaeubet-und-getauft-wird/"
+      }
+    ],
+    "study": {
+      "subtitle": "Quem crer e for batizado",
+      "facts": [
+        [
+          "Primeira execução",
+          "18/05/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Marcos 16:16; Philipp Nicolai; Johann Kolroß"
+        ],
+        [
+          "Ocasião",
+          "Ascensão de Cristo"
+        ]
+      ],
+      "overview_title": "Fé e batismo na promessa da salvação.",
+      "overview": [
+        "A cantata de Ascensão de 1724 coloca a promessa de Cristo no centro, com uma formação menos cerimonial que as BWV 128 e 43.",
+        "A fé é apresentada como dom e vínculo com Cristo; o coral em dueto ocupa uma posição central antes da reflexão sobre as boas obras."
+      ],
+      "highlight": "Compare as linhas imitativas da abertura com o coral ornamentado em dueto e as figuras ascendentes da ária de baixo.",
+      "sections": [
+        [
+          "1. História",
+          "Executada em Leipzig em 18/05/1724, na festa da Ascensão."
+        ],
+        [
+          "2. Bíblia",
+          "Marcos 16:16 é citado na abertura; Efésios 2:8–10 ilumina a distinção entre justificação pela fé e prática das boas obras. O hino de Nicolai utiliza a imagem nupcial da união com Cristo."
+        ],
+        [
+          "3. Forma",
+          "Coro, Ária, Coral em dueto, Recitativo acompanhado, Ária, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "Quatro solistas, SATB, dois oboés d’amore, cordas e contínuo. A parte de violino da segunda peça não foi integralmente preservada; execuções modernas podem reconstruí-la."
+        ],
+        [
+          "5. Escuta",
+          "Compare as linhas imitativas da abertura com o coral ornamentado em dueto e as figuras ascendentes da ária de baixo."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Wer da gläubet und getauft wird",
+          "form": "Coro",
+          "voices": "SATB, dois oboés d’amore, cordas e contínuo",
+          "analysis": "A promessa evangélica é desenvolvida mediante motivos vocais e instrumentais relacionados.",
+          "listen": "Siga a passagem do motivo entre as vozes.",
+          "de": "Wer da gläubet und getauft wird, der wird selig werden.",
+          "pt": "Quem crer e for batizado será salvo.",
+          "en": "Whoever believes and is baptized shall be saved."
+        },
+        {
+          "title": "Der Glaube ist das Pfand der Liebe",
+          "form": "Ária",
+          "voices": "Tenor, violino (parte reconstruída conforme edição) e contínuo",
+          "analysis": "A fé é descrita como penhor do amor de Cristo; a linha solista cria uma textura íntima.",
+          "listen": "Observe o diálogo entre tenor e violino.",
+          "de": "Der Glaube ist das Pfand der Liebe,\nDie Jesus für die Seinen hegt.\nDrum hat er bloß aus Liebestriebe,\nDa er ins Lebensbuch mich schriebe,\nMir dieses Kleinod beigelegt.",
+          "pt": "A fé é o penhor do amor\nque Jesus nutre pelos seus.\nPor isso, movido somente pelo amor,\nao inscrever-me no livro da vida,\nconcedeu-me esta joia preciosa.",
+          "en": "Faith is the pledge of love\nthat Jesus cherishes for his own.\nTherefore, moved solely by love,\nwhen he wrote me in the book of life,\nhe bestowed this precious jewel upon me."
+        },
+        {
+          "title": "Herr Gott Vater, mein starker Held!",
+          "form": "Coral em dueto",
+          "voices": "Soprano, contralto e contínuo",
+          "analysis": "A melodia do hino de Nicolai é ornamentada no diálogo das duas vozes.",
+          "listen": "Distinga os fragmentos da melodia coral entre as ornamentações.",
+          "de": "Herr Gott Vater, mein starker Held!\nDu hast mich ewig vor der Welt\nIn deinem Sohn geliebet.\nDein Sohn hat mich ihm selbst vertraut,\nEr ist mein Schatz, ich bin sein Braut,\nSehr hoch in ihm erfreuet.\nEia!\nEia!\nHimmlisch Leben wird er geben mir dort oben;\nEwig soll mein Herz ihn loben.",
+          "pt": "Senhor Deus Pai, meu poderoso herói!\nDesde antes do mundo, eternamente,\namaste-me em teu Filho.\nTeu Filho uniu-me a si mesmo,\nele é meu tesouro, eu sou sua noiva,\nnele me alegro profundamente.\nAh, que alegria!\nAh, que alegria!\nEle me dará vida celestial lá no alto;\nmeu coração há de louvá-lo eternamente.",
+          "en": "Lord God Father, my mighty hero!\nFrom eternity, before the world,\nyou loved me in your Son.\nYour Son has betrothed me to himself,\nhe is my treasure, I am his bride,\nrejoicing greatly in him.\nRejoice!\nRejoice!\nHe will give me heavenly life above;\nmy heart shall praise him eternally."
+        },
+        {
+          "title": "Ihr Sterblichen, verlanget ihr",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A declamação explica o lugar das obras na vida cristã, distinguindo-as do fundamento da justificação.",
+          "listen": "Observe a ênfase na palavra allein.",
+          "de": "Ihr Sterblichen, verlanget ihr,\nMit mir\nDas Antlitz Gottes anzuschauen?\nSo dürft ihr nicht auf gute Werke bauen;\nDenn ob sich wohl ein Christ\nMuss in den guten Werken üben,\nWeil es der ernste Wille Gottes ist,\nSo macht der Glaube doch allein,\nDass wir vor Gott gerecht und selig sein.",
+          "pt": "Ó mortais, desejais,\ncomigo,\ncontemplar a face de Deus?\nEntão não deveis pôr vossa confiança nas boas obras;\npois, embora o cristão\ndeva exercitar-se nas boas obras,\npor ser esta a expressa vontade de Deus,\né somente a fé que faz\nque sejamos justos e salvos diante de Deus.",
+          "en": "Mortals, do you desire,\nwith me,\nto behold the face of God?\nThen you must not build upon good works;\nfor although a Christian\nmust practise good works,\nbecause it is God's earnest will,\nit is faith alone that makes us\nrighteous and blessed before God."
+        },
+        {
+          "title": "Der Glaube schafft der Seele Flügel",
+          "form": "Ária",
+          "voices": "Baixo, oboé d’amore, cordas e contínuo",
+          "analysis": "A imagem das asas da alma recebe expressão por meio de figuras melódicas móveis.",
+          "listen": "Observe o movimento associado a Flügel e Himmel.",
+          "de": "Der Glaube schafft der Seele Flügel,\nDass sie sich in den Himmel schwingt,\nDie Taufe ist das Gnadensiegel,\nDas uns den Segen Gottes bringt;\nUnd daher heißt ein selger Christ,\nWer gläubet und getaufet ist.",
+          "pt": "A fé dá asas à alma,\npara que se eleve ao céu;\no batismo é o selo da graça\nque nos traz a bênção de Deus;\ne por isso se chama cristão bem-aventurado\naquele que crê e é batizado.",
+          "en": "Faith gives the soul wings,\nso that it soars into heaven;\nbaptism is the seal of grace\nthat brings us God's blessing;\nand therefore a blessed Christian is called\none who believes and is baptized."
+        },
+        {
+          "title": "Den Glauben mir verleihe",
+          "form": "Coral",
+          "voices": "SATB, oboés d’amore, cordas e contínuo",
+          "analysis": "A oração de Kolroß converte a exposição doutrinária em súplica pessoal.",
+          "listen": "Compare a conclusão com a declaração inicial.",
+          "de": "Den Glauben mir verleihe\nAn dein' Sohn Jesum Christ,\nMein Sünd mir auch verzeihe\nAllhier zu dieser Frist.\nDu wirst mir nicht versagen,\nWas du verheißen hast,\nDass er mein Sünd tu tragen\nUnd lös mich von der Last.",
+          "pt": "Concede-me a fé\nem teu Filho Jesus Cristo,\ne perdoa também meu pecado\naqui, durante esta vida.\nNão me negarás\no que prometeste:\nque ele carregue meu pecado\ne me livre desse fardo.",
+          "en": "Grant me faith\nin your Son Jesus Christ,\nand forgive my sin as well\nhere, at this time.\nYou will not deny me\nwhat you have promised:\nthat he bear my sin\nand free me from the burden."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Concerto e contextualização na página oficial; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-37-wer-da-glaeubet-und-getauft-wird/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/37.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/werke/bwv-37-wer-da-glaeubet-und-getauft-wird/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 128,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/128.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/werke/bwv-128-auf-christi-himmelfahrt-allein/"
+      }
+    ],
+    "study": {
+      "subtitle": "Somente na Ascensão de Cristo",
+      "facts": [
+        [
+          "Primeira execução",
+          "10/05/1725"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Christiane Mariane von Ziegler; Josua Wegelin; Matthäus Avenarius"
+        ],
+        [
+          "Ocasião",
+          "Ascensão de Cristo"
+        ]
+      ],
+      "overview_title": "A Ascensão como fundamento da esperança.",
+      "overview": [
+        "A estrofe inicial relaciona a elevação de Cristo à esperança de que seus membros o acompanhem. As trompas dão solenidade ao coro.",
+        "A ária de baixo proclama a exaltação de Jesus e desemboca em uma reflexão sobre os limites do conhecimento humano; o dueto continua a contemplação."
+      ],
+      "highlight": "Compare as trompas do coro inicial com o trompete do terceiro movimento e o caráter meditativo do dueto.",
+      "sections": [
+        [
+          "1. História",
+          "Executada em Leipzig em 10/05/1725, na festa da Ascensão."
+        ],
+        [
+          "2. Bíblia",
+          "Atos 1:9–11 e Marcos 16:19 fundamentam a ocasião; 1 Coríntios 13:12 esclarece a visão face a face e Efésios 1:20–23 a relação entre Cristo e seus membros."
+        ],
+        [
+          "3. Forma",
+          "Fantasia coral, Recitativo, Ária e recitativo, Dueto, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "Contralto, tenor, baixo, SATB, trompete, duas trompas, oboés, oboés d’amore, oboé da caccia, cordas e contínuo."
+        ],
+        [
+          "5. Escuta",
+          "Compare as trompas do coro inicial com o trompete do terceiro movimento e o caráter meditativo do dueto."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Auf Christi Himmelfahrt allein",
+          "form": "Fantasia coral",
+          "voices": "SATB, duas trompas, oboés, oboé da caccia, cordas e contínuo",
+          "analysis": "A melodia coral sustenta a afirmação comunitária sobre a esperança da Ascensão.",
+          "listen": "Identifique a melodia do soprano e a atividade das trompas.",
+          "de": "Auf Christi Himmelfahrt allein\nIch meine Nachfahrt gründe\nUnd allen Zweifel, Angst und Pein\nHiermit stets überwinde;\nDenn weil das Haupt im Himmel ist,\nWird seine Glieder Jesus Christ\nZu rechter Zeit nachholen.",
+          "pt": "Somente na Ascensão de Cristo\nfundamento minha própria subida\ne assim sempre venço\ntoda dúvida, angústia e tormento;\npois, estando a cabeça no céu,\nJesus Cristo chamará para junto de si os seus membros\nno tempo certo.",
+          "en": "On Christ's ascension alone\nI ground my own ascent\nand thereby always overcome\nall doubt, anguish and pain;\nfor since the head is in heaven,\nJesus Christ will bring his members after him\nat the proper time."
+        },
+        {
+          "title": "Ich bin bereit, komm, hole mich!",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "O desejo de contemplar Deus é contraposto às aflições presentes.",
+          "listen": "Escute a passagem da descrição do mundo à promessa bíblica.",
+          "de": "Ich bin bereit, komm, hole mich!\nHier in der Welt\nIst Jammer, Angst und Pein;\nHingegen dort, in Salems Zelt,\nWerd ich verkläret sein.\nDa seh ich Gott von Angesicht zu Angesicht,\nWie mir sein heilig Wort verspricht.",
+          "pt": "Estou pronto, vem buscar-me!\nAqui no mundo\nhá miséria, angústia e tormento;\nmas lá, na tenda de Salém,\nserei glorificado.\nAli verei Deus face a face,\ncomo me promete sua santa palavra.",
+          "en": "I am ready, come and fetch me!\nHere in the world\nare misery, anguish and pain;\nbut there, in Salem's tent,\nI shall be glorified.\nThere I shall see God face to face,\nas his holy word promises me."
+        },
+        {
+          "title": "Auf, auf, mit hellem Schall",
+          "form": "Ária e recitativo",
+          "voices": "Baixo, trompete, cordas e contínuo",
+          "analysis": "A proclamação festiva é interrompida por uma reflexão declamatória sobre a onipotência divina.",
+          "listen": "Reconheça a transição da fanfarra à pergunta Wohin.",
+          "de": "Auf, auf, mit hellem Schall\nVerkündigt überall:\nMein Jesus sitzt zur Rechten!\nWer sucht mich anzufechten?\nIst er von mir genommen,\nIch werd einst dahin kommen,\nWo mein Erlöser lebt.\nMein Augen werden ihn in größter Klarheit schauen.\nO könnt ich im voraus mir eine Hütte bauen!\nWohin? Vergebner Wunsch!\nEr wohnet nicht auf Berg und Tal,\nSein Allmacht zeigt sich überall;\nSo schweig, verwegner Mund,\nUnd suche nicht dieselbe zu ergründen!",
+          "pt": "Vamos, com som vibrante,\nproclamai por toda parte:\nmeu Jesus está sentado à direita!\nQuem procura combater-me?\nAinda que tenha sido tirado de mim,\num dia chegarei\nonde meu Redentor vive.\nMeus olhos o contemplarão na maior claridade.\nOh, se pudesse antecipadamente construir-me uma tenda!\nOnde? Desejo vão!\nEle não habita em monte ou vale;\nsua onipotência manifesta-se em toda parte.\nCala-te, pois, boca temerária,\ne não procures sondá-la!",
+          "en": "Rise, rise, with brilliant sound,\nproclaim everywhere:\nmy Jesus sits at the right hand!\nWho seeks to assail me?\nThough he is taken from me,\none day I shall come\nwhere my Redeemer lives.\nMy eyes shall behold him in greatest clarity.\nOh, could I build myself a dwelling in advance!\nWhere? Vain desire!\nHe dwells neither on mountain nor in valley;\nhis omnipotence is manifest everywhere.\nBe silent, then, presumptuous mouth,\nand do not seek to fathom it!"
+        },
+        {
+          "title": "Sein Allmacht zu ergründen",
+          "form": "Dueto",
+          "voices": "Contralto, tenor, oboé d’amore e contínuo",
+          "analysis": "A textura de câmara transforma a advertência anterior em contemplação compartilhada.",
+          "listen": "Escute o entrelaçamento das vozes com o oboé.",
+          "de": "Sein Allmacht zu ergründen,\nWird sich kein Mensche finden,\nMein Mund verstummt und schweigt.\nIch sehe durch die Sterne,\nDass er sich schon von ferne\nZur Rechten Gottes zeigt.",
+          "pt": "Para sondar sua onipotência\nnão se encontrará ser humano algum;\nminha boca emudece e cala.\nVejo, através das estrelas,\nque ele já se mostra ao longe\nà direita de Deus.",
+          "en": "To fathom his omnipotence\nno human being shall be found;\nmy mouth falls mute and silent.\nI see through the stars\nthat already from afar he appears\nat the right hand of God."
+        },
+        {
+          "title": "Alsdenn so wirst du mich",
+          "form": "Coral",
+          "voices": "SATB, trompas, oboés, oboé da caccia, cordas e contínuo",
+          "analysis": "O coral de Avenarius reúne novamente a comunidade na esperança de contemplar a glória.",
+          "listen": "Observe o retorno das trompas.",
+          "de": "Alsdenn so wirst du mich\nZu deiner Rechten stellen\nUnd mir als deinem Kind\nEin gnädig Urteil fällen,\nMich bringen zu der Lust,\nWo deine Herrlichkeit\nIch werde schauen an\nIn alle Ewigkeit.",
+          "pt": "Então me colocarás\nà tua direita\ne, como a teu filho,\npronunciarás em meu favor um juízo misericordioso,\nconduzindo-me à alegria\nonde tua glória\ncontemplarei\npor toda a eternidade.",
+          "en": "Then you will place me\nat your right hand\nand, as your child,\npronounce a gracious judgment upon me,\nbringing me to the delight\nwhere I shall behold\nyour glory\nfor all eternity."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Concerto e contextualização na página oficial; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-128-auf-christi-himmelfahrt-allein/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/128.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/werke/bwv-128-auf-christi-himmelfahrt-allein/"
+        }
+      ]
+    }
+  }
+]

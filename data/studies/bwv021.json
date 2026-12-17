@@ -1,0 +1,207 @@
+[
+  {
+    "id": 21,
+    "status": "draft",
+    "video": [
+      "JGT0iPpU9is",
+      "Netherlands Bach Society — Shunske Sato"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=JGT0iPpU9is",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/21.html"
+      },
+      {
+        "title": "Netherlands Bach Society — vídeo integral",
+        "url": "https://www.youtube.com/watch?v=JGT0iPpU9is"
+      },
+      {
+        "title": "Which Bach Cantata — referências de execução",
+        "url": "https://whichbachcantata.be/bwv/21/"
+      }
+    ],
+    "study": {
+      "subtitle": "Tive muita aflição · Weimar, 1714",
+      "facts": [
+        [
+          "Primeira execução documentada",
+          "17/06/1714; possíveis antecedentes"
+        ],
+        [
+          "Movimentos",
+          "11 (6 + 5)"
+        ],
+        [
+          "Libreto",
+          "Provavelmente Salomo Franck; Salmos 94, 42 e 116; Georg Neumark; Apocalipse 5:12–13"
+        ],
+        [
+          "Ocasião",
+          "3º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Da aflição da alma ao louvor do Cordeiro.",
+      "overview": [
+        "A primeira parte atravessa o lamento e termina com a exortação do salmista a esperar em Deus. A segunda encena o encontro da alma com Jesus, até a alegria e a doxologia final.",
+        "A obra teve diferentes versões e ocasiões de execução. O contraste entre o oboé da abertura, o diálogo íntimo e o coro festivo final constitui o centro de seu percurso expressivo."
+      ],
+      "highlight": "Compare a sonoridade da sinfonia e a aflição do primeiro coro com a consolação do dueto e o triunfo do coro final.",
+      "sections": [
+        [
+          "História",
+          "Uma execução em Weimar em 17 de junho de 1714 é documentada; houve retomadas e revisões, incluindo em Leipzig em 1723. A gênese exata anterior permanece discutida."
+        ],
+        [
+          "Bíblia",
+          "Salmo 94:19; Salmo 42:11 em muitas Bíblias portuguesas; Salmo 116:7; Apocalipse 5:12–13. O diálogo da alma com Cristo desenvolve poeticamente o tema da confiança."
+        ],
+        [
+          "Forma",
+          "Parte I: sinfonia, coro, ária, recitativo, ária e coro. Parte II: recitativo em diálogo, dueto, coro com coral integrado, ária e coro. Traduções editoriais próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, tenor, baixo, SATB, oboé, cordas, fagote, órgão, contínuo; três trompetes e tímpanos no final e quatro trombones no nono movimento conforme versão."
+        ],
+        [
+          "Escuta",
+          "Siga o percurso do lamento individual à consolação coletiva. O coral de Neumark no nono movimento introduz a voz da comunidade no meio do contraponto."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental — parte I",
+          "voices": "Oboé, cordas, fagote, órgão e contínuo",
+          "analysis": "A relação entre oboé e violino cria um prelúdio de caráter lamentoso.",
+          "listen": "Observe as frases e suspensões dos solistas.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Ich hatte viel Bekümmernis",
+          "form": "Coro",
+          "voices": "SATB, oboé, cordas, fagote, órgão e contínuo",
+          "analysis": "A primeira metade do versículo recebe tratamento doloroso; a segunda introduz o consolo por meio do contraste musical.",
+          "listen": "Escute a mudança na palavra aber.",
+          "de": "Ich hatte viel Bekümmernis in meinem Herzen; aber deine Tröstungen erquicken meine Seele.",
+          "pt": "Tive muita aflição em meu coração; mas teus consolos revigoram minha alma.",
+          "en": "I had much distress in my heart; but your consolations refresh my soul."
+        },
+        {
+          "title": "Seufzer, Tränen, Kummer, Not",
+          "form": "Ária",
+          "voices": "Soprano, oboé, órgão e contínuo",
+          "analysis": "A textura íntima traduz os suspiros e a angústia do texto.",
+          "listen": "Escute as pausas e a linha do oboé.",
+          "de": "Seufzer, Tränen, Kummer, Not,\nÄngstlichs Sehnen, Furcht und Tod\nNagen mein beklemmtes Herz,\nIch empfinde Jammer, Schmerz.",
+          "pt": "Suspiros, lágrimas, tristeza, aflição,\nanseio angustiado, temor e morte\nroem meu coração oprimido;\nsinto miséria e dor.",
+          "en": "Sighs, tears, grief, distress,\nanxious longing, fear and death\ngnaw at my oppressed heart;\nI feel misery and pain."
+        },
+        {
+          "title": "Wie hast du dich, mein Gott",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, cordas, fagote, órgão e contínuo",
+          "analysis": "A declamação dramática traduz a experiência da ausência divina, com perguntas e exclamações.",
+          "listen": "Observe as mudanças de expressão das cordas.",
+          "de": "Wie hast du dich, mein Gott,\nIn meiner Not,\nIn meiner Furcht und Zagen\nDenn ganz von mir gewandt?\nAch! kennst du nicht dein Kind?\nAch! hörst du nicht das Klagen\nVon denen, die dir sind\nMit Bund und Treu verwandt?\nDa warest meine Lust\nUnd bist mir grausam worden;\nIch suche dich an allen Orten,\nIch ruf und schrei dir nach,\nAllein mein Weh und Ach!\nScheint itzt, als sei es dir ganz unbewusst.",
+          "pt": "Como, meu Deus,\nem minha aflição,\nem meu temor e desalento,\nte afastaste inteiramente de mim?\nAh, não conheces teu filho?\nAh, não ouves o lamento\ndaqueles que estão unidos a ti\npor aliança e fidelidade?\nEras minha alegria\ne te tornaste cruel para comigo;\nprocuro-te em todos os lugares,\nchamo e clamo por ti,\nmas minha dor e meus lamentos\nparecem agora totalmente desconhecidos de ti.",
+          "en": "How, my God,\nin my distress,\nin my fear and trembling,\nhave you turned entirely away from me?\nAh, do you not know your child?\nAh, do you not hear the lament\nof those who are bound to you\nby covenant and faithfulness?\nYou were my delight\nand have become cruel to me;\nI seek you everywhere,\nI call and cry after you,\nyet my pain and lamentation\nnow seem wholly unknown to you."
+        },
+        {
+          "title": "Bäche von gesalznen Zähren",
+          "form": "Ária",
+          "voices": "Tenor, cordas, fagote, órgão e contínuo",
+          "analysis": "O movimento das cordas acompanha a imagem da tempestade e do naufrágio.",
+          "listen": "Escute a figuração contínua e o agravamento das imagens.",
+          "de": "Bäche von gesalznen Zähren,\nFluten rauschen stets einher.\nSturm und Wellen mich versehren,\nUnd dies trübsalsvolle Meer\nWill mir Geist und Leben schwächen,\nMast und Anker wollen brechen,\nHier versink ich in den Grund,\nDort seh ich der Hölle Schlund.",
+          "pt": "Riachos de lágrimas salgadas,\ncorrentes avançam ruidosamente sem cessar.\nTempestade e ondas me ferem,\ne este mar cheio de tribulações\nquer enfraquecer meu espírito e minha vida;\nmastro e âncora ameaçam romper-se,\naqui afundo no abismo,\nali vejo a garganta do inferno.",
+          "en": "Streams of salty tears,\ntorrents rush ceaselessly onward.\nStorm and waves injure me,\nand this sea full of tribulation\nwould weaken my spirit and life;\nmast and anchor threaten to break,\nhere I sink to the depths,\nthere I see the jaws of hell."
+        },
+        {
+          "title": "Was betrübst du dich, meine Seele",
+          "form": "Coro",
+          "voices": "SATB, oboé, cordas, fagote, órgão e contínuo",
+          "analysis": "A pergunta dirigida à alma transforma-se em exortação coletiva à esperança.",
+          "listen": "Observe a mudança de caráter em Harre auf Gott.",
+          "de": "Was betrübst du dich, meine Seele, und bist so unruhig in mir? Harre auf Gott; denn ich werde ihm noch danken, dass er meines Angesichtes Hilfe und mein Gott ist.",
+          "pt": "Por que te entristeces, minha alma, e estás tão inquieta dentro de mim? Espera em Deus, pois ainda lhe agradecerei, porque ele é o socorro de minha face e meu Deus.",
+          "en": "Why are you sorrowful, my soul, and so restless within me? Wait upon God; for I shall yet thank him, for he is the help of my countenance and my God."
+        },
+        {
+          "title": "Ach Jesu, meine Ruh",
+          "form": "Recitativo em diálogo — parte II",
+          "voices": "Soprano (alma), baixo (Jesus), cordas, fagote, órgão e contínuo",
+          "analysis": "O diálogo substitui o monólogo da primeira parte; as respostas de Cristo reformulam a experiência de abandono.",
+          "listen": "Distinga os registros e as mudanças de interlocutor.",
+          "de": "[Sopran] Ach Jesu, meine Ruh,\nMein Licht, wo bleibest du?\n[Bass] O Seele sieh! Ich bin bei dir.\n[Sopran] Bei mir?\nHier ist ja lauter Nacht.\n[Bass] Ich bin dein treuer Freund,\nDer auch im Dunkeln wacht,\nWo lauter Schalken seind.\n[Sopran] Brich doch mit deinem Glanz und Licht des Trostes ein.\n[Bass] Die Stunde kömmet schon,\nDa deines Kampfes Kron'\nDir wird ein süßes Labsal sein.",
+          "pt": "[Soprano] Ah Jesus, meu repouso,\nminha luz, onde estás?\n[Baixo] Ó alma, vê! Estou junto de ti.\n[Soprano] Junto de mim?\nAqui é somente noite.\n[Baixo] Sou teu amigo fiel,\nque vela também na escuridão,\nonde há somente perversos.\n[Soprano] Irrompe com teu esplendor e tua luz de consolo.\n[Baixo] Já chega a hora\nem que a coroa de teu combate\nte será um doce refrigério.",
+          "en": "[Soprano] Ah Jesus, my rest,\nmy light, where do you remain?\n[Bass] O soul, behold! I am with you.\n[Soprano] With me?\nHere is nothing but night.\n[Bass] I am your faithful friend,\nwho watches even in darkness,\nwhere there are none but evildoers.\n[Soprano] Break in with your splendour and light of comfort.\n[Bass] The hour is already coming\nwhen the crown of your struggle\nwill be sweet refreshment for you."
+        },
+        {
+          "title": "Komm, mein Jesu, und erquicke",
+          "form": "Dueto",
+          "voices": "Soprano (alma), baixo (Jesus), órgão e contínuo",
+          "analysis": "As frases paralelas e contraditórias tornam a resposta de Jesus parte do próprio discurso da alma.",
+          "listen": "Leia separadamente as duas linhas textuais; acompanhe as respostas simultâneas.",
+          "de": "[Sopran] Komm, mein Jesu, und erquicke,\n[Bass] Ja, ich komme und erquicke\n[Sopran] Und erfreu mit deinem Blicke.\n[Bass] Dich mit meinem Gnadenblicke,\n[Sopran] Diese Seele,\n[Bass] Deine Seele,\n[Sopran] Die soll sterben,\n[Bass] Die soll leben,\n[Sopran] Und nicht leben\n[Bass] Und nicht sterben\n[Sopran] Und in ihrer Unglückshöhle\n[Bass] Hier aus dieser wunden Höhle\n[Sopran] Ganz verderben?\n[Bass] Sollst du erben\n[Sopran] Ich muss stets in Kummer schweben,\n[Bass] Heil! durch diesen Saft der Reben,\n[Sopran] Ja, ach ja, ich bin verloren!\n[Bass] Nein, ach nein, du bist erkoren!\n[Sopran] Nein, ach nein, du hassest mich!\n[Bass] Ja, ach ja, ich liebe dich!\n[Sopran] Ach, Jesu, durchsüße mir Seele und Herze,\n[Bass] Entweichet, ihr Sorgen, verschwinde, du Schmerze!\n[Sopran] Komm, mein Jesus, und erquicke\n[Bass] Ja, ich komme und erquicke\n[Sopran] Mit deinem Gnadenblicke!\n[Bass] Dich mit meinem Gnadenblicke",
+          "pt": "[Soprano] Vem, meu Jesus, e revigora,\n[Baixo] Sim, venho e revigoro\n[Soprano] e alegra com teu olhar\n[Baixo] a ti, com meu olhar de graça,\n[Soprano] esta alma,\n[Baixo] tua alma,\n[Soprano] que há de morrer,\n[Baixo] que há de viver,\n[Soprano] e não viver,\n[Baixo] e não morrer;\n[Soprano] e em sua caverna de desgraça\n[Baixo] aqui, saindo desta caverna ferida,\n[Soprano] perecer inteiramente?\n[Baixo] hás de herdar\n[Soprano] devo viver sempre mergulhada na tristeza,\n[Baixo] a salvação! Por esta seiva da videira.\n[Soprano] Sim, ah, sim, estou perdida!\n[Baixo] Não, ah, não, és escolhida!\n[Soprano] Não, ah, não, tu me odeias!\n[Baixo] Sim, ah, sim, eu te amo!\n[Soprano] Ah, Jesus, adoça minha alma e coração,\n[Baixo] retirai-vos, preocupações, desaparece, dor!\n[Soprano] Vem, meu Jesus, e revigora\n[Baixo] Sim, venho e revigoro\n[Soprano] com teu olhar de graça!\n[Baixo] a ti, com meu olhar de graça.",
+          "en": "[Soprano] Come, my Jesus, and refresh,\n[Bass] Yes, I come and refresh\n[Soprano] and gladden with your gaze\n[Bass] you with my gracious gaze,\n[Soprano] this soul,\n[Bass] your soul,\n[Soprano] which shall die,\n[Bass] which shall live,\n[Soprano] and not live,\n[Bass] and not die;\n[Soprano] and in its cave of misfortune\n[Bass] here from this wounded cave\n[Soprano] perish entirely?\n[Bass] you shall inherit\n[Soprano] I must always linger in grief,\n[Bass] salvation! Through this sap of the vine.\n[Soprano] Yes, ah yes, I am lost!\n[Bass] No, ah no, you are chosen!\n[Soprano] No, ah no, you hate me!\n[Bass] Yes, ah yes, I love you!\n[Soprano] Ah Jesus, sweeten my soul and heart,\n[Bass] Depart, cares, vanish, pain!\n[Soprano] Come, my Jesus, and refresh\n[Bass] Yes, I come and refresh\n[Soprano] with your gracious gaze!\n[Bass] you with my gracious gaze."
+        },
+        {
+          "title": "Sei nun wieder zufrieden, meine Seele",
+          "form": "Coro com coral",
+          "voices": "SATB, oboé, cordas, quatro trombones, fagote, órgão e contínuo (conforme versão)",
+          "analysis": "O versículo do salmo é entrelaçado com estrofes de Neumark, unindo consolo bíblico e hino comunitário.",
+          "listen": "Reconheça a melodia coral no tenor e depois no soprano.",
+          "de": "Sei nun wieder zufrieden, meine Seele, denn der Herr tut dir Guts.\n[Tenor] Was helfen uns die schweren Sorgen,\nWas hilft uns unser Weh und Ach?\nWas hilft es, dass wir alle Morgen\nBeseufzen unser Ungemach?\nWir machen unser Kreuz und Leid\nNur größer durch die Traurigkeit.\n[Sopran] Denk nicht in deiner Drangsalshitze,\nDass du von Gott verlassen seist,\nUnd dass Gott der im Schoße sitze,\nDer sich mit stetem Glücke speist.\nDie folgend Zeit verändert viel\nUnd setzet jeglichem sein Ziel.",
+          "pt": "Volta agora ao repouso, minha alma, pois o Senhor te faz bem.\n[Tenor] De que nos servem as pesadas preocupações,\nde que nos serve nossa dor e lamento?\nDe que serve que todas as manhãs\nlamentemos nossa adversidade?\nTornamos nossa cruz e sofrimento\napenas maiores pela tristeza.\n[Soprano] Não penses, no ardor de tua tribulação,\nque foste abandonado por Deus,\ne que está no regaço de Deus\nquem se alimenta de constante felicidade.\nO tempo que vem muda muitas coisas\ne determina a cada um seu fim.",
+          "en": "Return now to rest, my soul, for the Lord does you good.\n[Tenor] What use are our heavy cares,\nwhat use our pain and lament?\nWhat use is it that every morning\nwe lament our adversity?\nWe make our cross and suffering\nonly greater through sorrow.\n[Soprano] Do not think in the heat of your tribulation\nthat you have been abandoned by God,\nand that he sits in God's lap\nwho feeds upon constant happiness.\nThe coming time changes much\nand appoints each one their end."
+        },
+        {
+          "title": "Erfreue dich, Seele, erfreue dich, Herze",
+          "form": "Ária",
+          "voices": "Tenor, órgão e contínuo",
+          "analysis": "A textura reduzida sustenta o júbilo; a transformação do pranto em vinho expressa a mudança de afeto.",
+          "listen": "Compare a pulsação com a ária de tenor da primeira parte.",
+          "de": "Erfreue dich, Seele, erfreue dich, Herze,\nEntweiche nun, Kummer, verschwinde, du Schmerze!\nVerwandle dich, Weinen, in lauteren Wein,\nEs wird nun mein Ächzen ein Jauchzen mir sein!\nEs brennet und sammet die reineste Kerze\nDer Liebe, des Trostes in Seele und Brust,\nWeil Jesus mich tröstet mit himmlischer Lust.",
+          "pt": "Alegra-te, alma, alegra-te, coração,\nretira-te agora, tristeza, desaparece, dor!\nTransforma-te, pranto, em vinho puro,\nagora meu gemido se tornará júbilo!\nArde e brilha a mais pura vela\ndo amor e do consolo na alma e no peito,\npois Jesus me consola com alegria celestial.",
+          "en": "Rejoice, soul, rejoice, heart,\ndepart now, grief, vanish, pain!\nTransform yourself, weeping, into pure wine,\nnow my groaning shall become rejoicing!\nThe purest candle burns and glows\nof love and consolation in soul and breast,\nfor Jesus comforts me with heavenly delight."
+        },
+        {
+          "title": "Das Lamm, das erwürget ist",
+          "form": "Coro",
+          "voices": "SATB, três trompetes, tímpanos, oboé, cordas, fagote, órgão e contínuo",
+          "analysis": "A aclamação de Apocalipse conclui a obra com expansão instrumental e contrapontística.",
+          "listen": "Ouça a entrada dos metais e a fuga de louvor.",
+          "de": "Das Lamm, das erwürget ist, ist würdig zu nehmen Kraft und Reichtum und Weisheit und Stärke und Ehre und Preis und Lob.\nLob und Ehre und Preis und Gewalt sei unserm Gott von Ewigkeit zu Ewigkeit. Amen, Alleluja!",
+          "pt": "O Cordeiro que foi morto é digno de receber poder, riqueza, sabedoria, força, honra, exaltação e louvor.\nLouvor, honra, exaltação e domínio sejam a nosso Deus de eternidade a eternidade. Amém, aleluia!",
+          "en": "The Lamb that was slain is worthy to receive power and riches and wisdom and strength and honour and praise and blessing.\nPraise and honour and glory and dominion be to our God from eternity to eternity. Amen, hallelujah!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Shunske Sato",
+          "description": "Execução integral oficial identificada; reprodução incorporada e correspondência com a versão textual ainda não testadas.",
+          "url": "https://www.youtube.com/watch?v=JGT0iPpU9is"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/21.html"
+        },
+        {
+          "title": "Netherlands Bach Society — vídeo integral",
+          "url": "https://www.youtube.com/watch?v=JGT0iPpU9is"
+        },
+        {
+          "title": "Which Bach Cantata — referências de execução",
+          "url": "https://whichbachcantata.be/bwv/21/"
+        }
+      ]
+    }
+  }
+]

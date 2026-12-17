@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-09",
+  "baseline": "66334d28d56dbf36bae6e358088672aef7b17f92",
+  "scope": "Revisão linguística interna das quatro cantatas do percurso de Advento (26 movimentos). Comparação com o alemão existente; sem revisão externa ou nova análise de partitura.",
+  "works": [
+    {
+      "id": 36,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Preservação da mudança retórica expressa por darf e da ênfase em selbst."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Padronização da estrofe de Lutero nas três cantatas, sem modificar o alemão."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Treugeliebtes: substantivação afetiva, com manutenção da imagem nupcial."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Leitura comparativa: texto existente conservado."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "rein descreve pureza, não implica necessariamente uma ação de purificação."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Leitura comparativa: texto existente conservado."
+        },
+        {
+          "number": 7,
+          "changed_fields": [],
+          "decision": "Leitura comparativa: texto existente conservado."
+        },
+        {
+          "number": 8,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "eingen Sohn como Filho único; doxologia padronizada com BWV 62/6."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt",
+            "en",
+            "analysis",
+            "listen"
+          ],
+          "decision": "Unificação do hino e escuta comparativa das cantatas do mesmo domingo."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Dar destaque ao parentesco decorrente da encarnação."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa: texto existente conservado."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Fluência da citação de Apocalipse 3:20, sem transcrever uma tradução bíblica moderna."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Vocativo natural e valor devocional de selig."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Leitura comparativa: texto existente conservado."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt",
+            "en",
+            "analysis",
+            "listen"
+          ],
+          "decision": "Padronização do texto comum e orientação de escuta por camadas."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Leitura comparativa: texto existente conservado."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Ajuste da sintaxe em uns Gefallne."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Vermögen como capacidade/força, mantendo o contraste retórico entre vigor e fraqueza."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Leitura comparativa: texto existente conservado."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Padronização da doxologia comum à BWV 36/8."
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Clareza da imagem de aplainar o caminho."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Leitura comparativa: texto existente conservado."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "Reordenação da oração subordinada; distinção entre exame da consciência e julgamento."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação da construção passiva der Taufbund ist gebrochen."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluidez da imagem das vestes."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Aproximação da tradução da estrofe comum à BWV 22/5, preservando as variantes."
+        }
+      ]
+    }
+  ]
+}

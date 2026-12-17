@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-14",
+  "baseline": "7d36aa0bd5cfaa41839af214dd0488c086be328a",
+  "audit": {
+    "run": 49357660678,
+    "job": 151895818320
+  },
+  "scope": "Conferência dos 25 movimentos classificados como instrumentais pela comparação histórica com Bischof, contra título, forma, instrumentação descrita e marcadores de ausência de texto em alemão/italiano, português e inglês nas fichas do repositório. Não equivale à conferência de cada instrumento na partitura nem certificação da reconstrução ou das gravações.",
+  "count": 25,
+  "cases": [
+    {
+      "id": 4,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 12,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 18,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 21,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 29,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 31,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 35,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 35,
+      "movement": 5,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 42,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 49,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 52,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 75,
+      "movement": 8,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 76,
+      "movement": 8,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 106,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 146,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 150,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 152,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 156,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 169,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 174,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 182,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 188,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 196,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 209,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    },
+    {
+      "id": 212,
+      "movement": 1,
+      "status": "instrumental_no_sung_text_confirmed_in_editorial_record"
+    }
+  ],
+  "notes": {
+    "188/1": "Ficha explicita órgão reconstruído e transmissão fragmentária; não promover reconstrução a original preservado.",
+    "209/1": "Marcador original em italiano, coerente com a língua do libreto; atenção ao cabeçalho genérico alemão da interface na revisão visual.",
+    "75/8": "Abertura da segunda parte com melodia coral instrumental; não inserir estrofe vocal.",
+    "76/8": "Abertura da segunda parte, trio; manter como instrumental."
+  },
+  "remaining": "Revisões provisórias de variantes e rubricas, verificação de partituras e traduções por especialista, homologação da interface mais recente, reprodução remota não certificada. Fase de revisão visual deve ser discutida com Henrique antes de editar layout.",
+  "publication": "Nenhuma mudança de visibilidade, merge ou deploy autorizado."
+}

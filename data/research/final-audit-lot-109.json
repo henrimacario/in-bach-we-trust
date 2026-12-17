@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-14",
+  "scope": "Lote 109 — fontes oficiais de referência para as três lacunas de reprodução integral; sem publicação",
+  "previous": "data/research/final-audit-lot-108.json",
+  "recordings": [
+    {
+      "id": 143,
+      "performer": "Monteverdi Choir · English Baroque Soloists · John Eliot Gardiner",
+      "catalogue": "SDG150",
+      "official": "https://shop.monteverdi.co.uk/product/bach-cantatas-vol-17/",
+      "external_listening": "https://classical.music.apple.com/us/album/388644782",
+      "type": "commercial_album",
+      "note": "Registro integral de referência, acesso completo pode exigir assinatura ou compra. Não equivale a player gratuito."
+    },
+    {
+      "id": 179,
+      "performer": "Bach Collegium Japan · Masaaki Suzuki",
+      "catalogue": "BIS951",
+      "official": "https://www.eclassical.com/eclassical/conductors/suzuki-masaaki/js-bach-cantatas-vol10-bwv-179-105-186",
+      "external_listening": "https://music.apple.com/us/album/bach-cantatas-vol-10-bwv-105-179-186/1724248336",
+      "type": "commercial_album",
+      "institutional_pending": "https://bachipedia.org/en/werke/bwv-179-siehe-zu-dass-deine-gottesfurcht-nicht-heuchelei-sei/",
+      "note": "Página institucional informa que os vídeos serão publicados posteriormente; não atribuir player antes da disponibilização."
+    },
+    {
+      "id": 186,
+      "performer": "Bach Collegium Japan · Masaaki Suzuki",
+      "catalogue": "BIS951",
+      "official": "https://www.eclassical.com/eclassical/conductors/suzuki-masaaki/js-bach-cantatas-vol10-bwv-179-105-186",
+      "external_listening": "https://classical.music.apple.com/gb/recording/johann-sebastian-bach-1685-pp853-1724248336",
+      "type": "commercial_album",
+      "note": "Preservar o concerto institucional do lote 108 como candidato gratuito; início da cantata ainda não conferido."
+    }
+  ],
+  "free_candidates": [
+    {
+      "id": 143,
+      "performer": "Lutherania Choir & Orchestra · Salamon Kamp",
+      "date": "2026-01-04",
+      "evidence": "https://bach-cantatas.com/BWV143.htm",
+      "note": "Discografia lista concerto completo; endereço original e autorização de incorporação não confirmados."
+    },
+    {
+      "id": 179,
+      "performer": "Residentie Bachkoor · Residentie Bachorkest · Rodrigo Lluch",
+      "date": "2025-08-31",
+      "evidence": "https://bach-cantatas.com/BWV179.htm",
+      "institution": "https://www.kloosterkerk.nl/kerkmuziek",
+      "note": "Discografia lista gravação de 15:20; link original do vídeo ainda não confirmado."
+    }
+  ],
+  "validation": {
+    "metadata_sources": "verified",
+    "browser_playback": "not_tested",
+    "embedding": "not_tested",
+    "missing_integral": [
+      143,
+      179,
+      186
+    ],
+    "publication": false
+  },
+  "notes": [
+    "Não alterar a contagem de players com base em links comerciais.",
+    "Não fazer download, republicação ou incorporação não autorizada de gravações.",
+    "Próximo passo: localizar links originais dos candidatos gratuitos e confirmar reprodução integral e permissões de embed."
+  ]
+}

@@ -1,0 +1,174 @@
+[
+  {
+    "id": 153,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/153.html"
+      },
+      {
+        "title": "Bachipedia — concerto e análise",
+        "url": "https://bachipedia.org/en/werke/bwv-153-schau-lieber-gott-wie-meine-feind-2/"
+      }
+    ],
+    "study": {
+      "subtitle": "Vê, querido Deus, como são meus inimigos",
+      "facts": [
+        [
+          "Primeira execução",
+          "02/01/1724, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "9"
+        ],
+        [
+          "Libreto",
+          "Anônimo; David Denicke, Paul Gerhardt e Martin Moller; Isaías 41:10"
+        ],
+        [
+          "Ocasião",
+          "Domingo após o Ano-Novo"
+        ]
+      ],
+      "overview_title": "A confiança em Deus em meio à tribulação",
+      "overview": [
+        "A cantata relaciona a fuga de Jesus para o Egito à experiência cristã de sofrimento e esperança. Três corais intercalam as intervenções dos solistas.",
+        "A formação restrita a cordas e contínuo e a abertura coral concisa distinguem a obra de muitas cantatas festivas do período natalino."
+      ],
+      "highlight": "Compare a ária tempestuosa do tenor com a ária de contralto, que antecipa a alegria celestial.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 2 de janeiro de 1724, primeiro ciclo anual."
+        ],
+        [
+          "Bíblia",
+          "Mateus 2:13–23; Isaías 41:10; Romanos 8:17. A referência a Isaías 14:10 em Bischof parece erro de indicação, pois o texto corresponde a 41:10."
+        ],
+        [
+          "Forma",
+          "Três corais (1, 5 e 9), recitativos, arioso de baixo e duas árias."
+        ],
+        [
+          "Instrumentação",
+          "Contralto, tenor e baixo solistas, coro SATB, dois violinos, viola e contínuo."
+        ],
+        [
+          "Escuta",
+          "Observe as três molduras corais e os contrastes entre a tempestade e a alegria."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Schau, lieber Gott, wie meine Feind",
+          "form": "Coral",
+          "voices": "SATB, cordas e contínuo",
+          "analysis": "A abertura coral em quatro vozes apresenta a aflição em forma de oração comunitária, sem a extensa introdução instrumental habitual de muitas cantatas.",
+          "listen": "Observe a harmonização da melodia e os pontos de repouso das frases.",
+          "de": "Schau, lieber Gott, wie meine Feind,\nDamit ich stets muss kämpfen,\nSo listig und so mächtig seind,\nDass sie mich leichtlich dämpfen!\nHerr, wo mich deine Gnad nicht hält,\nSo kann der Teufel, Fleisch und Welt\nMich leicht in Unglück stürzen.",
+          "pt": "Vê, querido Deus, como meus inimigos,\ncontra os quais sempre devo lutar,\nsão tão astutos e poderosos\nque facilmente podem subjugar-me!\nSenhor, se tua graça não me sustenta,\no diabo, a carne e o mundo\nfacilmente podem lançar-me na desgraça.",
+          "en": "See, dear God, how my enemies,\nagainst whom I must constantly struggle,\nare so cunning and powerful\nthat they can easily subdue me!\nLord, if your grace does not sustain me,\nthe devil, flesh and world\ncan easily cast me into misfortune."
+        },
+        {
+          "title": "Mein liebster Gott",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A voz individual desenvolve a oração inicial por meio de imagens bíblicas de perigo, intensificando a súplica.",
+          "listen": "Acompanhe a progressão da invocação para a descrição do perigo.",
+          "de": "Mein liebster Gott, ach lass dichs doch erbarmen,\nAch hilf doch, hilf mir Armen!\nIch wohne hier bei lauter Löwen und bei Drachen,\nUnd diese wollen mir durch Wut und Grimmigkeit\nIn kurzer Zeit\nDen Garaus völlig machen.",
+          "pt": "Meu Deus amado, ah, compadece-te,\nsocorre-me, pobre de mim!\nHabito aqui entre leões e dragões,\ne estes, com fúria e ira,\nem pouco tempo\nquerem acabar inteiramente comigo.",
+          "en": "My beloved God, ah, have mercy,\nhelp me, help this poor soul!\nI dwell here among lions and dragons,\nand these, through rage and fury,\nmean in a short time\nto make an utter end of me."
+        },
+        {
+          "title": "Fürchte dich nicht, ich bin mit dir",
+          "form": "Arioso",
+          "voices": "Baixo e contínuo",
+          "analysis": "A palavra divina de Isaías responde diretamente à súplica anterior. O baixo representa a promessa de proteção, em contraste com a inquietação da voz precedente.",
+          "listen": "Escute a clareza da declamação e a estabilidade da promessa.",
+          "de": "Fürchte dich nicht, ich bin mit dir. Weiche nicht, ich bin dein Gott; ich stärke dich, ich helfe dir auch durch die rechte Hand meiner Gerechtigkeit.",
+          "pt": "Não temas, estou contigo. Não recues, sou teu Deus; eu te fortaleço e te ajudo pela destra da minha justiça.",
+          "en": "Fear not, I am with you. Do not give way, I am your God; I strengthen you and help you through the right hand of my righteousness."
+        },
+        {
+          "title": "Du sprichst zwar, lieber Gott",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "O consolo não elimina de imediato a experiência da aflição. A descrição dos adversários conduz a uma oração urgente.",
+          "listen": "Perceba como as imagens sucessivas intensificam a declamação até o pedido final.",
+          "de": "Du sprichst zwar, lieber Gott, zu meiner Seelen Ruh\nMir einen Trost in meinen Leiden zu.\nAch, aber meine Plage\nVergrößert sich von Tag zu Tage,\nDenn meiner Feinde sind so viel,\nMein Leben ist ihr Ziel,\nIhr Bogen wird auf mich gespannt,\nSie richten ihre Pfeile zum Verderben,\nIch soll von ihren Händen sterben;\nGott! meine Not ist dir bekannt,\nDie ganze Welt wird mir zur Marterhöhle;\nHilf, Helfer, hilf! errette meine Seele!",
+          "pt": "É verdade, querido Deus, para repouso de minha alma,\nque me diriges palavras de consolo em meus sofrimentos.\nAh, mas minha aflição\naumenta de dia para dia,\npois são tantos meus inimigos,\ne minha vida é seu alvo;\nseu arco se arma contra mim,\napontam suas flechas para a destruição,\ndevo morrer por suas mãos;\nDeus, conheces minha necessidade,\no mundo inteiro torna-se para mim uma caverna de tormento;\najuda, ó Auxiliador, ajuda! Salva minha alma!",
+          "en": "Indeed, dear God, for my soul's repose\nyou speak consolation to me in my suffering.\nAh, but my affliction\nincreases from day to day,\nfor my enemies are so many,\nmy life is their target;\ntheir bow is drawn against me,\nthey aim their arrows for destruction,\nI am to die at their hands;\nGod, my distress is known to you,\nthe whole world becomes a cavern of torment to me;\nhelp, O Helper, help! Rescue my soul!"
+        },
+        {
+          "title": "Und ob gleich alle Teufel",
+          "form": "Coral",
+          "voices": "SATB, cordas e contínuo",
+          "analysis": "O segundo coral contrapõe a oposição dos inimigos à constância da vontade divina, retomando a dimensão comunitária da obra.",
+          "listen": "Compare a firmeza deste coral com a inquietação do recitativo anterior.",
+          "de": "Und ob gleich alle Teufel\nDir wollten widerstehn,\nSo wird doch ohne Zweifel\nGott nicht zurücke gehn;\nWas er ihm fürgenommen\nUnd was er haben will,\nDas muss doch endlich kommen\nZu seinem Zweck und Ziel.",
+          "pt": "Ainda que todos os demônios\nquisessem resistir-te,\nsem dúvida\nDeus não recuará;\no que ele determinou\ne aquilo que deseja\nhá de finalmente alcançar\nseu propósito e fim.",
+          "en": "Though all the devils\nshould wish to oppose you,\nwithout doubt\nGod will not retreat;\nwhat he has resolved\nand what he desires\nmust finally reach\nits purpose and goal."
+        },
+        {
+          "title": "Stürmt nur, stürmt, ihr Trübsalswetter",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A escrita agitada das cordas dramatiza as metáforas da tempestade, mas a voz afirma a confiança na promessa divina.",
+          "listen": "Escute a oposição entre a turbulência instrumental e as palavras finais de segurança.",
+          "de": "Stürmt nur, stürmt, ihr Trübsalswetter,\nWallt, ihr Fluten, auf mich los!\nSchlagt, ihr Unglücksflammen,\nÜber mich zusammen,\nStört, ihr Feinde, meine Ruh,\nSpricht mir doch Gott tröstlich zu:\nIch bin dein Hort und Erretter.",
+          "pt": "Tempestuai, tempestuai, tormentas da aflição,\nprecipitai-vos sobre mim, inundações!\nDesabai, chamas da desgraça,\nsobre mim;\nperturbai, inimigos, meu repouso,\npois Deus me fala consoladoramente:\nEu sou teu refúgio e libertador.",
+          "en": "Storm on, storm on, tempests of tribulation,\nsurge against me, you floods!\nCrash together over me,\nyou flames of misfortune;\ndisturb my peace, you enemies,\nfor God speaks comfortingly to me:\nI am your refuge and deliverer."
+        },
+        {
+          "title": "Getrost! mein Herz",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O relato da fuga para o Egito liga a experiência do fiel ao sofrimento de Jesus. A conclusão remete à esperança dos que padecem com Cristo.",
+          "listen": "Observe a passagem da exortação pessoal à narrativa evangélica e à promessa final.",
+          "de": "Getrost! mein Herz,\nErdulde deinen Schmerz,\nLass dich dein Kreuz nicht unterdrücken!\nGott wird dich schon\nZu rechter Zeit erquicken;\nMuss doch sein lieber Sohn,\nDein Jesus, in noch zarten Jahren\nViel größre Not erfahren,\nDa ihm der Wüterich Herodes\nDie äußerste Gefahr des Todes\nMit mörderischen Fäusten droht!\nKaum kömmt er auf die Erden,\nSo muss er schon ein Flüchtling werden!\nWohlan, mit Jesu tröste dich\nUnd glaube festiglich:\nDenjenigen, die hier mit Christo leiden,\nWill er das Himmelreich bescheiden.",
+          "pt": "Coragem, meu coração,\nsuporta tua dor,\nnão deixes que tua cruz te oprima!\nDeus certamente te fortalecerá\nno tempo devido;\npois seu amado Filho,\nteu Jesus, ainda em tenra idade,\nexperimentou aflição muito maior,\nquando o tirano Herodes\nameaçou-o com o extremo perigo da morte\ncom punhos assassinos!\nMal chega à terra,\njá deve tornar-se refugiado!\nPois bem, consola-te em Jesus\ne crê firmemente:\naos que aqui sofrem com Cristo\nele destinará o reino dos céus.",
+          "en": "Take courage, my heart,\nendure your sorrow,\ndo not let your cross oppress you!\nGod will surely refresh you\nat the proper time;\nfor his beloved Son,\nyour Jesus, in his tender years,\nexperienced far greater distress,\nwhen the tyrant Herod\nthreatened him with the utmost danger of death\nwith murderous fists!\nHardly does he come to earth\nbefore he must become a refugee!\nSo take comfort in Jesus\nand believe firmly:\nto those who suffer here with Christ\nhe will allot the kingdom of heaven."
+        },
+        {
+          "title": "Soll ich meinen Lebenslauf",
+          "form": "Ária",
+          "voices": "Contralto, cordas e contínuo",
+          "analysis": "O caráter dançante contrasta com a aflição anterior e antecipa a alegria celestial. A esperança transforma a expressão musical do sofrimento.",
+          "listen": "Compare a pulsação desta ária com a tempestade do sexto movimento.",
+          "de": "Soll ich meinen Lebenslauf\nUnter Kreuz und Trübsal führen,\nHört es doch im Himmel auf.\nDa ist lauter Jubilieren,\nDaselbsten verwechselt mein Jesus das Leiden\nMit seliger Wonne, mit ewigen Freuden.",
+          "pt": "Ainda que eu deva conduzir minha vida\nsob cruz e tribulação,\nisso termina no céu.\nAli há somente júbilo,\nali meu Jesus troca o sofrimento\npor bem-aventurada felicidade e alegrias eternas.",
+          "en": "Though I must lead my life\nunder the cross and tribulation,\nit nevertheless ends in heaven.\nThere is nothing but rejoicing;\nthere my Jesus exchanges suffering\nfor blessed delight and everlasting joys."
+        },
+        {
+          "title": "Drum will ich, weil ich lebe noch",
+          "form": "Coral",
+          "voices": "SATB, cordas e contínuo",
+          "analysis": "Três estrofes encerram a obra com uma oração por perseverança. A repetição da mesma estrutura harmônica reforça a dimensão coletiva.",
+          "listen": "Acompanhe a mudança de sentido entre as três estrofes.",
+          "de": "Drum will ich, weil ich lebe noch,\nDas Kreuz dir fröhlich tragen nach;\nMein Gott, mach mich darzu bereit,\nEs dient zum Besten allezeit!\nHilf mir mein Sach recht greifen an,\nDass ich mein' Lauf vollenden kann,\nHilf mir auch zwingen Fleisch und Blut,\nFür Sünd und Schanden mich behüt!\nErhalt mein Herz im Glauben rein,\nSo leb und sterb ich dir allein;\nJesu, mein Trost, hör mein Begier,\nO mein Heiland, wär ich bei dir!",
+          "pt": "Por isso, enquanto ainda vivo,\nquero levar alegremente a cruz após ti;\nmeu Deus, prepara-me para isso,\npois serve sempre para o bem!\nAjuda-me a assumir corretamente minha tarefa,\npara que possa completar minha carreira;\najuda-me também a dominar carne e sangue,\nguarda-me do pecado e da vergonha!\nConserva puro meu coração na fé,\nassim vivo e morro somente para ti;\nJesus, meu consolo, ouve meu desejo,\nó meu Salvador, quem me dera estar contigo!",
+          "en": "Therefore, while I still live,\nI wish to carry the cross joyfully after you;\nmy God, make me ready for it,\nfor it always serves for the best!\nHelp me undertake my task rightly,\nso that I may finish my course;\nhelp me also restrain flesh and blood,\nprotect me from sin and shame!\nPreserve my heart pure in faith,\nso I live and die for you alone;\nJesus, my comfort, hear my longing,\nO my Saviour, would that I were with you!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
+          "description": "Referência oficial Bachipedia; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-153-schau-lieber-gott-wie-meine-feind-2/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/153.html"
+        },
+        {
+          "title": "Bachipedia — concerto e análise",
+          "url": "https://bachipedia.org/en/werke/bwv-153-schau-lieber-gott-wie-meine-feind-2/"
+        }
+      ]
+    }
+  }
+]

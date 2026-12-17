@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-11",
+  "status": "research_only_not_published",
+  "works": [
+    {
+      "id": "11",
+      "title": "Lobet Gott in seinen Reichen",
+      "genre": "Oratório da Ascensão",
+      "occasion": "Ascensão",
+      "movements": 11,
+      "parts": 2,
+      "dating": "Tradicionalmente 1735; pesquisa posterior propõe 1738 para primeira execução. Conferir edição crítica antes de fixar data.",
+      "overview": "Narrativa da Ascensão entre recitativos bíblicos, árias contemplativas e coros festivos.",
+      "sources": [
+        {
+          "title": "Netherlands Bach Society — estudo e concerto Richard Egarr",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-11"
+        },
+        {
+          "title": "IMSLP — partitura e estrutura",
+          "url": "https://imslp.org/wiki/Ascension_Oratorio%2C_BWV_11_%28Bach%2C_Johann_Sebastian%29"
+        },
+        {
+          "title": "Bach Cantatas Website — detalhes e debate cronológico",
+          "url": "https://www.bach-cantatas.com/BWV11.htm"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Richard Egarr",
+          "url": "https://www.youtube.com/watch?v=5hXUyuHVBAE",
+          "status": "reference_only_not_playback_tested"
+        }
+      ],
+      "pending": [
+        "Cotejar 11 movimentos e traduzir; confirmar cronologia; validar integração."
+      ]
+    },
+    {
+      "id": "69a",
+      "related_id": 69,
+      "title": "Lobe den Herrn, meine Seele",
+      "genre": "Cantata sacra, versão anterior",
+      "occasion": "12º domingo após a Trindade",
+      "dating": "15/08/1723; revisão posterior e adaptação cívica em 1748",
+      "overview": "A gratidão pelas obras de Deus liga-se ao evangelho da cura do surdo-mudo. A versão cívica substitui recitativos e coral final; não fundir os libretos.",
+      "sources": [
+        {
+          "title": "Bach Cantatas Website — BWV 69a",
+          "url": "https://www.bach-cantatas.com/BWV69a.htm"
+        },
+        {
+          "title": "Proveniência e versões",
+          "url": "https://www.bach-cantatas.com/Ref/BWV69-Ref.htm"
+        },
+        {
+          "title": "Texto histórico e comentário",
+          "url": "https://bach-cantatas.com/Texts/BWV69a-Eng3.htm"
+        }
+      ],
+      "pending": [
+        "Conferir as variantes de 1723 e posteriores em fonte crítica; representar ID alfanumérico sem afetar a rota de BWV 69; selecionar gravação correta."
+      ]
+    }
+  ],
+  "decision": "Não contar no catálogo público atual; preparar estudos completos e modelo de variantes antes da publicação."
+}

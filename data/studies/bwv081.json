@@ -1,0 +1,197 @@
+[
+  {
+    "id": 81,
+    "status": "draft",
+    "mood": "Angústia e confiança",
+    "video": [
+      "YR0V5my_iU8",
+      "J. S. Bach-Stiftung"
+    ],
+    "video_reference": "https://whichbachcantata.be/bwv/81",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto alemão histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/81.html"
+      },
+      {
+        "title": "Netherlands Bach Society — execução, contexto e ficha histórica",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-81"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — Bachipedia, concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-81-jesus-schlaeft-was-soll-ich-hoffen-3/"
+      },
+      {
+        "title": "IMSLP — partituras",
+        "url": "https://imslp.org/wiki/Jesus_schl%C3%A4ft%2C_was_soll_ich_hoffen%3F%2C_BWV_81_(Bach%2C_Johann_Sebastian)"
+      },
+      {
+        "title": "Gravação integral — J. S. Bach-Stiftung",
+        "url": "https://www.youtube.com/watch?v=YR0V5my_iU8"
+      },
+      {
+        "title": "Which Bach Cantata — índice de gravações",
+        "url": "https://whichbachcantata.be/bwv/81"
+      }
+    ],
+    "study": {
+      "subtitle": "Jesus dorme; em que devo esperar? · Leipzig, 1724",
+      "facts": [
+        [
+          "Primeira execução",
+          "30/01/1724"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Mateus 8:26; Johann Franck"
+        ],
+        [
+          "Ocasião",
+          "4º domingo após a Epifania"
+        ]
+      ],
+      "overview_title": "A fé no coração da tempestade.",
+      "overview": [
+        "O Evangelho de Mateus 8:23–27 apresenta os discípulos ameaçados por uma tempestade enquanto Jesus dorme. O libretista transporta esse episódio para a experiência interior do fiel: a sensação de abandono e o medo da morte confrontam a confiança em Cristo.",
+        "A composição organiza três movimentos de inquietação antes da palavra de Jesus, no quarto movimento. Depois da ordem ao mar, a gratidão individual e o coral encerram o percurso. A obra começa sem coro, fazendo da pergunta do contralto uma entrada imediata no drama."
+      ],
+      "highlight": "Compare a inquietação da ária do terceiro movimento com a autoridade do baixo no quinto movimento; o breve arioso central é a chave do percurso.",
+      "sections": [
+        [
+          "1. História",
+          "Bach apresentou a cantata em Leipzig em 30 de janeiro de 1724, durante seu primeiro ano como Thomaskantor. O autor do libreto é desconhecido; a última estrofe pertence ao hino Jesu, meine Freude, de Johann Franck (1653)."
+        ],
+        [
+          "2. Texto e Bíblia",
+          "Mateus 8:23–27 fornece a narrativa e o versículo 26 aparece no arioso central. O segundo movimento evoca Salmo 10:1 e a estrela de Mateus 2; Belial, no terceiro, representa a oposição ao bem (compare 2 Coríntios 6:15). O coral distingue a confiança em Cristo da ausência de sofrimento. Traduções editoriais próprias a partir do alemão histórico; no movimento 3 foi adotada a leitura Felsen (rocha), conforme Bischof."
+        ],
+        [
+          "3. Forma",
+          "Ária, recitativo, ária, arioso, ária, recitativo e coral. O centro é a voz de Cristo; as duas árias que o cercam encenam o perigo e a resposta."
+        ],
+        [
+          "4. Instrumentação",
+          "Duas flautas doces, dois oboés d’amore, violinos I e II, viola e baixo contínuo. Solistas contralto, tenor e baixo; coro SATB no coral conclusivo."
+        ],
+        [
+          "5. Escuta e relações",
+          "Compare as duas imagens sonoras da tempestade e o papel da voz de baixo como vox Christi. A BWV 14 pertence à mesma ocasião litúrgica; o moteto BWV 227 emprega o mesmo hino do coral final."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Jesus schläft, was soll ich hoffen?",
+          "form": "Ária",
+          "voices": "Contralto, duas flautas doces, cordas e contínuo",
+          "analysis": "A serenidade aparente das linhas instrumentais contrasta com a inquietação da voz. As flautas doces reforçam a cor delicada das cordas; o abismo da morte interrompe a impressão de repouso.",
+          "listen": "Ouça o timbre das flautas e o contraste entre o sono de Jesus e a angústia do narrador.",
+          "de": "Jesus schläft, was soll ich hoffen?\nSeh ich nicht\nMit erblasstem Angesicht\nSchon des Todes Abgrund offen?",
+          "pt": "Jesus dorme; que posso esperar?\nNão vejo eu,\ncom o rosto empalidecido,\njá aberto o abismo da morte?",
+          "en": "Jesus is sleeping; what may I hope for?\nDo I not see,\nwith my face turned pale,\nthe abyss of death already open?"
+        },
+        {
+          "title": "Herr! warum trittest du so ferne?",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A queixa individual aproxima a narrativa evangélica da linguagem dos salmos. A lembrança da estrela dos magos transforma a interrogação em pedido de direção.",
+          "listen": "Perceba como a declamação passa das perguntas aflitas à súplica final.",
+          "de": "Herr! warum trittest du so ferne?\nWarum verbirgst du dich zur Zeit der Not,\nDa alles mir ein kläglich Ende droht?\nAch, wird dein Auge nicht durch meine Not beweget,\nSo sonsten nie zu schlummern pfleget?\nDu wiesest ja mit einem Sterne\nVordem den neubekehrten Weisen,\nDen rechten Weg zu reisen.\nAch leite mich durch deiner Augen Licht,\nWeil dieser Weg nichts als Gefahr verspricht.",
+          "pt": "Senhor! Por que te afastas tanto?\nPor que te escondes no tempo da aflição,\nquando tudo me ameaça com um fim doloroso?\nAh, não se comove com minha angústia o teu olhar,\nque nunca costuma adormecer?\nPois outrora mostraste por meio de uma estrela\naos magos recém-convertidos\no caminho certo a percorrer.\nAh, guia-me pela luz de teus olhos,\npois este caminho só promete perigo.",
+          "en": "Lord! Why do you withdraw so far?\nWhy do you hide in the hour of distress,\nwhen everything threatens me with a grievous end?\nAh, is your gaze unmoved by my trouble,\nthough it is never wont to sleep?\nOnce, by means of a star,\nyou showed the newly converted wise men\nthe proper road to take.\nAh, guide me by the light of your eyes,\nfor this path holds nothing but danger."
+        },
+        {
+          "title": "Die schäumenden Wellen von Belials Bächen",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A agitação das cordas dá figura sonora às águas revoltas. As breves interrupções mais lentas contrapõem a firmeza esperada do cristão à ameaça persistente da tempestade.",
+          "listen": "Compare a velocidade das cordas com os momentos de repouso associados à firmeza da fé.",
+          "de": "Die schäumenden Wellen von Belials Bächen\nVerdoppeln die Wut.\nEin Christ soll zwar wie Felsen stehn,\nWenn Trübsalswinde um ihn gehn,\nDoch suchet die stürmende Flut\nDie Kräfte des Glaubens zu schwächen.",
+          "pt": "As ondas espumantes das torrentes de Belial\nredobram sua fúria.\nO cristão deve permanecer firme como rocha,\nquando os ventos da tribulação o cercam;\ncontudo, a torrente tempestuosa procura\nenfraquecer as forças da fé.",
+          "en": "The foaming waves of Belial's torrents\ndouble their fury.\nA Christian ought to stand as firm as rock\nwhen winds of tribulation surround him;\nyet the storm-driven flood strives\nto weaken the strength of faith."
+        },
+        {
+          "title": "Ihr Kleingläubigen, warum seid ihr so furchtsam?",
+          "form": "Arioso",
+          "voices": "Baixo e contínuo",
+          "analysis": "A palavra de Cristo, em Mateus 8:26, ocupa o centro da cantata. A mudança para a voz grave desloca o discurso da aflição humana para a interpelação divina.",
+          "listen": "Observe a concisão deste movimento entre as duas árias de tempestade.",
+          "de": "Ihr Kleingläubigen, warum seid ihr so furchtsam?",
+          "pt": "Ó vós de pouca fé, por que temeis tanto?",
+          "en": "You of little faith, why are you so afraid?"
+        },
+        {
+          "title": "Schweig, aufgetürmtes Meer!",
+          "form": "Ária",
+          "voices": "Baixo, dois oboés d’amore, cordas e contínuo",
+          "analysis": "A voz de Cristo assume a autoridade sobre os elementos. A energia instrumental deixa de representar apenas o perigo e passa a acompanhar a ordem que delimita o poder da tempestade.",
+          "listen": "Escute o contraste entre os gestos incisivos do baixo e as respostas dos oboés e cordas.",
+          "de": "Schweig, aufgetürmtes Meer!\nVerstumme, Sturm und Wind!\nDir sei dein Ziel gesetzet,\nDamit mein auserwähltes Kind\nKein Unfall je verletzet.",
+          "pt": "Cala-te, mar encapelado!\nEmudecei, tempestade e vento!\nQue te seja imposto um limite,\npara que nenhum infortúnio jamais fira\nmeu filho escolhido.",
+          "en": "Be silent, towering sea!\nFall mute, storm and wind!\nLet a boundary be set for you,\nso that no calamity may ever harm\nmy chosen child."
+        },
+        {
+          "title": "Wohl mir, mein Jesus spricht ein Wort",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "O retorno do contralto responde à primeira ária: a ameaça de morte dá lugar à gratidão pela palavra de Cristo.",
+          "listen": "Compare a atitude desta voz com a pergunta que abre a obra.",
+          "de": "Wohl mir, mein Jesus spricht ein Wort,\nMein Helfer ist erwacht,\nSo muss der Wellen Sturm, des Unglücks Nacht\nUnd aller Kummer fort.",
+          "pt": "Feliz de mim, meu Jesus pronuncia uma palavra,\nmeu auxiliador despertou;\nassim hão de dissipar-se a tormenta das ondas,\na noite da desgraça e toda a aflição.",
+          "en": "Blessed am I: my Jesus speaks a word,\nmy helper has awakened;\nthus the storm of waves, the night of misfortune,\nand every sorrow must depart."
+        },
+        {
+          "title": "Unter deinen Schirmen",
+          "form": "Coral",
+          "voices": "SATB, oboés d’amore, cordas e contínuo",
+          "analysis": "A segunda estrofe de Jesu, meine Freude, de Johann Franck, encerra a obra com uma confissão comunitária. A proteção não significa ausência de trovões, mas confiança na presença de Cristo.",
+          "listen": "Siga a melodia coral e note a passagem da primeira pessoa solitária à afirmação cantada a quatro vozes.",
+          "de": "Unter deinen Schirmen\nBin ich für den Stürmen\nAller Feinde frei.\nLass den Satan wittern,\nLass den Feind erbittern,\nMir steht Jesus bei.\nOb es itzt gleich kracht und blitzt,\nOb gleich Sünd und Hölle schrecken,\nJesus will mich decken.",
+          "pt": "Sob a tua proteção\nestou livre das tempestades\nde todos os inimigos.\nQue Satanás espreite,\nque o inimigo se enfureça,\nJesus está ao meu lado.\nAinda que troveje e relampeje,\nainda que pecado e inferno aterrorizem,\nJesus me há de proteger.",
+          "en": "Beneath your shelter\nI am safe from the storms\nof all my foes.\nLet Satan lie in wait,\nlet the enemy grow fierce;\nJesus stands beside me.\nEven if thunder roars and lightning flashes,\neven if sin and hell inspire terror,\nJesus will shelter me."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Shunske Sato",
+          "description": "Execução integral no All of Bach, com contexto e créditos; reprodução incorporada ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-81"
+        },
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Concerto integral em vídeo; reprodução incorporada ainda não testada.",
+          "url": "https://www.youtube.com/watch?v=YR0V5my_iU8"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto alemão histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/81.html"
+        },
+        {
+          "title": "Netherlands Bach Society — execução, contexto e ficha histórica",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-81"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — Bachipedia, concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-81-jesus-schlaeft-was-soll-ich-hoffen-3/"
+        },
+        {
+          "title": "IMSLP — partituras",
+          "url": "https://imslp.org/wiki/Jesus_schl%C3%A4ft%2C_was_soll_ich_hoffen%3F%2C_BWV_81_(Bach%2C_Johann_Sebastian)"
+        },
+        {
+          "title": "Gravação integral — J. S. Bach-Stiftung",
+          "url": "https://www.youtube.com/watch?v=YR0V5my_iU8"
+        },
+        {
+          "title": "Which Bach Cantata — índice de gravações",
+          "url": "https://whichbachcantata.be/bwv/81"
+        }
+      ]
+    }
+  }
+]

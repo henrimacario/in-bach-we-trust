@@ -1,0 +1,138 @@
+[
+  {
+    "id": 191,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto latino e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/191.html"
+      },
+      {
+        "title": "Netherlands Bach Society — contexto e concerto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-191"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — Bachipedia",
+        "url": "https://bachipedia.org/en/werke/bwv-191-gloria-in-excelsis-deo-3/"
+      },
+      {
+        "title": "IMSLP — partitura",
+        "url": "https://imslp.org/wiki/Gloria_in_excelsis_Deo%2C_BWV_191_%28Bach%2C_Johann_Sebastian%29"
+      }
+    ],
+    "study": {
+      "subtitle": "Glória a Deus nas alturas",
+      "facts": [
+        [
+          "Datação",
+          "Década de 1740; estreia e data exata incertas"
+        ],
+        [
+          "Movimentos",
+          "3, em duas partes"
+        ],
+        [
+          "Texto",
+          "Lucas 2:14 e pequena doxologia latina"
+        ],
+        [
+          "Ocasião",
+          "Primeiro dia de Natal"
+        ]
+      ],
+      "overview_title": "O louvor dos anjos em três movimentos",
+      "overview": [
+        "A BWV 191 distingue-se no repertório de cantatas sacras de Bach pelo texto inteiramente latino. O manuscrito indica destinação natalina, mas a primeira execução não está estabelecida com segurança.",
+        "Sua música adapta três conjuntos de movimentos do Gloria da Missa de 1733 (BWV 232a), material posteriormente incorporado à Missa em si menor, BWV 232."
+      ],
+      "highlight": "Compare o Gloria, o Domine Deus e o Cum Sancto Spiritu da Missa em si menor com as respectivas adaptações desta obra.",
+      "sections": [
+        [
+          "História",
+          "A datação é discutida; Bischof indica 1740, enquanto outras fontes situam a composição ou execução na metade da década de 1740. A hipótese de um culto universitário em Leipzig no Natal de 1745 não é certeza."
+        ],
+        [
+          "Bíblia",
+          "Lucas 2:14; a pequena doxologia louva a Trindade e pertence à tradição litúrgica cristã."
+        ],
+        [
+          "Forma",
+          "Primeira parte: coro de abertura. Segunda parte: dueto e coro final."
+        ],
+        [
+          "Instrumentação",
+          "Soprano e tenor solistas; coro SSATB; três trompetes, tímpanos, duas flautas transversais, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Relações musicais",
+          "BWV 232a: Gloria in excelsis Deo / Et in terra pax, Domine Deus e Cum Sancto Spiritu."
+        ],
+        [
+          "Nota editorial",
+          "O campo de armazenação de texto original chama-se de por compatibilidade com o protótipo; nesta ficha o original é latim."
+        ],
+        [
+          "Escuta",
+          "Compare as duas grandes molduras corais com a sonoridade camerística do dueto."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Gloria in excelsis Deo",
+          "form": "Coro — primeira parte",
+          "voices": "SSATB, três trompetes, tímpanos, duas flautas transversais e dois oboés em uníssono, cordas e contínuo",
+          "analysis": "O anúncio dos anjos combina louvor festivo com uma seção contrastante dedicada à paz. A música corresponde às seções iniciais do Gloria da Missa de 1733, posteriormente incorporada à BWV 232.",
+          "listen": "Compare o impulso rítmico e as fanfarras iniciais com a escrita mais expansiva e contrapontística de Et in terra pax.",
+          "de": "Gloria in excelsis Deo.\nEt in terra pax hominibus\nbonae voluntatis.",
+          "pt": "Glória a Deus nas alturas.\nE paz na terra aos homens\nde boa vontade.",
+          "en": "Glory to God in the highest.\nAnd on earth peace to people\nof good will."
+        },
+        {
+          "title": "Gloria Patri et Filio et Spiritui sancto",
+          "form": "Dueto — segunda parte",
+          "voices": "Soprano, tenor, duas flautas transversais, cordas e contínuo",
+          "analysis": "O dueto adapta o Domine Deus da Missa de 1733 à primeira frase da pequena doxologia. A textura mais leve e o diálogo das vozes contrastam com os grandes coros.",
+          "listen": "Observe a alternância e a união das vozes solistas e a cor das flautas.",
+          "de": "Gloria Patri et Filio et Spiritui sancto.",
+          "pt": "Glória ao Pai, ao Filho e ao Espírito Santo.",
+          "en": "Glory to the Father, and to the Son, and to the Holy Spirit."
+        },
+        {
+          "title": "Sicut erat in principio",
+          "form": "Coro",
+          "voices": "SSATB, três trompetes, tímpanos, duas flautas transversais, dois oboés, cordas e contínuo",
+          "analysis": "A música do Cum Sancto Spiritu é adaptada à conclusão da pequena doxologia. A escrita imitativa e o retorno da orquestra festiva encerram a obra em louvor.",
+          "listen": "Reconheça as entradas contrapontísticas e a contribuição dos trompetes para a conclusão.",
+          "de": "Sicut erat in principio et nunc et semper\net in saecula saeculorum, amen.",
+          "pt": "Como era no princípio, agora e sempre,\ne pelos séculos dos séculos. Amém.",
+          "en": "As it was in the beginning, now and always,\nand for ever and ever. Amen."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Concerto integral oficial; reprodução incorporada não testada.",
+          "url": "https://www.youtube.com/watch?v=Zkx1vgl7RbU"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto latino e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/191.html"
+        },
+        {
+          "title": "Netherlands Bach Society — contexto e concerto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-191"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — Bachipedia",
+          "url": "https://bachipedia.org/en/werke/bwv-191-gloria-in-excelsis-deo-3/"
+        },
+        {
+          "title": "IMSLP — partitura",
+          "url": "https://imslp.org/wiki/Gloria_in_excelsis_Deo%2C_BWV_191_%28Bach%2C_Johann_Sebastian%29"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,300 @@
+[
+  {
+    "id": 114,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/114.html"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/bwv-114-ach-lieben-christen-seid-getrost-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Ah, queridos cristãos, tende confiança",
+      "facts": [
+        [
+          "Primeira execução",
+          "01/10/1724"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Johannes Gigas (1561); paráfrases anônimas"
+        ],
+        [
+          "Ocasião",
+          "17º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Ah, queridos cristãos, tende confiança",
+      "overview": [
+        "O hino penitencial de Gigas organiza a meditação sobre humildade, fragilidade humana e ressurreição.",
+        "A cantata pertence ao ciclo coral de 1724. Emprega a mesma melodia do hino que fundamenta a BWV 178, mas com texto diferente."
+      ],
+      "highlight": "Compare a flauta da ária de tenor com a apresentação austera do hino pelo soprano no quarto movimento.",
+      "sections": [
+        [
+          "História",
+          "01/10/1724. A cantata pertence ao ciclo coral de 1724. Emprega a mesma melodia do hino que fundamenta a BWV 178, mas com texto diferente."
+        ],
+        [
+          "Bíblia",
+          "Lucas 14:1–11; João 12:24; Lucas 2:29–32; Romanos 14:8. As metáforas de enfermidade e pecado pertencem à interpretação histórica, não constituem atribuição de culpa a pessoas doentes."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Ária, Recitativo, Coral solista, Ária, Recitativo, Coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "SATB, quatro solistas, trompa, flauta traversa solo, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a flauta da ária de tenor com a apresentação austera do hino pelo soprano no quarto movimento."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ach, lieben Christen, seid getrost",
+          "form": "Fantasia coral",
+          "voices": "SATB, trompa, oboés, cordas e contínuo",
+          "analysis": "A melodia do hino é sustentada por uma textura instrumental e vocal em movimento.",
+          "listen": "Identifique as frases do soprano e compare a melodia com BWV 178.",
+          "de": "Ach, lieben Christen, seid getrost,\nWie tut ihr so verzagen!\nWeil uns der Herr heimsuchen tut,\nLasst uns von Herzen sagen:\nDie Straf wir wohl verdienet han,\nSolchs muss bekennen jedermann,\nNiemand darf sich ausschließen.",
+          "pt": "Ah, queridos cristãos, tende confiança,\npor que tanto desanimais?\nQuando o Senhor nos visita,\ndigamos de coração:\nbem merecemos o castigo,\nisso cada um deve confessar,\nninguém pode excluir-se.",
+          "en": "Ah, dear Christians, take comfort,\nwhy do you despair so?\nSince the Lord visits us,\nlet us say from the heart:\nwe have indeed deserved the punishment,\neveryone must confess this,\nno one may exclude themselves."
+        },
+        {
+          "title": "Wo wird in diesem Jammertale",
+          "form": "Ária",
+          "voices": "Tenor, flauta traversa solo e contínuo",
+          "analysis": "A extensa linha da flauta explora a tensão entre a procura de refúgio e a confiança em Cristo.",
+          "listen": "Observe a mudança de caráter da seção central.",
+          "de": "Wo wird in diesem Jammertale\nVor meinen Geist die Zuflucht sein?\nAllein zu Jesu Vaterhänden\nWill ich mich in der Schwachheit wenden;\nSonst weiß ich weder aus noch ein.",
+          "pt": "Onde, neste vale de aflição,\nhaverá refúgio para meu espírito?\nSomente às mãos paternas de Jesus\nquero recorrer em minha fraqueza;\nfora delas não sei como encontrar saída.",
+          "en": "Where in this valley of misery\nwill there be refuge for my spirit?\nOnly to Jesus' fatherly hands\nwill I turn in weakness;\notherwise I know no way in or out."
+        },
+        {
+          "title": "O Sünder, trage mit Geduld",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O texto relaciona a imagem da hidropisia do evangelho à soberba, no contexto metafórico do libreto.",
+          "listen": "Observe a oposição entre exaltação e humilhação.",
+          "de": "O Sünder, trage mit Geduld,\nWas du durch deine Schuld\nDir selber zugezogen!\nDas Unrecht säufst du ja\nWie Wasser in dich ein,\nUnd diese Sündenwassersucht\nIst zum Verderben da\nUnd wird dir tödlich sein.\nDer Hochmut aß vordem von der verbotnen Frucht,\nGott gleich zu werden;\nWie oft erhebst du dich mit schwülstigen Gebärden,\nDass du erniedrigt werden musst.\nWohlan, bereite deine Brust,\nDass sie den Tod und Grab nicht scheut,\nSo kämmst du durch ein selig Sterben\nAus diesem sündlichen Verderben\nZur Unschuld und zur Herrlichkeit.",
+          "pt": "Ó pecador, suporta com paciência\no que por tua culpa\natraíste sobre ti!\nBebes a injustiça\ncomo se fosse água,\ne essa hidropisia do pecado\nleva à perdição\ne te será mortal.\nA soberba outrora comeu do fruto proibido\npara tornar-se igual a Deus;\nquantas vezes te elevas com gestos presunçosos,\nde modo que precisas ser humilhado.\nPois bem, prepara teu coração\npara que não tema morte e sepultura;\nassim, por uma morte bem-aventurada,\npassarás desta corrupção pecaminosa\nà inocência e à glória.",
+          "en": "O sinner, bear with patience\nwhat through your guilt\nyou have brought upon yourself!\nYou drink injustice into yourself\nlike water,\nand this dropsy of sin\nleads to ruin\nand will be deadly to you.\nPride once ate of the forbidden fruit\nto become like God;\nhow often you exalt yourself with inflated gestures,\nso that you must be humbled.\nWell then, prepare your breast\nthat it may not fear death and grave;\nthus through a blessed death\nyou will pass from this sinful corruption\nto innocence and glory."
+        },
+        {
+          "title": "Kein Frucht das Weizenkörnlein bringt",
+          "form": "Coral solista",
+          "voices": "Soprano e contínuo",
+          "analysis": "A textura reduzida destaca a imagem do grão de trigo, ligada à esperança da ressurreição.",
+          "listen": "Escute a melodia sem o aparato da fantasia inicial.",
+          "de": "Kein Frucht das Weizenkörnlein bringt,\nEs fall denn in die Erden;\nSo muss auch unser irdscher Leib\nZu Staub und Aschen werden,\nEh er kömmt zu der Herrlichkeit,\nDie du, Herr Christ, uns hast bereit'\nDurch deinen Gang zum Vater.",
+          "pt": "O pequenino grão de trigo não dá fruto\nse não cair na terra;\nassim também nosso corpo terreno\ndeve tornar-se pó e cinza,\nantes de chegar à glória\nque tu, Senhor Cristo, nos preparaste\npor tua ida ao Pai.",
+          "en": "The little grain of wheat brings forth no fruit\nunless it falls into the earth;\nso too our earthly body\nmust become dust and ashes,\nbefore it comes to the glory\nthat you, Lord Christ, have prepared for us\nthrough your journey to the Father."
+        },
+        {
+          "title": "Du machst, o Tod, mir nun nicht ferner bange",
+          "form": "Ária",
+          "voices": "Contralto, oboé, cordas e contínuo",
+          "analysis": "A voz afirma confiança diante da finitude, evocando o cântico de Simeão.",
+          "listen": "Compare a pulsação com a ária de tenor.",
+          "de": "Du machst, o Tod, mir nun nicht ferner bange,\nWenn ich durch dich die Freiheit nur erlange,\nEs muss ja so einmal gestorben sein.\nMit Simeon will ich in Friede fahren,\nMein Heiland will mich in der Gruft bewahren\nUnd ruft mich einst zu sich verklärt und rein.",
+          "pt": "Já não me causas temor, ó morte,\nse por ti alcanço a liberdade;\npois é preciso morrer um dia.\nCom Simeão quero partir em paz,\nmeu Salvador quer guardar-me no túmulo\ne um dia me chamará a si, transfigurado e puro.",
+          "en": "You no longer make me afraid, O death,\nif through you I attain freedom;\nfor one must die one day.\nWith Simeon I will depart in peace,\nmy Saviour will preserve me in the grave\nand one day call me to himself, transfigured and pure."
+        },
+        {
+          "title": "Indes bedenke deine Seele",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A breve meditação prepara a conclusão comunitária, afirmando o cuidado divino.",
+          "listen": "Observe as palavras finais sobre morte e vida.",
+          "de": "Indes bedenke deine Seele\nUnd stelle sie dem Heiland dar;\nGib deinen Leib und deine Glieder\nGott, der sie dir gegeben, wieder.\nEr sorgt und wacht,\nUnd so wird seiner Liebe Macht\nIm Tod und Leben offenbar.",
+          "pt": "Entretanto, cuida de tua alma\ne apresenta-a ao Salvador;\ndevolve teu corpo e teus membros\na Deus, que tos concedeu.\nEle cuida e vela,\ne assim o poder de seu amor\nse manifesta na morte e na vida.",
+          "en": "Meanwhile consider your soul\nand present it to the Saviour;\nreturn your body and your limbs\nto God, who gave them to you.\nHe cares and watches,\nand thus the power of his love\nis revealed in death and life."
+        },
+        {
+          "title": "Wir wachen oder schlafen ein",
+          "form": "Coral",
+          "voices": "SATB, trompa, oboés, cordas e contínuo",
+          "analysis": "A última estrofe afirma o pertencimento a Cristo na vida e na morte.",
+          "listen": "Compare a harmonização conclusiva com a abertura.",
+          "de": "Wir wachen oder schlafen ein,\nSo sind wir doch des Herren;\nAuf Christum wir getaufet sein,\nDer kann dem Satan wehren.\nDurch Adam auf uns kömmt der Tod,\nChristus hilft uns aus aller Not.\nDrum loben wir den Herren.",
+          "pt": "Quer estejamos despertos, quer adormeçamos,\nsomos, contudo, do Senhor;\nem Cristo fomos batizados,\nele pode deter Satanás.\nPor Adão vem sobre nós a morte,\nCristo nos socorre em toda aflição.\nPor isso louvamos o Senhor.",
+          "en": "Whether we wake or fall asleep,\nwe nevertheless belong to the Lord;\ninto Christ we have been baptized,\nhe can restrain Satan.\nThrough Adam death comes upon us,\nChrist helps us out of all distress.\nTherefore we praise the Lord."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-114-ach-lieben-christen-seid-getrost-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/114.html"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/bwv-114-ach-lieben-christen-seid-getrost-3/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 148,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/148.html"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/bwv-148-bringet-dem-herrn-ehre-seines-namens-2/"
+      }
+    ],
+    "study": {
+      "subtitle": "Tributai ao Senhor a honra de seu nome",
+      "facts": [
+        [
+          "Primeira execução",
+          "19/09/1723 — data tradicional"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Salmo 29:2; poeta anônimo; texto do coral final não transmitido"
+        ],
+        [
+          "Ocasião",
+          "17º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Tributai ao Senhor a honra de seu nome",
+      "overview": [
+        "A leitura do evangelho sobre o sábado dá origem a uma meditação sobre o culto, a escuta da Palavra e a comunhão com Deus.",
+        "A data tradicional é 19 de setembro de 1723. O texto original do coral final não foi preservado; Bischof registra duas alternativas, apresentadas separadamente nesta ficha."
+      ],
+      "highlight": "Compare a proclamação festiva inicial com o violino solista da segunda peça e os três oboés da ária de contralto.",
+      "sections": [
+        [
+          "História",
+          "19/09/1723 — data tradicional. A data tradicional é 19 de setembro de 1723. O texto original do coral final não foi preservado; Bischof registra duas alternativas, apresentadas separadamente nesta ficha."
+        ],
+        [
+          "Bíblia",
+          "Salmo 29:2; Salmo 42:1–2; Lucas 14:1–11; Hebreus 4:9–11."
+        ],
+        [
+          "Forma",
+          "Coro, Ária, Recitativo acompanhado, Ária, Recitativo, Coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "Contralto, tenor, SATB, trompete, três oboés, cordas, violino solo e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a proclamação festiva inicial com o violino solista da segunda peça e os três oboés da ária de contralto."
+        ],
+        [
+          "Nota de apresentação do libreto",
+          "Os rótulos Alternative 1 e Alternative 2 são editoriais e não integram o texto cantado. As duas possibilidades de coral já são explicitamente distinguidas na ficha."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Bringet dem Herrn Ehre seines Namens",
+          "form": "Coro",
+          "voices": "SATB, trompete, cordas e contínuo",
+          "analysis": "O versículo do salmo introduz o louvor coletivo em escrita contrapontística.",
+          "listen": "Siga as entradas das vozes e o trompete.",
+          "de": "Bringet dem Herrn Ehre seines Namens, betet an den Herrn im heiligen Schmuck.",
+          "pt": "Tributai ao Senhor a honra de seu nome, adorai o Senhor em santo esplendor.",
+          "en": "Give the Lord the honour of his name; worship the Lord in holy splendour."
+        },
+        {
+          "title": "Ich eile, die Lehren",
+          "form": "Ária",
+          "voices": "Tenor, violino solo e contínuo",
+          "analysis": "O violino móvel expressa a prontidão do fiel para ouvir a Palavra.",
+          "listen": "Observe o impulso da linha solista e sua relação com a voz.",
+          "de": "Ich eile, die Lehren\nDes Lebens zu hören\nUnd suche mit Freuden das heilige Haus.\nWie rufen so schöne\nDas frohe Getöne\nZum Lobe des Höchsten die Seligen aus!",
+          "pt": "Apresso-me a ouvir\nos ensinamentos da vida\ne busco com alegria a casa santa.\nQuão belamente os bem-aventurados\nfazem ressoar os sons alegres\nem louvor do Altíssimo!",
+          "en": "I hasten to hear\nthe teachings of life\nand joyfully seek the holy house.\nHow beautifully the blessed\nproclaim joyful sounds\nin praise of the Most High!"
+        },
+        {
+          "title": "So wie der Hirsch nach frischem Wasser schreit",
+          "form": "Recitativo acompanhado",
+          "voices": "Contralto, cordas e contínuo",
+          "analysis": "A imagem do cervo sedento introduz a experiência do culto como repouso espiritual.",
+          "listen": "Observe a passagem da sede à celebração do sábado.",
+          "de": "So wie der Hirsch nach frischem Wasser schreit,\nSo schrei ich, Gott, zu dir.\nDenn alle meine Ruh\nIst niemand außer du.\nWie heilig und wie teuer\nIst, Höchster, deine Sabbatsfeier!\nDa preis ich deine Macht\nIn der Gemeine der Gerechten.\nO! wenn die Kinder dieser Nacht\nDie Lieblichkeit bedächten,\nDenn Gott wohnt selbst in mir.",
+          "pt": "Assim como o cervo clama por água fresca,\nassim clamo, Deus, a ti.\nPois em ninguém além de ti\nencontro meu repouso.\nQuão santa e preciosa\né, Altíssimo, a celebração de teu sábado!\nAli louvo teu poder\nna assembleia dos justos.\nOh, se os filhos desta noite\nconsiderassem sua beleza,\npois o próprio Deus habita em mim.",
+          "en": "As the deer cries for fresh water,\nso I cry, God, to you.\nFor all my rest\nis in none but you.\nHow holy and precious\nis your Sabbath celebration, Most High!\nThere I praise your power\nin the congregation of the righteous.\nO, if the children of this night\nwould consider its loveliness,\nfor God himself dwells in me."
+        },
+        {
+          "title": "Mund und Herze steht dir offen",
+          "form": "Ária",
+          "voices": "Contralto, três oboés e contínuo",
+          "analysis": "A textura de palhetas duplas envolve a oração pela presença divina.",
+          "listen": "Distinga os três sopros e a linha vocal.",
+          "de": "Mund und Herze steht dir offen,\nHöchster, senke dich hinein!\nIch in dich, und du in mich;\nGlaube, Liebe, Dulden, Hoffen\nSoll mein Ruhebette sein.",
+          "pt": "Boca e coração estão abertos para ti,\nAltíssimo, penetra neles!\nEu em ti, e tu em mim;\nfé, amor, paciência e esperança\nserão meu leito de repouso.",
+          "en": "Mouth and heart stand open to you,\nMost High, descend into them!\nI in you, and you in me;\nfaith, love, endurance, hope\nshall be my bed of rest."
+        },
+        {
+          "title": "Bleib auch, mein Gott, in mir",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A oração liga a presença do Espírito à conduta cotidiana e à esperança do repouso eterno.",
+          "listen": "Observe a imagem final do grande sábado.",
+          "de": "Bleib auch, mein Gott, in mir\nUnd gib mir deinen Geist,\nDer mich nach deinem Wort regiere,\nDass ich so einen Wandel führe,\nDer dir gefällig heißt,\nDamit ich nach der Zeit\nIn deiner Herrlichkeit,\nMein lieber Gott, mit dir\nDen großen Sabbat möge halten.",
+          "pt": "Permanece também, meu Deus, em mim\ne dá-me teu Espírito,\npara que me governe segundo tua Palavra,\npara que eu leve uma vida\nque te seja agradável,\na fim de que, após este tempo,\nem tua glória,\nmeu amado Deus, contigo\npossa celebrar o grande sábado.",
+          "en": "Remain also, my God, in me\nand give me your Spirit,\nwho governs me according to your word,\nthat I may lead a life\nthat is pleasing to you,\nso that after this time,\nin your glory,\nmy dear God, with you\nI may keep the great Sabbath."
+        },
+        {
+          "title": "Coral final — texto original não transmitido",
+          "form": "Coral",
+          "voices": "Coro e contínuo; conferir a edição utilizada",
+          "analysis": "A harmonização final é preservada, mas o texto original não. As duas opções de Bischof são alternativas editoriais, não duas estrofes consecutivas comprovadas.",
+          "listen": "Identifique qual alternativa é cantada na gravação escolhida.",
+          "de": "[Alternative 1]\nFühr, Herr, mein Herz und Sinn\ndurch deinen Geist dahin,\ndaß ich mög alles meiden,\nwas mich und dich kann scheiden,\nund ich an deinem Leibe\nein Gliedmaß ewig bleibe.\n[Alternative 2]\nAmen zu aller Stund\nSprech ich aus Herzensgrund;\nDu wolltest uns tun leiten,\nHerr Christ, zu allen Zeiten,\nAuf dass wir deinen Namen\nEwiglich preisen. Amen.",
+          "pt": "[Alternativa 1]\nGuia, Senhor, meu coração e minha mente\npor teu Espírito,\npara que eu possa evitar tudo\nque pode separar-me de ti\ne permaneça eternamente\num membro de teu corpo.\n[Alternativa 2]\nAmém, a toda hora,\ndigo do fundo do coração;\nqueiras conduzir-nos,\nSenhor Cristo, em todos os tempos,\npara que teu nome\nlouvemos eternamente. Amém.",
+          "en": "[Alternative 1]\nGuide, Lord, my heart and mind\nthrough your Spirit,\nthat I may avoid everything\nthat can separate me from you,\nand may remain forever\na member of your body.\n[Alternative 2]\nAmen at every hour\nI say from the depths of my heart;\nmay you lead us,\nLord Christ, at all times,\nthat we may praise your name\neternally. Amen."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-148-bringet-dem-herrn-ehre-seines-namens-2/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/148.html"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/bwv-148-bringet-dem-herrn-ehre-seines-namens-2/"
+        }
+      ]
+    }
+  }
+]

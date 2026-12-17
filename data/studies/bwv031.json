@@ -1,0 +1,187 @@
+[
+  {
+    "id": 31,
+    "status": "draft",
+    "video": [
+      "hNHWSSnw0L8",
+      "Netherlands Bach Society — René Jacobs"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=hNHWSSnw0L8",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://webdocs.cs.ualberta.ca/~wfb/cantatas/31.html"
+      },
+      {
+        "title": "All of Bach — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-31"
+      },
+      {
+        "title": "Netherlands Bach Society — René Jacobs — vídeo integral",
+        "url": "https://www.youtube.com/watch?v=hNHWSSnw0L8"
+      }
+    ],
+    "study": {
+      "subtitle": "O céu ri! A terra exulta · Weimar, 1715",
+      "facts": [
+        [
+          "Primeira execução",
+          "21/04/1715"
+        ],
+        [
+          "Movimentos",
+          "9"
+        ],
+        [
+          "Libreto",
+          "Salomo Franck; Nikolaus Herman"
+        ],
+        [
+          "Ocasião",
+          "Domingo de Páscoa"
+        ]
+      ],
+      "overview_title": "Da vitória sobre a morte à renovação da vida.",
+      "overview": [
+        "A ressurreição é celebrada por uma abertura instrumental e um coro festivo. O texto passa da vitória de Cristo à renovação espiritual do cristão.",
+        "A obra culmina na contemplação da morte pessoal à luz da esperança da ressurreição, com uma ária de soprano que antecipa a melodia do coral final."
+      ],
+      "highlight": "Compare a sonata festiva e o coro inicial com a sonoridade íntima da penúltima ária.",
+      "sections": [
+        [
+          "História",
+          "Primeira execução em Weimar, 21 de abril de 1715; retomada em Leipzig com adaptações de instrumentação."
+        ],
+        [
+          "Bíblia",
+          "A vitória sobre a morte evoca Apocalipse 1:17–18; a imagem dos membros e da cabeça remete à união com Cristo. O novo homem evoca Efésios 4:24 e a videira João 15."
+        ],
+        [
+          "Forma",
+          "Sonata, coro, três pares de recitativo e ária, coral. Traduções próprias do texto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, tenor, baixo, coro a cinco vozes SSATB; três trompetes, tímpanos, três oboés, taille, fagote, cordas com violas e violoncelos divididos, contínuo, conforme a versão descrita por Bischof."
+        ],
+        [
+          "Escuta",
+          "A oposição entre a grande formação de abertura e as texturas reduzidas dos solos dá forma ao caminho do triunfo coletivo à esperança individual."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Sonata",
+          "form": "Sonata instrumental",
+          "voices": "Trompetes, tímpanos, oboés, taille, fagote, cordas e contínuo",
+          "analysis": "A entrada instrumental estabelece o caráter jubiloso e cerimonial.",
+          "listen": "Distinga os grupos instrumentais e a pulsação festiva.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Der Himmel lacht! die Erde jubilieret",
+          "form": "Coro",
+          "voices": "SSATB, orquestra festiva e contínuo",
+          "analysis": "A escrita coral de cinco vozes celebra a libertação dos vínculos da morte.",
+          "listen": "Escute a expansão do júbilo entre as vozes.",
+          "de": "Der Himmel lacht! die Erde jubilieret\nUnd was sie trägt in ihrem Schoß;\nDer Schöpfer lebt! der Höchste triumphieret\nUnd ist von Todesbanden los.\nDer sich das Grab zur Ruh erlesen,\nDer Heiligste kann nicht verwesen.",
+          "pt": "O céu sorri! A terra exulta\ne tudo o que carrega em seu seio;\no Criador vive! O Altíssimo triunfa\ne está livre dos vínculos da morte.\nAquele que escolheu o sepulcro para repouso,\no Santíssimo, não pode sofrer corrupção.",
+          "en": "Heaven laughs! Earth rejoices\nand all that it bears in its bosom;\nthe Creator lives! The Most High triumphs\nand is free from the bonds of death.\nHe who chose the grave for rest,\nthe Most Holy, cannot decay."
+        },
+        {
+          "title": "Erwünschter Tag! sei, Seele, wieder froh!",
+          "form": "Recitativo",
+          "voices": "Baixo, violoncelo e contínuo",
+          "analysis": "A proclamação do Ressuscitado é aplicada à união dos fiéis com Cristo.",
+          "listen": "Perceba a afirmação Lebt unser Haupt.",
+          "de": "Erwünschter Tag! sei, Seele, wieder froh!\nDas A und O,\nDer erst und auch der letzte,\nDen unsre schwere Schuld in Todeskerker setzte,\nIst nun gerissen aus der Not!\nDer Herr war tot,\nUnd sieh, er lebet wieder;\nLebt unser Haupt, so leben auch die Glieder.\nDer Herr hat in der Hand\nDes Todes und der Hölle Schlüssel!\nDer sein Gewand\nBlutrot bespritzt in seinem bittern Leiden,\nWill heute sich mit Schmuck und Ehren kleiden.",
+          "pt": "Dia desejado! Alegra-te de novo, alma!\nO Alfa e o Ômega,\no primeiro e também o último,\nque nossa grave culpa lançou no cárcere da morte,\nagora foi arrancado da aflição!\nO Senhor estava morto,\ne eis que vive novamente;\nse vive nossa cabeça, também vivem os membros.\nO Senhor tem em sua mão\nas chaves da morte e do inferno!\nAquele cujas vestes\nforam salpicadas de sangue em seu amargo sofrimento\nhoje quer revestir-se de esplendor e honra.",
+          "en": "Longed-for day! Soul, rejoice again!\nThe Alpha and Omega,\nthe first and also the last,\nwhom our heavy guilt placed in death's prison,\nis now delivered from distress!\nThe Lord was dead,\nand behold, he lives again;\nif our head lives, the members live also.\nThe Lord holds in his hand\nthe keys of death and hell!\nHe whose garment\nwas splashed blood-red in his bitter suffering\ntoday will clothe himself in splendour and honour."
+        },
+        {
+          "title": "Fürst des Lebens, starker Streiter",
+          "form": "Ária",
+          "voices": "Baixo, violoncelo e contínuo",
+          "analysis": "A textura reduzida realça a inversão entre os sinais do sofrimento e os da glória.",
+          "listen": "Observe as perguntas sobre a cruz e as feridas.",
+          "de": "Fürst des Lebens, starker Streiter,\nHochgelobter Gottessohn!\nHebet dich des Kreuzes Leiter\nAuf den höchsten Ehrenthron?\nWird, was dich zuvor gebunden,\nNun dein Schmuck und Edelstein?\nMüssen deine Purpurwunden\nDeiner Klarheit Strahlen sein?",
+          "pt": "Príncipe da vida, poderoso combatente,\naltamente louvado Filho de Deus!\nA escada da cruz te eleva\naté o mais alto trono de honra?\nAquilo que antes te prendia\nserá agora teu ornamento e pedra preciosa?\nTuas feridas purpúreas\nserão raios de tua glória?",
+          "en": "Prince of life, mighty warrior,\nhighly praised Son of God!\nDoes the ladder of the cross raise you\nto the highest throne of honour?\nWill what once bound you\nnow be your ornament and precious stone?\nMust your purple wounds\nbe rays of your glory?"
+        },
+        {
+          "title": "So stehe dann, du gottergebne Seele",
+          "form": "Recitativo",
+          "voices": "Tenor, violoncelo e contínuo",
+          "analysis": "A narrativa pascal transforma-se em exortação à renovação espiritual.",
+          "listen": "Observe a urgência das palavras Auf e Tritt.",
+          "de": "So stehe dann, du gottergebne Seele,\nMit Christo geistlich auf!\nTritt an den neuen Lebenslauf!\nAuf! von des Todes Werken!\nLass, dass dein Heiland in der Welt,\nAn deinem Leben merken!\nDer Weinstock, der jetzt blüht,\nTrägt keine tote Reben!\nDer Lebensbaum lässt seine Zweige leben!\nEin Christe flieht\nGanz eilend von dem Grabe!\nEr lässt den Stein,\nEr lässt das Tuch der Sünden\nDahinten\nUnd will mit Christo lebend sein.",
+          "pt": "Levanta-te, pois, alma entregue a Deus,\nressuscita espiritualmente com Cristo!\nComeça o novo curso da vida!\nLevanta-te, abandona as obras da morte!\nPermite que o Salvador seja reconhecido no mundo\npor meio da tua vida!\nA videira que agora floresce\nnão carrega ramos mortos!\nA árvore da vida faz viver seus ramos!\nO cristão foge\napressadamente do sepulcro!\nDeixa a pedra,\ndeixa o sudário dos pecados\npara trás\ne quer viver com Cristo.",
+          "en": "Rise then, soul devoted to God,\nrise spiritually with Christ!\nBegin the new course of life!\nRise from the works of death!\nLet your Saviour be recognised in the world\nthrough your life!\nThe vine that now blossoms\nbears no dead branches!\nThe tree of life lets its branches live!\nA Christian flees\nhastily from the grave!\nHe leaves the stone,\nhe leaves the shroud of sins\nbehind,\nand desires to live with Christ."
+        },
+        {
+          "title": "Adam muss in uns verwesen",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "O movimento das cordas acompanha a oposição entre o velho Adão e o novo ser humano.",
+          "listen": "Compare as frases sobre morte e ressurreição espiritual.",
+          "de": "Adam muss in uns verwesen,\nSoll der neue Mensch genesen,\nDer nach Gott geschaffen ist.\nDu musst geistlich auferstehen\nUnd aus Sündengräbern gehen,\nWenn du Christi Gliedmaß bist.",
+          "pt": "Adão deve perecer em nós,\npara que o novo homem sare,\nele que foi criado segundo Deus.\nDeves ressuscitar espiritualmente\ne sair dos sepulcros do pecado,\nse és membro de Cristo.",
+          "en": "Adam must decay within us\nif the new person is to recover,\nwho is created according to God.\nYou must rise spiritually\nand leave the graves of sin\nif you are a member of Christ."
+        },
+        {
+          "title": "Weil dann das Haupt sein Glied",
+          "form": "Recitativo",
+          "voices": "Soprano, violoncelo e contínuo",
+          "analysis": "A relação entre cabeça e membro fundamenta a esperança pessoal da ressurreição.",
+          "listen": "Siga a passagem do sofrimento à glória.",
+          "de": "Weil dann das Haupt sein Glied\nNatürlich nach sich zieht,\nSo kann mich nichts von Jesu scheiden.\nMuss ich mit Christo leiden,\nSo werd ich auch nach dieser Zeit\nMit Christo wieder auferstehen\nZur Ehr und Herrlichkeit\nUnd Gott in meinem Fleische sehen.",
+          "pt": "Como a cabeça naturalmente\natrai para si o seu membro,\nnada pode separar-me de Jesus.\nSe devo sofrer com Cristo,\ntambém depois deste tempo\nressuscitarei com Cristo\npara honra e glória\ne verei Deus em minha carne.",
+          "en": "Since the head naturally\ndraws its member after it,\nnothing can separate me from Jesus.\nIf I must suffer with Christ,\nthen after this time I too\nshall rise again with Christ\nto honour and glory\nand see God in my flesh."
+        },
+        {
+          "title": "Letzte Stunde, brich herein",
+          "form": "Ária com coral instrumental",
+          "voices": "Soprano, oboé, cordas em uníssono e contínuo",
+          "analysis": "A melodia coral acompanha instrumentalmente a oração pela última hora, estabelecendo continuidade com o final.",
+          "listen": "Reconheça a melodia do coral antes que seja cantada.",
+          "de": "Letzte Stunde, brich herein,\nMir die Augen zuzudrücken!\nLass mich Jesu Freudenschein\nUnd sein helles Licht erblicken,\nLass mich Engeln ähnlich sein!\nLetzte Stunde, brich herein!",
+          "pt": "Última hora, chega,\npara fechar meus olhos!\nPermite-me contemplar o resplendor da alegria de Jesus\ne sua luz brilhante,\npermite que eu seja semelhante aos anjos!\nÚltima hora, chega!",
+          "en": "Final hour, come,\nto close my eyes!\nLet me behold the radiance of Jesus' joy\nand his bright light;\nlet me become like the angels!\nFinal hour, come!"
+        },
+        {
+          "title": "So fahr ich hin zu Jesu Christ",
+          "form": "Coral",
+          "voices": "SATB, trompete, oboés, taille, fagote, cordas e contínuo",
+          "analysis": "A estrofe de Herman dá voz à esperança que a melodia instrumental já anunciava.",
+          "listen": "Compare a melodia com a ária anterior.",
+          "de": "So fahr ich hin zu Jesu Christ,\nMein' Arm tu ich ausstrecken;\nSo schlaf ich ein und ruhe fein,\nKein Mensch kann mich aufwecken,\nDenn Jesus Christus, Gottes Sohn,\nDer wird die Himmelstür auftun,\nMich führn zum ewgen Leben.",
+          "pt": "Assim parto para Jesus Cristo,\nestendo meus braços;\nassim adormeço e repouso suavemente,\nninguém pode despertar-me,\npois Jesus Cristo, Filho de Deus,\nabrirá a porta do céu\ne me conduzirá à vida eterna.",
+          "en": "Thus I depart to Jesus Christ,\nI stretch out my arms;\nthus I fall asleep and rest gently,\nno human can awaken me,\nfor Jesus Christ, the Son of God,\nwill open heaven's door\nand lead me to eternal life."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — René Jacobs",
+          "description": "Concerto integral oficial; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-31"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://webdocs.cs.ualberta.ca/~wfb/cantatas/31.html"
+        },
+        {
+          "title": "All of Bach — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-31"
+        },
+        {
+          "title": "Netherlands Bach Society — René Jacobs — vídeo integral",
+          "url": "https://www.youtube.com/watch?v=hNHWSSnw0L8"
+        }
+      ]
+    }
+  }
+]

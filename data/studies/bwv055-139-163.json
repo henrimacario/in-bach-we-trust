@@ -1,0 +1,431 @@
+[
+  {
+    "id": 55,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/55.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-55"
+      },
+      {
+        "title": "Netherlands Bach Society — vídeo oficial",
+        "url": "https://www.youtube.com/watch?v=YvDcBsn78sw"
+      }
+    ],
+    "study": {
+      "subtitle": "Pobre homem que sou, servo do pecado",
+      "facts": [
+        [
+          "Primeira execução",
+          "17/11/1726"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Christoph Birkmann; Johann Rist (1642)"
+        ],
+        [
+          "Ocasião",
+          "22º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Pobre homem que sou, servo do pecado",
+      "overview": [
+        "A cantata para tenor solo passa do temor do juízo ao pedido de misericórdia, concluindo com a participação do coro.",
+        "Executada em Leipzig em 1726. É a única cantata sacra conservada de Bach para tenor solo; o coral final é a sexta estrofe de Werde munter, mein Gemüte."
+      ],
+      "highlight": "Compare a formação da primeira ária com a flauta solista da súplica Erbarme dich.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 1726. É a única cantata sacra conservada de Bach para tenor solo; o coral final é a sexta estrofe de Werde munter, mein Gemüte."
+        ],
+        [
+          "Bíblia",
+          "Mateus 18:23–35; Salmo 139:7–12; Hebreus 4:16."
+        ],
+        [
+          "Forma",
+          "Ária, Recitativo, Ária, Recitativo acompanhado, Coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "Tenor solo, SATB no coral final, flauta traversa, oboé d’amore, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a formação da primeira ária com a flauta solista da súplica Erbarme dich."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ich armer Mensch, ich Sündenknecht",
+          "form": "Ária",
+          "voices": "Tenor, flauta traversa, oboé d’amore, dois violinos e contínuo",
+          "analysis": "A escrita concertante envolve a declaração de temor e a oposição entre justiça divina e culpa humana.",
+          "listen": "Distinga os sopros e os violinos.",
+          "de": "Ich armer Mensch, ich Sündenknecht,\nIch geh vor Gottes Angesichte\nMit Furcht und Zittern zum Gerichte.\nEr ist gerecht, ich ungerecht.\nIch armer Mensch, ich Sündenknecht!",
+          "pt": "Pobre homem que sou, servo do pecado,\nvou, com temor e tremor,\nao juízo diante da face de Deus.\nEle é justo, eu injusto.\nPobre homem que sou, servo do pecado!",
+          "en": "Poor man that I am, servant of sin,\nI go before God's countenance\nwith fear and trembling to judgment.\nHe is righteous, I unrighteous.\nPoor man that I am, servant of sin!"
+        },
+        {
+          "title": "Ich habe wider Gott gehandelt",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "As imagens do salmo representam a impossibilidade de fugir da presença divina.",
+          "listen": "Observe a enumeração do mar, da terra e do céu.",
+          "de": "Ich habe wider Gott gehandelt\nUnd bin demselben Pfad,\nDen er mir vorgeschrieben hat,\nNicht nachgewandelt.\nWohin? soll ich der Morgenröte Flügel\nZu meiner Flucht erkiesen,\nDie mich zum letzten Meere wiesen,\nSo wird mich doch die Hand des Allerhöchsten finden\nUnd mir die Sündenrute binden.\nAch ja!\nWenn gleich die Höll ein Bette\nVor mich und meine Sünden hätte,\nSo wäre doch der Grimm des Höchsten da.\nDie Erde schützt mich nicht,\nSie droht mich Scheusal zu verschlingen;\nUnd will ich mich zum Himmel schwingen,\nDa wohnet Gott, der mir das Urteil spricht.",
+          "pt": "Agi contra Deus\ne não percorri o caminho\nque ele me prescreveu.\nPara onde? Se eu escolhesse as asas da aurora\npara minha fuga,\npara que me levassem ao extremo do mar,\na mão do Altíssimo ainda me encontraria\ne prepararia para mim a vara do pecado.\nAh, sim!\nAinda que o inferno tivesse um leito\npara mim e meus pecados,\nainda ali estaria a ira do Altíssimo.\nA terra não me protege,\nameaça devorar-me, criatura abominável;\ne se quero elevar-me ao céu,\nali habita Deus, que pronuncia meu juízo.",
+          "en": "I have acted against God\nand have not followed the path\nhe prescribed for me.\nWhither? If I chose the wings of dawn\nfor my flight,\nto bear me to the farthest sea,\nyet the hand of the Most High would find me\nand bind the rod of sin for me.\nAh yes!\nEven if hell had a bed\nfor me and my sins,\nyet the wrath of the Most High would be there.\nThe earth does not protect me,\nit threatens to swallow me, a monstrous creature;\nand if I wish to soar to heaven,\nthere dwells God, who pronounces my judgment."
+        },
+        {
+          "title": "Erbarme dich!",
+          "form": "Ária",
+          "voices": "Tenor, flauta traversa e contínuo",
+          "analysis": "A súplica repetida recebe o contraponto da flauta.",
+          "listen": "Escute a relação entre a linha da flauta e as pausas vocais.",
+          "de": "Erbarme dich!\nLass die Tränen dich erweichen,\nLass sie dir zu Herzen reichen;\nLass um Jesu Christi willen\nDeinen Zorn des Eifers stillen!\nErbarme dich!",
+          "pt": "Tem misericórdia!\nDeixa que as lágrimas te comovam,\nque cheguem a teu coração;\npor amor de Jesus Cristo,\naplaca a ira de teu zelo!\nTem misericórdia!",
+          "en": "Have mercy!\nLet the tears soften you,\nlet them reach your heart;\nfor Jesus Christ's sake\nstill the wrath of your zeal!\nHave mercy!"
+        },
+        {
+          "title": "Erbarme dich! Jedoch nun",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A chegada das cordas acompanha a mudança da angústia ao consolo.",
+          "listen": "Observe a passagem do tribunal ao trono da graça.",
+          "de": "Erbarme dich!\nJedoch nun\nTröst ich mich,\nIch will nicht für Gerichte stehen\nUnd lieber vor dem Gnadenthron\nZu meinem frommen Vater gehen.\nIch halt ihm seinen Sohn,\nSein Leiden, sein Erlösen für,\nWie er für meine Schuld\nBezahlet und genug getan,\nUnd bitt ihn um Geduld,\nHinfüro will ich's nicht mehr tun.\nSo nimmt mich Gott zu Gnaden wieder an.",
+          "pt": "Tem misericórdia!\nAgora, porém,\nconsolo-me;\nnão quero comparecer perante o juízo,\nmas antes, diante do trono da graça,\nir a meu bondoso Pai.\nApresento-lhe seu Filho,\nseu sofrimento, sua redenção,\ncomo pagou por minha culpa\ne satisfez plenamente,\ne peço-lhe paciência;\ndaqui em diante não tornarei a fazê-lo.\nAssim Deus novamente me acolhe em graça.",
+          "en": "Have mercy!\nYet now\nI take comfort;\nI do not wish to stand before judgment\nbut rather to go before the throne of grace\nto my gracious Father.\nI present to him his Son,\nhis suffering, his redemption,\nhow he paid for my guilt\nand did enough,\nand I ask him for patience;\nhenceforth I shall not do it again.\nThus God receives me into grace once more."
+        },
+        {
+          "title": "Bin ich gleich von dir gewichen",
+          "form": "Coral",
+          "voices": "SATB, flauta, oboé, cordas e contínuo",
+          "analysis": "O coral coletivo afirma a graça maior que a culpa.",
+          "listen": "Compare a voz coletiva com a súplica solista.",
+          "de": "Bin ich gleich von dir gewichen,\nStell ich mich doch wieder ein;\nHat uns doch dein Sohn verglichen\nDurch sein Angst und Todespein.\nIch verleugne nicht die Schuld,\nAber deine Gnad und Huld\nIst viel größer als die Sünde,\nDie ich stets bei mir befinde.",
+          "pt": "Ainda que me tenha afastado de ti,\nvolto à tua presença;\npois teu Filho nos reconciliou\npor sua angústia e tormento mortal.\nNão nego a culpa,\nmas tua graça e teu favor\nsão muito maiores que o pecado\nque sempre encontro em mim.",
+          "en": "Though I have departed from you,\nyet I return;\nfor your Son reconciled us\nthrough his anguish and mortal pain.\nI do not deny the guilt,\nbut your grace and favour\nare much greater than the sin\nI continually find within me."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Referência oficial; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-55"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/55.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-55"
+        },
+        {
+          "title": "Netherlands Bach Society — vídeo oficial",
+          "url": "https://www.youtube.com/watch?v=YvDcBsn78sw"
+        }
+      ]
+    },
+    "video": [
+      "YvDcBsn78sw",
+      "Netherlands Bach Society — Jos van Veldhoven"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=YvDcBsn78sw"
+  },
+  {
+    "id": 163,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/163.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-163-nur-jedem-das-seine-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "A cada um o que lhe é devido!",
+      "facts": [
+        [
+          "Primeira execução",
+          "24/11/1715"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Salomo Franck (1715); Johann Heermann (1630)"
+        ],
+        [
+          "Ocasião",
+          "23º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "A cada um o que lhe é devido!",
+      "overview": [
+        "A resposta de Jesus sobre o tributo distingue os deveres terrenos da entrega do coração a Deus. A metáfora da moeda organiza os movimentos centrais.",
+        "Composta em Weimar. A partitura transmite apenas o contínuo do coral final; o libreto impresso conserva indicação textual, completada editorialmente com a estrofe de Heermann. O dueto de violoncelos obbligati é um traço distintivo."
+      ],
+      "highlight": "Escute a imagem da cunhagem na ária de baixo, com dois violoncelos, e a relação entre os dois duetos.",
+      "sections": [
+        [
+          "História",
+          "Composta em Weimar. A partitura transmite apenas o contínuo do coral final; o libreto impresso conserva indicação textual, completada editorialmente com a estrofe de Heermann. O dueto de violoncelos obbligati é um traço distintivo."
+        ],
+        [
+          "Bíblia",
+          "Mateus 22:15–22; Gênesis 1:26–27."
+        ],
+        [
+          "Forma",
+          "Ária, Recitativo, Ária, Arioso — dueto, Dueto, Coral — realização editorial. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "Quatro solistas, SATB no coral conforme realização editorial, cordas, dois violoncelos obbligati e contínuo."
+        ],
+        [
+          "Escuta",
+          "Escute a imagem da cunhagem na ária de baixo, com dois violoncelos, e a relação entre os dois duetos."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Nur jedem das Seine!",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "O motivo recorrente insiste no reconhecimento das obrigações civis.",
+          "listen": "Observe a frase sobre o coração, que pertence ao Altíssimo.",
+          "de": "Nur jedem das Seine!\nMuss Obrigkeit haben\nZoll, Steuern und Gaben,\nMan weigre sich nicht\nDer schuldigen Pflicht!\nDoch bleibet das Herze dem Höchsten alleine.",
+          "pt": "A cada um o que lhe é devido!\nSe a autoridade deve receber\ntaxas, impostos e contribuições,\nnão se recuse ninguém\na cumprir a obrigação!\nContudo, o coração pertence somente ao Altíssimo.",
+          "en": "To each what is due!\nIf the authorities must receive\nduties, taxes and contributions,\nlet no one refuse\nthe duty owed!\nYet the heart belongs to the Most High alone."
+        },
+        {
+          "title": "Du bist, mein Gott, der Geber aller Gaben",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A metáfora da moeda associa a imagem divina à gratidão.",
+          "listen": "Observe a passagem dos bens recebidos à moeda falsificada.",
+          "de": "Du bist, mein Gott, der Geber aller Gaben;\nWir haben, was wir haben,\nAllein von deiner Hand.\nDu, du hast uns gegeben\nGeist, Seele, Leib und Leben\nUnd Hab und Gut und Ehr und Stand!\nWas sollen wir\nDenn dir\nZur Dankbarkeit dafür erlegen,\nDa unser ganz Vermögen\nNur dein und gar nicht unser ist?\nDoch ist noch eins, das dir, Gott, wohlgefällt:\nDas Herze soll allein,\nHerr, deine Zinsemünze sein.\nAch! aber ach! ist das nicht schlechtes Geld?\nDer Satan hat dein Bild daran verletzet,\nDie falsche Münz ist abgesetzet.",
+          "pt": "Tu és, meu Deus, o doador de todos os dons;\ntemos o que temos\nsomente de tua mão.\nTu, tu nos deste\nespírito, alma, corpo e vida,\npossessões, bens, honra e condição!\nQue devemos então\nentregar-te\nem gratidão por isso,\nse toda nossa fortuna\né somente tua e de modo algum nossa?\nContudo, resta algo que te agrada, Deus:\nsomente o coração deve ser,\nSenhor, tua moeda de tributo.\nAh! Mas, ah! Não é esta uma moeda de pouco valor?\nSatanás danificou nela tua imagem,\na moeda falsa foi rejeitada.",
+          "en": "You are, my God, the giver of all gifts;\nwe have what we have\nfrom your hand alone.\nYou, you have given us\nspirit, soul, body and life,\npossessions, goods, honour and station!\nWhat then should we\nrender to you\nin gratitude for this,\nsince all our wealth\nis yours alone and not ours at all?\nYet there is still one thing pleasing to you, God:\nthe heart alone shall be,\nLord, your coin of tribute.\nAh! But alas! Is it not bad money?\nSatan has damaged your image upon it,\nthe false coin has been rejected."
+        },
+        {
+          "title": "Lass mein Herz die Münze sein",
+          "form": "Ária",
+          "voices": "Baixo, dois violoncelos obbligati e contínuo",
+          "analysis": "A atividade dos violoncelos evoca o trabalho de fundir e cunhar.",
+          "listen": "Distinga as duas linhas dos violoncelos.",
+          "de": "Lass mein Herz die Münze sein,\nDie ich dir, mein Jesu, steure!\nIst sie gleich nicht allzu rein,\nAch, so komm doch und erneure,\nHerr, den schönen Glanz bei ihr!\nKomm, arbeite, schmelz und präge,\nDass dein Ebenbild bei mir\nGanz erneuert glänzen möge!",
+          "pt": "Que meu coração seja a moeda\nque te entrego como tributo, meu Jesus!\nAinda que não seja muito pura,\nah, vem e renova,\nSenhor, seu belo brilho!\nVem, trabalha-a, funde-a e cunha-a,\npara que tua imagem em mim\nresplandeça inteiramente renovada!",
+          "en": "Let my heart be the coin\nthat I render to you as tribute, my Jesus!\nThough it is not altogether pure,\nah, come and renew,\nLord, its beautiful lustre!\nCome, work, melt and stamp,\nthat your image in me\nmay shine wholly renewed!"
+        },
+        {
+          "title": "Ich wollte dir, o Gott",
+          "form": "Arioso — dueto",
+          "voices": "Soprano, contralto e contínuo",
+          "analysis": "A duas vozes, a oração apresenta o conflito entre vontade e desejo.",
+          "listen": "Ouça a alternância e a convergência das vozes.",
+          "de": "Ich wollte dir,\nO Gott, das Herze gerne geben;\nDer Will ist zwar bei mir,\nDoch Fleisch und Blut will immer widerstreben.\nDieweil die Welt\nDas Herz gefangen hält,\nSo will sie sich den Raub nicht nehmen lassen;\nJedoch ich muss sie hassen,\nWenn ich dich lieben soll.\nSo mache doch mein Herz mit deiner Gnade voll;\nLeer es ganz aus von Welt und allen Lüsten\nUnd mache mich zu einem rechten Christen.",
+          "pt": "Eu gostaria de te dar,\nó Deus, de boa vontade, o coração;\ntenho, de fato, a vontade,\nmas carne e sangue sempre querem resistir.\nUma vez que o mundo\nmantém o coração cativo,\nnão quer deixar que lhe tirem a presa;\ncontudo devo rejeitá-lo,\nse quero amar-te.\nEnche, pois, meu coração de tua graça;\nesvazia-o inteiramente do mundo e de todos os desejos\ne faze de mim um verdadeiro cristão.",
+          "en": "I would gladly give you,\nO God, my heart;\nthe will is indeed within me,\nyet flesh and blood always wish to resist.\nSince the world\nholds the heart captive,\nit will not let its prey be taken away;\nyet I must reject it\nif I am to love you.\nTherefore fill my heart with your grace;\nempty it entirely of the world and all desires\nand make me a true Christian."
+        },
+        {
+          "title": "Nimm mich mir und gib mich dir!",
+          "form": "Dueto",
+          "voices": "Soprano, contralto, violinos, viola e contínuo",
+          "analysis": "A oração de entrega ganha uma textura mais ampla com as cordas.",
+          "listen": "Escute a recorrência do motivo inicial.",
+          "de": "Nimm mich mir und gib mich dir!\nNimm mich mir und meinem Willen,\nDeinen Willen zu erfüllen;\nGib dich mir mit deiner Güte,\nDass mein Herz und mein Gemüte\nIn dir bleibe für und für,\nNimm mich mir und gib mich dir!",
+          "pt": "Tira-me de mim e entrega-me a ti!\nTira-me de mim e de minha vontade,\npara cumprir tua vontade;\ndá-te a mim com tua bondade,\npara que meu coração e meu espírito\npermaneçam em ti continuamente.\nTira-me de mim e entrega-me a ti!",
+          "en": "Take me from myself and give me to you!\nTake me from myself and my will,\nto fulfil your will;\ngive yourself to me with your goodness,\nthat my heart and my spirit\nmay remain in you continually.\nTake me from myself and give me to you!"
+        },
+        {
+          "title": "Führ auch mein Herz und Sinn",
+          "form": "Coral — realização editorial",
+          "voices": "Contínuo preservado; vozes conforme reconstrução",
+          "analysis": "A estrofe de Heermann é a conclusão textual adotada pela fonte; a harmonização integral não está transmitida.",
+          "listen": "Considere a solução editorial adotada no concerto.",
+          "de": "Führ auch mein Herz und Sinn\nDurch deinen Geist dahin,\nDass ich mög alles meiden,\nWas mich und dich kann scheiden,\nUnd ich an deinem Leibe\nEin Gliedmaß ewig bleibe.",
+          "pt": "Guia também meu coração e minha mente\npor teu Espírito,\npara que eu possa evitar tudo\no que pode separar-me de ti,\ne permaneça eternamente\num membro de teu corpo.",
+          "en": "Guide also my heart and mind\nthrough your Spirit,\nthat I may avoid all\nthat can separate me from you,\nand remain forever\na member of your body."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência oficial; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-163-nur-jedem-das-seine-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/163.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-163-nur-jedem-das-seine-3/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 139,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/139.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-139-wohl-dem-der-sich-auf-seinen-gott-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Feliz aquele que pode confiar em seu Deus",
+      "facts": [
+        [
+          "Primeira execução",
+          "12/11/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Johann Christoph Rübe (1692); paráfrases anônimas"
+        ],
+        [
+          "Ocasião",
+          "23º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Feliz aquele que pode confiar em seu Deus",
+      "overview": [
+        "O hino de confiança estrutura a meditação sobre a hostilidade enfrentada por Jesus e seus discípulos. A passagem do conflito à proteção divina sustenta os contrastes musicais.",
+        "Cantata coral do segundo ciclo de Leipzig. A segunda ária, para tenor, apresenta lacunas na transmissão instrumental; reconstruções modernas variam. A ficha distingue o violino concertante documentado de eventuais complementos."
+      ],
+      "highlight": "Compare a confiança do coro inicial com os contrastes de peso e alívio na ária de baixo.",
+      "sections": [
+        [
+          "História",
+          "Cantata coral do segundo ciclo de Leipzig. A segunda ária, para tenor, apresenta lacunas na transmissão instrumental; reconstruções modernas variam. A ficha distingue o violino concertante documentado de eventuais complementos."
+        ],
+        [
+          "Bíblia",
+          "Mateus 22:15–22; Mateus 10:16; Filipenses 3:18."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Ária, Recitativo, Ária, Recitativo acompanhado, Coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "SATB e quatro solistas, dois oboés d’amore, cordas e contínuo; partes incompletas em movimentos solistas."
+        ],
+        [
+          "Escuta",
+          "Compare a confiança do coro inicial com os contrastes de peso e alívio na ária de baixo."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Wohl dem, der sich auf seinen Gott",
+          "form": "Fantasia coral",
+          "voices": "SATB, oboés d’amore, cordas e contínuo",
+          "analysis": "O hino de confiança fornece a melodia da abertura.",
+          "listen": "Siga a melodia coral e as respostas instrumentais.",
+          "de": "Wohl dem, der sich auf seinen Gott\nRecht kindlich kann verlassen!\nDen mag gleich Sünde, Welt und Tod\nUnd alle Teufel hassen,\nSo bleibt er dennoch wohlvergnügt,\nWenn er nur Gott zum Freunde kriegt.",
+          "pt": "Feliz aquele que em seu Deus\npode confiar verdadeiramente como filho!\nAinda que pecado, mundo e morte\ne todos os diabos o odeiem,\nainda assim permanece contente,\nse tão somente tem Deus por amigo.",
+          "en": "Blessed is the one who can rely\nupon his God truly as a child!\nThough sin, world and death\nand all devils hate him,\nyet he remains content,\nif only he gains God as his friend."
+        },
+        {
+          "title": "Gott ist mein Freund; was hilft das Toben",
+          "form": "Ária",
+          "voices": "Tenor, violino concertante e contínuo; possíveis complementos editoriais",
+          "analysis": "A declaração de confiança contrasta com o tumulto dos adversários.",
+          "listen": "Observe as figuras instrumentais e a edição utilizada.",
+          "de": "Gott ist mein Freund; was hilft das Toben,\nSo wider mich ein Feind erhoben!\nIch bin getrost bei Neid und Hass.\nJa, redet nur die Wahrheit spärlich,\nSeid immer falsch, was tut mir das?\nIhr Spötter seid mir ungefährlich.",
+          "pt": "Deus é meu amigo; de que serve o furor\nque um inimigo levantou contra mim!\nEstou confiante em meio à inveja e ao ódio.\nSim, falai pouco a verdade,\nsede sempre falsos, que me importa?\nVós, escarnecedores, não representais perigo para mim.",
+          "en": "God is my friend; what avails the raging\nthat an enemy has raised against me!\nI am confident amid envy and hatred.\nYes, speak the truth but sparingly,\nbe ever false, what does that do to me?\nYou mockers are no danger to me."
+        },
+        {
+          "title": "Der Heiland sendet ja die Seinen",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A imagem dos lobos e a sabedoria da resposta de Jesus fundamentam a confiança.",
+          "listen": "Observe o contraste entre ardil e sabedoria.",
+          "de": "Der Heiland sendet ja die Seinen\nRecht mitten in der Wölfe Wut.\nUm ihn hat sich der Bösen Rotte\nZum Schaden und zum Spotte\nMit List gestellt;\nDoch da sein Mund so weisen Ausspruch tut,\nSo schützt er mich auch vor der Welt.",
+          "pt": "O Salvador envia os seus\nbem ao meio da fúria dos lobos.\nEm torno dele a turba dos maus\npara causar dano e escárnio\nse dispôs astutamente;\nmas, porque sua boca profere tão sábia resposta,\ntambém me protege do mundo.",
+          "en": "The Saviour sends his own\nright into the midst of the wolves' fury.\nAround him the band of evildoers\nfor harm and mockery\nhas cunningly arrayed itself;\nyet since his mouth utters so wise a response,\nhe also protects me from the world."
+        },
+        {
+          "title": "Das Unglück schlägt auf allen Seiten",
+          "form": "Ária",
+          "voices": "Baixo, oboé d’amore, violino e contínuo",
+          "analysis": "O contraste entre o peso da adversidade e a mão que socorre organiza a expressão musical.",
+          "listen": "Observe a transformação na palavra «plötzlich».",
+          "de": "Das Unglück schlägt auf allen Seiten\nUm mich ein zentnerschweres Band.\nDoch plötzlich erscheinet die helfende Hand.\nMir scheint des Trostes Licht von weiten;\nDa lern ich erst, dass Gott allein\nDer Menschen bester Freund muss sein.",
+          "pt": "A desventura, por todos os lados,\ncinge-me com grilhões de imenso peso.\nMas subitamente aparece a mão auxiliadora.\nDe longe brilha para mim a luz do consolo;\nentão aprendo que somente Deus\nhá de ser o melhor amigo dos homens.",
+          "en": "Misfortune fastens on all sides\naround me a tremendously heavy bond.\nYet suddenly the helping hand appears.\nThe light of comfort shines for me from afar;\nthen I learn that God alone\nmust be humanity's best friend."
+        },
+        {
+          "title": "Ja, trag ich gleich den größten Feind in mir",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano, cordas e contínuo",
+          "analysis": "O inimigo interior é a culpa; a resposta remete à entrega a Deus do que lhe pertence.",
+          "listen": "Observe a alusão à leitura evangélica.",
+          "de": "Ja, trag ich gleich den größten Feind in mir,\nDie schwere Last der Sünden,\nMein Heiland lässt mich Ruhe finden.\nIch gebe Gott, was Gottes ist,\nDas Innerste der Seelen.\nWill er sie nun erwählen,\nSo weicht der Sünden Schuld, so fällt des Satans List.",
+          "pt": "Sim, ainda que carregue em mim o maior inimigo,\no pesado fardo dos pecados,\nmeu Salvador permite que eu encontre repouso.\nDou a Deus o que é de Deus,\no mais íntimo da alma.\nSe ele agora quer escolhê-la,\ndesaparece a culpa dos pecados, fracassa a astúcia de Satanás.",
+          "en": "Yes, though I bear the greatest enemy within me,\nthe heavy burden of sins,\nmy Saviour lets me find rest.\nI give to God what is God's,\nthe innermost part of the soul.\nIf he now wishes to choose it,\nthe guilt of sins recedes, Satan's cunning falls."
+        },
+        {
+          "title": "Dahero Trotz der Höllen Heer!",
+          "form": "Coral",
+          "voices": "SATB, oboés d’amore, cordas e contínuo",
+          "analysis": "A última estrofe sintetiza proteção e confiança.",
+          "listen": "Compare com a estrofe inicial.",
+          "de": "Dahero Trotz der Höllen Heer!\nTrotz auch des Todes Rachen!\nTrotz aller Welt! mich kann nicht mehr\nIhr Pochen traurig machen!\nGott ist mein Schutz, mein Hilf und Rat;\nWohl dem, der Gott zum Freunde hat!",
+          "pt": "Por isso, desafio o exército do inferno!\nDesafio também as fauces da morte!\nDesafio todo o mundo! Já não pode\nsua ameaça entristecer-me!\nDeus é minha proteção, meu auxílio e conselho;\nfeliz aquele que tem Deus por amigo!",
+          "en": "Therefore, defiance to the host of hell!\nDefiance also to the jaws of death!\nDefiance to all the world! No longer can\nits threats make me sorrowful!\nGod is my protection, my help and counsel;\nblessed is the one who has God as a friend!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência oficial; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-139-wohl-dem-der-sich-auf-seinen-gott-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/139.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-139-wohl-dem-der-sich-auf-seinen-gott-3/"
+        }
+      ]
+    }
+  }
+]

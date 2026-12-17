@@ -1,0 +1,127 @@
+[
+  {
+    "id": 192,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/192.html"
+      },
+      {
+        "title": "All of Bach — concerto, reconstrução e créditos",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-192"
+      }
+    ],
+    "study": {
+      "subtitle": "Agora agradecei todos a Deus",
+      "facts": [
+        [
+          "Datação",
+          "1730; Bischof indica 31/10, sem ocasião confirmada"
+        ],
+        [
+          "Movimentos",
+          "3"
+        ],
+        [
+          "Libreto",
+          "Três estrofes do hino de Martin Rinkart (1636)"
+        ],
+        [
+          "Ocasião",
+          "Desconhecida"
+        ]
+      ],
+      "overview_title": "Gratidão, paz e louvor em três estrofes",
+      "overview": [
+        "A cantata utiliza integralmente as três estrofes do hino de Rinkart, sem recitativos ou paráfrases. O texto de gratidão remonta ao período da Guerra dos Trinta Anos.",
+        "A partitura original não sobreviveu e a parte de tenor está perdida. A realização de Shunske Sato completa essa voz, sem acrescentar metais hipotéticos."
+      ],
+      "highlight": "Compare as duas fantasias corais que emolduram o dueto.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 1730. A associação à festa da Reforma é possível, mas não confirmada."
+        ],
+        [
+          "Bíblia",
+          "Eclesiástico 50:22–24, relacionado ao hino de Rinkart."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, dueto, fantasia coral."
+        ],
+        [
+          "Instrumentação",
+          "Soprano e baixo solistas, coro SATB, duas flautas transversais, dois oboés, cordas e contínuo. A formação original completa é incerta."
+        ],
+        [
+          "Transmissão",
+          "Partitura perdida; parte vocal de tenor ausente. As reconstruções devem ser identificadas como tais."
+        ],
+        [
+          "Escuta",
+          "Reconheça a permanência do hino nas seções externas e o caráter de oração do dueto."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Nun danket alle Gott",
+          "form": "Fantasia coral",
+          "voices": "SATB (tenor reconstruído), duas flautas transversais, dois oboés, cordas e contínuo",
+          "analysis": "O hino aparece na soprano em frases amplas, precedidas e acompanhadas por atividade imitativa das vozes inferiores. A abertura combina dimensão coletiva e movimento dançante.",
+          "listen": "Distinga as entradas imitativas da melodia principal na soprano; a parte de tenor ouvida depende da reconstrução.",
+          "de": "Nun danket alle Gott\nMit Herzen, Mund und Händen,\nDer große Dinge tut\nAn uns und allen Enden,\nDer uns von Mutterleib\nUnd Kindesbeinen an\nUnzählig viel zugut\nUnd noch jetzund getan.",
+          "pt": "Agora todos agradecei a Deus\ncom coração, boca e mãos,\nque realiza grandes coisas\npor nós e em toda parte,\nque desde o ventre materno\ne desde a infância\nnos fez incontáveis benefícios\ne ainda agora os faz.",
+          "en": "Let all now give thanks to God\nwith heart, mouth and hands,\nwho does great things\nfor us and everywhere,\nwho from our mother's womb\nand childhood onward\nhas bestowed countless benefits upon us\nand continues to do so."
+        },
+        {
+          "title": "Der ewig reiche Gott",
+          "form": "Dueto",
+          "voices": "Soprano, baixo, flauta transversal, oboé, cordas e contínuo",
+          "analysis": "A segunda estrofe transforma o agradecimento em oração por alegria, paz e perseverança na graça. A escrita concertante aproxima as duas vozes do conjunto instrumental.",
+          "listen": "Escute os motivos compartilhados entre as vozes e os instrumentos de sopro.",
+          "de": "Der ewig reiche Gott\nWoll uns bei unserm Leben\nEin immer fröhlich Herz\nUnd edlen Frieden geben\nUnd uns in seiner Gnad\nErhalten fort und fort\nUnd uns aus aller Not\nErlösen hier und dort.",
+          "pt": "Que o Deus eternamente rico\nnos conceda ao longo da vida\num coração sempre alegre\ne preciosa paz,\ne em sua graça\nnos conserve continuamente,\ne de toda aflição\nnos liberte aqui e além.",
+          "en": "May the eternally bountiful God\ngrant us throughout our lives\na heart that is always joyful\nand precious peace,\nand preserve us in his grace\ncontinually,\nand deliver us from all distress\nhere and hereafter."
+        },
+        {
+          "title": "Lob, Ehr und Preis sei Gott",
+          "form": "Fantasia coral conclusiva",
+          "voices": "SATB (tenor reconstruído), duas flautas transversais, dois oboés, cordas e contínuo",
+          "analysis": "A doxologia final recebe tratamento coral elaborado, com pulsação ternária e acompanhamento animado. A cantata termina com uma afirmação trinitária em vez de uma harmonização coral simples.",
+          "listen": "Compare a energia rítmica com a primeira fantasia e identifique a melodia do hino.",
+          "de": "Lob, Ehr und Preis sei Gott,\nDem Vater und dem Sohne\nUnd dem, der beiden gleich\nIm hohen Himmelsthrone,\nDem dreieinigen Gott,\nAls der ursprünglich war\nUnd ist und bleiben wird\nJetzund und immerdar.",
+          "pt": "Louvor, honra e exaltação sejam a Deus,\nao Pai e ao Filho\ne àquele que, igual a ambos,\nestá no elevado trono celestial,\nao Deus uno e trino,\nque era desde o princípio,\né e permanecerá\nagora e para sempre.",
+          "en": "Praise, honour and acclaim be to God,\nto the Father and the Son\nand to him who, equal to both,\nis on the high heavenly throne,\nto the triune God,\nwho was from the beginning,\nis and shall remain\nnow and for ever."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Shunske Sato",
+          "description": "Philharmonie, Haarlem, 20/06/2022; publicada em 05/10/2023. Reconstrução da parte de tenor; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-192"
+        },
+        {
+          "performer": "Bach Santiago · Felipe Ramos Taky · UC Radio Beethoven",
+          "description": "Programa de rádio 110, 30/08/2026. BWV 192: segunda cantata do programa; gravação de 2022. Áudio na página da emissora; não requer iniciar o vídeo incorporado. Reprodução integral ainda não testada.",
+          "url": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-110/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/192.html"
+        },
+        {
+          "title": "All of Bach — concerto, reconstrução e créditos",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-192"
+        },
+        {
+          "title": "UC Radio Beethoven — programa Bach Santiago",
+          "url": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-110/"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,637 @@
+{
+  "date": "2026-12-10",
+  "baseline": "0cbeebc60667757c0b6599c67814e78e440b236f",
+  "scope": "Segunda leitura interna de onze cantatas do 11º ao 14º domingo após Trindade. Alemão, inglês, fontes e análises preservados; registro antes/depois; não certificação independente.",
+  "works": [
+    {
+      "id": 113,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "estou carregado de dores",
+          "after": "estou sobrecarregado de dores",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "atormentam-me tremor, temor e dor.",
+          "after": "tremor, temor e dor me atormentam.",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "antes consciente apenas de angústia",
+          "after": "antes tomado inteiramente pela angústia",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Ah, consola meu ânimo tímido",
+          "after": "Ah, consola meu ânimo abatido",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 7,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 8,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "lava-me com teu suor de morte",
+          "after": "lava-me com o suor de tua agonia",
+          "decision": "Revisão interna de sentido e fluência."
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "nenhum consolo mais quer umedecer",
+          "after": "já nenhum consolo consegue umedecer",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Meu coração é agora um poço de lágrimas,",
+          "after": "Meu coração é agora uma fonte de lágrimas,",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "quebranto meu coração em arrependimento e dor",
+          "after": "quebranto meu coração em contrição e dor",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Profundamente inclinado e cheio de arrependimento,",
+          "after": "Profundamente curvado e cheio de arrependimento,",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "A elas quero elevar-me na fé",
+          "after": "Nelas quero refugiar-me pela fé",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 8,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "já não me fecha a bem-aventurança\nnem seu coração.",
+          "after": "já não me fecha o acesso à bem-aventurança\nnem ao seu coração.",
+          "decision": "Revisão interna de sentido e fluência."
+        }
+      ]
+    },
+    {
+      "id": 179,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "são laodicenses mornos",
+          "after": "é formada por laodicenses mornos",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Imagem dos falsos hipócritas\npodem ser chamadas as maçãs de Sodoma,",
+          "after": "As maçãs de Sodoma podem ser chamadas\nimagem dos falsos hipócritas:",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "não atribuía a si mesmo uma natureza santa.",
+          "after": "não se atribuía santidade alguma.",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "faze aparecer-me consolo e graça!",
+          "after": "faze brilhar para mim consolo e graça!",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Deus, meu compassivo, de mim!",
+          "after": "de mim, ó Deus de misericórdia!",
+          "decision": "Revisão interna de sentido e fluência."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "verdadeiramente rico em maravilhas",
+          "after": "verdadeiramente abundante em maravilhas",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Toca também o vínculo da língua",
+          "after": "Toca também o freio da língua",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "este jugo de dores cheio de aflição",
+          "after": "este jugo de dores e aflições",
+          "decision": "Revisão interna de sentido e fluência."
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Fazei ouvir a música.",
+          "after": "Fazei ressoar a música!",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "como é de teu agrado;",
+          "after": "segundo o que te agrada;",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "do que pode o Todo-Poderoso,",
+          "after": "do que o Todo-Poderoso é capaz,",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Tudo o que tem alento louve com a descendência de Abraão!",
+          "after": "Tudo o que respira louve com a descendência de Abraão!",
+          "decision": "Revisão interna de sentido e fluência."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "nenhum outro consolo pode vir a mim.",
+          "after": "de nenhuma outra parte me virá consolo.",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "responder uma só vez a mil perguntas.",
+          "after": "responder a uma sequer entre mil perguntas.",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "de que ele fez o suficiente por mim.",
+          "after": "de que ele satisfez plenamente por mim.",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Até o menor é demasiado difícil para mim cumprir;",
+          "after": "Até o menor deles me é demasiado difícil de cumprir;",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "meu amor chegue poderosamente a ti!",
+          "after": "meu amor se dirija intensamente a ti!",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Mantido."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "e não se alegrar mais\nsenão quando ele inflama o coração",
+          "after": "e não encontrar alegria maior\nque quando ele inflama o coração",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "toda a minha vida está ligada a ti.",
+          "after": "toda a minha vida está apegada a ti.",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "também me entristeça por ele,",
+          "after": "me compadeça dele,",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "deixa-a fortalecer-se sempre,",
+          "after": "faze que a fé se fortaleça sempre,",
+          "decision": "Revisão interna de sentido e fluência."
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Vemos suas mãos torcidas de aflição,",
+          "after": "Vemos como retorce as mãos de aflição,",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "para que pratique diariamente, meu Salvador,",
+          "after": "para que eu pratique diariamente, meu Salvador,",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Aos olhos que derramam lágrimas de compaixão\no Salvador contempla com graça.",
+          "after": "Os olhos que derramam lágrimas de compaixão\no Salvador contempla com graça.",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Enfraquece o velho homem,",
+          "after": "Abate o velho homem,",
+          "decision": "Revisão interna de sentido e fluência."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "quando sua ordem segue como por linhas traçadas;",
+          "after": "quando tudo segue uma ordem precisa;",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "quão gloriosamente grande és",
+          "after": "quão grande é tua glória",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Senhor, nada mais sei trazer",
+          "after": "Senhor, não sei o que mais oferecer",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "uma imagem\ndo bem que pretendes conceder-me lá,",
+          "after": "um vislumbre\ndo bem que pretendes conceder-me lá,",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "quando o tememos com pureza filial.",
+          "after": "quando o tememos sinceramente como filhos.",
+          "decision": "Revisão interna de sentido e fluência."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Esse veneno também devassa meus membros.",
+          "after": "Esse veneno também penetra meus membros.",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Minha lepra, minhas feridas,",
+          "after": "Minha lepra, minhas chagas,",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "ah, fortalece as forças vitais debilitadas!",
+          "after": "ah, restaura minhas forças vitais debilitadas!",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Mantido."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Mantido."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Jesus, tu que minha alma,\npor tua amarga morte,\nda sombria caverna do diabo\ne da grave aflição da alma\narrancaste poderosamente,",
+          "after": "Jesus, tu que, por tua amarga morte,\narrancaste poderosamente minha alma\nda sombria caverna do diabo\ne de sua grave aflição,",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "Apressamo-nos com passos fracos, mas diligentes,",
+          "after": "Apressamo-nos com passos frágeis, mas zelosos,",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "ah, erro por toda parte.",
+          "after": "ah, ando errante por toda parte.",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "O sangue que risca minha culpa",
+          "after": "O sangue que cancela minha culpa",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "os golpes que ali deram ao Salvador,",
+          "after": "os golpes que ali infligiram ao Salvador,",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "before": "nenhum inimigo eternamente\nos arrebatará de tuas mãos.",
+          "after": "nenhum inimigo jamais\nos arrebatará de tuas mãos.",
+          "decision": "Revisão interna de sentido e fluência."
+        },
+        {
+          "number": 7,
+          "changed_fields": [],
+          "decision": "Mantido."
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "works": 11,
+    "movements": 72,
+    "changed": 50,
+    "unchanged": 22,
+    "cumulative_works": 114,
+    "cumulative_movements": 748
+  },
+  "pending": [
+    "BWV 113/8 e 168/6: coral compartilhado harmonizado.",
+    "BWV 179/3: conferir contextualização das maçãs de Sodoma.",
+    "BWV 33/3: cotejar linguagem de satisfação na revisão independente.",
+    "BWV 69 tem ocasião cívica na ficha atual; adiada para lote cívico; confirmar situação da BWV 69a separadamente.",
+    "BWV 11, reprodução externa e publicação pendentes."
+  ]
+}

@@ -1,0 +1,413 @@
+[
+  {
+    "id": 68,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/68.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — gravação e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-68-also-hat-gott-die-welt-geliebt-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Assim Deus amou o mundo · Leipzig, 1725",
+      "facts": [
+        [
+          "Primeira execução",
+          "21/05/1725"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Christiane Mariane von Ziegler; Salomo Liscow; João 3:18"
+        ],
+        [
+          "Ocasião",
+          "Segundo dia de Pentecostes"
+        ]
+      ],
+      "overview_title": "A alegria da fé e a seriedade da decisão.",
+      "overview": [
+        "A estrofe coral inicial parafraseia João 3:16. As duas árias reutilizam música da Cantata da Caça, BWV 208, e ganham novo sentido no contexto do amor divino.",
+        "A obra termina não com um coral simples, mas com uma construção contrapontística sobre João 3:18."
+      ],
+      "sections": [
+        [
+          "1. História",
+          "Executada em Leipzig em 21 de maio de 1725. Pertence ao conjunto de cantatas com textos de Ziegler."
+        ],
+        [
+          "2. Bíblia",
+          "João 3:16–21 fundamenta a obra. A referência a Pedro pode ser compreendida no contexto de Atos 10, epístola da ocasião."
+        ],
+        [
+          "3. Forma",
+          "Fantasia coral, ária, recitativo, ária e coro. Traduções próprias do texto histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "Soprano, baixo, SATB, trompa, corneta, três trombones, dois oboés, taille, cordas, violoncelo piccolo e contínuo."
+        ],
+        [
+          "5. Escuta",
+          "Observe o caráter pastoral da abertura, o violoncelo piccolo da segunda peça e a dupla fuga do final. Compare as duas árias com BWV 208."
+        ]
+      ],
+      "highlight": "Compare o júbilo da ária de soprano com a solenidade contrapontística do último coro.",
+      "movements": [
+        {
+          "title": "Also hat Gott die Welt geliebt",
+          "form": "Fantasia coral",
+          "voices": "SATB, dois oboés, taille, cordas, trompa dobrando o soprano e contínuo",
+          "analysis": "A melodia do hino em notas longas é envolvida por um tecido instrumental de caráter pastoral.",
+          "listen": "Siga o cantus firmus no soprano.",
+          "de": "Also hat Gott die Welt geliebt,\nDass er uns seinen Sohn gegeben.\nWer sich im Glauben ihm ergibt,\nDer soll dort ewig bei ihm leben.\nWer glaubt, dass Jesus ihm geboren,\nDer bleibet ewig unverloren,\nUnd ist kein Leid, das den betrübt,\nDen Gott und auch sein Jesus liebt.",
+          "pt": "Assim Deus amou o mundo,\nque nos deu seu Filho.\nQuem a ele se entrega na fé\nviverá eternamente junto dele.\nQuem crê que Jesus nasceu para si\njamais estará perdido,\ne não há sofrimento que entristeça\naquele a quem Deus e seu Jesus amam.",
+          "en": "Thus God loved the world,\nthat he gave us his Son.\nWhoever surrenders to him in faith\nshall live eternally with him there.\nWhoever believes that Jesus was born for him\nshall never be lost,\nand there is no sorrow to grieve\none whom God and his Jesus love."
+        },
+        {
+          "title": "Mein gläubiges Herze",
+          "form": "Ária",
+          "voices": "Soprano, oboé, violino, violoncelo piccolo e contínuo",
+          "analysis": "A música adaptada de BWV 208 converte a leveza pastoral em expressão da presença de Jesus; o final inclui um episódio instrumental.",
+          "listen": "Escute a linha do violoncelo piccolo e a ampliação instrumental depois do canto.",
+          "de": "Mein gläubiges Herze,\nFrohlocke, sing, scherze,\nDein Jesus ist da!\nWeg Jammer, weg Klagen,\nIch will euch nur sagen:\nMein Jesus ist nah.",
+          "pt": "Meu coração fiel,\nexulta, canta, alegra-te,\nteu Jesus está aqui!\nFora, misérias, fora, lamentos,\nsó quero dizer-vos:\nmeu Jesus está perto.",
+          "en": "My believing heart,\nexult, sing, rejoice,\nyour Jesus is here!\nAway, misery, away, laments,\nI wish only to tell you:\nmy Jesus is near."
+        },
+        {
+          "title": "Ich bin mit Petro nicht vermessen",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A declamação reflete sobre Cristo como mediador, não apenas juiz.",
+          "listen": "Observe a ênfase em Nein, nein.",
+          "de": "Ich bin mit Petro nicht vermessen,\nWas mich getrost und freudig macht,\nDass mich mein Jesus nicht vergessen.\nEr kam nicht nur, die Welt zu richten,\nNein, nein, er wollte Sünd und Schuld\nAls Mittler zwischen Gott und Mensch vor diesmal schlichten.",
+          "pt": "Não sou presunçoso como Pedro;\no que me torna confiante e alegre\né que meu Jesus não me esqueceu.\nEle não veio apenas para julgar o mundo;\nnão, não, quis, desta vez, dirimir o pecado e a culpa\ncomo mediador entre Deus e o homem.",
+          "en": "I am not presumptuous with Peter;\nwhat makes me confident and joyful\nis that my Jesus has not forgotten me.\nHe did not come merely to judge the world;\nno, no, he wished this time to settle sin and guilt\nas mediator between God and humankind."
+        },
+        {
+          "title": "Du bist geboren mir zugute",
+          "form": "Ária",
+          "voices": "Baixo, dois oboés, taille e contínuo",
+          "analysis": "O conjunto de palhetas duplas acompanha a afirmação pessoal da fé.",
+          "listen": "Ouça a cor dos três sopros e o contraste da segunda seção.",
+          "de": "Du bist geboren mir zugute,\nDas glaub ich, mir ist wohl zumute,\nWeil du vor mich genung getan.\nDas Rund der Erden mag gleich brechen,\nWill mir der Satan widersprechen,\nSo bet ich dich, mein Heiland, an.",
+          "pt": "Nasceste para meu bem,\nisso creio, meu ânimo está tranquilo,\npois fizeste plena satisfação por mim.\nAinda que o orbe terrestre se desfaça,\nainda que Satanás me contradiga,\neu te adoro, meu Salvador.",
+          "en": "You were born for my good,\nI believe this, my heart is at ease,\nfor you have done enough for me.\nThough the globe of earth may break,\nthough Satan contradict me,\nI worship you, my Saviour."
+        },
+        {
+          "title": "Wer an ihn gläubet",
+          "form": "Coro",
+          "voices": "SATB, oboés, taille, cordas, corneta, três trombones e contínuo",
+          "analysis": "As duas proposições contrastantes do versículo são elaboradas em contraponto; os metais dobram as vozes.",
+          "listen": "Distinga os dois temas da construção fugada.",
+          "de": "Wer an ihn gläubet, der wird nicht gerichtet; wer aber nicht gläubet, der ist schon gerichtet; denn er gläubet nicht an den Namen des eingebornen Sohnes Gottes.",
+          "pt": "Quem nele crê não é julgado; mas quem não crê já está julgado, pois não crê no nome do Filho unigênito de Deus.",
+          "en": "Whoever believes in him is not judged; but whoever does not believe is already judged, for he does not believe in the name of the only-begotten Son of God."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência de escuta identificada em página oficial; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-68-also-hat-gott-die-welt-geliebt-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/68.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — gravação e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-68-also-hat-gott-die-welt-geliebt-3/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 173,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/173.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — gravação e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-173-erhoehtes-fleisch-und-blut-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "Carne e sangue exaltados · Leipzig, 1724",
+      "facts": [
+        [
+          "Primeira execução",
+          "29/05/1724"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Anônimo"
+        ],
+        [
+          "Ocasião",
+          "Segundo dia de Pentecostes"
+        ]
+      ],
+      "overview_title": "A dignidade humana elevada pela graça.",
+      "overview": [
+        "A cantata adapta a homenagem ao príncipe Leopold de Köthen, BWV 173a, transferindo a celebração cortesã para o amor e a fidelidade de Deus.",
+        "O recitativo inicial, as árias e os duetos culminam numa oração comunitária pela ação do Espírito."
+      ],
+      "sections": [
+        [
+          "1. História",
+          "Apresentada em Leipzig em 29 de maio de 1724, segundo dia de Pentecostes. O material musical deriva de BWV 173a."
+        ],
+        [
+          "2. Bíblia",
+          "João 3:16–21 é o evangelho da ocasião; o dueto central alude diretamente ao amor de Deus manifestado no Filho. A oração final associa a promessa à ação do Espírito."
+        ],
+        [
+          "3. Forma",
+          "Recitativo, duas árias, dueto, recitativo em dueto e coro. Traduções próprias do libreto histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "SATB, quatro solistas, duas flautas traversas, cordas e contínuo."
+        ],
+        [
+          "5. Escuta",
+          "Observe como o dueto central amplia gradualmente a textura e como a oração final reúne as quatro vozes. Compare a reutilização de música de Köthen nas BWV 184 e 175."
+        ]
+      ],
+      "highlight": "Siga o crescimento do dueto central, do baixo à soprano e às vozes reunidas.",
+      "movements": [
+        {
+          "title": "Erhöhtes Fleisch und Blut",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A exclamação repetida enquadra a reflexão sobre a dignidade humana na relação com Deus.",
+          "listen": "Observe a repetição inicial e conclusiva.",
+          "de": "Erhöhtes Fleisch und Blut,\nDas Gott selbst an sich nimmt,\nDem er schon hier auf Erden\nEin himmlisch Heil bestimmt,\nDes Höchsten Kind zu werden,\nErhöhtes Fleisch und Blut!",
+          "pt": "Carne e sangue exaltados,\nque o próprio Deus assume,\naos quais já aqui na terra\ndestina uma salvação celestial,\npara se tornarem filhos do Altíssimo,\ncarne e sangue exaltados!",
+          "en": "Exalted flesh and blood,\nwhich God himself takes upon himself,\nfor which already here on earth\nhe appoints heavenly salvation,\nto become a child of the Most High,\nexalted flesh and blood!"
+        },
+        {
+          "title": "Ein geheiligtes Gemüte",
+          "form": "Ária",
+          "voices": "Tenor, duas flautas traversas e violino I em uníssono, cordas e contínuo",
+          "analysis": "A linha aguda unificada acompanha a exortação a proclamar a bondade divina.",
+          "listen": "Escute a combinação tímbrica de flautas e violino.",
+          "de": "Ein geheiligtes Gemüte\nSieht und schmecket Gottes Güte.\nRühmet, singet, stimmt die Saiten,\nGottes Treue auszubreiten!",
+          "pt": "Uma alma santificada\nvê e saboreia a bondade de Deus.\nLouvai, cantai, afinai as cordas,\npara proclamar a fidelidade de Deus!",
+          "en": "A sanctified soul\nsees and tastes God's goodness.\nPraise, sing, tune the strings,\nto proclaim God's faithfulness!"
+        },
+        {
+          "title": "Gott will, o ihr Menschenkinder",
+          "form": "Ária",
+          "voices": "Contralto, cordas e contínuo",
+          "analysis": "A pulsação animada acompanha a afirmação de que a alegria se manifesta por todo o ser.",
+          "listen": "Observe a enumeração de boca, coração, ouvido e olhar.",
+          "de": "Gott will, o ihr Menschenkinder,\nAn euch große Dinge tun.\nMund und Herze, Ohr und Blicke\nKönnen nicht bei diesem Glücke\nUnd so heilger Freude ruhn.",
+          "pt": "Deus quer, ó filhos dos homens,\nrealizar grandes coisas em vós.\nBoca e coração, ouvido e olhar\nnão podem repousar diante de tamanha felicidade\ne tão santa alegria.",
+          "en": "God wishes, O children of men,\nto do great things for you.\nMouth and heart, ear and eyes\ncannot rest amid such happiness\nand such holy joy."
+        },
+        {
+          "title": "So hat Gott die Welt geliebt",
+          "form": "Dueto",
+          "voices": "Baixo, soprano, duas flautas traversas, cordas e contínuo",
+          "analysis": "A estrutura em estrofes amplia a participação vocal e instrumental até a gratidão conjunta.",
+          "listen": "Distinga a voz de baixo, a soprano e a seção em conjunto.",
+          "de": "[Bass]\nSo hat Gott die Welt geliebt,\nSein Erbarmen\nHilft uns Armen,\nDass er seinen Sohn uns gibt,\nGnadengaben zu genießen,\nDie wie reiche Ströme fließen.\n[Sopran]\nSein verneuter Gnadenbund\nIst geschäftig\nUnd wird kräftig\nIn der Menschen Herz und Mund,\nDass sein Geist zu seiner Ehre\nGläubig zu ihm rufen lehre.\n[Beide]\nNun wir lassen unsre Pflicht\nOpfer bringen,\nDankend singen,\nDa sein offenbartes Licht\nSich zu seinen Kindern neiget\nUnd sich ihnen kräftig zeiget.",
+          "pt": "[Baixo]\nAssim Deus amou o mundo;\nsua misericórdia\nsocorre-nos, pobres que somos,\npois nos dá seu Filho,\npara desfrutarmos os dons da graça,\nque fluem como rios abundantes.\n[Soprano]\nSua renovada aliança de graça\nage incessantemente\ne torna-se poderosa\nno coração e na boca dos homens,\npara que seu Espírito, para sua honra,\nensine a clamar a ele com fé.\n[Ambos]\nAgora cumpramos nosso dever,\noferecendo sacrifícios,\ncantando com gratidão,\npois sua luz revelada\nse inclina para seus filhos\ne se manifesta a eles com poder.",
+          "en": "[Bass]\nThus God loved the world;\nhis mercy\nhelps us poor ones,\nfor he gives us his Son,\nto enjoy gifts of grace\nthat flow like abundant streams.\n[Soprano]\nHis renewed covenant of grace\nis active\nand becomes powerful\nin human hearts and mouths,\nso that his Spirit, to his glory,\nmay teach them to call upon him in faith.\n[Both]\nNow let us fulfil our duty,\nbring offerings,\nsing in thanksgiving,\nfor his revealed light\ninclines toward his children\nand manifests itself powerfully to them."
+        },
+        {
+          "title": "Unendlichster, den man doch Vater nennt",
+          "form": "Recitativo em dueto",
+          "voices": "Soprano, tenor e contínuo",
+          "analysis": "As vozes unem a imagem do Deus infinito à intimidade da palavra Pai.",
+          "listen": "Observe a convergência da declamação na oração.",
+          "de": "Unendlichster, den man doch Vater nennt,\nWir wollen dann das Herz zum Opfer bringen,\nAus unsrer Brust, die ganz vor Andacht brennt,\nSoll sich der Seufzer Glut zum Himmel schwingen.",
+          "pt": "Ó Deus infinito, a quem, contudo, chamamos Pai,\nqueremos então oferecer o coração em sacrifício;\nde nosso peito, que arde inteiramente de devoção,\no ardor dos suspiros há de elevar-se ao céu.",
+          "en": "Infinite One, whom we nevertheless call Father,\nwe wish then to offer our heart as a sacrifice;\nfrom our breast, which burns entirely with devotion,\nthe fervour of our sighs shall soar to heaven."
+        },
+        {
+          "title": "Rühre, Höchster, unsern Geist",
+          "form": "Coro",
+          "voices": "SATB, duas flautas traversas, cordas e contínuo",
+          "analysis": "O conjunto encerra a cantata com oração pela eficácia dos dons do Espírito.",
+          "listen": "Compare o caráter coletivo do final com a declamação inicial.",
+          "de": "Rühre, Höchster, unsern Geist,\nDass des höchsten Geistes Gaben\nIhre Würkung in uns haben.\nDa dein Sohn uns beten heißt,\nWird es durch die Wolken dringen\nUnd Erhörung auf uns bringen.",
+          "pt": "Toca, Altíssimo, nosso espírito,\npara que os dons do Espírito supremo\nproduzam em nós seu efeito.\nComo teu Filho nos manda orar,\nnossa oração atravessará as nuvens\ne nos alcançará resposta.",
+          "en": "Touch, Most High, our spirit,\nso that the gifts of the highest Spirit\nmay have their effect in us.\nSince your Son bids us pray,\nour prayer will penetrate the clouds\nand bring us an answer."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Referência de escuta identificada em página oficial; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-173-erhoehtes-fleisch-und-blut-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/173.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — gravação e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-173-erhoehtes-fleisch-und-blut-3/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 174,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/174.html"
+      },
+      {
+        "title": "Emmanuel Music Boston — gravação e contexto",
+        "url": "https://www.youtube.com/watch?v=gOscM_ypTtY"
+      }
+    ],
+    "video": [
+      "gOscM_ypTtY",
+      "Emmanuel Music Boston"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=gOscM_ypTtY",
+    "study": {
+      "subtitle": "Amo o Altíssimo de toda a alma · Leipzig, 1729",
+      "facts": [
+        [
+          "Primeira execução",
+          "06/06/1729"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Christian Friedrich Henrici (Picander); Martin Schalling"
+        ],
+        [
+          "Ocasião",
+          "Segundo dia de Pentecostes"
+        ]
+      ],
+      "overview_title": "O amor de Deus como tesouro da alma.",
+      "overview": [
+        "Uma extensa sinfonia transforma o primeiro movimento do terceiro Concerto de Brandemburgo, BWV 1048, mediante ampliação da instrumentação.",
+        "As peças vocais desenvolvem o amor de Deus e a resposta da fé. A grande formação inicial contrasta com a ária de contralto acompanhada de dois oboés."
+      ],
+      "sections": [
+        [
+          "1. História",
+          "Executada em Leipzig em 6 de junho de 1729, no segundo dia de Pentecostes."
+        ],
+        [
+          "2. Bíblia",
+          "João 3:16–21; a afirmação de perseverança até o fim remete a Mateus 24:13."
+        ],
+        [
+          "3. Forma",
+          "Sinfonia, ária, recitativo acompanhado, ária e coral. Traduções próprias do libreto histórico; sinfonia sem texto."
+        ],
+        [
+          "4. Instrumentação",
+          "Contralto, tenor, baixo, SATB, duas trompas de caça, dois oboés, taille, três violinos, três violas e três violoncelos concertantes, cordas ripieno, fagote, violone, órgão e contínuo."
+        ],
+        [
+          "5. Escuta",
+          "Compare BWV 1048/1 com a sinfonia, identificando os sopros acrescentados. Observe a mudança de escala sonora na ária seguinte."
+        ]
+      ],
+      "highlight": "Compare a sinfonia com BWV 1048/1 e depois escute a intimidade do contralto.",
+      "movements": [
+        {
+          "title": "Sinfonia",
+          "form": "Instrumental",
+          "voices": "Trompas, oboés, taille, cordas concertantes e ripieno, fagote, violone e contínuo",
+          "analysis": "A ampliação do primeiro movimento de BWV 1048 cria uma abertura de grande dimensão orquestral.",
+          "listen": "Identifique as partes acrescentadas de sopros em relação ao concerto original.",
+          "de": "Instrumentalsatz – kein gesungener Text.",
+          "pt": "Movimento instrumental — sem texto cantado.",
+          "en": "Instrumental movement — no sung text."
+        },
+        {
+          "title": "Ich liebe den Höchsten von ganzem Gemüte",
+          "form": "Ária",
+          "voices": "Contralto, dois oboés e contínuo",
+          "analysis": "A textura reduzida sustenta uma declaração pessoal de amor e confiança.",
+          "listen": "Acompanhe o diálogo dos oboés.",
+          "de": "Ich liebe den Höchsten von ganzem Gemüte,\nEr hat mich auch am höchsten lieb.\nGott allein\nSoll der Schatz der Seelen sein,\nDa hab ich die ewige Quelle der Güte.",
+          "pt": "Amo o Altíssimo de toda a alma,\ne ele também me ama acima de tudo.\nSomente Deus\nhá de ser o tesouro das almas;\nnele tenho a fonte eterna da bondade.",
+          "en": "I love the Most High with my whole heart,\nand he also loves me most dearly.\nGod alone\nshall be the treasure of souls;\nin him I have the eternal source of goodness."
+        },
+        {
+          "title": "O Liebe, welcher keine gleich!",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, três violinos, três violas e contínuo",
+          "analysis": "As cordas envolvem a declamação da entrega do Filho e da confiança no amor de Deus.",
+          "listen": "Observe a chegada da frase de João 3:16.",
+          "de": "O Liebe, welcher keine gleich!\nO unschätzbares Lösegeld!\nDer Vater hat des Kindes Leben\nVor Sünder in den Tod gegeben\nUnd alle, die das Himmelreich\nVerscherzet und verloren,\nZur Seligkeit erkoren.\nAlso hat Gott die Welt geliebt!\nMein Herz, das merke dir\nUnd stärke dich mit diesen Worten;\nVor diesem mächtigen Panier\nErzittern selbst die Höllenpforten.",
+          "pt": "Ó amor sem igual!\nÓ resgate de valor incalculável!\nO Pai entregou a vida do Filho\nà morte pelos pecadores\ne escolheu para a salvação\ntodos os que haviam malbaratado\ne perdido o reino dos céus.\nAssim Deus amou o mundo!\nMeu coração, guarda isso\ne fortalece-te com estas palavras;\ndiante deste poderoso estandarte\ntremem até as portas do inferno.",
+          "en": "O love without equal!\nO priceless ransom!\nThe Father gave the child's life\nover to death for sinners\nand chose for salvation\nall who had squandered\nand lost the kingdom of heaven.\nThus God loved the world!\nMy heart, remember this\nand strengthen yourself with these words;\nbefore this mighty banner\neven the gates of hell tremble."
+        },
+        {
+          "title": "Greifet zu",
+          "form": "Ária",
+          "voices": "Baixo, violinos, violas e contínuo",
+          "analysis": "O caráter vigoroso acompanha o imperativo de receber a salvação e perseverar na fé.",
+          "listen": "Perceba a insistência do chamado inicial.",
+          "de": "Greifet zu,\nFasst das Heil, ihr Glaubenshände!\nJesus gibt sein Himmelreich\nUnd verlangt nur das von euch:\nGläubt getreu bis an das Ende!",
+          "pt": "Estendei-vos,\nsegurai a salvação, ó mãos da fé!\nJesus concede seu reino celestial\ne somente isto vos pede:\ncrede fielmente até o fim!",
+          "en": "Reach out,\nseize salvation, you hands of faith!\nJesus gives his kingdom of heaven\nand asks only this of you:\nbelieve faithfully to the end!"
+        },
+        {
+          "title": "Herzlich lieb hab ich dich, o Herr",
+          "form": "Coral",
+          "voices": "SATB, oboés, taille, cordas e contínuo",
+          "analysis": "A estrofe de Schalling reúne a comunidade na confiança em Cristo.",
+          "listen": "Observe como o coral encerra em oração o tema do amor.",
+          "de": "Herzlich lieb hab ich dich, o Herr.\nIch bitt, wollst sein von mir nicht fern\nMit deiner Hülf und Gnaden.\nDie ganze Welt erfreut mich nicht,\nNach Himml und Erden frag ich nicht,\nWenn ich dich nur kann haben.\nUnd wenn mir gleich mein Herz zerbricht,\nSo bist du doch mein Zuversicht,\nMein Heil und meines Herzens Trost,\nDer mich durch sein Blut hat erlöst.\nHerr Jesu Christ,\nMein Gott und Herr, mein Gott und Herr,\nIn Schanden lass mich nimmermehr!",
+          "pt": "Amo-te de coração, ó Senhor.\nRogo-te: não estejas longe de mim\ncom teu auxílio e tua graça.\nO mundo inteiro não me alegra,\nnão anseio pelo céu nem pela terra,\nse tão somente puder ter a ti.\nE ainda que meu coração se despedace,\ntu permaneces minha confiança,\nminha salvação e consolo do coração,\ntu que me redimiste com teu sangue.\nSenhor Jesus Cristo,\nmeu Deus e Senhor, meu Deus e Senhor,\nnão permitas que eu seja envergonhado jamais!",
+          "en": "I love you dearly, O Lord.\nI pray that you will not be far from me\nwith your help and grace.\nThe whole world does not delight me,\nI care not for heaven or earth,\nif only I may have you.\nAnd even if my heart breaks,\nyou remain my confidence,\nmy salvation and my heart's consolation,\nwho redeemed me with your blood.\nLord Jesus Christ,\nmy God and Lord, my God and Lord,\nnever let me be put to shame!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Emmanuel Music Boston",
+          "description": "Referência de escuta identificada em página oficial; reprodução incorporada ainda não testada.",
+          "url": "https://www.youtube.com/watch?v=gOscM_ypTtY"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/174.html"
+        },
+        {
+          "title": "Emmanuel Music Boston — gravação e contexto",
+          "url": "https://www.youtube.com/watch?v=gOscM_ypTtY"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "id": 71,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/71.html"
+      },
+      {
+        "title": "Bach Database — cronologia e fontes",
+        "url": "https://bachdatabase.com/bwv/71"
+      },
+      {
+        "title": "IMSLP — edições da partitura",
+        "url": "https://imslp.org/wiki/Gott_ist_mein_K%C3%B6nig%2C_BWV_71_%28Bach%2C_Johann_Sebastian%29"
+      },
+      {
+        "title": "Musica Gloria — concerto integral",
+        "url": "https://www.youtube.com/watch?v=6LdC03ikkNI"
+      }
+    ],
+    "study": {
+      "subtitle": "Deus é meu rei",
+      "facts": [
+        [
+          "Primeira execução",
+          "04/02/1708, Mühlhausen"
+        ],
+        [
+          "Movimentos",
+          "7"
+        ],
+        [
+          "Libreto",
+          "Anônimo, possivelmente Georg Christian Eilmar; Bíblia e Johann Heermann (1630)"
+        ],
+        [
+          "Ocasião",
+          "Renovação do conselho municipal de Mühlhausen"
+        ]
+      ],
+      "overview_title": "A ordem divina e a responsabilidade cívica",
+      "overview": [
+        "Composta durante o período de Bach em Mühlhausen, a obra distingue-se por sua partitura impressa em 1708, durante a vida do compositor.",
+        "A variedade de grupos instrumentais e vocais aproxima a cantata das tradições concertantes do século XVII. As orações pela cidade e pelo novo conselho combinam textos bíblicos com referências políticas de sua época."
+      ],
+      "highlight": "Compare os grupos instrumentais contrastantes e a fuga para vozes e órgão com os coros de formação completa.",
+      "sections": [
+        [
+          "História",
+          "Mühlhausen, 4 de fevereiro de 1708. A obra foi impressa por ocasião da renovação municipal."
+        ],
+        [
+          "Bíblia",
+          "Salmo 74:12, 16–17, 19; 2 Samuel 19:35–37; Deuteronômio 33:25; Gênesis 21:22."
+        ],
+        [
+          "Forma",
+          "Sete movimentos com coros, ária com coral, fuga, arioso e ária; sem recitativos seccos."
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, três trompetes, tímpanos, duas flautas doces, dois oboés, fagote, cordas, violone e órgão."
+        ],
+        [
+          "Contexto",
+          "A menção a José no último movimento refere-se ao imperador José I do Sacro Império Romano-Germânico."
+        ],
+        [
+          "Nota textual",
+          "No segundo movimento, a transcrição segue a disposição entrelaçada do texto bíblico e do coral apresentada por Bischof; as linhas são simultâneas e pertencem a vozes distintas."
+        ],
+        [
+          "Escuta",
+          "Observe como a alternância de grupos instrumentais determina a arquitetura de cada movimento."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Gott ist mein König",
+          "form": "Coro",
+          "voices": "SATB, três trompetes, tímpanos, duas flautas doces, dois oboés, fagote, cordas e órgão",
+          "analysis": "O primeiro versículo apresenta a soberania divina em escrita policoral, alternando grupos vocais e instrumentais.",
+          "listen": "Observe os contrastes entre os grupos instrumentais e as intervenções do conjunto completo.",
+          "de": "Gott ist mein König von altersher, der alle Hilfe tut, so auf Erden geschicht.",
+          "pt": "Deus é meu rei desde tempos antigos, aquele que opera toda salvação na terra.",
+          "en": "God has been my king from ancient times, who brings about all help that occurs on earth."
+        },
+        {
+          "title": "Ich bin nun achtzig Jahr",
+          "form": "Ária e coral",
+          "voices": "Tenor, soprano e órgão",
+          "analysis": "A fala de Barzilai, no segundo livro de Samuel, é associada a uma estrofe de Johann Heermann. A justaposição permite refletir sobre velhice, serviço e renovação das responsabilidades públicas.",
+          "listen": "Siga o texto bíblico do tenor e a melodia coral da soprano separadamente.",
+          "de": "Ich bin nun achtzig Jahr, warum soll dein Knecht sich mehr beschweren?\nSoll ich auf dieser Welt\nMein Leben höher bringen,\nDurch manchen sauren Tritt\nHindurch ins Alter dringen,\nIch will umkehren, dass ich sterbe in meiner Stadt,\nSo gib Geduld, für Sünd\nUnd Schanden mich bewahr,\nAuf dass ich tragen mag\nbei meines Vaters und meiner Mutter Grab.\nMit Ehren graues Haar.",
+          "pt": "Tenho agora oitenta anos; por que teu servo haveria de ser mais um fardo?\nSe devo neste mundo\nprolongar minha vida,\natravessar muitos passos penosos\naté alcançar a velhice,\nquero voltar, para morrer em minha cidade;\nconcede-me, então, paciência, guarda-me do pecado\ne da vergonha,\npara que possa trazer\njunto ao túmulo de meu pai e de minha mãe\nmeus cabelos grisalhos com honra.",
+          "en": "I am now eighty years old; why should your servant be a further burden?\nIf I am to live longer\nin this world,\npassing through many difficult steps\ninto old age,\nI wish to return, that I may die in my city;\nthen grant me patience, guard me from sin\nand disgrace,\nso that I may bear,\nby the grave of my father and my mother,\nmy grey hair with honour."
+        },
+        {
+          "title": "Dein Alter sei wie deine Jugend",
+          "form": "Coro — fuga",
+          "voices": "SATB e órgão",
+          "analysis": "A formação reduzida concentra a atenção no contraponto vocal. As promessas bíblicas associam a idade avançada à presença divina.",
+          "listen": "Reconheça o sujeito e suas entradas nas diferentes vozes.",
+          "de": "Dein Alter sei wie deine Jugend, und Gott ist mit dir in allem, das du tust.",
+          "pt": "Seja tua velhice como tua juventude, e Deus esteja contigo em tudo quanto fazes.",
+          "en": "May your old age be like your youth, and God be with you in all that you do."
+        },
+        {
+          "title": "Tag und Nacht ist dein",
+          "form": "Arioso",
+          "voices": "Baixo, duas flautas doces, violoncelo, dois oboés, fagote e órgão",
+          "analysis": "Os ciclos do dia e da noite e os limites das terras relacionam a ordem da criação ao governo divino. Os sopros oferecem uma cor distinta da abertura festiva.",
+          "listen": "Acompanhe as frases do baixo e os desenhos dos instrumentos de sopro.",
+          "de": "Tag und Nacht ist dein. Du machest, dass beide, Sonn und Gestirn, ihren gewissen Lauf haben. Du setzest einem jeglichen Lande seine Grenze.",
+          "pt": "Teus são o dia e a noite. Fazes com que o sol e os astros sigam seu curso determinado. Estabeleces os limites de cada terra.",
+          "en": "Day and night are yours. You cause the sun and the stars to follow their appointed courses. You set the boundaries of every land."
+        },
+        {
+          "title": "Durch mächtige Kraft",
+          "form": "Ária",
+          "voices": "Contralto, três trompetes, tímpanos e órgão",
+          "analysis": "A formação de metais e tímpanos realça a dimensão pública da oração pela paz em meio às guerras da época. A voz solista contrasta com a sonoridade cerimonial.",
+          "listen": "Observe como a formação instrumental intensifica a expressão de força.",
+          "de": "Durch mächtige Kraft\nErhältst du unsre Grenzen,\nHier muss der Friede glänzen,\nWenn Mord und Kriegessturm\nSich allerort erhebt.\nWenn Kron und Zepter bebt,\nHast du das Heil geschafft\nDurch mächtige Kraft!",
+          "pt": "Com poderoso vigor\npreservas nossas fronteiras;\naqui deve resplandecer a paz,\nquando mortandade e tempestade de guerra\nse levantam por toda parte.\nQuando coroa e cetro estremecem,\nconcedeste o livramento\ncom poderoso vigor!",
+          "en": "By mighty strength\nyou preserve our borders;\nhere peace must shine,\nwhen killing and the storm of war\narise everywhere.\nWhen crown and sceptre tremble,\nyou have brought deliverance\nby mighty strength!"
+        },
+        {
+          "title": "Du wollest dem Feinde nicht geben",
+          "form": "Coro",
+          "voices": "SATB, flautas doces, violoncelo, oboés, fagote, cordas e órgão",
+          "analysis": "A imagem das rolas do Salmo 74 é tratada com delicadeza. O contraste com a ária anterior desloca a expressão da força pública para a súplica por proteção.",
+          "listen": "Escute a sonoridade mais suave e os desenhos repetidos do acompanhamento.",
+          "de": "Du wollest dem Feinde nicht geben die Seele deiner Turteltauben.",
+          "pt": "Não entregues ao inimigo a vida de tuas rolas.",
+          "en": "Do not surrender the lives of your turtledoves to the enemy."
+        },
+        {
+          "title": "Das neue Regiment",
+          "form": "Coro",
+          "voices": "SATB, trompetes, tímpanos, flautas doces, oboés, fagote, cordas e órgão",
+          "analysis": "O coro final pede bênçãos ao novo conselho e menciona o imperador José I. A música reúne as forças instrumentais em uma conclusão cerimonial.",
+          "listen": "Distinga os episódios mais leves das proclamações do conjunto completo.",
+          "de": "Das neue Regiment\nAuf jeglichen Wegen\nBekröne mit Segen!\nFriede, Ruh und Wohlergehen,\nMüsse stets zur Seite stehen\nDem neuen Regiment.\nGlück, Heil und großer Sieg\nMuss täglich von neuen\nDich, Joseph, erfreuen,\nDass an allen Ort und Landen\nGanz beständig sei vorhanden\nGlück, Heil und großer Sieg!",
+          "pt": "Coroa o novo governo\nde bênçãos\nem todos os seus caminhos!\nPaz, repouso e prosperidade\nestejam sempre ao lado\ndo novo governo.\nFelicidade, bem-estar e grande vitória\nalegrem-te diariamente de novo,\nó José,\npara que em todos os lugares e terras\nestejam sempre presentes\nfelicidade, bem-estar e grande vitória!",
+          "en": "Crown the new administration\nwith blessings\nin all its ways!\nMay peace, rest and prosperity\nalways stand beside\nthe new administration.\nMay happiness, welfare and great victory\ndelight you anew each day,\nO Joseph,\nso that in every place and land\nthere may constantly be\nhappiness, welfare and great victory!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Musica Gloria",
+          "description": "Vídeo identificado como execução integral da BWV 71; reprodução incorporada não testada.",
+          "url": "https://www.youtube.com/watch?v=6LdC03ikkNI"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/71.html"
+        },
+        {
+          "title": "Bach Database — cronologia e fontes",
+          "url": "https://bachdatabase.com/bwv/71"
+        },
+        {
+          "title": "IMSLP — edições da partitura",
+          "url": "https://imslp.org/wiki/Gott_ist_mein_K%C3%B6nig%2C_BWV_71_%28Bach%2C_Johann_Sebastian%29"
+        },
+        {
+          "title": "Musica Gloria — concerto integral",
+          "url": "https://www.youtube.com/watch?v=6LdC03ikkNI"
+        }
+      ]
+    }
+  }
+]

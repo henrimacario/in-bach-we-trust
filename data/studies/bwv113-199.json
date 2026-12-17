@@ -1,0 +1,361 @@
+[
+  {
+    "id": 113,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/113.html"
+      },
+      {
+        "title": "Gli Angeli Genève — concerto e contexto",
+        "url": "https://bach-chorale-cantatas.com/videos/13-herr-jesu-christ-du-hochstes-gut-bwv-113/"
+      },
+      {
+        "title": "Bach Database — data da execução",
+        "url": "https://bachdatabase.com/bwv/113"
+      },
+      {
+        "title": "Bach Cantatas Website — discografia",
+        "url": "https://bach-cantatas.com/BWV113.htm"
+      }
+    ],
+    "study": {
+      "subtitle": "Senhor Jesus Cristo, tu, bem supremo · Leipzig, 1724",
+      "facts": [
+        [
+          "Primeira execução",
+          "20/08/1724"
+        ],
+        [
+          "Movimentos",
+          "8"
+        ],
+        [
+          "Libreto",
+          "Bartholomäus Ringwaldt (1588); paráfrases anônimas"
+        ],
+        [
+          "Ocasião",
+          "11º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Da consciência aflita à confiança no perdão.",
+      "overview": [
+        "O hino penitencial de Ringwaldt aproxima a oração do fiel da súplica do publicano. A música transforma o reconhecimento da culpa em consolo.",
+        "A abertura coral, o coral solista e os recitativos alternam com árias de instrumentação contrastante."
+      ],
+      "highlight": "Compare o coral solista com a ária de tenor acompanhada de flauta; observe o dueto final como oração.",
+      "sections": [
+        [
+          "História",
+          "Executada em Leipzig em 20 de agosto de 1724, no ciclo coral. A indicação do 12º domingo na ficha de Bischof diverge do catálogo e da edição Carus, que identificam o 11º domingo."
+        ],
+        [
+          "Bíblia",
+          "Lucas 18:9–14; Mateus 11:28; 2 Crônicas 33:12–13; Salmo 51."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Coral solista, Ária, Coral e recitativo, Ária, Recitativo acompanhado, Dueto, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB, quatro solistas, flauta traversa, dois oboés d’amore, cordas e contínuo; a instrumentação exata do coral final não se preservou segundo Bischof."
+        ],
+        [
+          "Escuta",
+          "Compare o coral solista com a ária de tenor acompanhada de flauta; observe o dueto final como oração."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Herr Jesu Christ, du höchstes Gut",
+          "form": "Fantasia coral",
+          "voices": "SATB, dois oboés d’amore, cordas e contínuo",
+          "analysis": "O hino apresenta a súplica em meio à atividade instrumental.",
+          "listen": "Identifique a melodia coral no soprano.",
+          "de": "Herr Jesu Christ, du höchstes Gut,\nDu Brunnquell aller Gnaden,\nSieh doch, wie ich in meinem Mut\nMit Schmerzen bin beladen\nUnd in mir hab der Pfeile viel,\nDie im Gewissen ohne Ziel\nMich armen Sünder drücken.",
+          "pt": "Senhor Jesus Cristo, tu, bem supremo,\nfonte de toda graça,\nvê como em meu ânimo\nestou sobrecarregado de dores\ne tenho dentro de mim muitas flechas\nque, sem cessar, na consciência\noprimem a mim, pobre pecador.",
+          "en": "Lord Jesus Christ, highest good,\nfountain of all grace,\nsee how in my spirit\nI am burdened with pain\nand have within me many arrows\nthat ceaselessly in my conscience\noppress me, a poor sinner."
+        },
+        {
+          "title": "Erbarm dich mein in solcher Last",
+          "form": "Coral solista",
+          "voices": "Contralto, cordas e contínuo",
+          "analysis": "A estrofe é apresentada por uma única voz em textura de câmara.",
+          "listen": "Distinga a melodia do hino do acompanhamento.",
+          "de": "Erbarm dich mein in solcher Last,\nNimm sie aus meinem Herzen,\nDieweil du sie gebüßet hast\nAm Holz mit Todesschmerzen,\nAuf dass ich nicht für großem Weh\nIn meinen Sünden untergeh,\nNoch ewiglich verzage.",
+          "pt": "Tem misericórdia de mim sob tal fardo,\nretira-o de meu coração,\npois o expiaste\nno madeiro, com dores de morte,\npara que, por tamanha aflição,\neu não pereça em meus pecados\nnem desespere eternamente.",
+          "en": "Have mercy on me under such a burden,\ntake it from my heart,\nsince you atoned for it\non the wood with pains of death,\nso that through great anguish\nI may not perish in my sins\nor despair forever."
+        },
+        {
+          "title": "Fürwahr, wenn mir das kömmet ein",
+          "form": "Ária",
+          "voices": "Baixo, dois oboés d’amore e contínuo",
+          "analysis": "O diálogo dos sopros acompanha a inquietação da consciência e a expectativa de consolo.",
+          "listen": "Observe o contraste da frase final com a descrição do temor.",
+          "de": "Fürwahr, wenn mir das kömmet ein,\nDass ich nicht recht vor Gott gewandelt\nUnd täglich wider ihn misshandelt,\nSo quält mich Zittern, Furcht und Pein.\nIch weiß, dass mir das Herze bräche,\nWenn mir dein Wort nicht Trost verspräche.",
+          "pt": "Em verdade, quando me vem à memória\nque não andei retamente diante de Deus\ne diariamente pequei contra ele,\ntremor, temor e dor me atormentam.\nSei que meu coração se partiria\nse tua Palavra não me prometesse consolo.",
+          "en": "Truly, when it comes to mind\nthat I have not walked rightly before God\nand have sinned against him daily,\ntrembling, fear and anguish torment me.\nI know my heart would break\nif your word did not promise me comfort."
+        },
+        {
+          "title": "Jedoch dein heilsam Wort",
+          "form": "Coral e recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "As frases do hino alternam com a meditação sobre o consolo que renova a consciência.",
+          "listen": "Reconheça a alternância entre melodia coral e declamação.",
+          "de": "Jedoch dein heilsam Wort, das macht\nMit seinem süßen Singen,\nDass meine Brust,\nDer vormals lauter Angst bewusst,\nSich wieder kräftig kann erquicken.\nDas jammervolle Herz\nEmpfindet nun nach tränenreichem Schmerz\nDen hellen Schein von Jesu Gnadenblicken;\nSein Wort hat mir so vielen Trost gebracht,\nDass mir das Herze wieder lacht,\nAls wenn's beginnt zu springen.\nWie wohl ist meiner Seelen!\nDas zagende Gewissen kann mich nicht länger quälen,\nDieweil Gotts alle Gnad verheißt,\nHiernächst die Gläubigen und Frommen\nMit Himmelsmanna speist,\nWenn wir nur mit zerknirschtem Geist\nZu unserm Jesu kommen.",
+          "pt": "Contudo tua Palavra salvadora faz,\ncom seu doce canto,\nque meu peito,\nantes tomado inteiramente pela angústia,\npossa novamente revigorar-se.\nO coração aflito\nsente agora, após dores cheias de lágrimas,\no claro brilho do olhar misericordioso de Jesus;\nsua Palavra trouxe-me tanto consolo\nque meu coração volta a sorrir,\ncomo se começasse a saltar.\nQuão bem está minha alma!\nA consciência temerosa não pode mais atormentar-me,\npois Deus promete toda graça\ne alimenta os fiéis e piedosos\ncom maná celestial,\nse tão somente, com espírito contrito,\nviermos a nosso Jesus.",
+          "en": "Yet your saving word brings it about,\nwith its sweet singing,\nthat my breast,\nformerly aware of nothing but anxiety,\ncan again be mightily refreshed.\nThe afflicted heart\nnow feels, after tearful pain,\nthe bright radiance of Jesus' gracious gaze;\nhis word has brought me so much comfort\nthat my heart smiles again,\nas though it begins to leap.\nHow well my soul is!\nThe fearful conscience can torment me no longer,\nsince God promises all grace\nand feeds the faithful and devout\nwith heavenly manna,\nif only with contrite spirit\nwe come to our Jesus."
+        },
+        {
+          "title": "Jesus nimmt die Sünder an",
+          "form": "Ária",
+          "voices": "Tenor, flauta traversa e contínuo",
+          "analysis": "A flauta concertante acompanha a alegria da promessa de perdão.",
+          "listen": "Escute a fluidez da linha da flauta.",
+          "de": "Jesus nimmt die Sünder an:\nSüßes Wort voll Trost und Leben!\nEr schenkt die wahre Seelenruh\nUnd rufet jedem tröstlich zu:\nDein Sünd ist dir vergeben.",
+          "pt": "Jesus acolhe os pecadores:\ndoce palavra cheia de consolo e vida!\nConcede o verdadeiro repouso da alma\ne diz consoladoramente a cada um:\nteu pecado está perdoado.",
+          "en": "Jesus receives sinners:\nsweet word full of comfort and life!\nHe grants true rest of soul\nand calls comfortingly to everyone:\nyour sin is forgiven."
+        },
+        {
+          "title": "Der Heiland nimmt die Sünder an",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "O convite evangélico conduz à oração do publicano.",
+          "listen": "Observe a citação da oração e a súplica por purificação.",
+          "de": "Der Heiland nimmt die Sünder an:\nWie lieblich klingt das Wort in meinen Ohren!\nEs ruft: Kommt her zu mir,\nDie ihr mühselig und beladen,\nKommt her zum Brunnquell aller Gnaden,\nIch hab euch mir zu Freunden auserkoren!\nAuf dieses Wort will ich zu dir\nWie der bußfertge Zöllner treten\nUnd mit demütgem Geist Gott, sei mir gnädig! beten.\nAch, tröste meinen blöden Mut\nUnd mache mich durch dein vergossnes Blut\nVon allen Sünden rein,\nSo werd ich auch wie David und Manasse,\nWenn ich dabei\nDich stets in Lieb und Treu\nMit meinem Glaubensarm umfasse,\nHinfort ein Kind des Himmels sein.",
+          "pt": "O Salvador acolhe os pecadores:\nquão agradável soa essa palavra em meus ouvidos!\nEla clama: vinde a mim,\nvós que estais fatigados e sobrecarregados,\nvinde à fonte de toda graça,\nescolhi-vos como meus amigos!\nConfiando nessa palavra, quero aproximar-me de ti\ncomo o publicano arrependido\ne orar com espírito humilde: Deus, tem misericórdia de mim!\nAh, consola meu ânimo abatido\ne torna-me, pelo sangue que derramaste,\npuro de todos os pecados;\nassim também, como Davi e Manassés,\nse sempre\nte abraçar em amor e fidelidade\ncom o braço da fé,\nserei doravante filho do céu.",
+          "en": "The Saviour receives sinners:\nhow lovely the word sounds in my ears!\nIt calls: come to me,\nyou who labour and are burdened,\ncome to the fountain of all grace,\nI have chosen you as my friends!\nUpon this word I will approach you\nlike the penitent tax collector\nand pray in humble spirit: God, be merciful to me!\nAh, comfort my timid spirit\nand make me through your shed blood\npure from all sins;\nthen I too, like David and Manasseh,\nif I always\nembrace you in love and faithfulness\nwith the arm of faith,\nshall henceforth be a child of heaven."
+        },
+        {
+          "title": "Ach Herr, mein Gott, vergib mir's doch",
+          "form": "Dueto",
+          "voices": "Soprano, contralto e contínuo",
+          "analysis": "As duas vozes unem a súplica por perdão ao desejo de obediência.",
+          "listen": "Escute as entradas imitativas sobre o contínuo.",
+          "de": "Ach Herr, mein Gott, vergib mir's doch,\nWormit ich deinen Zorn erreget,\nZerbrich das schwere Sündenjoch,\nDas mir der Satan auferleget,\nDass sich mein Herz zufriedengebe\nUnd dir zum Preis und Ruhm hinfort\nNach deinem Wort\nIn kindlichem Gehorsam lebe.",
+          "pt": "Ah, Senhor, meu Deus, perdoa-me\naquilo com que provoquei tua ira,\nquebra o pesado jugo do pecado\nque Satanás me impõe,\npara que meu coração encontre contentamento\ne doravante, para teu louvor e glória,\nsegundo tua Palavra,\nviva em obediência filial.",
+          "en": "Ah Lord, my God, forgive me\nthat with which I provoked your wrath,\nbreak the heavy yoke of sin\nwhich Satan imposes upon me,\nthat my heart may be content\nand henceforth, to your praise and glory,\naccording to your word,\nlive in childlike obedience."
+        },
+        {
+          "title": "Stärk mich mit deinem Freudengeist",
+          "form": "Coral",
+          "voices": "SATB; instrumentação não preservada",
+          "analysis": "A estrofe final retoma o pedido de fortalecimento espiritual.",
+          "listen": "Compare com o coral final da BWV 168.",
+          "de": "Stärk mich mit deinem Freudengeist,\nHeil mich mit deinen Wunden,\nWasch mich mit deinem Todesschweiß\nIn meiner letzten Stunden;\nUnd nimm mich einst, wenn dir's gefällt,\nIn wahrem Glauben von der Welt\nZu deinen Auserwählten!",
+          "pt": "Fortalece-me com teu Espírito de alegria,\ncura-me com tuas feridas,\nlava-me com o suor de tua agonia\nem minha última hora;\ne um dia, quando te aprouver,\nretira-me do mundo na verdadeira fé,\npara junto de teus escolhidos!",
+          "en": "Strengthen me with your spirit of joy,\nheal me with your wounds,\nwash me with your deathly sweat\nin my final hour;\nand one day, when it pleases you,\ntake me from the world in true faith\nto your chosen ones!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Gustav Leonhardt — Leonhardt-Consort",
+          "url": "https://classical.music.apple.com/es/recording/johann-sebastian-bach-1685-pp779-441192866?l=en",
+          "description": "Gravação catalogada no Apple Music Classical; escuta integral pode exigir assinatura. Referência substitui vídeo indisponível."
+        },
+        {
+          "performer": "Stephan MacLeod — Gli Angeli Genève",
+          "url": "https://classical.music.apple.com/us/recording/johann-sebastian-bach-1685-pp779-1850995949?l=pt",
+          "description": "Registro ao vivo publicado em 21/11/2025, oito faixas. Prévia e reprodução dependem da plataforma."
+        },
+        {
+          "performer": "Gli Angeli Genève",
+          "description": "Referência de concerto; reprodução incorporada não testada.",
+          "url": "https://bach-chorale-cantatas.com/videos/13-herr-jesu-christ-du-hochstes-gut-bwv-113/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/113.html"
+        },
+        {
+          "title": "Gli Angeli Genève — concerto e contexto",
+          "url": "https://bach-chorale-cantatas.com/videos/13-herr-jesu-christ-du-hochstes-gut-bwv-113/"
+        },
+        {
+          "title": "Bach Database — data da execução",
+          "url": "https://bachdatabase.com/bwv/113"
+        },
+        {
+          "title": "Bach Cantatas Website — discografia",
+          "url": "https://bach-cantatas.com/BWV113.htm"
+        },
+        {
+          "title": "Bach Cantatas Website — discografia",
+          "url": "https://www.bach-cantatas.com/BWV113.htm"
+        }
+      ]
+    },
+    "video": [
+      "aUpzGCXw5PQ",
+      "Gli Angeli Genève"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=aUpzGCXw5PQ"
+  },
+  {
+    "id": 199,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/199.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Alfredo Bernardini — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-199"
+      }
+    ],
+    "study": {
+      "subtitle": "Meu coração nada em sangue · Weimar, 1714",
+      "facts": [
+        [
+          "Primeira execução",
+          "12/08/1714"
+        ],
+        [
+          "Movimentos",
+          "8"
+        ],
+        [
+          "Libreto",
+          "Georg Christian Lehms (1711); Johann Heermann (1630)"
+        ],
+        [
+          "Ocasião",
+          "11º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "O caminho do arrependimento à alegria.",
+      "overview": [
+        "Cantata solista de soprano em oito movimentos, sem coro. O percurso dramático aproxima a confissão inicial da alegria de uma consciência reconciliada.",
+        "A peça foi retomada em outras ocasiões; as versões apresentam diferenças de instrumentação, particularmente no coral."
+      ],
+      "highlight": "Compare o recitativo inicial e a ária com oboé com a alegria rítmica da última ária.",
+      "sections": [
+        [
+          "História",
+          "Executada em Weimar em 12 de agosto de 1714; Bach retomou a obra posteriormente. Esta ficha segue a sequência e a instrumentação de Bischof, sem misturar as variantes."
+        ],
+        [
+          "Bíblia",
+          "Lucas 18:9–14; Salmo 51; Isaías 53:5; a imagem do esconderijo evoca Gênesis 3:8."
+        ],
+        [
+          "Forma",
+          "Recitativo acompanhado, Ária e recitativo, Recitativo acompanhado, Ária, Recitativo, Coral solista, Recitativo acompanhado, Ária. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "Soprano solo, oboé, cordas, fagote, violone e contínuo; viola solo no coral conforme a versão apresentada por Bischof."
+        ],
+        [
+          "Escuta",
+          "Compare o recitativo inicial e a ária com oboé com a alegria rítmica da última ária."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Mein Herze schwimmt im Blut",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano, cordas, fagote e contínuo",
+          "analysis": "A declamação dramática expõe a aflição da consciência.",
+          "listen": "Ouça as mudanças harmônicas e as exclamações.",
+          "de": "Mein Herze schwimmt im Blut,\nWeil mich der Sünden Brut\nIn Gottes heilgen Augen\nZum Ungeheuer macht.\nUnd mein Gewissen fühlet Pein,\nWeil mir die Sünden nichts\nAls Höllenhenker sein.\nVerhaßte Lasternacht!\nDu, du allein\nHast mich in solche Not gebracht;\nUnd du, du böser Adamssamen,\nRaubst meiner Seele alle Ruh\nUnd schließest ihr den Himmel zu!\nAch! unerhörter Schmerz!\nMein ausgedorrtes Herz\nWill ferner mehr kein Trost befeuchten,\nUnd ich muss mich vor dem verstecken,\nVor dem die Engel selbst ihr Angesicht verdecken.",
+          "pt": "Meu coração nada em sangue,\npois a ninhada dos pecados\nme torna, aos olhos santos de Deus,\num monstro.\nE minha consciência sente tormento,\npois para mim os pecados\nnão são senão carrascos infernais.\nOdiada noite de vícios!\nTu, somente tu,\nme trouxeste a tamanha aflição;\ne tu, má semente de Adão,\nroubas de minha alma todo repouso\ne fechas-lhe o céu!\nAh, dor inaudita!\nMeu coração ressequido\njá nenhum consolo consegue umedecer,\ne devo esconder-me daquele\ndiante de quem os próprios anjos cobrem o rosto.",
+          "en": "My heart swims in blood,\nfor the brood of sins\nmakes me in God's holy eyes\na monster.\nAnd my conscience feels anguish,\nfor to me sins are nothing\nbut executioners of hell.\nHated night of vice!\nYou, you alone\nhave brought me into such distress;\nand you, evil seed of Adam,\nrob my soul of all rest\nand close heaven to it!\nAh, unheard-of pain!\nMy parched heart\nno comfort now wishes to moisten,\nand I must hide from him\nbefore whom the angels themselves cover their faces."
+        },
+        {
+          "title": "Stumme Seufzer, stille Klagen",
+          "form": "Ária e recitativo",
+          "voices": "Soprano, oboé solo, violone e contínuo",
+          "analysis": "O oboé prolonga os suspiros que a voz descreve; a passagem declamada intensifica o lamento.",
+          "listen": "Siga as pausas e a transição para o recitativo.",
+          "de": "Stumme Seufzer, stille Klagen,\nIhr mögt meine Schmerzen sagen,\nWeil der Mund geschlossen ist.\nUnd ihr nassen Tränenquellen\nKönnt ein sichres Zeugnis stellen,\nWie mein sündlich Herz gebüßt.\nMein Herz ist itzt ein Tränenbrunn,\nDie Augen heiße Quellen.\nAch Gott! wer wird dich doch zufriedenstellen?",
+          "pt": "Suspiros mudos, lamentos silenciosos,\npodeis expressar minhas dores,\npois minha boca está fechada.\nE vós, úmidas fontes de lágrimas,\npodeis dar testemunho certo\nde como meu coração pecador se arrependeu.\nMeu coração é agora uma fonte de lágrimas,\nmeus olhos, fontes ardentes.\nAh, Deus! Quem poderá satisfazer-te?",
+          "en": "Mute sighs, silent laments,\nyou may express my pains,\nfor my mouth is closed.\nAnd you moist fountains of tears\ncan bear sure witness\nto how my sinful heart has repented.\nMy heart is now a well of tears,\nmy eyes burning springs.\nAh God! Who will satisfy you?"
+        },
+        {
+          "title": "Doch Gott muss mir genädig sein",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano, cordas, fagote, violone e contínuo",
+          "analysis": "A oração do publicano marca a mudança de direção expressiva.",
+          "listen": "Observe a chegada da frase Gott sei mir Sünder gnädig.",
+          "de": "Doch Gott muss mir genädig sein,\nWeil ich das Haupt mit Asche,\nDas Angesicht mit Tränen wasche,\nMein Herz in Reu und Leid zerschlage\nUnd voller Wehmut sage:\nGott sei mir Sünder gnädig!\nAch ja! sein Herze bricht,\nUnd meine Seele spricht:",
+          "pt": "Contudo Deus há de ter misericórdia de mim,\npois cubro a cabeça de cinzas,\nlavo o rosto com lágrimas,\nquebranto meu coração em contrição e dor\ne digo cheio de tristeza:\nDeus, tem misericórdia de mim, pecador!\nAh, sim! Seu coração se comove,\ne minha alma diz:",
+          "en": "Yet God must be gracious to me,\nfor I cover my head with ashes,\nwash my face with tears,\nbreak my heart in remorse and grief\nand say full of sorrow:\nGod, be merciful to me, a sinner!\nAh yes! His heart is moved,\nand my soul speaks:"
+        },
+        {
+          "title": "Tief gebückt und voller Reue",
+          "form": "Ária",
+          "voices": "Soprano, cordas, fagote, violone e contínuo",
+          "analysis": "A textura de cordas envolve a confissão humilde e o pedido de paciência.",
+          "listen": "Ouça a repetição da súplica Habe doch Geduld.",
+          "de": "Tief gebückt und voller Reue\nLieg ich, liebster Gott, vor dir.\nIch bekenne meine Schuld,\nAber habe doch Geduld,\nHabe doch Geduld mit mir!",
+          "pt": "Profundamente curvado e cheio de arrependimento,\njazo diante de ti, amado Deus.\nConfesso minha culpa,\nmas tem paciência,\ntem paciência comigo!",
+          "en": "Deeply bowed and full of remorse,\nI lie before you, dearest God.\nI confess my guilt,\nbut have patience,\nhave patience with me!"
+        },
+        {
+          "title": "Auf diese Schmerzensreu",
+          "form": "Recitativo",
+          "voices": "Soprano, violone e contínuo",
+          "analysis": "Breve transição introduz a palavra de consolo do hino.",
+          "listen": "Perceba a preparação do coral.",
+          "de": "Auf diese Schmerzensreu\nFällt mir alsdenn dies Trostwort bei:",
+          "pt": "Após esse doloroso arrependimento,\nvem-me então à memória esta palavra de consolo:",
+          "en": "After this painful repentance,\nthis word of comfort then comes to mind:"
+        },
+        {
+          "title": "Ich, dein betrübtes Kind",
+          "form": "Coral solista",
+          "voices": "Soprano, viola solo, violone e contínuo",
+          "analysis": "A estrofe de Heermann recebe um acompanhamento instrumental independente.",
+          "listen": "Distinga a melodia coral da linha da viola.",
+          "de": "Ich, dein betrübtes Kind,\nWerf alle meine Sünd,\nSo viel ihr in mir stecken\nUnd mich so heftig schrecken,\nIn deine tiefen Wunden,\nDa ich stets Heil gefunden.",
+          "pt": "Eu, teu filho aflito,\nlanço todos os meus pecados,\npor muitos que em mim se escondam\ne tão intensamente me assustem,\nem tuas profundas feridas,\nonde sempre encontrei salvação.",
+          "en": "I, your afflicted child,\ncast all my sins,\nhowever many lurk within me\nand frighten me so fiercely,\ninto your deep wounds,\nwhere I have always found salvation."
+        },
+        {
+          "title": "Ich lege mich in diese Wunden",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano, cordas, fagote, violone e contínuo",
+          "analysis": "A imagem das feridas como refúgio prepara a transformação final do afeto.",
+          "listen": "Observe a passagem para a intenção de cantar alegremente.",
+          "de": "Ich lege mich in diese Wunden\nAls in den rechten Felsenstein;\nDie sollen meine Ruhstatt sein.\nIn diese will ich mich im Glauben schwingen\nUnd drauf vergnügt und fröhlich singen:",
+          "pt": "Recolho-me nessas feridas\ncomo na verdadeira rocha;\nelas serão meu lugar de repouso.\nNelas quero refugiar-me pela fé\ne então cantar contente e alegremente:",
+          "en": "I lay myself in these wounds\nas in the true rock;\nthey shall be my resting place.\nInto them I wish to soar in faith\nand then sing contentedly and joyfully:"
+        },
+        {
+          "title": "Wie freudig ist mein Herz",
+          "form": "Ária",
+          "voices": "Soprano, oboé, cordas, fagote e contínuo",
+          "analysis": "A pulsação dançante conclui a obra com o júbilo da reconciliação.",
+          "listen": "Compare a energia final com a abertura lamentosa.",
+          "de": "Wie freudig ist mein Herz,\nDa Gott versöhnet ist\nUnd mir auf Reu und Leid\nNicht mehr die Seligkeit\nNoch auch sein Herz verschließt.",
+          "pt": "Quão alegre está meu coração,\npois Deus está reconciliado\ne, após meu arrependimento e dor,\njá não me fecha o acesso à bem-aventurança\nnem ao seu coração.",
+          "en": "How joyful is my heart,\nnow that God is reconciled\nand after remorse and grief\nno longer closes salvation\nor his heart to me."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Alfredo Bernardini",
+          "description": "Referência de concerto; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-199"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/199.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Alfredo Bernardini — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-199"
+        }
+      ]
+    }
+  }
+]

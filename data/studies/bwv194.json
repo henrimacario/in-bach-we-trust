@@ -1,0 +1,221 @@
+[
+  {
+    "id": 194,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/194.html"
+      },
+      {
+        "title": "Jornal da USP — inauguração do órgão",
+        "url": "https://jornal.usp.br/podcast/manha-com-bach-334-bach-fez-cantata-para-inaugurar-orgao-que-ainda-e-tocado-atualmente/"
+      },
+      {
+        "title": "Bach Cantatas Website — discografia",
+        "url": "https://www.bach-cantatas.com/BWV194.htm"
+      }
+    ],
+    "study": {
+      "subtitle": "Desejadíssima festa de alegria",
+      "facts": [
+        [
+          "Primeira execução",
+          "02/11/1723, Störmthal"
+        ],
+        [
+          "Movimentos",
+          "12 em duas partes"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Johann Heermann e Paul Gerhardt"
+        ],
+        [
+          "Ocasião",
+          "Inauguração da igreja renovada e do órgão de Zacharias Hildebrandt"
+        ]
+      ],
+      "overview_title": "A casa de Deus e o coração dos fiéis",
+      "overview": [
+        "A obra de inauguração adapta material de uma cantata profana anterior, BWV 194a, e associa movimentos de dança à celebração sacra. Bach examinou o novo órgão em Störmthal.",
+        "O texto contrapõe a construção material à habitação de Deus no coração. A obra foi reapresentada em Leipzig para a Trindade em outras versões."
+      ],
+      "highlight": "Compare as formas dançantes das árias e os dois corais que encerram cada parte.",
+      "sections": [
+        [
+          "História",
+          "Störmthal, 2 de novembro de 1723; reapresentações posteriores em Leipzig."
+        ],
+        [
+          "Bíblia",
+          "1 Reis 8:27; Isaías 6:6–7; Salmo 34:8; 2 Coríntios 12:9; Filipenses 1:6."
+        ],
+        [
+          "Forma",
+          "Doze movimentos, seis antes e seis após o sermão."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, tenor e baixo solistas, coro SATB, três oboés, fagote, cordas e contínuo."
+        ],
+        [
+          "Relações musicais",
+          "BWV 194a, modelo profano perdido parcialmente recuperável pela comparação."
+        ],
+        [
+          "Escuta",
+          "Observe a sequência de danças estilizadas e a unidade das duas partes."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Höchsterwünschtes Freudenfest,",
+          "form": "Coro",
+          "voices": "SATB, três oboés, fagote, cordas e contínuo",
+          "analysis": "A abertura francesa associa a solenidade da inauguração à alegria da comunidade. Compare os ritmos pontuados com a seção rápida.",
+          "listen": "Compare os ritmos pontuados com a seção rápida.",
+          "de": "Höchsterwünschtes Freudenfest,\nDas der Herr zu seinem Ruhme\nIm erbauten Heiligtume\nUns vergnügt begehen lässt.\nHöchsterwünschtes Freudenfest!",
+          "pt": "Tão desejada festa de alegria,\nque o Senhor, para sua glória,\nno santuário edificado,\nnos permite celebrar jubilosos.\nTão desejada festa de alegria!",
+          "en": "Most eagerly desired feast of joy,\nwhich the Lord, to his glory,\nin the newly built sanctuary,\nallows us joyfully to celebrate.\nMost eagerly desired feast of joy!"
+        },
+        {
+          "title": "Unendlich großer Gott, ach wende dich",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O texto contrasta a infinitude divina com o edifício consagrado. Observe a passagem à oração.",
+          "listen": "Observe a passagem à oração.",
+          "de": "Unendlich großer Gott, ach wende dich\nZu uns, zu dem erwähleten Geschlechte,\nUnd zum Gebete deiner Knechte!\nAch, lass vor dich\nDurch ein inbrünstig Singen\nDer Lippen Opfer bringen!\nWir weihen unsre Brust dir offenbar\nZum Dankaltar.\nDu, den kein Haus, kein Tempel fasst,\nDa du kein Ziel noch Grenzen hast,\nLass dir dies Haus gefällig sein, es sei dein Angesicht\nEin wahrer Gnadenstuhl, ein Freudenlicht.",
+          "pt": "Deus infinitamente grande, volta-te\npara nós, para a geração eleita,\ne para a oração de teus servos!\nAh, permite que diante de ti,\npor um canto fervoroso,\ntragamos o sacrifício dos lábios!\nConsagramos-te abertamente nosso coração\ncomo altar de gratidão.\nTu, que casa nem templo podem conter,\npois não tens termo nem limites,\naceita esta casa; seja tua face\nverdadeiro trono de graça, luz de alegria.",
+          "en": "Infinitely great God, turn\ntowards us, the chosen generation,\nand the prayer of your servants!\nAh, let us bring before you\nthrough fervent singing\nthe sacrifice of our lips!\nWe openly dedicate our breast\nas an altar of thanksgiving.\nYou whom no house or temple can contain,\nsince you have no end or limits,\naccept this house; may your countenance\nbe a true mercy seat, a light of joy."
+        },
+        {
+          "title": "Was des Höchsten Glanz erfüllt,",
+          "form": "Ária",
+          "voices": "Baixo, oboé, cordas e contínuo",
+          "analysis": "A pulsação de pastorale ou siciliana sustenta a imagem da luz. Siga o diálogo do oboé e do baixo.",
+          "listen": "Siga o diálogo do oboé e do baixo.",
+          "de": "Was des Höchsten Glanz erfüllt,\nWird in keine Nacht verhüllt,\nWas des Höchsten heilges Wesen\nSich zur Wohnung auserlesen,\nWird in keine Nacht verhüllt,\nWas des Höchsten Glanz erfüllt.",
+          "pt": "O que o esplendor do Altíssimo enche\nnão será envolvido por noite alguma;\no que o ser santo do Altíssimo\nescolheu para sua morada\nnão será envolvido por noite alguma,\no que o esplendor do Altíssimo enche.",
+          "en": "What the splendour of the Most High fills\nwill be enveloped by no night;\nwhat the holy being of the Most High\nhas chosen for his dwelling\nwill be enveloped by no night,\nwhat the splendour of the Most High fills."
+        },
+        {
+          "title": "Wie könnte dir, du höchstes Angesicht,",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "A oração insiste na necessidade de purificação interior. Observe a sequência de perguntas e súplicas.",
+          "listen": "Observe a sequência de perguntas e súplicas.",
+          "de": "Wie könnte dir, du höchstes Angesicht,\nDa dein unendlich helles Licht\nBis in verborgne Gründe siehet,\nEin Haus gefällig sein?\nEs schleicht sich Eitelkeit allhie an allen Enden ein.\nWo deine Herrlichkeit einziehet,\nDa muss die Wohnung rein\nUnd dieses Gastes würdig sein.\nHier wirkt nichts Menschenkraft,\nDrum lass dein Auge offenstehen\nUnd gnädig auf uns gehen;\nSo legen wir in heilger Freude dir\nDie Farren und die Opfer unsrer Lieder\nVor deinem Throne nieder\nUnd tragen dir den Wunsch in Andacht für.",
+          "pt": "Como poderia agradar-te uma casa,\nó face suprema,\nquando tua luz infinitamente clara\nenxerga até os fundamentos ocultos?\nA vaidade se insinua aqui por toda parte.\nOnde tua glória entra,\na morada deve ser pura\ne digna desse hóspede.\nAqui a força humana nada realiza;\npor isso conserva teu olhar aberto\ne misericordiosamente voltado para nós;\nassim, em santa alegria, depositamos\nos novilhos e os sacrifícios de nossos cânticos\ndiante de teu trono\ne apresentamos devotamente nosso desejo.",
+          "en": "How could a house please you,\nO supreme countenance,\nwhen your infinitely bright light\nsees into hidden depths?\nVanity creeps in here on every side.\nWhere your glory enters,\nthe dwelling must be pure\nand worthy of this guest.\nHuman strength accomplishes nothing here;\ntherefore keep your eye open\nand graciously turned towards us;\nthus in holy joy we lay\nthe bullocks and sacrifices of our songs\nbefore your throne\nand devoutly present our wish."
+        },
+        {
+          "title": "Hilf, Gott, dass es uns gelingt,",
+          "form": "Ária",
+          "voices": "Soprano, cordas e contínuo",
+          "analysis": "A imagem do fogo purificador de Isaías dá impulso à escrita dançante. Escute a figuração das cordas.",
+          "listen": "Escute a figuração das cordas.",
+          "de": "Hilf, Gott, dass es uns gelingt,\nUnd dein Feuer in uns dringt,\nDass es auch in dieser Stunde\nWie in Esaiae Munde\nSeiner Wirkung Kraft erhält\nUnd uns heilig vor dich stellt.",
+          "pt": "Ajuda-nos, Deus, a conseguir\nque teu fogo penetre em nós,\npara que também nesta hora,\ncomo na boca de Isaías,\nconserve a força de sua ação\ne nos apresente santos diante de ti.",
+          "en": "Help us, God, to succeed,\nand let your fire penetrate us,\nso that in this hour also,\nas in Isaiah's mouth,\nit retains the power of its effect\nand sets us holy before you."
+        },
+        {
+          "title": "Heilger Geist ins Himmels Throne,",
+          "form": "Coral",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "Duas estrofes de Johann Heermann encerram a primeira parte. Acompanhe as duas harmonizações.",
+          "listen": "Acompanhe as duas harmonizações.",
+          "de": "Heilger Geist ins Himmels Throne,\nGleicher Gott von Ewigkeit\nMit dem Vater und dem Sohne,\nDer Betrübten Trost und Freud!\nAllen Glauben, den ich find,\nHast du in mir angezündt,\nÜber mir in Gnaden walte,\nFerner deine Gnad erhalte.\nDeine Hilfe zu mir sende,\nO du edler Herzensgast!\nUnd das gute Werk vollende,\nDas du angefangen hast.\nBlas in mir das Fünklein auf,\nBis dass nach vollbrachtem Lauf\nIch den Auserwählten gleiche\nUnd des Glaubens Ziel erreiche.",
+          "pt": "Espírito Santo no trono celestial,\nDeus igual desde a eternidade\nao Pai e ao Filho,\nconsolo e alegria dos aflitos!\nToda fé que em mim encontro\ntu acendeste;\ngoverna-me em graça,\nconserva ainda tua graça.\nEnvia-me teu auxílio,\nó nobre hóspede do coração!\nCompleta a boa obra\nque começaste.\nAviva em mim a pequena centelha,\naté que, terminada a carreira,\neu me iguale aos eleitos\ne alcance a meta da fé.",
+          "en": "Holy Spirit on heaven's throne,\nGod equal from eternity\nwith the Father and the Son,\ncomfort and joy of the afflicted!\nAll faith that I find within\nyou have kindled in me;\nrule over me in grace,\npreserve your grace further.\nSend your help to me,\nO noble guest of the heart!\nComplete the good work\nthat you have begun.\nFan the little spark within me,\nuntil, my course completed,\nI resemble the chosen\nand reach the goal of faith."
+        },
+        {
+          "title": "Ihr Heiligen, erfreuet euch,",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A segunda parte retoma o convite à alegria e à habitação divina. Siga a passagem do edifício ao coração.",
+          "listen": "Siga a passagem do edifício ao coração.",
+          "de": "Ihr Heiligen, erfreuet euch,\nEilt, eilet, euren Gott zu loben:\nDas Herze sei erhoben\nZu Gottes Ehrenreich,\nVon dannen er auf dich,\nDu heilge Wohnung, siehet\nUnd ein gereinigt Herz zu sich\nVon dieser eitlen Erde ziehet.\nEin Stand, so billig selig heißt,\nMan schaut hier Vater, Sohn und Geist.\nWohlan, ihr gotterfüllte Seelen!\nIhr werdet nun das beste Teil erwählen;\nDie Welt kann euch kein Labsal geben,\nIhr könnt in Gott allein vergnügt und selig leben.",
+          "pt": "Ó santos, alegrai-vos,\napressai-vos a louvar vosso Deus:\neleve-se o coração\nao reino glorioso de Deus,\nde onde ele olha para ti,\nó santa morada,\ne atrai a si um coração purificado\ndesta terra vã.\nCondição que com razão se chama bem-aventurada:\naqui contemplam-se Pai, Filho e Espírito.\nPois bem, almas cheias de Deus!\nEscolhereis agora a melhor parte;\no mundo não vos pode dar refrigério,\nsomente em Deus podeis viver contentes e felizes.",
+          "en": "You saints, rejoice,\nhasten to praise your God:\nlet the heart be lifted\nto God's glorious kingdom,\nwhence he looks upon you,\nO holy dwelling,\nand draws a purified heart to himself\nfrom this vain earth.\nA state rightly called blessed:\nhere Father, Son and Spirit are beheld.\nCome then, souls filled with God!\nYou will now choose the better part;\nthe world can give you no refreshment,\nin God alone you can live content and blessed."
+        },
+        {
+          "title": "Des Höchsten Gegenwart allein",
+          "form": "Ária",
+          "voices": "Tenor e contínuo",
+          "analysis": "A formação reduzida concentra a afirmação da presença divina. Escute o ritmo dançante do baixo.",
+          "listen": "Escute o ritmo dançante do baixo.",
+          "de": "Des Höchsten Gegenwart allein\nKann unsrer Freuden Ursprung sein.\nVergehe, Welt, mit deiner Pracht,\nIn Gott ist, was uns glücklich macht!",
+          "pt": "Somente a presença do Altíssimo\npode ser a fonte de nossas alegrias.\nDesaparece, mundo, com teu esplendor;\nem Deus está o que nos faz felizes!",
+          "en": "The presence of the Most High alone\ncan be the source of our joys.\nPass away, world, with your splendour;\nin God is what makes us happy!"
+        },
+        {
+          "title": "Kann wohl ein Mensch zu Gott im Himmel steigen?",
+          "form": "Recitativo em diálogo",
+          "voices": "Baixo, soprano e contínuo",
+          "analysis": "Perguntas e respostas articulam a possibilidade de ver Deus pela fé. Distinga as objeções do baixo e as respostas da soprano.",
+          "listen": "Distinga as objeções do baixo e as respostas da soprano.",
+          "de": "[Bass] Kann wohl ein Mensch zu Gott im Himmel steigen?\n[Sopran] Der Glaube kann den Schöpfer zu ihm neigen.\n[Bass] Er ist oft ein zu schwaches Band.\n[Sopran] Gott führet selbst und stärkt des Glaubens Hand,\nDen Fürsatz zu erreichen.\n[Bass] Wie aber, wenn des Fleisches Schwachheit wollte weichen?\n[Sopran] Des Höchsten Kraft wird mächtig in den Schwachen.\n[Bass] Die Welt wird sie verlachen.\n[Sopran] Wer Gottes Huld besitzt, verachtet solchen Spott.\n[Bass] Was wird ihr außer diesen fehlen!\n[Sopran] Ihr einzger Wunsch, ihr alles ist in Gott.\n[Bass] Gott ist unsichtbar und entfernet:\n[Sopran] Wohl uns, dass unser Glaube lernet,\nIm Geiste seinen Gott zu schauen.\n[Bass] Ihr Leib hält sie gefangen.\n[Sopran] Des Höchsten Huld befördert ihr Verlangen,\nDenn er erbaut den Ort, da man ihn herrlich schaut.\n[beide] Da er den Glauben nun belohnt\nUnd bei uns wohnt,\nBei uns als seinen Kindern,\nSo kann die Welt und Sterblichkeit die Freude nicht vermindern.",
+          "pt": "[Baixo] Pode um ser humano subir a Deus no céu?\n[Soprano] A fé pode inclinar o Criador para ele.\n[Baixo] Ela frequentemente é um vínculo demasiado fraco.\n[Soprano] O próprio Deus guia e fortalece a mão da fé\npara atingir o propósito.\n[Baixo] Mas se a fraqueza da carne ceder?\n[Soprano] A força do Altíssimo torna-se poderosa nos fracos.\n[Baixo] O mundo zombará deles.\n[Soprano] Quem possui o favor de Deus despreza tal zombaria.\n[Baixo] Que mais lhes faltará?\n[Soprano] Seu único desejo, seu tudo está em Deus.\n[Baixo] Deus é invisível e distante.\n[Soprano] Felizes nós, cuja fé aprende\na contemplar seu Deus em espírito.\n[Baixo] Seu corpo os mantém cativos.\n[Soprano] O favor do Altíssimo promove seu anseio,\npois ele edifica o lugar onde gloriosamente é contemplado.\n[Ambos] Como agora recompensa a fé\ne habita conosco,\nconosco como seus filhos,\no mundo e a mortalidade não podem diminuir a alegria.",
+          "en": "[Bass] Can a human being ascend to God in heaven?\n[Soprano] Faith can incline the Creator towards him.\n[Bass] It is often too weak a bond.\n[Soprano] God himself guides and strengthens the hand of faith\nto attain its purpose.\n[Bass] But what if the weakness of the flesh should give way?\n[Soprano] The power of the Most High becomes mighty in the weak.\n[Bass] The world will mock them.\n[Soprano] Whoever possesses God's favour disdains such mockery.\n[Bass] What else will they lack?\n[Soprano] Their only desire, their all is in God.\n[Bass] God is invisible and distant.\n[Soprano] Blessed are we, whose faith learns\nto behold its God in spirit.\n[Bass] Their body holds them captive.\n[Soprano] The favour of the Most High advances their longing,\nfor he builds the place where he is gloriously beheld.\n[Both] Since he now rewards faith\nand dwells with us,\nwith us as his children,\nthe world and mortality cannot diminish joy."
+        },
+        {
+          "title": "O wie wohl ist uns geschehn,",
+          "form": "Dueto",
+          "voices": "Soprano, baixo, dois oboés e contínuo",
+          "analysis": "O diálogo desemboca numa dança de agradecimento. Compare as frases das duas vozes.",
+          "listen": "Compare as frases das duas vozes.",
+          "de": "O wie wohl ist uns geschehn,\nDass sich Gott ein Haus ersehn!\nSchmeckt und sehet doch zugleich,\nGott sei freundlich gegen euch.\nSchüttet eure Herzen aus\nHier vor Gottes Thron und Haus!",
+          "pt": "Ó quanto bem nos foi concedido,\npois Deus escolheu para si uma casa!\nProvai e vede ao mesmo tempo\nque Deus vos é bondoso.\nDerramai vossos corações\naqui diante do trono e da casa de Deus!",
+          "en": "O how well things have befallen us,\nthat God has chosen a house for himself!\nTaste and see together\nthat God is gracious towards you.\nPour out your hearts\nhere before God's throne and house!"
+        },
+        {
+          "title": "Wohlan demnach, du heilige Gemeine,",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A conclusão reúne a casa material e o coração humano. Observe a exortação à comunidade.",
+          "listen": "Observe a exortação à comunidade.",
+          "de": "Wohlan demnach, du heilige Gemeine,\nBereite dich zur heilgen Lust!\nGott wohnt nicht nur in einer jeden Brust,\nEr baut sich hier ein Haus.\nWohlan, so rüstet euch mit Geist und Gaben aus,\nDass ihm sowohl dein Herz als auch dies Haus gefalle!",
+          "pt": "Pois bem, santa comunidade,\nprepara-te para a santa alegria!\nDeus não habita apenas em cada coração,\nele edifica aqui uma casa para si.\nPois bem, equipai-vos de espírito e dons,\npara que tanto teu coração quanto esta casa lhe agradem!",
+          "en": "Come then, holy congregation,\nprepare yourself for holy joy!\nGod dwells not only in every breast;\nhe builds himself a house here.\nCome then, equip yourselves with spirit and gifts,\nthat both your heart and this house may please him!"
+        },
+        {
+          "title": "Sprich Ja zu meinen Taten,",
+          "form": "Coral",
+          "voices": "SATB, três oboés, cordas e contínuo",
+          "analysis": "Duas estrofes de Paul Gerhardt encerram a obra com uma oração pela habitação divina. Compare com o coral da primeira parte.",
+          "listen": "Compare com o coral da primeira parte.",
+          "de": "Sprich Ja zu meinen Taten,\nHilf selbst das Beste raten;\nDen Anfang, Mittl und Ende,\nAch, Herr, zum besten wende!\nMit Segen mich beschütte,\nMein Herz sei deine Hütte,\nDein Wort sei meine Speise,\nBis ich gen Himmel reise!",
+          "pt": "Dize sim a minhas ações,\ntu mesmo aconselha-me para o melhor;\no início, o meio e o fim,\nah, Senhor, dirige para o melhor!\nCobre-me de bênçãos,\nseja meu coração tua morada,\nseja tua palavra meu alimento,\naté que eu viaje para o céu!",
+          "en": "Say yes to my deeds,\nhelp me yourself with the best counsel;\nthe beginning, middle and end,\nO Lord, turn to the best!\nShower me with blessing,\nmay my heart be your dwelling,\nyour word my food,\nuntil I journey to heaven!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Emmanuel Music — Ryan Turner",
+          "description": "Concerto em Boston, 14/05/2023, com Susan Consoli, Charles Blandy e Will Prapestis. Vídeo publicado pelo próprio conjunto; reprodução incorporada ainda não testada.",
+          "url": "https://www.youtube.com/watch?v=rN_6VqK-6hc"
+        },
+        {
+          "performer": "Nikolaus Harnoncourt — Concentus Musicus Wien",
+          "description": "Referência discográfica integral; reprodução incorporada não testada.",
+          "url": "https://www.bach-cantatas.com/BWV194.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/194.html"
+        },
+        {
+          "title": "Jornal da USP — inauguração do órgão",
+          "url": "https://jornal.usp.br/podcast/manha-com-bach-334-bach-fez-cantata-para-inaugurar-orgao-que-ainda-e-tocado-atualmente/"
+        },
+        {
+          "title": "Bach Cantatas Website — discografia",
+          "url": "https://www.bach-cantatas.com/BWV194.htm"
+        }
+      ]
+    }
+  }
+]

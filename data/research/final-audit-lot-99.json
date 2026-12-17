@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11",
+  "baseline": "d6368d51c1f32d72728f7449038bd66e96cb1448",
+  "checks": {
+    "run": 48766744345,
+    "job": 149920274926,
+    "examined": 1388,
+    "excluded": 25,
+    "groups": 8,
+    "consistent": 7,
+    "divergent": 1,
+    "unit_tests": 4
+  },
+  "correction": {
+    "id": 163,
+    "movement": 6,
+    "shared_with": "BWV 5/7",
+    "before": "Guia também meu coração e minha mente\npor teu Espírito,\npara que eu possa evitar tudo\nque pode separar-me de ti\ne permaneça eternamente\num membro de teu corpo.",
+    "after": "Guia também meu coração e minha mente\npor teu Espírito,\npara que eu possa evitar tudo\no que pode separar-me de ti,\ne permaneça eternamente\num membro de teu corpo."
+  },
+  "build": {
+    "run": 48766744469,
+    "job": 149920276360,
+    "verified_media": 11,
+    "total": 12,
+    "error": "HTTP 429 Wikimedia para bwv147-10.ogg",
+    "deploy": "skipped"
+  },
+  "changes": [
+    "Cache por SHA-1 com validação obrigatória de tamanho e hash, inclusive ao restaurar.",
+    "Download sequencial; HTTP 429 suspende novos pedidos na execução. Nenhuma tentativa de contornar limite.",
+    "Workflow restaura e salva cache somente após preparação estrita bem-sucedida.",
+    "Cinco testes de cache escritos; execução CI pendente.",
+    "Auditoria passa a registrar IDs das divergências no log.",
+    "Duas fichas documentais preliminares separadas do catálogo publicado."
+  ],
+  "pending": [
+    "Confirmar resultado do próximo CI e cache aquecido; primeira execução ainda pode receber 429.",
+    "Amostra remota ainda falha com erro 150 (6/6 tentativas), inclusive controle.",
+    "Concluir libretos BWV 11 e 69a, revisão especializada, publicação e privacidade."
+  ]
+}

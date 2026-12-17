@@ -1,0 +1,156 @@
+[
+  {
+    "id": 69,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/69.html"
+      },
+      {
+        "title": "Netherlands Bach Society — contexto e concerto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-69"
+      },
+      {
+        "title": "Bachipedia — versão municipal de 1748",
+        "url": "https://bachipedia.org/werke/bwv-69-lobe-den-herrn-meine-seele/"
+      }
+    ],
+    "study": {
+      "subtitle": "Louva o Senhor, minha alma",
+      "facts": [
+        [
+          "Execução municipal",
+          "26/08/1748, data geralmente atribuída"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Autor desconhecido; Salmo 103:2; coral de Martinho Lutero"
+        ],
+        [
+          "Ocasião",
+          "Renovação do conselho municipal de Leipzig"
+        ]
+      ],
+      "overview_title": "Gratidão e sabedoria no governo",
+      "overview": [
+        "A versão municipal deriva da BWV 69a, escrita para o 12º domingo após a Trindade em 1723 e revista em 1727. Novos recitativos e um novo coral final adequam o texto à cerimônia cívica.",
+        "Bischof apresenta a data de 1723, referente à versão anterior; Bachipedia associa a versão municipal a 26 de agosto de 1748, enquanto All of Bach considera a primeira execução desconhecida."
+      ],
+      "highlight": "Compare os dois recitativos da adaptação municipal com as árias preservadas da obra anterior.",
+      "sections": [
+        [
+          "História",
+          "Versão litúrgica de 1723 (BWV 69a/69.1), revisão em 1727 e adaptação cívica tardia (BWV 69/69.2)."
+        ],
+        [
+          "Bíblia",
+          "Salmos 103:2, 126:3 e 67; Marcos 7:37."
+        ],
+        [
+          "Forma",
+          "Coro, recitativo, ária, recitativo acompanhado, ária e coral."
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, três trompetes, tímpanos, três oboés, oboé d'amore, fagote, cordas e contínuo."
+        ],
+        [
+          "Texto",
+          "Segue o libreto histórico transcrito por Bischof; há variantes de grafia e palavras na execução All of Bach."
+        ],
+        [
+          "Escuta",
+          "Observe a alternância de sonoridades cerimoniais e camerísticas."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Lobe den Herrn, meine Seele",
+          "form": "Coro",
+          "voices": "SATB, três trompetes, tímpanos, três oboés, fagote, cordas e contínuo",
+          "analysis": "O salmo recebe uma elaboração festiva, com motivos circulares e entradas imitativas. A mudança de expressão na advertência para não esquecer os benefícios divinos articula a gratidão.",
+          "listen": "Compare as figurações jubilantes com as inflexões da palavra vergiss.",
+          "de": "Lobe den Herrn, meine Seele, und vergiss nicht, was er dir Gutes getan hat!",
+          "pt": "Louva o Senhor, minha alma, e não esqueças o bem que ele te fez!",
+          "en": "Praise the Lord, my soul, and forget not the good he has done for you!"
+        },
+        {
+          "title": "Wie groß ist Gottes Güte doch!",
+          "form": "Recitativo",
+          "voices": "Soprano, fagote e contínuo",
+          "analysis": "A contemplação da criação conduz a uma promessa pessoal de gratidão. O recitativo integra o novo texto da adaptação municipal.",
+          "listen": "Observe a passagem da pergunta sobre as criaturas à resolução final.",
+          "de": "Wie groß ist Gottes Güte doch!\nEr bracht uns an das Licht,\nUnd er erhält uns noch.\nWo findet man nur eine Kreatur,\nDer es an Unterhalt gebricht?\nBetrachte doch, mein Geist,\nDer Allmacht unverdeckte Spur,\nDie auch im kleinen sich recht groß erweist.\nAch! möcht es mir, o Höchster, doch gelingen,\nEin würdig Danklied dir zu bringen!\nDoch, sollt es mir hierbei an Kräften fehlen,\nSo will ich doch, Herr, deinen Ruhm erzählen.",
+          "pt": "Quão grande é a bondade de Deus!\nEle nos trouxe à luz\ne ainda nos sustenta.\nOnde se encontra uma só criatura\na quem falte sustento?\nContempla, meu espírito,\no vestígio manifesto da onipotência,\nque mesmo nas pequenas coisas se manifesta grandiosamente.\nAh, pudesse eu, ó Altíssimo,\noferecer-te um digno canto de gratidão!\nContudo, se para isso me faltarem forças,\nainda assim proclamarei, Senhor, tua glória.",
+          "en": "How great is God's goodness indeed!\nHe brought us into the light\nand still sustains us.\nWhere could one find a single creature\nwithout provision?\nConsider, my spirit,\nthe manifest trace of omnipotence,\nwhich shows its greatness even in small things.\nAh, Most High, may I succeed\nin bringing you a worthy song of thanksgiving!\nYet if my strength should fail me in this,\nI shall nevertheless recount your glory, Lord."
+        },
+        {
+          "title": "Meine Seele, auf! erzähle",
+          "form": "Ária",
+          "voices": "Contralto, oboé, violino e contínuo",
+          "analysis": "A textura camerística contrasta com o esplendor inicial. A parte vocal deriva de uma ária anteriormente destinada ao tenor, revista para contralto antes da adaptação de 1748.",
+          "listen": "Distinga as intervenções dos dois instrumentos e o impulso das frases vocais.",
+          "de": "Meine Seele,\nAuf! erzähle,\nWas dir Gott erwiesen hat!\nRühme seine Wundertat,\nLass, dem Höchsten zu gefallen,\nIhm ein frohes Danklied schallen!",
+          "pt": "Minha alma,\nergue-te! Conta\no que Deus te concedeu!\nExalta sua obra maravilhosa,\nfaze ressoar, para agradar ao Altíssimo,\num alegre canto de gratidão!",
+          "en": "My soul,\nup! Recount\nwhat God has bestowed on you!\nCelebrate his wondrous deed;\nlet a joyful song of thanks resound\nto delight the Most High!"
+        },
+        {
+          "title": "Der Herr hat große Ding an uns getan",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "O texto adapta o louvor à cerimônia cívica, pedindo sabedoria para as autoridades. O apoio das cordas intensifica a solenidade da oração.",
+          "listen": "Perceba a importância expressiva da passagem sobre a sabedoria dos governantes.",
+          "de": "Der Herr hat große Ding an uns getan.\nDenn er versorget und erhält,\nBeschützet und regiert die Welt.\nEr tut mehr, als man sagen kann.\nJedoch, nur eines zu gedenken:\nWas könnt uns Gott wohl Bessres schenken,\nAls dass er unsrer Obrigkeit\nDen Geist der Weisheit gibet,\nDie denn zu jeder Zeit\nDas Böse straft, das Gute liebet?\nJa, die bei Tag und Nacht\nVor unsre Wohlfahrt wacht?\nLasst uns dafür den Höchsten preisen;\nAuf! ruft ihn an,\nDass er sich auch noch fernerhin so gnädig woll erweisen\nWas unserm Lande schaden kann,\nWirst du, o Höchster, von uns wenden\nUnd uns erwünschte Hilfe senden.\nJa, ja, du wirst in Kreuz und Nöten\nUns züchtigen, jedoch nicht töten.",
+          "pt": "O Senhor fez grandes coisas por nós.\nPois ele provê e sustenta,\nprotege e governa o mundo.\nFaz mais do que se pode dizer.\nContudo, para recordar apenas uma coisa:\nque melhor dom poderia Deus conceder-nos\nsenão conceder às nossas autoridades\no espírito de sabedoria,\npara que em todo tempo\ncastiguem o mal e amem o bem?\nSim, para que dia e noite\nvelem por nosso bem-estar?\nLouvemos por isso o Altíssimo;\nerguei-vos! Invocai-o,\npara que continue a mostrar-se tão misericordioso.\nO que puder prejudicar nossa terra,\ntu, ó Altíssimo, afastarás de nós\ne enviarás o auxílio desejado.\nSim, na cruz e nas aflições\ntu nos corrigirás, mas não nos matarás.",
+          "en": "The Lord has wrought great things for us.\nFor he provides and sustains,\nshelters and governs the world.\nHe does more than words can express.\nYet to recall just one thing:\nwhat better gift could God bestow on us\nthan to grant our authorities\nthe spirit of wisdom,\nso that at every time\nthey punish evil and love good?\nIndeed, that day and night\nthey watch over our welfare?\nLet us praise the Most High for this;\nup! Call upon him,\nthat he may continue to show such grace.\nWhatever could harm our land,\nyou, Most High, shall turn away from us\nand send the help we long for.\nYes, in affliction and distress\nyou will discipline us, but not destroy us."
+        },
+        {
+          "title": "Mein Erlöser und Erhalter",
+          "form": "Ária",
+          "voices": "Baixo, oboé d'amore, cordas, fagote e contínuo",
+          "analysis": "A súplica pela proteção divina preserva a relação com o evangelho da versão de 1723. O oboé d'amore oferece uma sonoridade distinta da abertura.",
+          "listen": "Escute o contraste entre o pedido de auxílio e a declaração final.",
+          "de": "Mein Erlöser und Erhalter,\nNimm mich stets in Hut und Wacht!\nSteh mir bei in Kreuz und Leiden,\nAlsdenn singt mein Mund mit Freuden:\nGott hat alles wohlgemacht.",
+          "pt": "Meu Redentor e Sustentador,\nmantém-me sempre sob tua guarda e proteção!\nAmpara-me na cruz e no sofrimento,\nentão minha boca cantará com alegria:\nDeus fez tudo bem.",
+          "en": "My Redeemer and Preserver,\nkeep me ever under your watchful care!\nStand beside me in hardship and suffering;\nthen my lips shall sing with joy:\nGod has done all things well."
+        },
+        {
+          "title": "Es danke, Gott, und lobe dich",
+          "form": "Coral",
+          "voices": "SATB, trompetes, tímpanos, oboés, fagote, cordas e contínuo",
+          "analysis": "A estrofe do hino de Lutero fundamentado no Salmo 67 substitui o coral da versão anterior e encerra a adaptação com oração pela bênção coletiva.",
+          "listen": "Compare a melodia coral com as intervenções dos instrumentos festivos.",
+          "de": "Es danke, Gott, und lobe dich\nDas Volk in guten Taten.\nDas Land bringt Frucht und bessert sich,\nDein Wort ist wohl geraten.\nUns segne Vater und der Sohn,\nUns segne Gott, der Heilge Geist,\nDem alle Welt die Ehre tut,\nFür ihm sich fürchten allermeist,\nUnd sprecht von Herzen: Amen!",
+          "pt": "Que o povo, ó Deus, te agradeça e louve\ncom boas obras.\nA terra dá fruto e prospera,\ntua palavra frutifica.\nAbençoem-nos o Pai e o Filho,\nabençoe-nos Deus, o Espírito Santo,\na quem todo o mundo honra,\ne diante de quem sente profundo temor;\ne dizei de coração: Amém!",
+          "en": "May the people, O God, give thanks and praise to you\nthrough righteous deeds.\nThe land yields fruit and prospers,\nyour word flourishes.\nMay the Father and the Son bless us,\nmay God the Holy Spirit bless us,\nwhom the whole world honours,\nand before whom it stands in deepest awe;\nand say from your hearts: Amen!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Peter Dijkstra",
+          "description": "Waalse Kerk, Amsterdã, 18/02/2017; publicada em 16/02/2018. Reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-69"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/69.html"
+        },
+        {
+          "title": "Netherlands Bach Society — contexto e concerto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-69"
+        },
+        {
+          "title": "Bachipedia — versão municipal de 1748",
+          "url": "https://bachipedia.org/werke/bwv-69-lobe-den-herrn-meine-seele/"
+        }
+      ]
+    }
+  }
+]

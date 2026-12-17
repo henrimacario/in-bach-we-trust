@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-11",
+  "baseline": "c2b189881ad64e4d427c432549034f334ec8160a",
+  "validated": {
+    "workflows": "7/7",
+    "build_run": 48793667253,
+    "build_job": 150013044931,
+    "media": "12/12",
+    "supplementary": "17 movimentos; busca, rotas, layout aprovados",
+    "native_audio": 8,
+    "deploy": "skipped"
+  },
+  "changes": [
+    "Pacote ZIP do build estático validado, com manifesto SHA-256 e commit de origem, gerado somente após testes.",
+    "Documentação dos requisitos para hospedagem restrita."
+  ],
+  "limits": [
+    "Artefato de Actions no repositório público não é hospedagem privada.",
+    "Novo pacote ainda depende de execução do workflow.",
+    "Nenhum deploy, alteração de visibilidade ou mesclagem.",
+    "Reprodução externa e revisão independente não certificadas."
+  ]
+}

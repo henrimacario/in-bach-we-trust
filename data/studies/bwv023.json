@@ -1,0 +1,151 @@
+[
+  {
+    "id": 23,
+    "status": "draft",
+    "mood": "Misericórdia e iluminação",
+    "video": [
+      "MuC663wFLWY",
+      "J. S. Bach-Stiftung"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=MuC663wFLWY",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e formação",
+        "url": "https://webdocs.cs.ualberta.ca/~wfb/cantatas/23.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-23-du-wahrer-gott-und-davids-sohn-4/"
+      },
+      {
+        "title": "All of Bach — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-23"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — vídeo integral",
+        "url": "https://www.youtube.com/watch?v=MuC663wFLWY"
+      }
+    ],
+    "study": {
+      "subtitle": "Tu, verdadeiro Deus e Filho de Davi · Leipzig, 1723",
+      "facts": [
+        [
+          "Primeira execução",
+          "07/02/1723"
+        ],
+        [
+          "Movimentos",
+          "4 na versão aqui estudada"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Agnus Dei alemão"
+        ],
+        [
+          "Ocasião",
+          "Estomihi"
+        ]
+      ],
+      "overview_title": "A súplica do cego e a visão da fé.",
+      "overview": [
+        "A narrativa do cego de Jericó (Lucas 18:35–43) dá origem a uma oração por misericórdia e iluminação. O suplicante reconhece em Jesus o Filho de Davi e o verdadeiro Deus.",
+        "A obra integra o contexto da candidatura de Bach em Leipzig, junto à BWV 22. A versão de quatro movimentos inclui um amplo coral final baseado no Agnus Dei; a obra teve diferentes versões."
+      ],
+      "highlight": "Compare a melodia coral insinuada no recitativo com sua apresentação plena no encerramento.",
+      "sections": [
+        [
+          "1. História",
+          "Apresentada em Leipzig em 7 de fevereiro de 1723. A versão inicial tinha três movimentos; aqui se estuda a versão ampliada com o coral final."
+        ],
+        [
+          "2. Bíblia",
+          "Lucas 18:35–43 sustenta o pedido de cura; Marcos 2:17 esclarece a alusão aos enfermos; Salmo 145:15 inspira a espera dos olhos; João 1:29 informa o Agnus Dei."
+        ],
+        [
+          "3. Forma",
+          "Dueto, recitativo, coro e coral desenvolvido. Traduções editoriais próprias a partir do libreto histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "Dois oboés, cordas, contínuo; solistas soprano, contralto e tenor; SATB. Na versão documentada por Bischof, corneta e três trombones reforçam o coral final; há variantes."
+        ],
+        [
+          "5. Escuta",
+          "O diálogo instrumental do dueto e as súplicas repetidas constroem uma expectativa que termina no pedido coletivo de paz. Compare BWV 22 e 127."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Du wahrer Gott und Davids Sohn",
+          "form": "Ária (dueto)",
+          "voices": "Soprano, contralto, dois oboés e contínuo",
+          "analysis": "As vozes suplicantes se entrelaçam com os oboés, associando a densidade contrapontística à persistência da oração.",
+          "listen": "Escute o diálogo entre os dois pares de linhas melódicas.",
+          "de": "Du wahrer Gott und Davids Sohn,\nDer du von Ewigkeit in der Entfernung schon\nMein Herzeleid und meine Leibespein\nUmständlich angesehn, erbarm dich mein!\nUnd lass durch deine Wunderhand,\nDie so viel Böses abgewandt,\nMir gleichfalls Hilf und Trost geschehen.",
+          "pt": "Tu, verdadeiro Deus e Filho de Davi,\nque desde a eternidade, ainda de longe,\ncontemplaste plenamente a aflição de meu coração e a dor de meu corpo,\ntem misericórdia de mim!\nE permite que, por tua mão milagrosa,\nque afastou tantos males,\neu também receba socorro e consolo.",
+          "en": "You true God and Son of David,\nwho from eternity, even from afar,\nhave seen in detail my heartache and bodily pain,\nhave mercy on me!\nAnd let your wondrous hand,\nwhich has averted so much evil,\nbring me likewise help and consolation."
+        },
+        {
+          "title": "Ach! gehe nicht vorüber",
+          "form": "Recitativo",
+          "voices": "Tenor, oboés, cordas e contínuo",
+          "analysis": "A melodia do Agnus Dei soa instrumentalmente enquanto o tenor suplica pela atenção de Cristo.",
+          "listen": "Reconheça a melodia que reaparecerá no final.",
+          "de": "Ach! gehe nicht vorüber;\nDu, aller Menschen Heil,\nBist ja erschienen,\nDie Kranken und nicht die Gesunden zu bedienen.\nDrum nehm ich ebenfalls an deiner Allmacht teil;\nIch sehe dich auf diesen Wegen,\nWorauf man\nMich hat wollen legen,\nAuch in der Blindheit an.\nIch fasse mich\nUnd lasse dich\nNicht ohne deinen Segen.",
+          "pt": "Ah, não passes adiante;\ntu, salvação de todos os homens,\napareceste para servir\naos enfermos, e não aos sãos.\nPor isso também me beneficio de teu poder;\ncontemplo-te nestes caminhos,\nnos quais quiseram\ncolocar-me,\nmesmo em minha cegueira.\nTomo coragem\ne não te deixarei ir\nsem tua bênção.",
+          "en": "Ah, do not pass me by;\nyou, salvation of all humanity,\nhave appeared\nto serve the sick, not the healthy.\nTherefore I too share in your almighty power;\nI behold you on these roads\nwhere they wished\nto place me,\neven in my blindness.\nI gather my courage\nand will not let you go\nwithout your blessing."
+        },
+        {
+          "title": "Aller Augen warten, Herr",
+          "form": "Coro",
+          "voices": "SATB, oboés, cordas e contínuo",
+          "analysis": "A espera coletiva envolve o pedido individual de luz em uma construção de retornos e contrastes vocais.",
+          "listen": "Perceba o retorno da invocação inicial.",
+          "de": "Aller Augen warten, Herr,\nDu allmächtger Gott, auf dich,\nUnd die meinen sonderlich.\nGib denselben Kraft und Licht,\nLass sie nicht\nImmerdar in Finsternissen!\nKünftig soll dein Wink allein\nDer geliebte Mittelpunkt\nAller ihrer Werke sein,\nBis du sie einst durch den Tod\nWiederum gedenkst zu schließen.",
+          "pt": "Todos os olhos, Senhor,\nesperam em ti, Deus onipotente,\ne especialmente os meus.\nDá-lhes força e luz,\nnão os deixes\npara sempre nas trevas!\nDoravante somente teu sinal\nserá o centro de todas as ações\ndesses olhos que te amam,\naté que um dia, pela morte,\nqueiras fechá-los novamente.",
+          "en": "All eyes wait, Lord,\nupon you, almighty God,\nand mine especially.\nGive them strength and light;\ndo not leave them\nforever in darkness!\nHenceforth your bidding alone\nshall be the beloved centre\nof all their works,\nuntil one day through death\nyou intend to close them again."
+        },
+        {
+          "title": "Christe, du Lamm Gottes",
+          "form": "Coral",
+          "voices": "SATB, oboés, cordas, corneta, três trombones e contínuo, conforme versão",
+          "analysis": "As três invocações do Agnus Dei ampliam a súplica até o pedido final de paz.",
+          "listen": "Compare a expressão e a textura das três invocações.",
+          "de": "Christe, du Lamm Gottes,\nDer du trägst die Sünd der Welt,\nErbarm dich unser!\nChriste, du Lamm Gottes,\nDer du trägst die Sünd der Welt,\nErbarm dich unser!\nChriste, du Lamm Gottes,\nDer du trägst die Sünd der Welt,\nGib uns dein' Frieden. Amen.",
+          "pt": "Cristo, Cordeiro de Deus,\nque carregas o pecado do mundo,\ntem misericórdia de nós!\nCristo, Cordeiro de Deus,\nque carregas o pecado do mundo,\ntem misericórdia de nós!\nCristo, Cordeiro de Deus,\nque carregas o pecado do mundo,\ndá-nos tua paz. Amém.",
+          "en": "Christ, Lamb of God,\nwho bears the sin of the world,\nhave mercy on us!\nChrist, Lamb of God,\nwho bears the sin of the world,\nhave mercy on us!\nChrist, Lamb of God,\nwho bears the sin of the world,\ngive us your peace. Amen."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Gravação integral oficial; incorporação ainda não testada.",
+          "url": "https://www.youtube.com/watch?v=MuC663wFLWY"
+        },
+        {
+          "performer": "Netherlands Bach Society",
+          "description": "Concerto integral e contextualização.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-23"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e formação",
+          "url": "https://webdocs.cs.ualberta.ca/~wfb/cantatas/23.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-23-du-wahrer-gott-und-davids-sohn-4/"
+        },
+        {
+          "title": "All of Bach — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-23"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — vídeo integral",
+          "url": "https://www.youtube.com/watch?v=MuC663wFLWY"
+        }
+      ]
+    }
+  }
+]

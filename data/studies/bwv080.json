@@ -1,0 +1,171 @@
+[
+  {
+    "id": 80,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/80.html"
+      },
+      {
+        "title": "Fonte histórica candidata — variantes a conferir",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/80.html"
+      }
+    ],
+    "study": {
+      "subtitle": "Castelo forte é nosso Deus",
+      "facts": [
+        [
+          "Datação",
+          "Weimar, 1715; revisões em Leipzig, versão final provavelmente década de 1730"
+        ],
+        [
+          "Movimentos",
+          "8"
+        ],
+        [
+          "Libreto",
+          "Salomo Franck e Martinho Lutero"
+        ],
+        [
+          "Ocasião",
+          "Festa da Reforma"
+        ]
+      ],
+      "overview_title": "Confissão de fé e perseverança",
+      "overview": [
+        "A cantata da Reforma incorpora quatro estrofes do hino de Martinho Lutero. As partes de trompete e tímpanos de Wilhelm Friedemann Bach pertencem a uma intervenção posterior."
+      ],
+      "highlight": "Acompanhe a melodia de Lutero no primeiro, segundo, quinto e oitavo movimentos.",
+      "sections": [
+        [
+          "História",
+          "Weimar, 1715; revisões em Leipzig, versão final provavelmente década de 1730"
+        ],
+        [
+          "Instrumentação",
+          "Soli e coro SATB, oboés, cordas e contínuo. Trompetes e tímpanos de Wilhelm Friedemann Bach não pertencem à versão paterna."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Ária e coral, Recitativo, Ária, Coral, Recitativo, Dueto, Coral"
+        ],
+        [
+          "Escuta",
+          "Acompanhe a melodia de Lutero no primeiro, segundo, quinto e oitavo movimentos."
+        ],
+        [
+          "Revisão",
+          "Texto histórico candidato; traduções próprias preliminares. Conferir variantes, análise e reprodução antes de promover."
+        ],
+        [
+          "Contexto bíblico",
+          "Salmo 46; 1 João 5:4; alusões à armadura espiritual em Efésios 6:10–17."
+        ],
+        [
+          "Estado editorial",
+          "Original de Bischof recuperado e conferido por movimento. Traduções e análise em rascunho; revisão especializada e player individual ainda pendentes."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ein feste Burg ist unser Gott",
+          "form": "Fantasia coral",
+          "voices": "SATB, oboés em uníssono, cordas e contínuo",
+          "analysis": "A melodia de Lutero aparece em valores longos no cânone entre as extremidades da textura, enquanto as vozes desenvolvem imitações. Escute o diálogo entre o coral instrumental e o contraponto vocal.",
+          "listen": "A melodia de Lutero aparece em valores longos no cânone entre as extremidades da textura, enquanto as vozes desenvolvem imitações. Escute o diálogo entre o coral instrumental e o contraponto vocal.",
+          "pt": "Castelo forte é nosso Deus,\nboa defesa e boas armas;\nele nos livra de toda aflição\nque agora nos acometeu.\nO antigo inimigo maligno\nage agora com toda seriedade;\ngrande poder e muita astúcia\nsão sua terrível armadura;\nna terra ninguém se iguala a ele.",
+          "en": "A mighty fortress is our God,\na good defence and armour;\nhe delivers us from every distress\nthat now has come upon us.\nThe ancient evil enemy\nnow acts in earnest;\ngreat power and much cunning\nare his dreadful armour;\non earth none is his equal.",
+          "de": "Ein feste Burg ist unser Gott,\nEin gute Wehr und Waffen;\nEr hilft uns frei aus aller Not,\nDie uns itzt hat betroffen.\nDer alte böse Feind,\nMit Ernst er's jetzt meint,\nGroß Macht und viel List\nSein grausam Rüstung ist,\nAuf Erd ist nicht seinsgleichen."
+        },
+        {
+          "title": "Alles, was von Gott geboren",
+          "form": "Ária e coral",
+          "voices": "Baixo e soprano, oboé, cordas em uníssono e contínuo",
+          "analysis": "A ária do baixo intercala a segunda estrofe do hino, cantada pela soprano. A textura instrumental ágil cria um contraste com a estabilidade da melodia coral.",
+          "listen": "A ária do baixo intercala a segunda estrofe do hino, cantada pela soprano. A textura instrumental ágil cria um contraste com a estabilidade da melodia coral.",
+          "pt": "Tudo o que nasceu de Deus\nfoi escolhido para vencer.\nCom nossa própria força nada se realiza,\nlogo estaríamos perdidos.\nPor nós combate o homem justo,\na quem o próprio Deus escolheu.\nQuem sob a bandeira do sangue de Cristo\njurou fidelidade no batismo\nvence em espírito continuamente.\nPerguntas quem é ele?\nChama-se Jesus Cristo,\no Senhor dos Exércitos,\ne não há outro Deus;\na ele cabe conservar o campo.\nTudo o que nasceu de Deus\nfoi escolhido para vencer.",
+          "en": "All that is born of God\nis chosen for victory.\nBy our own might nothing is achieved;\nwe would very soon be lost.\nFor us the righteous man contends,\nwhom God himself has chosen.\nWhoever under Christ's banner of blood\nhas pledged fidelity in baptism\nprevails in spirit evermore.\nDo you ask who he is?\nHis name is Jesus Christ,\nthe Lord of hosts,\nand there is no other God;\nhe must hold the field.\nAll that is born of God\nis chosen for victory.",
+          "de": "Alles, was von Gott geboren,\nIst zum Siegen auserkoren.\nMit unsrer Macht ist nichts getan,\nWir sind gar bald verloren.\nEs streit' vor uns der rechte Mann,\nDen Gott selbst hat erkoren.\nWer bei Christi Blutpanier\nIn der Taufe Treu geschworen,\nSiegt im Geiste für und für.\nFragst du, wer er ist?\nEr heißt Jesus Christ,\nDer Herre Zebaoth,\nUnd ist kein andrer Gott,\nDas Feld muss er behalten.\nAlles, was von Gott geboren,\nIst zum Siegen auserkoren."
+        },
+        {
+          "title": "Erwäge doch, Kind Gottes",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O recitativo aplica a imagem do combate à vida interior, culminando na união com o Espírito de Cristo. Acompanhe a progressão das exortações.",
+          "listen": "O recitativo aplica a imagem do combate à vida interior, culminando na união com o Espírito de Cristo. Acompanhe a progressão das exortações.",
+          "pt": "Considera, filho de Deus, tão grande amor,\npois Jesus se comprometeu contigo\npor seu sangue,\ncom o qual te alistou\nna luta contra o exército de Satanás, o mundo e o pecado!\nNão concedas em tua alma\nlugar a Satanás e aos vícios!\nNão deixes teu coração,\no céu de Deus na terra,\ntransformar-se em deserto!\nArrepende-te de tua culpa com dor,\npara que o Espírito de Cristo se una firmemente a ti!",
+          "en": "Consider, child of God, such great love,\nfor Jesus pledged himself to you\nwith his blood,\nwith which he enlisted you\nfor the struggle against Satan's host, the world and sin!\nGive no place in your soul\nto Satan and to vices!\nDo not let your heart,\nGod's heaven on earth,\nbecome a wilderness!\nRepent of your guilt with sorrow,\nthat Christ's Spirit may unite firmly with you!",
+          "de": "Erwäge doch, Kind Gottes, die so große Liebe,\nDa Jesus sich\nMit seinem Blute dir verschriebe,\nWormit er dich\nZum Kriege wider Satans Heer und wider Welt, und Sünde\nGeworben hat!\nGib nicht in deiner Seele\nDem Satan und den Lastern statt!\nLass nicht dein Herz,\nDen Himmel Gottes auf der Erden,\nZur Wüste werden!\nBereue deine Schuld mit Schmerz,\nDass Christi Geist mit dir sich fest verbinde!"
+        },
+        {
+          "title": "Komm in mein Herzenshaus",
+          "form": "Ária",
+          "voices": "Soprano e contínuo",
+          "analysis": "A textura reduzida desloca a celebração coletiva para uma súplica individual. Observe a oposição entre o convite a Jesus e a expulsão do pecado.",
+          "listen": "A textura reduzida desloca a celebração coletiva para uma súplica individual. Observe a oposição entre o convite a Jesus e a expulsão do pecado.",
+          "pt": "Vem habitar em meu coração,\nSenhor Jesus, meu anseio!\nExpulsa o mundo e Satanás\ne deixa tua imagem resplandecer renovada em mim!\nFora, horrenda vileza do pecado!",
+          "en": "Come into the dwelling of my heart,\nLord Jesus, my longing!\nDrive out the world and Satan\nand let your image shine renewed in me!\nAway, vile horror of sin!",
+          "de": "Komm in mein Herzenshaus,\nHerr Jesu, mein Verlangen!\nTreib Welt und Satan aus\nUnd lass dein Bild in mir erneuert prangen!\nWeg, schnöder Sündengraus!"
+        },
+        {
+          "title": "Und wenn die Welt voll Teufel wär",
+          "form": "Coral",
+          "voices": "Coro em uníssono, oboés d'amore, taille, cordas e contínuo",
+          "analysis": "A melodia em uníssono torna a terceira estrofe uma afirmação coletiva, cercada por intensa atividade instrumental.",
+          "listen": "A melodia em uníssono torna a terceira estrofe uma afirmação coletiva, cercada por intensa atividade instrumental.",
+          "pt": "E ainda que o mundo estivesse cheio de demônios\ne quisessem devorar-nos,\nnão temeríamos tanto;\nhaveremos de triunfar.\nO príncipe deste mundo,\npor mais feroz que se mostre,\nnada nos fará;\npois já foi julgado,\numa pequena palavra pode derrubá-lo.",
+          "en": "And though the world were full of devils\nwho wished to devour us,\nwe would not be so afraid;\nwe shall prevail nevertheless.\nThe prince of this world,\nhowever fierce he appears,\ncan do us no harm;\nfor he is judged,\na little word can bring him down.",
+          "de": "Und wenn die Welt voll Teufel wär\nUnd wollten uns verschlingen,\nSo fürchten wir uns nicht so sehr,\nEs soll uns doch gelingen.\nDer Fürst dieser Welt,\nWie saur er sich stellt,\nTut er uns doch nicht,\nDas macht, er ist gericht',\nEin Wörtlein kann ihn fällen."
+        },
+        {
+          "title": "So stehe dann bei Christi blutgefärbten Fahne",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "A exortação retoma o estandarte de Cristo e interpreta o combate como perseverança na palavra. Escute o impulso da declamação.",
+          "listen": "A exortação retoma o estandarte de Cristo e interpreta o combate como perseverança na palavra. Escute o impulso da declamação.",
+          "pt": "Permanece então, ó alma, firme\njunto à bandeira tingida pelo sangue de Cristo,\ne crê que aquele que é tua cabeça não te abandona,\nsim, que sua vitória\ntambém te abre o caminho à tua coroa!\nEntra alegremente na luta!\nSe apenas ouvires e guardares\na palavra de Deus,\no inimigo será obrigado a retirar-se;\nteu Salvador permanece teu refúgio!",
+          "en": "Stand firm then, O soul,\nbeside Christ's blood-stained banner,\nand believe that your head does not forsake you,\nindeed that his victory\nalso clears the way to your crown!\nEnter the struggle joyfully!\nIf only you hear and keep\nGod's word,\nthe enemy will be forced to depart;\nyour Saviour remains your refuge!",
+          "de": "So stehe dann bei Christi blutgefärbten Fahne,\nO Seele, fest\nUnd glaube, dass dein Haupt dich nicht verlässt,\nJa, dass sein Sieg\nAuch dir den Weg zu deiner Krone bahne!\nTritt freudig an den Krieg!\nWirst du nur Gottes Wort\nSo hören als bewahren,\nSo wird der Feind gezwungen auszufahren,\nDein Heiland bleibt dein Hort!"
+        },
+        {
+          "title": "Wie selig sind doch die",
+          "form": "Dueto",
+          "voices": "Contralto, tenor, oboé da caccia, violino e contínuo",
+          "analysis": "O dueto contrasta confissão exterior e fé interior. Compare os motivos das vozes com as duas linhas instrumentais.",
+          "listen": "O dueto contrasta confissão exterior e fé interior. Compare os motivos das vozes com as duas linhas instrumentais.",
+          "pt": "Quão bem-aventurados os que trazem Deus nos lábios,\nmas mais feliz é o coração que o traz pela fé!\nEle permanece invicto e pode vencer os inimigos,\ne por fim será coroado, quando tiver vencido a morte.",
+          "en": "How blessed are those who carry God upon their lips,\nyet more blessed is the heart that carries him in faith!\nIt remains undefeated and can overcome its enemies,\nand will at last be crowned when it has conquered death.",
+          "de": "Wie selig sind doch die, die Gott im Munde tragen,\nDoch selger ist das Herz, das ihn im Glauben trägt!\nEs bleibet unbesiegt und kann die Feinde schlagen\nUnd wird zuletzt gekrönt, wenn es den Tod erlegt."
+        },
+        {
+          "title": "Das Wort sie sollen lassen stahn",
+          "form": "Coral",
+          "voices": "SATB; instrumentação original não transmitida",
+          "analysis": "A quarta estrofe conclui a cantata com confiança na permanência do reino de Deus. Compare a melodia com as três estrofes anteriores.",
+          "listen": "A quarta estrofe conclui a cantata com confiança na permanência do reino de Deus. Compare a melodia com as três estrofes anteriores.",
+          "pt": "Deixem a Palavra permanecer firme\nsem receber agradecimento por isso.\nEle está conosco no campo,\ncom seu Espírito e dons.\nSe nos tomarem o corpo,\nbens, honra, filhos e esposa,\ndeixemos tudo ir;\nnada ganham com isso,\no reino há de permanecer conosco.",
+          "en": "They shall let the Word stand\nand receive no thanks for it.\nHe is with us upon the field,\nwith his Spirit and gifts.\nShould they take our body,\npossessions, honour, children and wife,\nlet these go;\nthey gain nothing thereby,\nthe kingdom must remain ours.",
+          "de": "Das Wort sie sollen lassen stahn\nUnd kein' Dank dazu haben.\nEr ist bei uns wohl auf dem Plan\nMit seinem Geist und Gaben.\nNehmen sie uns den Leib,\nGut, Ehr, Kind und Weib,\nLass fahren dahin,\nSie habens kein' Gewinn;\nDas Reich muss uns doch bleiben."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society",
+          "description": "Página de referência; créditos e reprodução a confirmar.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-80"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/80.html"
+        },
+        {
+          "title": "Fonte histórica candidata — variantes a conferir",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/80.html"
+        }
+      ]
+    }
+  }
+]

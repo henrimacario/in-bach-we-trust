@@ -1,0 +1,165 @@
+{
+  "id": 147,
+  "status": "research_only",
+  "title": "Herz und Mund und Tat und Leben",
+  "date": "1723-07-02",
+  "occasion": "Visitação de Maria",
+  "version": "Leipzig, ampliação de material de Weimar de 1716",
+  "librettist": "Salomo Franck; ampliação anônima; Martin Jahn (1661), estrofes dos corais",
+  "sources": [
+    {
+      "title": "Walter F. Bischof — libreto histórico e instrumentação",
+      "url": "https://sites.ualberta.ca/~wfb/cantatas/147.html",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "All of Bach — história, movimentos e créditos",
+      "url": "https://www.bachvereniging.nl/en/bwv/bwv-147",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "Bachipedia — contexto e análise musical",
+      "url": "https://bachipedia.org/en/werke/bwv-147-herz-und-mund-und-tat-und-leben-3/",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "Netherlands Bach Society — vídeo integral oficial",
+      "url": "https://www.youtube.com/watch?v=h97JE4--p84",
+      "checked": "2026-12-07"
+    }
+  ],
+  "recording": {
+    "performer": "Netherlands Bach Society",
+    "conductor": "Marcus Creed",
+    "recorded": "2018-12-13",
+    "released": "2020-12-24",
+    "venue": "Grote Kerk, Naarden",
+    "url": "https://www.bachvereniging.nl/en/bwv/bwv-147",
+    "embedded_playback": "not_tested",
+    "video_url": "https://www.youtube.com/watch?v=h97JE4--p84"
+  },
+  "movements": [
+    {
+      "number": 1,
+      "title": "Herz und Mund und Tat und Leben",
+      "form": "Coro",
+      "voices": "SATB, trompete, dois oboés, cordas e contínuo",
+      "theme": "Testemunho de fé mediante palavra e ação.",
+      "analysis": "A fanfarra do trompete e a imitação vocal dão ao testemunho cristão um caráter público e festivo.",
+      "listen": "Siga o tema nas sucessivas entradas do coro e sua relação com a orquestra.",
+      "pt": "Coração, boca, obras e vida\ndevem dar testemunho de Cristo,\nsem medo e sem fingimento,\nde que ele é Deus e Salvador.",
+      "en": "Heart, mouth, deeds and life\nmust testify to Christ,\nwithout fear or hypocrisy,\nthat he is God and Saviour.",
+      "de": "Herz und Mund und Tat und Leben\nMuss von Christo Zeugnis geben\nOhne Furcht und Heuchelei,\nDass er Gott und Heiland sei."
+    },
+    {
+      "number": 2,
+      "title": "Gebenedeiter Mund!",
+      "form": "Recitativo",
+      "voices": "Tenor, cordas e contínuo",
+      "theme": "Maria como exemplo de gratidão e testemunho.",
+      "analysis": "O recitativo com cordas coloca o louvor de Maria em contraste com a ingratidão humana.",
+      "listen": "Observe as mudanças de declamação entre gratidão, libertação e advertência.",
+      "pt": "Boca bendita!\nMaria revela o mais íntimo de sua alma\nem gratidão e louvor;\ncomeça por contar em si mesma\nas maravilhas do Salvador,\no que ele fez por ela, sua serva.\nÓ humanidade,\nescrava de Satanás e dos pecados,\nfoste libertada\npela consoladora vinda de Cristo\ndesse fardo e dessa servidão!\nContudo, tua boca e teu ânimo endurecido\ncalam e negam tamanha bondade;\nsabe, porém, que, segundo a Escritura,\num juízo severíssimo te alcançará!",
+      "en": "Blessed mouth!\nMary makes the depths of her soul known\nthrough thanksgiving and praise;\nshe begins with herself\nto recount the Saviour's wonders,\nwhat he has done for her as his servant.\nO human race,\nenslaved to Satan and sins,\nyou have been set free\nby Christ's comforting appearance\nfrom this burden and bondage!\nYet your mouth and hardened disposition\nconceal and deny such goodness;\nbut know that, according to Scripture,\na most severe judgment awaits you!"
+    },
+    {
+      "number": 3,
+      "title": "Schäme dich, o Seele, nicht",
+      "form": "Ária",
+      "voices": "Contralto, oboé d’amore e contínuo",
+      "theme": "Confissão de fé sem vergonha.",
+      "analysis": "O oboé d'amore dialoga com o contralto em uma exortação à coragem da fé.",
+      "listen": "Escute como o instrumento mantém sua identidade melódica ao lado da voz.",
+      "pt": "Não te envergonhes, ó alma,\nde confessar teu Salvador,\nse queres que ele te chame sua\ndiante da face do Pai!\nMas quem nesta terra\nnão teme renegá-lo\nserá por ele renegado\nquando vier em glória.",
+      "en": "Do not be ashamed, O soul,\nto acknowledge your Saviour,\nif he is to call you his own\nbefore the face of the Father!\nBut whoever on this earth\ndoes not shrink from denying him\nwill be denied by him\nwhen he comes in glory."
+    },
+    {
+      "number": 4,
+      "title": "Verstockung kann Gewaltige verblenden",
+      "form": "Recitativo",
+      "voices": "Baixo e contínuo",
+      "theme": "Queda dos poderosos e elevação dos humildes; dia da salvação.",
+      "analysis": "A queda dos poderosos e a elevação dos humildes retomam o Magnificat; a conclusão alude a 2 Coríntios 6:2.",
+      "listen": "Perceba a passagem da narrativa bíblica ao chamado urgente.",
+      "pt": "A obstinação pode cegar os poderosos\naté que o braço do Altíssimo os derrube do trono;\nmas esse braço,\nembora diante dele a terra estremeça,\neleva, ao contrário, os aflitos\nque ele resgata.\nÓ cristãos tão felizes,\nlevantai-vos, preparai-vos!\nAgora é o tempo favorável,\nagora é o dia da salvação: o Salvador manda\nque corpo e espírito\nse revistam dos dons da fé;\nlevantai-vos, clamai a ele com ardente desejo,\npara recebê-lo pela fé!",
+      "en": "Obstinacy can blind the mighty\nuntil the arm of the Most High casts them from their throne;\nyet this arm,\nthough the whole earth trembles before it,\nraises up instead the afflicted\nwhom he redeems.\nO greatly blessed Christians,\narise, prepare yourselves!\nNow is the favourable time,\nnow is the day of salvation: the Saviour bids\nyou equip body and spirit\nwith the gifts of faith;\narise, cry to him with ardent longing,\nto receive him in faith!"
+    },
+    {
+      "number": 5,
+      "title": "Bereite dir, Jesu, noch itzo die Bahn",
+      "form": "Ária",
+      "voices": "Soprano, violino solo e contínuo",
+      "theme": "Preparação do caminho interior.",
+      "analysis": "O violino solo acompanha a oração pela preparação do caminho interior, imagem que remete ao Advento.",
+      "listen": "Acompanhe o desenho do violino e as frases da soprano.",
+      "pt": "Prepara para ti, Jesus, desde agora o caminho;\nmeu Salvador, escolhe\na alma que crê\ne olha para mim com olhos de graça!",
+      "en": "Prepare your way, Jesus, even now;\nmy Saviour, choose\nthe soul that believes\nand look upon me with eyes of grace!"
+    },
+    {
+      "number": 6,
+      "title": "Wohl mir, dass ich Jesum habe",
+      "form": "Coral — fim da parte I",
+      "voices": "SATB, trompete, dois oboés, cordas e contínuo",
+      "theme": "Confiança em Cristo nas adversidades.",
+      "analysis": "A estrofe de Martin Jahn é sustentada por uma figuração instrumental em tercinas; a melodia coral permanece claramente distinguível.",
+      "listen": "Separe a melodia das vozes da ondulação instrumental.",
+      "pt": "Feliz de mim por ter Jesus!\nOh, quão firmemente me apego a ele,\npara que reconforte meu coração\nquando estou enfermo e triste.\nTenho Jesus, que me ama\ne se entrega a mim como meu;\npor isso não abandono Jesus,\nainda que meu coração se parta.",
+      "en": "Blessed am I to have Jesus!\nOh, how firmly I hold to him,\nthat he may refresh my heart\nwhen I am ill and sad.\nI have Jesus, who loves me\nand gives himself to me as my own;\ntherefore I will not forsake Jesus,\neven if my heart should break."
+    },
+    {
+      "number": 7,
+      "title": "Hilf, Jesu, hilf",
+      "form": "Ária — parte II",
+      "voices": "Tenor e contínuo",
+      "theme": "Pedido de auxílio para confessar Cristo em todas as circunstâncias.",
+      "analysis": "O acompanhamento reduzido ao contínuo contrasta com o coral precedente. A oração do tenor pede constância no testemunho.",
+      "listen": "Escute o impulso rítmico do baixo e a insistência da súplica.",
+      "pt": "Ajuda-me, Jesus, ajuda-me a confessar-te também\nna prosperidade e na aflição, na alegria e na dor;\nque eu te chame meu Salvador\ncom fé e serenidade,\ne que meu coração arda sempre de teu amor.",
+      "en": "Help me, Jesus, help me to confess you too\nin prosperity and distress, in joy and sorrow,\nto call you my Saviour\nin faith and tranquillity,\nso that my heart may always burn with your love."
+    },
+    {
+      "number": 8,
+      "title": "Der höchsten Allmacht Wunderhand",
+      "form": "Recitativo",
+      "voices": "Contralto, dois oboés da caccia e contínuo",
+      "theme": "João no ventre de Isabel e a alegria da visitação.",
+      "analysis": "Os dois oboés da caccia conferem cor própria ao episódio de João ainda no ventre materno, antes da aplicação aos fiéis.",
+      "listen": "Observe a mudança da narração da visitação para a oração comunitária.",
+      "pt": "A mão prodigiosa do poder supremo\nage no que está oculto na terra.\nJoão deve ser cheio do Espírito;\no vínculo do amor o atrai\njá no ventre de sua mãe,\nde modo que reconhece o Salvador,\nembora ainda não\no nomeie com sua boca;\nele se comove, salta e pula,\nenquanto Isabel proclama a maravilha,\nenquanto a boca de Maria oferece o sacrifício dos lábios.\nQuando vós, ó fiéis, percebeis a fraqueza da carne,\nquando vosso coração arde em amor,\ne contudo a boca não confessa o Salvador,\né Deus quem vos fortalece poderosamente;\nele quer despertar em vós a força do Espírito,\nsim, pôr gratidão e louvor em vossa língua.",
+      "en": "The wondrous hand of highest omnipotence\nworks in the hidden places of the earth.\nJohn must be filled with the Spirit;\nthe bond of love draws him\neven in his mother's womb,\nso that he knows the Saviour,\nalthough he does not yet\nname him with his mouth;\nhe is stirred, he leaps and springs\nas Elizabeth proclaims the wondrous deed,\nas Mary's mouth offers the sacrifice of lips.\nWhen you, O faithful, perceive the weakness of the flesh,\nwhen your heart burns with love,\nand yet your mouth does not confess the Saviour,\nit is God who strengthens you mightily;\nhe will awaken in you the power of the Spirit,\nindeed, place thanks and praise upon your tongue."
+    },
+    {
+      "number": 9,
+      "title": "Ich will von Jesu Wundern singen",
+      "form": "Ária",
+      "voices": "Baixo, trompete, dois oboés, cordas e contínuo",
+      "theme": "Resolução de louvar as obras de Jesus.",
+      "analysis": "O retorno do trompete e da formação festiva transforma a decisão de louvar em proclamação.",
+      "listen": "Compare a presença do trompete com o coro de abertura.",
+      "pt": "Quero cantar as maravilhas de Jesus\ne oferecer-lhe o sacrifício dos lábios;\nsegundo a aliança de seu amor,\nele dominará poderosamente a carne fraca, a boca terrena,\npor meio do fogo santo.",
+      "en": "I will sing of Jesus' wonders\nand offer him the sacrifice of lips;\naccording to his covenant of love,\nhe will mightily subdue weak flesh, the earthly mouth,\nthrough holy fire."
+    },
+    {
+      "number": 10,
+      "title": "Jesus bleibet meine Freude",
+      "form": "Coral — fim da parte II",
+      "voices": "SATB, trompete, dois oboés, cordas e contínuo",
+      "theme": "Retorno da música do sexto movimento com outra estrofe.",
+      "analysis": "A música do sexto movimento reaparece com outra estrofe do mesmo hino. A simetria une as duas partes da cantata.",
+      "listen": "Compare as palavras dos dois corais mantendo a mesma melodia e pulsação.",
+      "pt": "Jesus permanece minha alegria,\nconsolo e sustento de meu coração;\nJesus repele toda dor,\nele é a força de minha vida,\ndeleite e sol de meus olhos,\ntesouro e júbilo de minha alma;\npor isso não deixarei Jesus\nsair de meu coração nem de minha vista.",
+      "en": "Jesus remains my joy,\ncomfort and nourishment of my heart;\nJesus wards off all sorrow,\nhe is the strength of my life,\ndelight and sun of my eyes,\ntreasure and bliss of my soul;\ntherefore I will not let Jesus\ndepart from my heart or sight."
+    }
+  ],
+  "pending": [
+    "Incorporar e conferir o texto alemão histórico integral por movimento; importar para data/studies somente após completar os campos.",
+    "Revisão especializada das traduções e análise; teste de reprodução incorporada."
+  ],
+  "overview": "A versão de Leipzig adapta material de Weimar associado ao quarto domingo do Advento; os dez movimentos são organizados em duas partes, ambas concluídas pela mesma música coral com estrofes diferentes.",
+  "bible": [
+    "Lucas 1:39–56",
+    "Mateus 10:32–33",
+    "2 Coríntios 6:2",
+    "Hebreus 13:15"
+  ]
+}

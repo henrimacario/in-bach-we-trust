@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-10",
+  "baseline": "4129c3a4d5f72f1980ed3a608716ad1f1635abc6",
+  "scope": "Segunda leitura linguística interna DE/PT/EN; quatro primeiros domingos após a Epifania. Não equivale a certificação filológica, análise de partitura ou revisão independente.",
+  "works": [
+    {
+      "id": 32,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação da pergunta direta."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Retomada do objeto de verlangt, não apenas do esplendor."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Wiederum exprime reciprocidade."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Herzeleid como angústia; clareza de begegnet."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Zwingen exprime esforço e constrangimento, não condução espontânea. Endlich em contexto escatológico."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação de es e allezeit."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da imagem recorrente do sofrimento."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Restituição de noch."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação de Wermutsaft e do contraste líquido."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Rat como conselho ou recurso providencial."
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação de eingeschenket e da metáfora do vinho."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt",
+            "en"
+          ],
+          "decision": "von Herzen como intenção profunda. Evitar ambiguidade de at heart."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Lass dir gewisser sein como orientação ao fiel."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Sentido devocional de selig e senken. Preservação da metáfora pastoral e da construção concessiva; leitura a conferir."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência de löst."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fassen como ato de se firmar em Cristo."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Uniformização da tradução portuguesa da estrofe comum BWV 72/6 e 111/1; alemão preservado."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza sintática da expressão kaum."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "en"
+          ],
+          "decision": "Tradução idiomática de senke ... ein."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "en"
+          ],
+          "decision": "Sentido devocional da submissão voluntária."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Uniformização da tradução portuguesa da estrofe comum BWV 72/6 e 111/1; alemão preservado."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação da interpelação. Schauen auf em contexto de esperança."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência de treue Vaterhände."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Im Sterben como processo e não estado."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Construção concessiva e imagem do desfalecimento."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Coerência com a estrofe citada em 73/1, sem apagar as variantes alemãs."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Häuflein como grupo pequeno; ansetzen como atacar."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Referente plural dos inimigos e imagem de captura."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Was soll ich hoffen como pergunta de esperança."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência da interrogação."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Flut em contexto marítimo, coerência metafórica."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preservação da interpelação sem introduzir julgamento pejorativo."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza do efeito da palavra de Cristo."
+        },
+        {
+          "number": 7,
+          "changed_fields": [],
+          "decision": "Leitura comparativa; versão existente conservada."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "BWV 72/2: construção elíptica und ich auf Dornen Weide requer conferência especializada; não introduzir uma leitura como definitiva.",
+    "BWV 156/1 é instrumental e não contém texto cantado: conferência de rótulo, não tradução.",
+    "BWV 73/1 e 156/6 compartilham estrofe com variantes; não uniformizar o alemão."
+  ]
+}

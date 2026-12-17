@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "baseline": "e22cba2789e47375585af4c8d9afba9148783ed6",
+  "scope": "Integração complementar separada de W; catálogo principal não expandido.",
+  "works": [
+    {
+      "id": "11",
+      "route": "#bwv/11",
+      "movements": 11
+    },
+    {
+      "id": "69a",
+      "route": "#bwv/69a",
+      "movements": 6,
+      "related": 69
+    }
+  ],
+  "changes": [
+    "17 traduções inglesas próprias de trabalho",
+    "Cotejo de fontes, formação e identificação de falas",
+    "Seção de catálogo pesquisável e rotas estáveis",
+    "Links externos gratuitos de referência",
+    "Testes de navegação e responsividade"
+  ],
+  "pending": [
+    "Execução do CI do lote 104",
+    "Revisão filológica independente",
+    "Reprodução externa",
+    "Publicação consolidada e privada"
+  ]
+}

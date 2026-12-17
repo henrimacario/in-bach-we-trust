@@ -1,0 +1,111 @@
+[
+  {
+    "id": 200,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/200.html"
+      },
+      {
+        "title": "University of Illinois — contexto e pesquisa de Peter Wollny",
+        "url": "https://iopn.library.illinois.edu/scalar/bachcantatas/bwv200bca192"
+      },
+      {
+        "title": "IMSLP — partitura",
+        "url": "https://imslp.org/wiki/Bekennen_will_ich_seinen_Namen%2C_BWV_200_%28Bach%2C_Johann_Sebastian%29"
+      }
+    ],
+    "study": {
+      "subtitle": "Confessarei o seu nome",
+      "facts": [
+        [
+          "Datação",
+          "Década de 1740, sem data de execução comprovada"
+        ],
+        [
+          "Movimentos",
+          "Uma ária preservada"
+        ],
+        [
+          "Libreto",
+          "Autor desconhecido"
+        ],
+        [
+          "Ocasião",
+          "Possivelmente Purificação de Maria"
+        ]
+      ],
+      "overview_title": "A confissão de fé diante da morte",
+      "overview": [
+        "A única ária transmitida é uma reelaboração musical feita por Bach a partir de uma ária do oratório da Paixão de Gottfried Heinrich Stölzel. A existência de uma cantata completa anterior não está demonstrada.",
+        "O texto alude à esperança de Simeão e associa a confissão de Cristo à confiança que nem a morte pode destruir."
+      ],
+      "highlight": "Observe a independência das duas linhas de violino e a afirmação vocal da confiança.",
+      "sections": [
+        [
+          "História",
+          "A identificação do modelo de Stölzel foi apresentada por Peter Wollny em 2008. A finalidade original da adaptação permanece incerta."
+        ],
+        [
+          "Bíblia",
+          "Lucas 2:29–32; Gênesis 22:18."
+        ],
+        [
+          "Forma",
+          "Ária para contralto; não se reconstituem movimentos hipotéticos."
+        ],
+        [
+          "Instrumentação",
+          "Contralto, dois violinos e baixo contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare as frases instrumentais com a linha vocal, especialmente na declaração final de confiança."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Bekennen will ich seinen Namen",
+          "form": "Ária",
+          "voices": "Contralto, dois violinos e contínuo",
+          "analysis": "As duas linhas de violino e o contínuo criam uma textura de câmara para a afirmação de fé. O texto passa da bênção universal em Cristo à confiança pessoal diante da morte.",
+          "listen": "Escute o diálogo dos violinos e o modo como a voz enuncia as últimas frases.",
+          "de": "Bekennen will ich seinen Namen,\nEr ist der Herr, er ist der Christ,\nIn welchem aller Völker Samen\nGesegnet und erlöset ist.\nKein Tod raubt mir die Zuversicht:\nDer Herr ist meines Lebens Licht.",
+          "pt": "Confessarei o seu nome,\nele é o Senhor, ele é o Cristo,\nem quem a descendência de todas as nações\né abençoada e redimida.\nNenhuma morte me rouba a confiança:\no Senhor é a luz da minha vida.",
+          "en": "I will confess his name,\nhe is the Lord, he is the Christ,\nin whom the offspring of all peoples\nis blessed and redeemed.\nNo death robs me of confidence:\nthe Lord is the light of my life."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "James Hall — Academy of Ancient Music",
+          "description": "Vídeo oficial da ária preservada; reprodução incorporada não testada.",
+          "url": "https://www.youtube.com/watch?v=eN3ka3A5jPI"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/200.html"
+        },
+        {
+          "title": "University of Illinois — contexto e pesquisa de Peter Wollny",
+          "url": "https://iopn.library.illinois.edu/scalar/bachcantatas/bwv200bca192"
+        },
+        {
+          "title": "IMSLP — partitura",
+          "url": "https://imslp.org/wiki/Bekennen_will_ich_seinen_Namen%2C_BWV_200_%28Bach%2C_Johann_Sebastian%29"
+        },
+        {
+          "title": "James Hall · Academy of Ancient Music — referência da execução",
+          "url": "https://www.youtube.com/watch?v=eN3ka3A5jPI"
+        }
+      ]
+    },
+    "video": [
+      "eN3ka3A5jPI",
+      "James Hall · Academy of Ancient Music"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=eN3ka3A5jPI"
+  }
+]

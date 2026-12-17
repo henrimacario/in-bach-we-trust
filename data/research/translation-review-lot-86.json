@@ -1,0 +1,385 @@
+{
+  "date": "2026-12-10",
+  "baseline": "02b6cb8ef659761be2d97ab09184ec27de1e4cd1",
+  "scope": "Segunda leitura interna de oito cantatas da Ascensão e dos dois primeiros dias de Pentecostes. Alemão, inglês, análises e fontes preservados. BWV 11 não localizada no catálogo atual nem nos arquivos modulares; tratar como lacuna de escopo (oratório da Ascensão), sem criar ficha fictícia.",
+  "works": [
+    {
+      "id": 43,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "heller Schall: qualidade sonora."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Siegsgepräng: pompa da vitória."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preserva construção numérica do libreto."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "teuren Kauf: imagem de redenção custosa."
+        },
+        {
+          "number": 8,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Vor em sentido histórico de für; cotejo especializado recomendado."
+        },
+        {
+          "number": 9,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "sehnlich como anseio."
+        },
+        {
+          "number": 10,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 11,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "fliehen: fugir; não fundir com a metáfora anterior das asas."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "wallen: movimento ondulante das chamas."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "gnädig einziehen: habitação pela graça."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Heil em contexto de bênção e salvação."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza da metáfora de habitação."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Expressão idiomática; manter repetição."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Gnaden Gut: riqueza da graça."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "thronet: preserva imagem do trono."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "muss ich hoffen: esperança decorrente da fé."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência, preserva súplica."
+        },
+        {
+          "number": 4,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "stimmen: fazer soar/entoar."
+        },
+        {
+          "number": 6,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "der Wut lachen: desprezar/desafiar a fúria."
+        },
+        {
+          "number": 8,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        }
+      ]
+    },
+    {
+      "id": 172,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência e preservação da metáfora; repetir em 7."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Clareza de Herzenshütten; humildade expressa na linha seguinte também."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preserva imagem do vento em durchwehet."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Preserva repetição retórica Liebste Liebe."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Auf dein Wort: em resposta à palavra."
+        },
+        {
+          "number": 7,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Repetição idêntica ao movimento 1."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "gläubig: que crê, em registro devocional."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "schlichten: reconciliar/dirimir em contexto de mediação."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "genung getan: linguagem de satisfação, não mero mínimo; cotejo especializado recomendado."
+        },
+        {
+          "number": 5,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "schmecket: conserva metáfora sensorial."
+        },
+        {
+          "number": 3,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Explicita o vocativo divino."
+        },
+        {
+          "number": 6,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Erhörung: oração atendida."
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "movements": [
+        {
+          "number": 1,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 2,
+          "changed_fields": [],
+          "decision": "Conferido; mantido."
+        },
+        {
+          "number": 3,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "verscherzen: perder por culpa própria; formulação provisória."
+        },
+        {
+          "number": 4,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fasst: tomar/segurar."
+        },
+        {
+          "number": 5,
+          "changed_fields": [
+            "pt"
+          ],
+          "decision": "Fluência do pedido final."
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "works": 8,
+    "movements": 51,
+    "changed": 35,
+    "unchanged": 16,
+    "cumulative_works": 74,
+    "cumulative_movements": 463
+  },
+  "pending": [
+    "BWV 43/8 e 68/4: cotejo especializado.",
+    "BWV 11: decidir integração documental ao catálogo.",
+    "Reprodução externa, homologação e publicação pendentes."
+  ]
+}

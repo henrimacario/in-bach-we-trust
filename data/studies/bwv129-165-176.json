@@ -1,0 +1,426 @@
+[
+  {
+    "id": 129,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/129.html"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/bwv-129-gelobet-sei-der-herr-mein-gott-3/"
+      },
+      {
+        "title": "Bach Cantatas Website — discussão sobre a data documentada",
+        "url": "https://www.bach-cantatas.com/BWV129-D4.htm"
+      }
+    ],
+    "study": {
+      "subtitle": "Louvado seja o Senhor, meu Deus · Leipzig",
+      "facts": [
+        [
+          "Primeira execução",
+          "15/06/1727 — execução documentada; data anterior proposta"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Johann Olearius (1665)"
+        ],
+        [
+          "Ocasião",
+          "Domingo da Trindade"
+        ]
+      ],
+      "overview_title": "Louvor ao Pai, ao Filho e ao Espírito.",
+      "overview": [
+        "As cinco estrofes do hino são preservadas integralmente, sem recitativos ou paráfrases livres.",
+        "O louvor ao Criador, ao Redentor e ao Consolador desemboca na confissão trinitária e no Sanctus."
+      ],
+      "highlight": "Compare a formação festiva dos coros com as três árias centrais de instrumentação distinta.",
+      "sections": [
+        [
+          "História",
+          "Uma execução em 15/06/1727 é documentada por livreto impresso; a data anterior registrada em Bischof não é adotada como estreia segura."
+        ],
+        [
+          "Bíblia",
+          "Romanos 11:33–36; João 3:1–15; Isaías 6:3 e Apocalipse 4:8 iluminam a aclamação final."
+        ],
+        [
+          "Forma",
+          "Fantasia coral, Ária, Ária, Ária, Coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "SATB, soprano, contralto, baixo, três trompetes, tímpanos, flauta traversa, oboés, oboé d’amore, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a formação festiva dos coros com as três árias centrais de instrumentação distinta."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Gelobet sei der Herr",
+          "form": "Fantasia coral",
+          "voices": "SATB, trompetes, tímpanos, flauta, oboés, cordas e contínuo",
+          "analysis": "A abertura celebra o Criador em grande formação.",
+          "listen": "Identifique a melodia coral no soprano.",
+          "de": "Gelobet sei der Herr,\nMein Gott, mein Licht, mein Leben,\nMein Schöpfer, der mir hat\nMein Leib und Seel gegeben,\nMein Vater, der mich schützt\nVon Mutterleibe an,\nDer alle Augenblick\nViel Guts an mir getan.",
+          "pt": "Louvado seja o Senhor,\nmeu Deus, minha luz, minha vida,\nmeu Criador, que me deu\ncorpo e alma,\nmeu Pai, que me protege\ndesde o ventre materno,\nque a cada instante\nme tem feito tanto bem.",
+          "en": "Praised be the Lord,\nmy God, my light, my life,\nmy Creator, who has given me\nbody and soul,\nmy Father, who protects me\nfrom my mother's womb,\nwho at every moment\nhas done me much good."
+        },
+        {
+          "title": "Gelobet sei der Herr",
+          "form": "Ária",
+          "voices": "Baixo e contínuo",
+          "analysis": "O louvor ao Filho recebe uma textura concentrada de voz e baixo.",
+          "listen": "Observe a independência do contínuo.",
+          "de": "Gelobet sei der Herr,\nMein Gott, mein Heil, mein Leben,\nDes Vaters liebster Sohn,\nDer sich für mich gegeben,\nDer mich erlöset hat\nMit seinem teuren Blut,\nDer mir im Glauben schenkt\nSich selbst, das höchste Gut.",
+          "pt": "Louvado seja o Senhor,\nmeu Deus, minha salvação, minha vida,\nFilho amado do Pai,\nque se entregou por mim,\nque me redimiu\ncom seu precioso sangue,\nque na fé me concede\na si mesmo, o bem supremo.",
+          "en": "Praised be the Lord,\nmy God, my salvation, my life,\nthe Father's beloved Son,\nwho gave himself for me,\nwho redeemed me\nwith his precious blood,\nwho grants me in faith\nhimself, the highest good."
+        },
+        {
+          "title": "Gelobet sei der Herr",
+          "form": "Ária",
+          "voices": "Soprano, flauta traversa, violino solo e contínuo",
+          "analysis": "As linhas dos dois instrumentos solistas acompanham o louvor ao Espírito Consolador.",
+          "listen": "Distinga a flauta do violino.",
+          "de": "Gelobet sei der Herr,\nMein Gott, mein Trost, mein Leben,\nDes Vaters werter Geist,\nDen mir der Sohn gegeben,\nDer mir mein Herz erquickt,\nDer mir gibt neue Kraft,\nDer mir in aller Not\nRat, Trost und Hülfe schafft.",
+          "pt": "Louvado seja o Senhor,\nmeu Deus, meu consolo, minha vida,\nprecioso Espírito do Pai,\nque o Filho me concedeu,\nque revigora meu coração,\nque me dá nova força,\nque em toda aflição\nme concede conselho, consolo e auxílio.",
+          "en": "Praised be the Lord,\nmy God, my comfort, my life,\nthe Father's precious Spirit,\nwhom the Son has given me,\nwho refreshes my heart,\nwho gives me new strength,\nwho in all distress\nprovides counsel, comfort and help."
+        },
+        {
+          "title": "Gelobet sei der Herr",
+          "form": "Ária",
+          "voices": "Contralto, oboé d’amore e contínuo",
+          "analysis": "A textura de câmara reúne os três nomes divinos na mesma estrofe.",
+          "listen": "Ouça a relação entre voz e oboé d’amore.",
+          "de": "Gelobet sei der Herr,\nMein Gott, der ewig lebet,\nDen alles lobet, was\nIn allen Lüften schwebet;\nGelobet sei der Herr,\nDes Name heilig heißt,\nGott Vater, Gott der Sohn\nUnd Gott der Heilge Geist.",
+          "pt": "Louvado seja o Senhor,\nmeu Deus, que vive eternamente,\na quem tudo o que paira nos ares\nrende louvor;\nlouvado seja o Senhor,\ncujo nome é santo,\nDeus Pai, Deus Filho\ne Deus Espírito Santo.",
+          "en": "Praised be the Lord,\nmy God, who lives eternally,\nwhom everything praises\nthat floats in the air;\npraised be the Lord,\nwhose name is holy,\nGod the Father, God the Son\nand God the Holy Spirit."
+        },
+        {
+          "title": "Dem wir das Heilig itzt",
+          "form": "Coral",
+          "voices": "SATB, trompetes, tímpanos, flauta, oboés, cordas e contínuo",
+          "analysis": "A formação festiva retorna para a aclamação da santidade divina.",
+          "listen": "Compare a conclusão com a abertura.",
+          "de": "Dem wir das Heilig itzt\nMit Freuden lassen klingen\nUnd mit der Engel Schar\nDas Heilig, Heilig singen,\nDen herzlich lobt und preist\nDie ganze Christenheit:\nGelobet sei mein Gott\nIn alle Ewigkeit!",
+          "pt": "A quem agora fazemos ressoar\ncom alegria o cântico do Santo,\ne com a multidão dos anjos\ncantamos Santo, Santo,\na quem de coração louva e exalta\ntoda a cristandade:\nlouvado seja meu Deus\npor toda a eternidade!",
+          "en": "To whom we now let the Holy\nresound with joy,\nand with the host of angels\nsing Holy, Holy,\nwhom all Christendom\nheartily praises and extols:\npraised be my God\nfor all eternity!"
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página de concerto e comentário; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-129-gelobet-sei-der-herr-mein-gott-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/129.html"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/bwv-129-gelobet-sei-der-herr-mein-gott-3/"
+        },
+        {
+          "title": "Bach Cantatas Website — discussão sobre a data documentada",
+          "url": "https://www.bach-cantatas.com/BWV129-D4.htm"
+        }
+      ]
+    }
+  },
+  {
+    "id": 165,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/165.html"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/bwv-165-o-heilges-geist-und-wasserbad/"
+      }
+    ],
+    "study": {
+      "subtitle": "Ó santo banho de Espírito e água · Weimar",
+      "facts": [
+        [
+          "Primeira execução",
+          "16/06/1715 — data provável"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Salomo Franck; Ludwig Helmbold"
+        ],
+        [
+          "Ocasião",
+          "Domingo da Trindade"
+        ]
+      ],
+      "overview_title": "O novo nascimento e a renovação da aliança.",
+      "overview": [
+        "O diálogo de Jesus com Nicodemos inspira uma meditação sobre o batismo, o perdão e a fidelidade.",
+        "A formação de câmara de Weimar confere intimidade à oração, que se encerra com um coral de Helmbold."
+      ],
+      "highlight": "Compare a fluidez das cordas iniciais com a súplica da ária de contralto e a declamação acompanhada do baixo.",
+      "sections": [
+        [
+          "História",
+          "16/06/1715 — data provável — Domingo da Trindade."
+        ],
+        [
+          "Bíblia",
+          "João 3:1–15; Números 21:8–9; Gálatas 3:27; a serpente elevada é interpretada como figura de Cristo."
+        ],
+        [
+          "Forma",
+          "Ária, Recitativo, Ária, Recitativo acompanhado, Ária, Coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "SATB, quatro solistas, cordas, fagote e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a fluidez das cordas iniciais com a súplica da ária de contralto e a declamação acompanhada do baixo."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "O heilges Geist- und Wasserbad",
+          "form": "Ária",
+          "voices": "Soprano, cordas, fagote e contínuo",
+          "analysis": "O movimento das cordas acompanha a imagem das águas que concedem vida nova.",
+          "listen": "Siga as figuras imitativas e seu diálogo com a voz.",
+          "de": "O heilges Geist- und Wasserbad,\nDas Gottes Reich uns einverleibet\nUnd uns ins Buch des Lebens schreibet!\nO Flut, die alle Missetat\nDurch ihre Wunderkraft ertränket\nUnd uns das neue Leben schenket!\nO heilges Geist- und Wasserbad!",
+          "pt": "Ó santo banho de Espírito e água,\nque nos incorpora ao reino de Deus\ne nos inscreve no livro da vida!\nÓ torrente que afoga toda iniquidade\npor seu poder miraculoso\ne nos concede a vida nova!\nÓ santo banho de Espírito e água!",
+          "en": "O holy bath of Spirit and water,\nwhich incorporates us into God's kingdom\nand writes us in the book of life!\nO flood that drowns all wrongdoing\nthrough its miraculous power\nand grants us new life!\nO holy bath of Spirit and water!"
+        },
+        {
+          "title": "Die sündige Geburt verdammter Adamserben",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A oposição entre nascimento carnal e novo nascimento estrutura a declamação.",
+          "listen": "Observe a mudança de imagens da corrupção às vestes de Cristo.",
+          "de": "Die sündige Geburt verdammter Adamserben\nGebieret Gottes Zorn, den Tod und das Verderben.\nDenn was vom Fleisch geboren ist,\nIst nichts als Fleisch, von Sünden angestecket,\nVergiftet und beflecket.\nWie selig ist ein Christ!\nEr wird im Geist- und Wasserbade\nEin Kind der Seligkeit und Gnade.\nEr ziehet Christum an\nUnd seiner Unschuld weiße Seide,\nEr wird mit Christi Blut, der Ehren Purpurkleide,\nIm Taufbad angetan.",
+          "pt": "O nascimento pecaminoso dos condenados herdeiros de Adão\ngera a ira de Deus, a morte e a perdição.\nPois o que nasceu da carne\nnada é senão carne, contaminada pelo pecado,\nenvenenada e manchada.\nQuão bem-aventurado é o cristão!\nNo banho de Espírito e água torna-se\nfilho da salvação e da graça.\nReveste-se de Cristo\ne da seda branca de sua inocência;\nno banho batismal é revestido do sangue de Cristo,\nvestimenta púrpura de honra.",
+          "en": "The sinful birth of condemned heirs of Adam\nengenders God's wrath, death and ruin.\nFor what is born of flesh\nis nothing but flesh, infected by sin,\npoisoned and stained.\nHow blessed is a Christian!\nIn the bath of Spirit and water he becomes\na child of salvation and grace.\nHe puts on Christ\nand the white silk of his innocence;\nin baptism he is clothed in Christ's blood,\nthe purple robe of honour."
+        },
+        {
+          "title": "Jesu, der aus großer Liebe",
+          "form": "Ária",
+          "voices": "Contralto e contínuo",
+          "analysis": "A textura reduzida torna pessoal a oração pela renovação da aliança.",
+          "listen": "Ouça a linha vocal sobre o baixo.",
+          "de": "Jesu, der aus großer Liebe\nIn der Taufe mir verschriebe\nLeben, Heil und Seligkeit,\nHilf, dass ich mich dessen freue\nUnd den Gnadenbund erneue\nIn der ganzen Lebenszeit.",
+          "pt": "Jesus, que por grande amor\nme prometeste no batismo\nvida, salvação e bem-aventurança,\najuda-me a alegrar-me com essa promessa\ne renovar a aliança da graça\ndurante toda a minha vida.",
+          "en": "Jesus, who out of great love\npledged to me in baptism\nlife, salvation and blessedness,\nhelp me to rejoice in this\nand renew the covenant of grace\nthroughout my lifetime."
+        },
+        {
+          "title": "Ich habe ja, mein Seelenbräutigam",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, cordas, fagote e contínuo",
+          "analysis": "A confissão de infidelidade conduz à súplica pela cura, associada à serpente elevada.",
+          "listen": "Observe o apoio das cordas e a intensificação da súplica.",
+          "de": "Ich habe ja, mein Seelenbräutigam,\nDa du mich neu geboren,\nDir ewig treu zu sein geschworen,\nHochheilges Gotteslamm;\nDoch hab ich, ach! den Taufbund oft gebrochen\nUnd nicht erfüllt, was ich versprochen,\nErbarme, Jesu, dich aus Gnaden über mich!\nVergib mir die begangne Sünde,\nDu weißt, mein Gott, wie schmerzlich ich empfinde\nDer alten Schlangen Stich;\nDas Sündengift verderbt mir Leib und Seele,\nHilf, dass ich gläubig dich erwähle,\nBlutrotes Schlangenbild,\nDas an dem Kreuz erhöhet,\nDas alle Schmerzen stillt\nUnd mich erquickt, wenn alle Kraft vergehet.",
+          "pt": "Sim, meu esposo da alma,\nquando me fizeste nascer de novo,\njurei ser-te eternamente fiel,\nsantíssimo Cordeiro de Deus;\nmas, ah, muitas vezes rompi a aliança batismal\ne não cumpri o que prometi.\nCompadece-te de mim, Jesus, por tua graça!\nPerdoa-me o pecado cometido;\nsabes, meu Deus, quão dolorosamente sinto\na picada da antiga serpente;\no veneno do pecado arruína meu corpo e minha alma.\nAjuda-me a escolher-te na fé,\nimagem da serpente rubra como o sangue,\nelevada na cruz,\nque acalma todas as dores\ne me revigora quando toda força desaparece.",
+          "en": "Indeed, bridegroom of my soul,\nwhen you gave me new birth,\nI swore to be eternally faithful to you,\nmost holy Lamb of God;\nyet alas, I have often broken the baptismal covenant\nand not fulfilled what I promised.\nHave mercy on me, Jesus, through grace!\nForgive the sin I committed;\nyou know, my God, how painfully I feel\nthe sting of the ancient serpent;\nsin's poison ruins my body and soul.\nHelp me to choose you in faith,\nblood-red image of the serpent,\nraised upon the cross,\nwhich stills all pain\nand refreshes me when all strength fails."
+        },
+        {
+          "title": "Jesu, meines Todes Tod",
+          "form": "Ária",
+          "voices": "Tenor, dois violinos e contínuo",
+          "analysis": "A oração desenvolve o paradoxo da morte vencida pela morte de Cristo.",
+          "listen": "Escute o desenho dos violinos em torno da voz.",
+          "de": "Jesu, meines Todes Tod,\nLass in meinem Leben\nUnd in meiner letzten Not\nMir für Augen schweben,\nDass du mein Heilschlänglein seist\nVor das Gift der Sünde.\nHeile, Jesu, Seel und Geist,\nDass ich Leben finde!",
+          "pt": "Jesus, morte da minha morte,\nfaze que durante minha vida\ne na minha última aflição\npermaneça diante de meus olhos\nque és minha serpente salvadora\ncontra o veneno do pecado.\nCura, Jesus, alma e espírito,\npara que eu encontre vida!",
+          "en": "Jesus, death of my death,\nlet me throughout my life\nand in my final distress\nkeep before my eyes\nthat you are my healing serpent\nagainst the poison of sin.\nHeal, Jesus, soul and spirit,\nthat I may find life!"
+        },
+        {
+          "title": "Sein Wort, sein Tauf, sein Nachtmahl",
+          "form": "Coral",
+          "voices": "SATB, cordas, fagote e contínuo",
+          "analysis": "A estrofe final sintetiza os meios de graça na tradição luterana.",
+          "listen": "Observe o fechamento comunitário após a súplica solista.",
+          "de": "Sein Wort, sein Tauf, sein Nachtmahl\nDient wider allen Unfall,\nDer Heilge Geist im Glauben\nLehrt uns darauf vertrauen.",
+          "pt": "Sua Palavra, seu batismo, sua ceia\nsão auxílio contra toda adversidade;\no Espírito Santo, na fé,\nensina-nos a confiar nisso.",
+          "en": "His word, his baptism, his supper\nserve against all adversity;\nthe Holy Spirit in faith\nteaches us to trust in them."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página de concerto e comentário; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-165-o-heilges-geist-und-wasserbad/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/165.html"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/bwv-165-o-heilges-geist-und-wasserbad/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 176,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/176.html"
+      },
+      {
+        "title": "Bachipedia — concerto e comentário",
+        "url": "https://bachipedia.org/en/werke/bwv-176-es-ist-ein-trotzig-und-verzagt-ding-3/"
+      }
+    ],
+    "study": {
+      "subtitle": "O coração humano é obstinado e medroso · Leipzig",
+      "facts": [
+        [
+          "Primeira execução",
+          "27/05/1725"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Christiane Mariane von Ziegler; Jeremias 17:9; Paul Gerhardt"
+        ],
+        [
+          "Ocasião",
+          "Domingo da Trindade"
+        ]
+      ],
+      "overview_title": "Da hesitação de Nicodemos à confissão da Trindade.",
+      "overview": [
+        "O coro inicial expõe o paradoxo do coração humano. O encontro noturno de Nicodemos com Jesus é apresentado como passagem do medo à fé.",
+        "A última cantata do grupo de textos de Ziegler em 1725 termina com uma confissão trinitária."
+      ],
+      "highlight": "Compare a tensão contrapontística do coro inicial com a dança da ária de soprano e o trio de oboés da ária final.",
+      "sections": [
+        [
+          "História",
+          "27/05/1725 — Domingo da Trindade."
+        ],
+        [
+          "Bíblia",
+          "Jeremias 17:9; João 3:1–15; Josué 10:12–14. O contraste narrativo entre noite e dia não autoriza generalizações sobre o judaísmo."
+        ],
+        [
+          "Forma",
+          "Coro, Recitativo, Ária, Recitativo, Ária, Coral. Traduções editoriais próprias."
+        ],
+        [
+          "Instrumentação",
+          "SATB, três solistas, dois oboés, oboé da caccia, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare a tensão contrapontística do coro inicial com a dança da ária de soprano e o trio de oboés da ária final."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Es ist ein trotzig und verzagt Ding",
+          "form": "Coro",
+          "voices": "SATB, oboés, oboé da caccia, cordas e contínuo",
+          "analysis": "A escrita imitativa desenvolve a contradição entre obstinação e temor.",
+          "listen": "Siga as entradas do tema e as mudanças de caráter.",
+          "de": "Es ist ein trotzig und verzagt Ding um aller Menschen Herze.",
+          "pt": "O coração de todos os homens é obstinado e temeroso.",
+          "en": "The heart of every human being is defiant and fearful."
+        },
+        {
+          "title": "Ich meine, recht verzagt",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A comparação entre Josué e Nicodemos contrapõe o desejo de prolongar o dia ao desejo de chegar à noite.",
+          "listen": "Escute a inflexão final do desejo de Nicodemos.",
+          "de": "Ich meine, recht verzagt,\nDass Nikodemus sich bei Tage nicht,\nBei Nacht zu Jesu wagt.\nDie Sonne musste dort bei Josua so lange stille stehn,\nSo lange bis der Sieg vollkommen war geschehn;\nHier aber wünschet Nikodem: O säh ich sie zu Rüste gehn!",
+          "pt": "Digo: verdadeiramente temeroso,\npois Nicodemos não ousa de dia,\nmas de noite aproximar-se de Jesus.\nAli, com Josué, o sol precisou permanecer imóvel\naté que a vitória fosse completa;\naqui, porém, Nicodemos deseja: oh, se eu o visse pôr-se!",
+          "en": "I mean, truly fearful,\nthat Nicodemus dares not by day,\nbut at night ventures to Jesus.\nThere with Joshua the sun had to stand still\nuntil victory was complete;\nhere, however, Nicodemus wishes: oh, that I might see it set!"
+        },
+        {
+          "title": "Dein sonst hell beliebter Schein",
+          "form": "Ária",
+          "voices": "Soprano, cordas e contínuo",
+          "analysis": "O caráter de dança contrasta com a hesitação do texto.",
+          "listen": "Perceba o contraste entre a luminosidade evocada e o desejo de ocultação.",
+          "de": "Dein sonst hell beliebter Schein\nSoll vor mich umnebelt sein,\nWeil ich nach dem Meister frage,\nDenn ich scheue mich bei Tage.\nNiemand kann die Wunder tun,\nDenn sein Allmacht und sein Wesen,\nScheint, ist göttlich auserlesen,\nGottes Geist muss auf ihm ruhn.",
+          "pt": "Teu brilho, normalmente claro e querido,\nseja encoberto para mim,\npois procuro o Mestre\ne tenho receio durante o dia.\nNinguém pode realizar tais maravilhas;\npois sua onipotência e seu ser\nparecem escolhidos por Deus;\no Espírito de Deus deve repousar sobre ele.",
+          "en": "Your otherwise beloved bright radiance\nshall be veiled for me,\nfor I seek the Master\nand am afraid by day.\nNo one can perform such wonders;\nfor his omnipotence and being\nseem divinely chosen;\nGod's Spirit must rest upon him."
+        },
+        {
+          "title": "So wundre dich, o Meister, nicht",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A explicação do temor desemboca na confiança na promessa evangélica.",
+          "listen": "Observe a transição para a última frase.",
+          "de": "So wundre dich, o Meister, nicht,\nWarum ich dich bei Nacht ausfrage!\nIch fürchte, dass bei Tage\nMein Ohnmacht nicht bestehen kann.\nDoch tröst ich mich, du nimmst mein Herz und Geist\nZum Leben auf und an,\nWeil alle, die nur an dich glauben, nicht verloren werden.",
+          "pt": "Não te admires, pois, ó Mestre,\npor eu te interrogar de noite!\nTemo que durante o dia\nminha fraqueza não possa subsistir.\nMas consolo-me: acolhes meu coração e espírito\npara a vida,\npois todos os que creem em ti não se perderão.",
+          "en": "Do not wonder, then, O Master,\nwhy I question you at night!\nI fear that by day\nmy weakness cannot stand.\nYet I take comfort: you receive my heart and spirit\ninto life,\nfor all who believe in you shall not perish."
+        },
+        {
+          "title": "Ermuntert euch, furchtsam und schüchterne Sinne",
+          "form": "Ária",
+          "voices": "Contralto, dois oboés, oboé da caccia e contínuo",
+          "analysis": "A textura de três sopros acompanha a passagem da timidez ao louvor trinitário.",
+          "listen": "Ouça o conjunto de oboés e as frases finais de louvor.",
+          "de": "Ermuntert euch, furchtsam und schüchterne Sinne,\nErholet euch, höret, was Jesus verspricht:\nDass ich durch den Glauben den Himmel gewinne.\nWenn die Verheißung erfüllend geschicht,\nWerd ich dort oben\nMit Danken und Loben\nVater, Sohn und Heilgen Geist\nPreisen, der dreieinig heißt.",
+          "pt": "Animai-vos, ânimos temerosos e tímidos,\nrecobrai a coragem, ouvi o que Jesus promete:\nque pela fé alcançarei o céu.\nQuando a promessa se cumprir,\nlá no alto,\ncom gratidão e louvor,\nlouvarei Pai, Filho e Espírito Santo,\nque se chama trino e uno.",
+          "en": "Take courage, fearful and timid senses,\nrecover, hear what Jesus promises:\nthat through faith I shall gain heaven.\nWhen the promise comes to fulfilment,\nthere above,\nwith thanks and praise,\nI shall praise Father, Son and Holy Spirit,\nwho is called three in one."
+        },
+        {
+          "title": "Auf dass wir also allzugleich",
+          "form": "Coral",
+          "voices": "SATB, oboés, oboé da caccia, cordas e contínuo",
+          "analysis": "O coral encerra a obra com a confissão de um ser em três pessoas.",
+          "listen": "Perceba a conclusão trinitária.",
+          "de": "Auf dass wir also allzugleich\nZur Himmelspforten dringen\nUnd dermaleinst in deinem Reich\nOhn alles Ende singen,\nDass du alleine König seist,\nHoch über alle Götter,\nGott Vater, Sohn und Heilger Geist,\nDer Frommen Schutz und Retter,\nEin Wesen drei Personen.",
+          "pt": "Para que assim todos juntos\nalcancemos as portas do céu\ne um dia em teu reino\ncantemos sem fim\nque somente tu és Rei,\nacima de todos os deuses,\nDeus Pai, Filho e Espírito Santo,\nproteção e salvador dos piedosos,\num ser, três pessoas.",
+          "en": "So that we all together\nmay reach heaven's gates\nand one day in your kingdom\nsing without end\nthat you alone are King,\nhigh above all gods,\nGod Father, Son and Holy Spirit,\nprotection and saviour of the devout,\none being, three persons."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página de concerto e comentário; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-176-es-ist-ein-trotzig-und-verzagt-ding-3/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/176.html"
+        },
+        {
+          "title": "Bachipedia — concerto e comentário",
+          "url": "https://bachipedia.org/en/werke/bwv-176-es-ist-ein-trotzig-und-verzagt-ding-3/"
+        }
+      ]
+    }
+  }
+]

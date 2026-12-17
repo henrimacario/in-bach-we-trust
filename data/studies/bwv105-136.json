@@ -1,0 +1,312 @@
+[
+  {
+    "id": 105,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/105.html"
+      },
+      {
+        "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-105"
+      },
+      {
+        "title": "Bachipedia — concerto alternativo",
+        "url": "https://bachipedia.org/werke/bwv-105-herr-gehe-nicht-ins-gericht-mit-deinem-knecht/"
+      }
+    ],
+    "study": {
+      "subtitle": "Senhor, não entres em juízo com teu servo",
+      "facts": [
+        [
+          "Primeira execução",
+          "25/07/1723"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Salmo 143:2; Johann Rist"
+        ],
+        [
+          "Ocasião",
+          "9º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "Da consciência inquieta à paz.",
+      "overview": [
+        "O salmo inicial apresenta uma súplica diante do juízo; a cantata encaminha-se à confiança no perdão.",
+        "A ausência de contínuo na ária de soprano e o progressivo repouso das cordas no coral final são elementos centrais da arquitetura expressiva."
+      ],
+      "highlight": "Ouça a falta de baixo contínuo na terceira peça, o pizzicato grave do recitativo seguinte e a desaceleração das figurações das cordas no coral.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 25/07/1723; 9º domingo após a Trindade. A ausência de contínuo na ária de soprano e o progressivo repouso das cordas no coral final são elementos centrais da arquitetura expressiva."
+        ],
+        [
+          "Bíblia",
+          "Salmo 143:2; Lucas 16:1–9; Romanos 2:15; Colossenses 2:14; João 3:16."
+        ],
+        [
+          "Forma",
+          "Coro, Recitativo, Ária, Recitativo acompanhado, Ária, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB, quatro solistas, corno da tirarsi, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Ouça a falta de baixo contínuo na terceira peça, o pizzicato grave do recitativo seguinte e a desaceleração das figurações das cordas no coral."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Herr, gehe nicht ins Gericht",
+          "form": "Coro",
+          "voices": "SATB, corno da tirarsi, oboés, cordas e contínuo",
+          "analysis": "A súplica lenta conduz a uma fuga sobre a impossibilidade de justificar-se diante de Deus.",
+          "listen": "Distinga a seção inicial da fuga.",
+          "de": "Herr, gehe nicht ins Gericht mit deinem Knecht. Denn vor dir wird kein Lebendiger gerecht.",
+          "pt": "Senhor, não entres em juízo com teu servo, pois diante de ti nenhum vivente é justo.",
+          "en": "Lord, do not enter into judgment with your servant, for before you no living person is righteous."
+        },
+        {
+          "title": "Mein Gott, verwirf mich nicht",
+          "form": "Recitativo",
+          "voices": "Contralto e contínuo",
+          "analysis": "A voz confessa a culpa diante da justiça divina.",
+          "listen": "Observe a passagem da súplica à confissão.",
+          "de": "Mein Gott, verwirf mich nicht,\nIndem ich mich in Demut vor dir beuge,\nVon deinem Angesicht.\nIch weiß, wie groß dein Zorn und mein Verbrechen ist,\nDass du zugleich ein schneller Zeuge\nUnd ein gerechter Richter bist.\nIch lege dir ein frei Bekenntnis dar\nUnd stürze mich nicht in Gefahr,\nDie Fehler meiner Seelen\nZu leugnen, zu verhehlen!",
+          "pt": "Meu Deus, não me rejeites\nde diante de tua face,\nenquanto me inclino humildemente diante de ti.\nSei quão grandes são tua ira e minha transgressão,\npois és ao mesmo tempo testemunha diligente\ne justo juiz.\nApresento-te uma confissão franca\ne não me precipito no perigo\nde negar, de ocultar\nos erros de minha alma!",
+          "en": "My God, do not cast me away\nfrom your countenance,\nas I bow humbly before you.\nI know how great your wrath and my wrongdoing are,\nthat you are both a swift witness\nand a righteous judge.\nI lay a candid confession before you\nand do not plunge into the danger\nof denying, of concealing\nthe faults of my soul!"
+        },
+        {
+          "title": "Wie zittern und wanken",
+          "form": "Ária",
+          "voices": "Soprano, oboé, violinos e viola; sem contínuo",
+          "analysis": "As cordas trêmulas e a ausência do fundamento grave traduzem a instabilidade da consciência.",
+          "listen": "Escute a viola como base da textura e o lamento do oboé.",
+          "de": "Wie zittern und wanken\nDer Sünder Gedanken,\nIndem sie sich untereinander verklagen\nUnd wiederum sich zu entschuldigen wagen.\nSo wird ein geängstigt Gewissen\nDurch eigene Folter zerrissen.",
+          "pt": "Como tremem e vacilam\nos pensamentos dos pecadores,\nquando se acusam uns aos outros\ne por sua vez ousam desculpar-se.\nAssim uma consciência angustiada\né dilacerada por sua própria tortura.",
+          "en": "How the thoughts of sinners\ntremble and waver,\nas they accuse one another\nand in turn venture to excuse themselves.\nThus an anxious conscience\nis torn apart by its own torment."
+        },
+        {
+          "title": "Wohl aber dem, der seinen Bürgen weiß",
+          "form": "Recitativo acompanhado",
+          "voices": "Baixo, cordas e contínuo",
+          "analysis": "A imagem da dívida cancelada na cruz transforma a reflexão em promessa de socorro.",
+          "listen": "Ouça os graves em pizzicato e as linhas das outras cordas.",
+          "de": "Wohl aber dem, der seinen Bürgen weiß,\nDer alle Schuld ersetzet,\nSo wird die Handschrift ausgetan,\nWenn Jesus sie mit Blute netzet.\nEr heftet sie ans Kreuze selber an,\nEr wird von deinen Gütern, Leib und Leben,\nWenn deine Sterbestunde schlägt,\nDem Vater selbst die Rechnung übergeben.\nSo mag man deinen Leib, den man zum Grabe trägt,\nMit Sand und Staub beschütten,\nDein Heiland öffnet dir die ewgen Hütten.",
+          "pt": "Feliz aquele que conhece seu fiador,\nque paga toda a dívida;\nassim a escritura da dívida é cancelada,\nquando Jesus o umedece com sangue.\nEle próprio o prega na cruz;\nde teus bens, corpo e vida,\nquando soar tua hora de morrer,\nentregará ele mesmo a conta ao Pai.\nAssim, ainda que teu corpo, levado à sepultura,\nseja coberto de areia e pó,\nteu Salvador te abre as moradas eternas.",
+          "en": "Blessed is the one who knows their guarantor,\nwho pays every debt;\nthus the written bond is cancelled\nwhen Jesus moistens it with blood.\nHe himself nails it to the cross;\nfor your goods, body and life,\nwhen your hour of death strikes,\nhe himself will render the account to the Father.\nThough your body, carried to the grave,\nbe covered with sand and dust,\nyour Saviour opens the eternal dwellings to you."
+        },
+        {
+          "title": "Kann ich nur Jesum mir zum Freunde machen",
+          "form": "Ária",
+          "voices": "Tenor, corno da tirarsi, cordas e contínuo",
+          "analysis": "O retorno da base grave e a energia instrumental acompanham a afirmação de confiança.",
+          "listen": "Compare a pulsação com a ária de soprano.",
+          "de": "Kann ich nur Jesum mir zum Freunde machen,\nSo gilt der Mammon nichts bei mir.\nIch finde kein Vergnügen hier\nBei dieser eitlen Welt und irdschen Sachen.",
+          "pt": "Se tão somente puder ter Jesus como amigo,\nMamon nada vale para mim.\nNão encontro aqui deleite\nneste mundo vão e nas coisas terrenas.",
+          "en": "If only I can have Jesus as my friend,\nMammon counts for nothing with me.\nI find no pleasure here\nin this vain world and earthly things."
+        },
+        {
+          "title": "Nun, ich weiß, du wirst mir stillen",
+          "form": "Coral",
+          "voices": "SATB, cordas e contínuo",
+          "analysis": "As subdivisões das cordas tornam-se progressivamente mais lentas, figurando o apaziguamento da consciência.",
+          "listen": "Acompanhe a diminuição da atividade rítmica até o repouso.",
+          "de": "Nun, ich weiß, du wirst mir stillen\nMein Gewissen, das mich plagt.\nEs wird deine Treu erfüllen,\nWas du selber hast gesagt:\nDass auf dieser weiten Erden\nKeiner soll verloren werden,\nSondern ewig leben soll,\nWenn er nur ist Glaubens voll.",
+          "pt": "Agora sei que acalmarás\nminha consciência, que me atormenta.\nTua fidelidade cumprirá\no que tu mesmo disseste:\nque nesta vasta terra\nninguém há de perder-se,\nmas viver eternamente,\ncontanto que esteja cheio de fé.",
+          "en": "Now I know you will quiet\nmy conscience that torments me.\nYour faithfulness will fulfil\nwhat you yourself have said:\nthat on this wide earth\nno one shall be lost,\nbut shall live eternally,\nif only they are full of faith."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Página oficial de concerto; reprodução incorporada ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-105"
+        },
+        {
+          "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
+          "description": "Concerto de 22/03/2019, Trogen; alternativa oficial.",
+          "url": "https://bachipedia.org/werke/bwv-105-herr-gehe-nicht-ins-gericht-mit-deinem-knecht/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/105.html"
+        },
+        {
+          "title": "Netherlands Bach Society — Jos van Veldhoven — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-105"
+        },
+        {
+          "title": "Bachipedia — concerto alternativo",
+          "url": "https://bachipedia.org/werke/bwv-105-herr-gehe-nicht-ins-gericht-mit-deinem-knecht/"
+        }
+      ]
+    }
+  },
+  {
+    "id": 136,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/136.html"
+      },
+      {
+        "title": "J. S. Bach-Stiftung — concerto e contexto",
+        "url": "https://bachipedia.org/werke/bwv-136-erforsche-mich-gott-und-erfahre-mein-herz/"
+      },
+      {
+        "title": "Vídeo oficial integral",
+        "url": "https://www.youtube.com/watch?v=aGbPXyu5F28"
+      }
+    ],
+    "study": {
+      "subtitle": "Sonda-me, Deus, e conhece meu coração",
+      "facts": [
+        [
+          "Primeira execução",
+          "18/07/1723"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Anônimo; Salmo 139:23; Johann Heermann"
+        ],
+        [
+          "Ocasião",
+          "8º domingo após a Trindade"
+        ]
+      ],
+      "overview_title": "O exame da consciência e a graça.",
+      "overview": [
+        "A súplica inicial conduz à reflexão sobre a hipocrisia e à confiança na redenção.",
+        "Bach reutilizou o coro inicial no Cum Sancto Spiritu da Missa em lá maior BWV 234."
+      ],
+      "highlight": "Compare o caráter concertante da abertura com o dueto de tenor e baixo e o violino independente do coral final.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 18/07/1723; 8º domingo após a Trindade. Bach reutilizou o coro inicial no Cum Sancto Spiritu da Missa em lá maior BWV 234."
+        ],
+        [
+          "Bíblia",
+          "Salmo 139:23; Mateus 7:15–23; Gênesis 3:17–18; 2 Coríntios 11:14; Jó 15:15."
+        ],
+        [
+          "Forma",
+          "Coro, Recitativo, Ária, Recitativo, Dueto, Coral. Traduções editoriais próprias do libreto histórico."
+        ],
+        [
+          "Instrumentação",
+          "SATB, contralto, tenor, baixo, trompa, dois oboés, cordas e contínuo."
+        ],
+        [
+          "Escuta",
+          "Compare o caráter concertante da abertura com o dueto de tenor e baixo e o violino independente do coral final."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Erforsche mich, Gott, und erfahre mein Herz",
+          "form": "Coro",
+          "voices": "SATB, trompa, oboés, cordas e contínuo",
+          "analysis": "A escrita imitativa desenvolve o pedido de exame interior.",
+          "listen": "Siga a entrada das vozes e a presença da trompa.",
+          "de": "Erforsche mich, Gott, und erfahre mein Herz; prüfe mich und erfahre, wie ichs meine!",
+          "pt": "Sonda-me, Deus, e conhece meu coração; prova-me e conhece minhas intenções!",
+          "en": "Search me, God, and know my heart; test me and know my intentions!"
+        },
+        {
+          "title": "Ach, dass der Fluch",
+          "form": "Recitativo",
+          "voices": "Tenor e contínuo",
+          "analysis": "As imagens de espinhos e lobo descrevem a contradição entre aparência e conduta.",
+          "listen": "Observe a passagem da maldição da terra à denúncia da hipocrisia.",
+          "de": "Ach, dass der Fluch, so dort die Erde schlägt\nAuch derer Menschen Herz getrogen!\nWer kann auf gute Früchte hoffen,\nDa dieser Fluch bis in die Seele dringet,\nSo dass sie Sündendornen bringet\nUnd Lasterdisteln trägt.\nDoch wollen sich oftmals die Kinder der Höllen\nIn Engel des Lichtes verstellen;\nMan soll bei dem verderbten Wesen\nVon diesen Dornen Trauben lesen.\nEin Wolf will sich mit reiner Wolle decken,\nDoch bricht ein Tag herein,\nDer wird, ihr Heuchler, euch ein Schrecken,\nJa unerträglich sein.",
+          "pt": "Ah, que a maldição que ali fere a terra\ntambém tenha iludido o coração humano!\nQuem pode esperar bons frutos,\nquando essa maldição penetra até a alma,\nde modo que produz espinhos de pecado\ne cardos de vício?\nContudo, muitas vezes os filhos do inferno\nquerem disfarçar-se de anjos de luz;\nnesse ser corrompido pretende-se\ncolher uvas desses espinhos.\nUm lobo quer cobrir-se de lã pura,\nmas desponta um dia\nque para vós, hipócritas, será terror,\nsim, insuportável.",
+          "en": "Ah, that the curse which strikes the earth\nhas also deceived the human heart!\nWho can hope for good fruit,\nwhen this curse penetrates the soul,\nso that it produces thorns of sin\nand bears thistles of vice?\nYet often the children of hell\nwish to disguise themselves as angels of light;\nfrom such a corrupted nature\none is expected to gather grapes from thorns.\nA wolf wishes to cover itself with pure wool,\nyet a day is dawning\nwhich for you hypocrites will be terror,\nindeed unbearable."
+        },
+        {
+          "title": "Es kömmt ein Tag",
+          "form": "Ária",
+          "voices": "Contralto, oboé e contínuo",
+          "analysis": "O oboé acompanha a advertência sobre o juízo das intenções ocultas.",
+          "listen": "Ouça as mudanças de caráter entre a declaração e a descrição da ira.",
+          "de": "Es kömmt ein Tag,\nSo das Verborgne richtet,\nVor dem die Heuchelei erzittern mag.\nDenn seines Eifers Grimm vernichtet,\nWas Heuchelei und List erdichtet.",
+          "pt": "Vem um dia\nque julga o que está oculto,\ndiante do qual a hipocrisia tem motivos para tremer.\nPois o furor de seu zelo destrói\no que a hipocrisia e o engano inventam.",
+          "en": "A day is coming\nthat judges what is hidden,\nbefore which hypocrisy may tremble.\nFor the fury of his zeal destroys\nwhat hypocrisy and cunning invent."
+        },
+        {
+          "title": "Die Himmel selber sind nicht rein",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A pergunta sobre a pureza humana recebe resposta na união com Cristo pela fé.",
+          "listen": "Escute a virada em Doch wer.",
+          "de": "Die Himmel selber sind nicht rein,\nWie soll es nun ein Mensch vor diesem Richter sein?\nDoch wer durch Jesu Blut gereinigt,\nIm Glauben sich mit ihm vereinigt,\nWeiß, dass er ihm kein hartes Urteil spricht.\nKränkt ihn die Sünde noch,\nDer Mangel seiner Werke,\nEr hat in Christo doch\nGerechtigkeit und Stärke.",
+          "pt": "Os próprios céus não são puros;\ncomo então o será um homem diante desse juiz?\nMas quem, purificado pelo sangue de Jesus,\na ele se une na fé,\nsabe que ele não pronunciará contra si sentença severa.\nAinda que o pecado o aflija,\ne a insuficiência de suas obras,\ntem, contudo, em Cristo\njustiça e força.",
+          "en": "The heavens themselves are not pure;\nhow then shall a human be before this judge?\nYet whoever, cleansed by Jesus' blood,\nunites with him in faith,\nknows that he pronounces no harsh judgment.\nThough sin still grieves him,\nand the insufficiency of his works,\nhe nevertheless has in Christ\nrighteousness and strength."
+        },
+        {
+          "title": "Uns treffen zwar der Sünden Flecken",
+          "form": "Dueto",
+          "voices": "Tenor, baixo, violinos e contínuo",
+          "analysis": "As vozes compartilham a oposição entre a queda e a purificação.",
+          "listen": "Escute a linha dos violinos entre as entradas vocais.",
+          "de": "Uns treffen zwar der Sünden Flecken,\nSo Adams Fall auf uns gebracht.\nAllein, wer sich zu Jesu Wunden,\nDem großen Strom voll Blut gefunden,\nWird dadurch wieder rein gemacht.",
+          "pt": "De fato nos atingem as manchas dos pecados\nque a queda de Adão nos trouxe.\nMas quem se refugia nas feridas de Jesus,\na grande corrente cheia de sangue,\npor ela é novamente purificado.",
+          "en": "The stains of sin indeed affect us,\nwhich Adam's fall brought upon us.\nYet whoever finds their way to Jesus' wounds,\nthe great stream full of blood,\nis thereby made pure again."
+        },
+        {
+          "title": "Dein Blut, der edle Saft",
+          "form": "Coral",
+          "voices": "SATB, violino I independente, trompa, oboés, cordas e contínuo",
+          "analysis": "A estrofe de Heermann encerra a obra com confiança na redenção.",
+          "listen": "Distinga a linha do primeiro violino da melodia coral.",
+          "de": "Dein Blut, der edle Saft,\nHat solche Stärk und Kraft,\nDass auch ein Tröpflein kleine\nDie ganze Welt kann reine,\nJa, gar aus Teufels Rachen\nFrei, los und ledig machen.",
+          "pt": "Teu sangue, precioso líquido,\ntem tal força e poder\nque mesmo uma pequena gota\npode purificar o mundo inteiro,\nsim, até das fauces do diabo\nlibertá-lo, solto e livre.",
+          "en": "Your blood, the noble fluid,\nhas such strength and power\nthat even one little drop\ncan cleanse the entire world,\nindeed from the devil's jaws\nmake it free, released and unbound."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página oficial de concerto; reprodução incorporada ainda não testada.",
+          "url": "https://bachipedia.org/werke/bwv-136-erforsche-mich-gott-und-erfahre-mein-herz/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/136.html"
+        },
+        {
+          "title": "J. S. Bach-Stiftung — concerto e contexto",
+          "url": "https://bachipedia.org/werke/bwv-136-erforsche-mich-gott-und-erfahre-mein-herz/"
+        },
+        {
+          "title": "Vídeo oficial integral",
+          "url": "https://www.youtube.com/watch?v=aGbPXyu5F28"
+        }
+      ]
+    },
+    "video": [
+      "aGbPXyu5F28",
+      "J. S. Bach-Stiftung"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=aGbPXyu5F28"
+  }
+]

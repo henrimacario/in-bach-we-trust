@@ -1,0 +1,186 @@
+[
+  {
+    "id": 215,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/215.html"
+      },
+      {
+        "title": "Bachipedia — análise e concerto",
+        "url": "https://bachipedia.org/werke/bwv-215-preise-dein-gluecke-gesegnetes-sachsen/"
+      },
+      {
+        "title": "Bach Database — fontes e datação",
+        "url": "https://bachdatabase.com/bwv/215"
+      }
+    ],
+    "study": {
+      "subtitle": "Louva tua felicidade, abençoada Saxônia",
+      "facts": [
+        [
+          "Primeira execução",
+          "05/10/1734, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "9"
+        ],
+        [
+          "Libreto",
+          "Johann Christoph Clauder"
+        ],
+        [
+          "Ocasião",
+          "Primeiro aniversário da eleição de Augusto III como rei da Polônia"
+        ]
+      ],
+      "overview_title": "Celebração política, coro duplo e reaproveitamento musical",
+      "overview": [
+        "A homenagem de estudantes universitários ao soberano foi executada durante sua visita a Leipzig. O contexto é a disputa pela sucessão polonesa; os elogios e acusações pertencem à retórica de corte, não a uma avaliação histórica neutra.",
+        "A música da abertura foi adaptada ao Osanna da Missa em si menor. A sétima ária fornece material ao Oratório de Natal."
+      ],
+      "highlight": "Compare BWV 215/1 com o Osanna e BWV 215/7 com Erleucht auch meine finstre Sinnen, BWV 248/47.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 5 de outubro de 1734; eleição em 1733."
+        ],
+        [
+          "Forma",
+          "Coro duplo, quatro recitativos, três árias e coro conclusivo."
+        ],
+        [
+          "Instrumentação",
+          "Soprano, tenor e baixo solistas, coro duplo SATB/SATB, três trompetes, tímpanos, flautas, oboés, oboés d'amore, cordas e contínuo."
+        ],
+        [
+          "Contexto",
+          "Sarmácia designa poeticamente a Polônia; Pindo, a morada das Musas."
+        ],
+        [
+          "Relações musicais",
+          "BWV 232 — Osanna; BWV 248/47."
+        ],
+        [
+          "Escuta",
+          "Compare a textura a oito vozes e as diferentes formações das árias."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Preise dein Glücke, gesegnetes Sachsen,",
+          "form": "Coro duplo",
+          "voices": "SATB/SATB, trompetes, tímpanos, flautas, oboés, cordas e contínuo",
+          "analysis": "A escrita para dois coros amplia o caráter cerimonial. Compare a música com o Osanna da BWV 232.",
+          "listen": "Compare a música com o Osanna da BWV 232.",
+          "de": "Preise dein Glücke, gesegnetes Sachsen,\nWeil Gott den Thron deines Königs erhält.\nFröhliches Land,\nDanke dem Himmel und küsse die Hand,\nDie deine Wohlfahrt noch täglich lässt wachsen\nUnd deine Bürger in Sicherheit stellt.",
+          "pt": "Louva tua felicidade, abençoada Saxônia,\npois Deus sustenta o trono de teu rei.\nTerra alegre,\nagradece ao céu e beija a mão\nque diariamente faz crescer teu bem-estar\ne põe teus cidadãos em segurança.",
+          "en": "Praise your good fortune, blessed Saxony,\nfor God sustains your king's throne.\nJoyful land,\nthank heaven and kiss the hand\nthat daily increases your welfare\nand places your citizens in safety."
+        },
+        {
+          "title": "Wie können wir, großmächtigster August,",
+          "form": "Recitativo acompanhado",
+          "voices": "Tenor, dois oboés e contínuo",
+          "analysis": "A saudação associa o novo soberano à memória do pai. Observe o apoio dos sopros.",
+          "listen": "Observe o apoio dos sopros.",
+          "de": "Wie können wir, großmächtigster August,\nDie unverfälschten Triebe\nVon unsrer Ehrfurcht, Treu und Liebe\nDir anders als mit größter Lust\nZu deinen Füßen legen?\nFließt nicht durch deine Vaterhand\nAuf unser Land\nDes Himmels Gnadensegen\nMit reichen Strömen zu?\nUnd trifft nicht unsre Hoffnung ein,\nWir würden noch zu unsrer Ruh\nIn deiner Huld, in deinem Wesen\nDes großen Vaters Bild und seine Taten lesen?",
+          "pt": "Como poderíamos, poderosíssimo Augusto,\nos sinceros impulsos\nde nossa reverência, fidelidade e amor\ndepositar a teus pés\nsenão com grande alegria?\nNão flui por tua mão paterna\nsobre nossa terra\na bênção graciosa do céu\nem abundantes correntes?\nE não se cumpre nossa esperança\nde que, para nosso repouso,\nem teu favor e em teu ser\nreconheceríamos a imagem e os feitos de teu grande pai?",
+          "en": "How could we, most mighty Augustus,\nlay the sincere impulses\nof our reverence, loyalty and love\nat your feet\notherwise than with greatest delight?\nDoes not heaven's gracious blessing\nflow through your fatherly hand\nupon our land\nin abundant streams?\nAnd is not our hope fulfilled\nthat for our repose\nin your favour, in your nature,\nwe should read the image and deeds of your great father?"
+        },
+        {
+          "title": "Freilich trotzt Augustus' Name,",
+          "form": "Ária",
+          "voices": "Tenor, dois oboés d'amore, cordas e contínuo",
+          "analysis": "A sonoridade dos oboés d'amore acompanha a imagem de uma idade de ouro. Siga as respostas instrumentais.",
+          "listen": "Siga as respostas instrumentais.",
+          "de": "Freilich trotzt Augustus' Name,\nEin so edler Götter Same,\nAller Macht der Sterblichkeit.\nUnd die Bürger der Provinzen\nSolcher tugendhaften Prinzen\nLeben in der güldnen Zeit.",
+          "pt": "Certamente o nome de Augusto,\ntão nobre descendência dos deuses,\ndesafia todo poder da mortalidade.\nE os cidadãos das províncias\nde príncipes tão virtuosos\nvivem numa idade de ouro.",
+          "en": "Surely Augustus' name,\nso noble a seed of gods,\ndefies all the power of mortality.\nAnd the citizens of the provinces\nof such virtuous princes\nlive in the golden age."
+        },
+        {
+          "title": "Was hat dich sonst, Sarmatien, bewogen,",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O texto justifica a eleição polonesa pela virtude do rei, segundo a retórica de corte. Observe a oposição entre louvor e inveja.",
+          "listen": "Observe a oposição entre louvor e inveja.",
+          "de": "Was hat dich sonst, Sarmatien, bewogen,\nDass du vor deinen Königsthron\nDen sächsischen Piast,\nDes großen August' würdgen Sohn,\nHast allen andern fürgezogen?\nNicht nur der Glanz durchlauchter Ahnen,\nNicht seiner Länder Macht,\nNein! sondern seiner Tugend Pracht\nRiß aller deiner Untertanen\nUnd so verschiedner Völker Sinn\nMehr ihn allein,\nAls seines Stammes Glanz und angeerbten Schein,\nFußfällig anzubeten hin.\nZwar Neid und Eifersucht,\nDie leider! oft das Gold der Kronen\nNoch weniger als Blei und Eisen schonen,\nSind noch ergrimmt auf dich, o großer König!\nUnd haben deinem Wohl geflucht.\nJedoch ihr Fluch verwandelt sich in Segen,\nUnd ihre Wut\nIst wahrlich viel zu wenig,\nEin Glücke, das auf Felsen ruht,\nIm mindsten zu bewegen.",
+          "pt": "Que mais te moveu, Sarmácia,\na preferir para teu trono real\no Piasta saxão,\ndigno filho do grande Augusto,\na todos os demais?\nNão somente o esplendor dos ilustres antepassados,\nnem o poder de suas terras,\nnão, mas a grandeza de sua virtude\natraiu o coração de teus súditos\ne de povos tão diversos\na reverenciar de joelhos mais a ele próprio\nque o esplendor de sua linhagem\ne o brilho herdado.\nÉ verdade que inveja e ciúme,\nque infelizmente poupam o ouro das coroas\nmenos ainda que chumbo e ferro,\ncontinuam irados contra ti, ó grande rei,\ne amaldiçoaram teu bem-estar.\nContudo sua maldição torna-se bênção,\ne sua fúria\né de fato insuficiente\npara abalar minimamente uma felicidade\nque repousa sobre rochas.",
+          "en": "What else moved you, Sarmatia,\nto prefer for your royal throne\nthe Saxon Piast,\nworthy son of great Augustus,\nabove all others?\nNot merely the splendour of illustrious ancestors,\nnor the might of his lands,\nno, but the magnificence of his virtue\ndrew the minds of all your subjects\nand of such diverse peoples\nto kneel in reverence to him himself\nmore than to his lineage's splendour\nand inherited brilliance.\nTrue, envy and jealousy,\nwhich alas often spare the gold of crowns\neven less than lead and iron,\nare still enraged against you, great king,\nand have cursed your welfare.\nYet their curse turns into blessing,\nand their fury\nis indeed far too feeble\nto move in the least a fortune\nthat rests upon rocks."
+        },
+        {
+          "title": "Rase nur, verwegner Schwarm,",
+          "form": "Ária",
+          "voices": "Baixo, oboé, cordas e contínuo",
+          "analysis": "A escrita agitada retrata a hostilidade política; o texto deve ser entendido como retórica partidária do século XVIII. Escute as repetições e contrastes.",
+          "listen": "Escute as repetições e contrastes.",
+          "de": "Rase nur, verwegner Schwarm,\nIn dein eignes Eingeweide!\nWasche nur den frechen Arm,\nVoller Wut,\nIn unschuldger Brüder Blut,\nUns zum Abscheu, dir zum Leide!\nWeil das Gift\nUnd der Grimm von deinem Neide\nDich mehr als Augustum trifft.",
+          "pt": "Enfurece-te, bando temerário,\ncontra tuas próprias entranhas!\nLava teu braço insolente,\ncheio de fúria,\nno sangue de irmãos inocentes,\npara nosso horror e teu sofrimento!\nPois o veneno\ne a ira de tua inveja\natingem mais a ti que a Augusto.",
+          "en": "Rage on, reckless throng,\nagainst your own entrails!\nWash your insolent arm,\nfull of fury,\nin the blood of innocent brothers,\nto our horror and your sorrow!\nFor the poison\nand wrath of your envy\nstrike you more than Augustus."
+        },
+        {
+          "title": "Ja, ja!",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano, duas flautas e contínuo",
+          "analysis": "O texto celebra a pacificação após a disputa sucessória e elogia a clemência do soberano. Observe a mudança de tom.",
+          "listen": "Observe a mudança de tom.",
+          "de": "Ja, ja!\nGott ist uns noch mit seiner Hülfe nah\nUnd schützt Augustens Thron.\nEr macht, dass der gesamte Norden\nDurch seine Königswahl befriedigt worden.\nWird nicht der Ostsee schon\nDurch der besiegten Weichsel Mund\nAugustus' Reich\nZugleich\nMit seinen Waffen kund?\nUnd lässet er nicht jene Stadt,\nDie sich so lang ihm widersetzet hat,\nMehr seine Huld als seinen Zorn empfinden?\nDas macht, ihm ist es eine Lust,\nDer Untertanen Brust\nDurch Liebe mehr denn Zwang zu binden.",
+          "pt": "Sim, sim!\nDeus ainda está perto de nós com seu auxílio\ne protege o trono de Augusto.\nFaz com que todo o Norte\nseja pacificado por sua eleição real.\nNão se anuncia já ao Báltico,\npela foz do Vístula conquistado,\no reino de Augusto,\njuntamente\ncom suas armas?\nE não faz sentir àquela cidade\nque por tanto tempo lhe resistiu\nmais seu favor que sua ira?\nPois lhe dá prazer\nligar os corações dos súditos\nmais pelo amor que pela força.",
+          "en": "Yes, yes!\nGod is still near us with his help\nand protects Augustus' throne.\nHe causes the whole north\nto be pacified by his royal election.\nIs not Augustus' kingdom already proclaimed\nto the Baltic\nthrough the mouth of the conquered Vistula,\ntogether\nwith his arms?\nAnd does he not let that city\nwhich resisted him so long\nfeel his favour more than his wrath?\nFor it delights him\nto bind his subjects' hearts\nmore through love than compulsion."
+        },
+        {
+          "title": "Durch die von Eifer entflammeten Waffen",
+          "form": "Ária",
+          "voices": "Soprano, flautas, violinos e viola; sem baixo contínuo",
+          "analysis": "A delicadeza da textura sem baixo contrasta com a ária anterior. Compare a música com BWV 248/47.",
+          "listen": "Compare a música com BWV 248/47.",
+          "de": "Durch die von Eifer entflammeten Waffen\nFeinde bestrafen,\nBringt zwar manchem Ehr und Ruhm;\nAber die Bosheit mit Wohltat vergelten,\nIst nur der Helden,\nIst Augustus' Eigentum.",
+          "pt": "Punir inimigos\ncom armas inflamadas pelo zelo\ntraz a muitos honra e glória;\nmas retribuir a maldade com benefícios\né próprio apenas dos heróis,\né atributo de Augusto.",
+          "en": "To punish enemies\nwith weapons inflamed by zeal\nbrings many honour and fame;\nbut to repay malice with kindness\nbelongs only to heroes,\nis Augustus' own quality."
+        },
+        {
+          "title": "Lass doch, o teurer Landesvater, zu,",
+          "form": "Recitativo em diálogo",
+          "voices": "Soprano, tenor, baixo e conjunto completo",
+          "analysis": "As três vozes unem a homenagem dos estudantes à oração final. Distinga as entradas dos metais e a conclusão a três.",
+          "listen": "Distinga as entradas dos metais e a conclusão a três.",
+          "de": "[Tenor] Lass doch, o teurer Landesvater, zu,\nDass unsre Musenschar\nDen Tag, der dir so glücklich ist gewesen,\nAn dem im vorgen Jahr\nSarmatien zum König dich erlesen,\nIn ihrer unschuldvollen Ruh\nVerehren und besingen dürfe.\n[Bass] Zu einer Zeit,\nDa alles um uns blitzt und kracht,\nJa, da der Franzen Macht\n(Die doch so vielmal schon gedämpfet worden)\nVon Süden und von Norden\nAuch unserm Vaterland mit Schwert und Feuer dräut\nKann diese Stadt so glücklich sein,\nDich, mächtgen Schutzgott unsrer Linden,\nUnd zwar dich nicht allein,\nAuch dein Gemahl, des Landes Sonne,\nDer Untertanen Trost und Wonne,\nIn ihrem Schoß zu finden.\n[Sopran] Wie sollte sich bei so viel Wohlergehn\nDer Pindus nicht vergnügt und glücklich sehn!\n[Alle] Himmel! lass dem Neid zu Trutz\nUnter solchem Götterschutz\nSich die Wohlfahrt unsrer Zeiten\nIn viel tausend Zweige breiten!",
+          "pt": "[Tenor] Permite, ó querido pai da pátria,\nque nosso coro de Musas\no dia que te foi tão feliz,\nno qual no ano anterior\na Sarmácia te escolheu por rei,\nem seu repouso inocente\npossa honrar e cantar.\n[Baixo] Em um tempo\nem que tudo ao redor fulgura e estronda,\nsim, em que o poder dos franceses\n(já tantas vezes refreado)\ndo Sul e do Norte\nameaça também nossa pátria com espada e fogo,\nesta cidade pode ser tão feliz\npor encontrar-te, poderoso protetor de nossas tílias,\ne não apenas a ti,\nmas também tua consorte, sol da terra,\nconsolo e alegria dos súditos,\nem seu seio.\n[Soprano] Como, com tanto bem-estar,\nnão haveria o Pindo de sentir-se contente e feliz?\n[Todos] Céu, permite, a despeito da inveja,\nque sob tal proteção divina\na prosperidade de nossos tempos\nse espalhe em milhares de ramos!",
+          "en": "[Tenor] Permit, dear father of the land,\nthat our company of Muses\nmay honour and sing\nin innocent repose\nthe day so fortunate for you,\non which last year\nSarmatia chose you as king.\n[Bass] At a time\nwhen all around us flashes and crashes,\nindeed when the might of the French\n(which has so often been checked)\nfrom south and north\nthreatens our homeland with sword and fire,\nthis city can be so fortunate\nas to find you, mighty guardian of our lindens,\nand not you alone,\nbut also your consort, sun of the land,\ncomfort and delight of your subjects,\nwithin its bosom.\n[Soprano] How, amid so much welfare,\ncould Pindus not feel content and happy?\n[All] Heaven, let, in defiance of envy,\nunder such divine protection,\nthe welfare of our times\nspread into many thousands of branches!"
+        },
+        {
+          "title": "Stifter der Reiche, Beherrscher der Kronen,",
+          "form": "Coro",
+          "voices": "Coro duplo e conjunto completo",
+          "analysis": "A súplica coletiva por paz e prosperidade conclui a homenagem. Compare a amplitude com o primeiro coro.",
+          "listen": "Compare a amplitude com o primeiro coro.",
+          "de": "Stifter der Reiche, Beherrscher der Kronen,\nBaue den Thron, den Augustus besitzt.\nZiere sein Haus\nMit unvergänglichem Wohlergehn aus,\nLass uns die Länder in Friede bewohnen,\nDie er mit Recht und mit Gnade beschützt.",
+          "pt": "Fundador dos reinos, governante das coroas,\nedifica o trono que Augusto possui.\nAdorna sua casa\ncom prosperidade imperecível,\npermite-nos habitar em paz as terras\nque ele protege com justiça e graça.",
+          "en": "Founder of kingdoms, ruler of crowns,\nbuild up the throne Augustus possesses.\nAdorn his house\nwith imperishable prosperity,\nlet us dwell in peace in the lands\nthat he protects with justice and grace."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung",
+          "description": "Página Bachipedia de análise e concerto; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/werke/bwv-215-preise-dein-gluecke-gesegnetes-sachsen/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/215.html"
+        },
+        {
+          "title": "Bachipedia — análise e concerto",
+          "url": "https://bachipedia.org/werke/bwv-215-preise-dein-gluecke-gesegnetes-sachsen/"
+        },
+        {
+          "title": "Bach Database — fontes e datação",
+          "url": "https://bachdatabase.com/bwv/215"
+        }
+      ]
+    }
+  }
+]

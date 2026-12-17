@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-11",
+  "baseline": "ff88e180020520a260a594bb80b3bfb3c2ec909a",
+  "validated": {
+    "previous_workflows": "7/7",
+    "media": "12/12",
+    "radio_links": "6/6 navegação; playback não certificado",
+    "build_job": 149957182121
+  },
+  "coverage": {
+    "catalog": 207,
+    "embedded_before": 203,
+    "embedded_after_candidate": 204,
+    "missing": [
+      143,
+      179,
+      186
+    ],
+    "playback": "não certificado"
+  },
+  "recordings": [
+    {
+      "id": 193,
+      "url": "https://www.youtube.com/watch?v=cb-cHBDAej4",
+      "source": "https://www.bach-cantatas.com/Performers/Kamp-S-Rec3.htm",
+      "decision": "Vínculo oficial integrado com ressalva explícita de reconstrução não identificada; revisão de metadados e browser CI pendentes."
+    },
+    {
+      "id": 143,
+      "url": "https://www.youtube.com/watch?v=Qle1e05m-MA",
+      "source": "https://www.bach-cantatas.com/Performers/Kamp-S-Rec3.htm",
+      "decision": "Referência discográfica confirmada; página de vídeo inacessível na consulta; não incorporar."
+    },
+    {
+      "id": 179,
+      "source": "https://www.beethovenfm.cl/podcast/bach-santiago-la-cantata-del-domingo-programa-58/",
+      "decision": "Referência de rádio existente mantida."
+    },
+    {
+      "id": 186,
+      "source": "https://www.beethovenfm.cl/recomendado/miguel-angel-castro-las-cantatas-son-una-especie-de-laboratorio-para-bach-y-por-lo-tanto-son-el-reflejo-de-todas-sus-grandes-virtudes-como-compositor/",
+      "decision": "Créditos do regente confirmados; gravação conjunta não promovida como cantata isolada."
+    }
+  ],
+  "supplementary": {
+    "works": 2,
+    "movements": 17,
+    "status": "tradução preliminar e guia de escuta; não integradas"
+  },
+  "pending": [
+    "Homologar novo vínculo e teste de interface; reproduções externas ainda pendentes.",
+    "Integrar fichas complementares após revisão; preservar escopo de 207 na versão atual.",
+    "Publicação privada e revisão independente."
+  ]
+}

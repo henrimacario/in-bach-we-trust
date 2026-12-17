@@ -1,0 +1,138 @@
+[
+  {
+    "id": 58,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico e instrumentação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/58.html"
+      },
+      {
+        "title": "All of Bach — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-58"
+      }
+    ],
+    "study": {
+      "subtitle": "Ah, Deus, quanta aflição",
+      "facts": [
+        [
+          "Primeira execução",
+          "05/01/1727, Leipzig"
+        ],
+        [
+          "Movimentos",
+          "5"
+        ],
+        [
+          "Libreto",
+          "Atribuído a Christoph Birkmann; corais de Martin Moller e possivelmente Martin Behm"
+        ],
+        [
+          "Ocasião",
+          "Domingo após o Ano-Novo"
+        ]
+      ],
+      "overview_title": "Diálogo entre a alma e Jesus",
+      "overview": [
+        "A obra alterna o sofrimento da alma e o consolo de Cristo em cinco movimentos simétricos. A ária central de soprano apresenta a confiança em Deus como ponto de inflexão.",
+        "A versão posterior, por volta de 1733–1734, acrescenta instrumentos de sopro aos movimentos externos. A atribuição do libreto a Birkmann é indicada por Bischof; All of Bach ainda registra autor desconhecido."
+      ],
+      "highlight": "Compare os dois duetos externos com a ária central de violino solo.",
+      "sections": [
+        [
+          "História",
+          "Leipzig, 1727; revisão posterior por volta de 1733–1734."
+        ],
+        [
+          "Bíblia",
+          "Mateus 2:13–23; Mateus 7:14; Isaías 54:10; Isaías 43:2; Hebreus 13:5."
+        ],
+        [
+          "Forma",
+          "Coral e ária, recitativo, ária, recitativo, coral e ária."
+        ],
+        [
+          "Instrumentação",
+          "Soprano e baixo, cordas e contínuo; violino solo; dois oboés e taille na revisão."
+        ],
+        [
+          "Texto",
+          "Os textos simultâneos são apresentados por voz em blocos, conforme Bischof."
+        ],
+        [
+          "Escuta",
+          "Reconheça o contraste afetivo entre abertura e conclusão."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Ach Gott, wie manches Herzeleid",
+          "form": "Coral e ária",
+          "voices": "Soprano (alma), baixo (Jesus), cordas e contínuo; oboés e taille na versão posterior",
+          "analysis": "O coral da soprano e a resposta do baixo contrastam sofrimento e consolo sobre uma pulsação de sarabanda.",
+          "listen": "Distinga a melodia coral da intervenção do baixo e acompanhe o baixo descendente.",
+          "de": "Ach Gott, wie manches Herzeleid\nBegegnet mir zu dieser Zeit!\nDer schmale Weg ist Trübsals voll,\nDen ich zum Himmel wandern soll.\nNur Geduld, Geduld, mein Herze,\nEs ist eine böse Zeit!\nDoch der Gang zur Seligkeit\nFührt zur Freude nach dem Schmerze.",
+          "pt": "Ah, Deus, quanta aflição\nme sobrevém neste tempo!\nCheio de tribulações é o caminho estreito\nque devo percorrer rumo ao céu.\nPaciência, paciência, meu coração,\né um tempo mau!\nMas o caminho para a bem-aventurança\nconduz à alegria depois da dor.",
+          "en": "Ah God, how much heartache\nbefalls me at this time!\nThe narrow way is full of tribulation\nthat I must travel towards heaven.\nPatience, patience, my heart,\nit is an evil time!\nYet the journey to blessedness\nleads to joy after pain."
+        },
+        {
+          "title": "Verfolgt dich gleich die arge Welt",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A fuga para o Egito torna-se exemplo do cuidado divino em meio à perseguição. A conclusão evoca as promessas bíblicas de proteção.",
+          "listen": "Observe a transição da narrativa de José para a promessa dirigida à alma.",
+          "de": "Verfolgt dich gleich die arge Welt,\nSo hast du dennoch Gott zum Freunde,\nDer wider deine Feinde\nDir stets den Rücken hält.\nUnd wenn der wütende Herodes\nDas Urteil eines schmähen Todes\nGleich über unsern Heiland fällt,\nSo kommt ein Engel in der Nacht,\nDer lässet Joseph träumen,\nDass er dem Würger soll entfliehen\nUnd nach Ägypten ziehen.\nGott hat ein Wort, das dich vertrauend macht.\nEr spricht: Wenn Berg und Hügel niedersinken,\nWenn dich die Flut des Wassers will ertrinken,\nSo will ich dich doch nicht verlassen noch versäumen.",
+          "pt": "Ainda que o mundo perverso te persiga,\ntens, contudo, Deus por amigo,\nque contra teus inimigos\nsempre te ampara.\nE quando o furioso Herodes\npronuncia a sentença de morte infamante\ncontra nosso Salvador,\num anjo vem durante a noite\ne faz José sonhar\nque deve fugir do algoz\ne partir para o Egito.\nDeus tem uma palavra que te inspira confiança.\nEle diz: Ainda que montes e colinas desabem,\nainda que as águas queiram afogar-te,\nnão te abandonarei nem desampararei.",
+          "en": "Though the wicked world persecutes you,\nyou nevertheless have God as your friend,\nwho against your enemies\nalways stands behind you.\nAnd when raging Herod\npronounces a sentence of ignominious death\nupon our Saviour,\nan angel comes in the night\nand causes Joseph to dream\nthat he must escape the destroyer\nand travel to Egypt.\nGod has a word that inspires your trust.\nHe says: Though mountains and hills sink down,\nthough the flood of waters threatens to drown you,\nI shall neither forsake nor neglect you."
+        },
+        {
+          "title": "Ich bin vergnügt in meinem Leiden",
+          "form": "Ária",
+          "voices": "Soprano, violino solo e contínuo",
+          "analysis": "O violino obbligato acompanha a mudança de perspectiva da alma: a aflição não desaparece, mas é enfrentada com confiança.",
+          "listen": "Compare a mobilidade do violino com a afirmação vocal da confiança.",
+          "de": "Ich bin vergnügt in meinem Leiden,\nDenn Gott ist meine Zuversicht.\nIch habe sichern Brief und Siegel,\nUnd dieses ist der feste Riegel,\nDen bricht die Hölle selber nicht.",
+          "pt": "Estou contente em meu sofrimento,\npois Deus é minha confiança.\nTenho uma garantia escrita e selada,\ne este é o firme ferrolho\nque nem o próprio inferno rompe.",
+          "en": "I am content in my suffering,\nfor God is my confidence.\nI have a secure written pledge and seal,\nand this is the firm bolt\nthat hell itself cannot break."
+        },
+        {
+          "title": "Kann es die Welt nicht lassen",
+          "form": "Recitativo",
+          "voices": "Soprano e contínuo",
+          "analysis": "O recitativo retoma a perseguição e desloca a expectativa para uma pátria celestial.",
+          "listen": "Acompanhe a mudança da queixa para a esperança.",
+          "de": "Kann es die Welt nicht lassen,\nMich zu verfolgen und zu hassen,\nSo weist mir Gottes Hand\nEin andres Land.\nAch! könnt es heute noch geschehen,\nDass ich mein Eden möchte sehen!",
+          "pt": "Se o mundo não pode deixar\nde perseguir-me e odiar-me,\na mão de Deus me mostra\noutra terra.\nAh, pudesse acontecer ainda hoje\nque eu contemplasse meu Éden!",
+          "en": "If the world cannot cease\npersecuting and hating me,\nGod's hand shows me\nanother land.\nAh, if only it could happen today\nthat I might see my Eden!"
+        },
+        {
+          "title": "Ich hab für mir ein schwere Reis",
+          "form": "Coral e ária",
+          "voices": "Soprano, baixo, cordas e contínuo; oboés e taille na versão posterior",
+          "analysis": "O diálogo retorna com outra estrofe coral e uma resposta mais jubilosa. O gesto instrumental festivo sublinha a esperança final.",
+          "listen": "Compare o ritmo e o caráter deste dueto com o primeiro movimento.",
+          "de": "Ich hab für mir ein schwere Reis\nZu dir ins Himmels Paradeis,\nDa ist mein rechtes Vaterland,\nDaran du dein Blut hast gewandt.\nNur getrost, getrost, ihr Herzen,\nHier ist Angst, dort Herrlichkeit!\nUnd die Freude jener Zeit\nÜberwieget alle Schmerzen.",
+          "pt": "Tenho diante de mim uma viagem difícil\naté ti, ao paraíso celestial;\nlá está minha verdadeira pátria,\npela qual derramaste teu sangue.\nCoragem, coragem, ó corações,\naqui há angústia, lá há glória!\nE a alegria daquele tempo\nsupera todas as dores.",
+          "en": "I have a difficult journey ahead\n to you in heaven's paradise;\nthere is my true homeland,\nfor which you shed your blood.\nTake courage, take courage, you hearts,\nhere is anguish, there is glory!\nAnd the joy of that time\noutweighs all pain."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Concerto na Martinikerk, Groningen; reprodução incorporada não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-58"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico e instrumentação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/58.html"
+        },
+        {
+          "title": "All of Bach — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-58"
+        }
+      ]
+    }
+  }
+]

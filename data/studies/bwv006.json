@@ -1,0 +1,166 @@
+[
+  {
+    "id": 6,
+    "status": "draft",
+    "mood": "Presença e esperança",
+    "video": [
+      "YOtAvqH_A9k",
+      "Netherlands Bach Society — Jos van Veldhoven"
+    ],
+    "video_reference": "https://www.youtube.com/watch?v=YOtAvqH_A9k",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — texto histórico e formação",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/6.html"
+      },
+      {
+        "title": "All of Bach — concerto e contexto",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-6"
+      },
+      {
+        "title": "Netherlands Bach Society — vídeo integral",
+        "url": "https://www.youtube.com/watch?v=YOtAvqH_A9k"
+      },
+      {
+        "title": "IMSLP — partituras",
+        "url": "https://imslp.org/wiki/Bleib_bei_uns%2C_denn_es_will_Abend_werden%2C_BWV_6_(Bach%2C_Johann_Sebastian)"
+      }
+    ],
+    "study": {
+      "subtitle": "Fica conosco, pois anoitece · Leipzig, 1725",
+      "facts": [
+        [
+          "Primeira execução",
+          "02/04/1725"
+        ],
+        [
+          "Movimentos",
+          "6"
+        ],
+        [
+          "Libreto",
+          "Atribuído a Christoph Birkmann; corais de tradição luterana"
+        ],
+        [
+          "Ocasião",
+          "Segunda-feira de Páscoa"
+        ]
+      ],
+      "overview_title": "A presença de Cristo quando a luz do dia se apaga.",
+      "overview": [
+        "A narrativa dos discípulos de Emaús, em Lucas 24:13–35, fornece a súplica inicial. A passagem do dia à noite torna-se imagem da necessidade da Palavra e da presença de Cristo.",
+        "A cantata une a oração coletiva, a súplica pessoal e a meditação sobre a responsabilidade do fiel. O coral de soprano com violoncelo piccolo foi posteriormente adaptado por Bach para órgão na BWV 649."
+      ],
+      "highlight": "Siga os gestos descendentes da abertura e compare a luz expressiva do coral com violoncelo piccolo.",
+      "sections": [
+        [
+          "1. História",
+          "Executada em Leipzig em 2 de abril de 1725, segunda-feira de Páscoa. O texto poético é atribuído a Christoph Birkmann; inclui estrofes de Nikolaus Selnecker e Martin Luther."
+        ],
+        [
+          "2. Bíblia",
+          "Lucas 24:29 fornece a frase do primeiro coro; Apocalipse 2:5 esclarece a imagem do candelabro removido no quarto movimento. O contraste entre luz e trevas recorda João 8:12."
+        ],
+        [
+          "3. Forma",
+          "Coro, ária, coral ornamentado, recitativo, ária e coral. Traduções editoriais próprias a partir do texto alemão histórico."
+        ],
+        [
+          "4. Instrumentação",
+          "Dois oboés, oboé da caccia, cordas, violoncelo piccolo e contínuo; solistas soprano, contralto, tenor e baixo, coro SATB. Há alternativa de viola para a segunda peça."
+        ],
+        [
+          "5. Escuta",
+          "A súplica inicial recebe diferentes tratamentos corais; o terceiro movimento explora uma textura de câmara. Compare a adaptação para órgão BWV 649."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Bleib bei uns, denn es will Abend werden",
+          "form": "Coro",
+          "voices": "SATB, dois oboés, oboé da caccia, cordas e contínuo",
+          "analysis": "Os motivos descendentes sugerem a chegada da noite. A repetição da súplica une as partes contrastantes do coro.",
+          "listen": "Escute a descida melódica e as diferentes entradas de Bleib bei uns.",
+          "de": "Bleib bei uns, denn es will Abend werden, und der Tag hat sich geneiget.",
+          "pt": "Fica conosco, pois anoitece, e o dia já declinou.",
+          "en": "Stay with us, for evening is approaching, and the day has declined."
+        },
+        {
+          "title": "Hochgelobter Gottessohn",
+          "form": "Ária",
+          "voices": "Contralto, oboé da caccia (ou viola) e contínuo",
+          "analysis": "A voz e o instrumento grave dialogam em oração; a oposição entre luz e escuridão concentra a súplica.",
+          "listen": "Perceba o timbre do oboé da caccia na versão que o utiliza.",
+          "de": "Hochgelobter Gottessohn,\nLass es dir nicht sein entgegen,\nDass wir itzt vor deinem Thron\nEine Bitte niederlegen:\nBleib, ach bleibe unser Licht,\nWeil die Finsternis einbricht.",
+          "pt": "Filho de Deus, tão digno de louvor,\nnão te seja desagradável\nque agora, diante de teu trono,\napresentemos uma súplica:\nfica, ah, permanece nossa luz,\npois as trevas se aproximam.",
+          "en": "Highly praised Son of God,\nmay it not be displeasing to you\nthat now before your throne\nwe lay down a petition:\nstay, ah, remain our light,\nfor darkness is setting in."
+        },
+        {
+          "title": "Ach bleib bei uns, Herr Jesu Christ",
+          "form": "Coral",
+          "voices": "Soprano, violoncelo piccolo e contínuo",
+          "analysis": "A melodia coral é sustentada pela voz enquanto a linha móvel do violoncelo piccolo estabelece um contraponto expressivo.",
+          "listen": "Compare as frases sustentadas da soprano com os desenhos instrumentais.",
+          "de": "Ach bleib bei uns, Herr Jesu Christ,\nWeil es nun Abend worden ist,\nDein göttlich Wort, das helle Licht,\nLass ja bei uns auslöschen nicht.\nIn dieser letzt'n betrübten Zeit\nVerleih uns, Herr, Beständigkeit,\nDass wir dein Wort und Sakrament\nRein b'halten bis an unser End.",
+          "pt": "Ah, fica conosco, Senhor Jesus Cristo,\npois agora chegou a noite;\nnão permitas que se apague entre nós\ntua divina Palavra, a luz resplandecente.\nNeste último tempo de tribulação,\nconcede-nos, Senhor, constância,\npara que conservemos em pureza tua Palavra e teu sacramento\naté o fim de nossa vida.",
+          "en": "Ah, stay with us, Lord Jesus Christ,\nfor evening has now come;\ndo not let your divine Word, the shining light,\nbe extinguished among us.\nIn this final troubled time,\ngrant us, Lord, steadfastness,\nthat we may preserve your Word and sacrament pure\nuntil our end."
+        },
+        {
+          "title": "Es hat die Dunkelheit",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "A declamação passa da descrição das trevas à advertência sobre a conduta dos cristãos.",
+          "listen": "Observe a pergunta central e a imagem conclusiva do candelabro.",
+          "de": "Es hat die Dunkelheit\nAn vielen Orten überhand genommen.\nWoher ist aber dieses kommen?\nBloß daher, weil sowohl die Kleinen als die Großen\nNicht in Gerechtigkeit\nVor dir, o Gott, gewandelt\nUnd wider ihre Christenpflicht gehandelt.\nDrum hast du auch den Leuchter umgestoßen.",
+          "pt": "As trevas\ntomaram conta de muitos lugares.\nMas de onde veio isso?\nSomente porque tanto os pequenos quanto os grandes\nnão andaram em justiça\ndiante de ti, ó Deus,\ne agiram contra seu dever cristão.\nPor isso também derrubaste o candeeiro.",
+          "en": "Darkness\nhas gained the upper hand in many places.\nBut whence has this come?\nOnly because both the lowly and the great\nhave not walked in righteousness\nbefore you, O God,\nand have acted contrary to their Christian duty.\nTherefore you have also overturned the lampstand."
+        },
+        {
+          "title": "Jesu, lass uns auf dich sehen",
+          "form": "Ária",
+          "voices": "Tenor, cordas e contínuo",
+          "analysis": "A oração pede orientação pela Palavra, contrapondo a atenção a Cristo aos caminhos do pecado.",
+          "listen": "Siga as figuras das cordas e a insistência do pedido vocal.",
+          "de": "Jesu, lass uns auf dich sehen,\nDass wir nicht\nAuf den Sündenwegen gehen.\nLass das Licht\nDeines Worts uns helle scheinen\nUnd dich jederzeit treu meinen.",
+          "pt": "Jesus, permite que olhemos para ti,\npara que não\nandemos pelos caminhos do pecado.\nFaze a luz\nde tua Palavra brilhar claramente sobre nós\ne que sempre nos voltemos para ti com fidelidade.",
+          "en": "Jesus, let us look upon you,\nthat we may not\nwalk along the paths of sin.\nLet the light\nof your Word shine brightly upon us,\nand let us always be faithful to you."
+        },
+        {
+          "title": "Beweis dein Macht, Herr Jesu Christ",
+          "form": "Coral",
+          "voices": "SATB, oboés, oboé da caccia, cordas e contínuo",
+          "analysis": "A oração final concentra em quatro vozes a súplica pela proteção de toda a comunidade cristã.",
+          "listen": "Compare a harmonização direta com o coral de soprano do terceiro movimento.",
+          "de": "Beweis dein Macht, Herr Jesu Christ,\nDer du Herr aller Herren bist;\nBeschirm dein arme Christenheit,\nDass sie dich lob in Ewigkeit.",
+          "pt": "Manifesta teu poder, Senhor Jesus Cristo,\ntu que és Senhor de todos os senhores;\nprotege tua pobre cristandade,\npara que te louve eternamente.",
+          "en": "Show your power, Lord Jesus Christ,\nyou who are Lord of all lords;\nprotect your poor Christendom,\nthat it may praise you eternally."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "Netherlands Bach Society — Jos van Veldhoven",
+          "description": "Execução integral oficial; reprodução incorporada ainda não testada.",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-6"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — texto histórico e formação",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/6.html"
+        },
+        {
+          "title": "All of Bach — concerto e contexto",
+          "url": "https://www.bachvereniging.nl/en/bwv/bwv-6"
+        },
+        {
+          "title": "Netherlands Bach Society — vídeo integral",
+          "url": "https://www.youtube.com/watch?v=YOtAvqH_A9k"
+        },
+        {
+          "title": "IMSLP — partituras",
+          "url": "https://imslp.org/wiki/Bleib_bei_uns%2C_denn_es_will_Abend_werden%2C_BWV_6_(Bach%2C_Johann_Sebastian)"
+        }
+      ]
+    }
+  }
+]

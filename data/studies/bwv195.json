@@ -1,0 +1,156 @@
+[
+  {
+    "id": 195,
+    "status": "draft",
+    "sources": [
+      {
+        "title": "Walter F. Bischof — libreto histórico",
+        "url": "https://sites.ualberta.ca/~wfb/cantatas/195.html"
+      },
+      {
+        "title": "Bachipedia — concerto e contexto",
+        "url": "https://bachipedia.org/en/werke/bwv-195-dem-gerechten-muss-das-licht-2/"
+      },
+      {
+        "title": "Carus — edição e versões",
+        "url": "https://www.carus-verlag.com/musiknoten-und-aufnahmen/johann-sebastian-bach-dem-gerechten-muss-das-licht-3119500.html"
+      }
+    ],
+    "study": {
+      "subtitle": "Para o justo deve sempre nascer a luz",
+      "facts": [
+        [
+          "Datação",
+          "Versões desde cerca de 1730; versão completa preservada dos últimos anos de Bach"
+        ],
+        [
+          "Movimentos",
+          "6, em duas partes"
+        ],
+        [
+          "Libreto",
+          "Autor desconhecido; Salmo 97:11–12 e Paul Gerhardt"
+        ],
+        [
+          "Ocasião",
+          "Casamento religioso"
+        ]
+      ],
+      "overview_title": "Luz, alegria e bênção matrimonial",
+      "overview": [
+        "A obra acompanha a celebração matrimonial com cinco movimentos antes da união e um coral após a cerimônia. As fontes documentam diferentes versões e reapresentações.",
+        "A primeira parte alterna grandes coros e intervenções solísticas. A segunda parte consiste em um único coral com trompas."
+      ],
+      "highlight": "Compare a instrumentação dos coros da primeira parte com a do coral pós-matrimonial.",
+      "sections": [
+        [
+          "História",
+          "Bischof indica 1737, mas a edição Carus descreve versões sucessivas desde aproximadamente 1730. A forma completa preservada corresponde ao período tardio; o casal da estreia não é conhecido com segurança."
+        ],
+        [
+          "Bíblia",
+          "Salmo 97:11–12."
+        ],
+        [
+          "Forma",
+          "Coro, recitativo, ária, recitativo acompanhado, coro; após a cerimônia, coral."
+        ],
+        [
+          "Instrumentação",
+          "Soprano e baixo solistas, coro SATB, três trompetes, duas trompas, tímpanos, duas flautas transversais, dois oboés e oboés d'amore, cordas e contínuo."
+        ],
+        [
+          "Gravação",
+          "O concerto de Rudolf Lutz acrescenta entre as partes um arranjo de Bist du bei mir, de Stölzel. Essa inserção moderna não integra os seis movimentos da BWV 195."
+        ],
+        [
+          "Escuta",
+          "Observe como a música acompanha as etapas litúrgicas do casamento."
+        ]
+      ],
+      "movements": [
+        {
+          "title": "Dem Gerechten muss das Licht immer wieder aufgehen",
+          "form": "Coro",
+          "voices": "SATB, três trompetes, tímpanos, duas flautas transversais, dois oboés, cordas e contínuo",
+          "analysis": "A abertura festiva alterna episódios de conjunto e escrita vocal contrapontística. A luz e a alegria do Salmo 97 constituem a base temática da celebração.",
+          "listen": "Acompanhe o contraste entre o conjunto festivo e as entradas vocais imitativas.",
+          "de": "Dem Gerechten muss das Licht immer wieder aufgehen und Freude den frommen Herzen.\nIhr Gerechten, freuet euch des Herrn und danket ihm und preiset seine Heiligkeit.",
+          "pt": "Para o justo deve sempre nascer a luz, e a alegria para os corações piedosos.\nÓ justos, alegrai-vos no Senhor, agradecei-lhe e louvai sua santidade.",
+          "en": "Light must rise ever anew for the righteous, and joy for devout hearts.\nYou righteous, rejoice in the Lord, give thanks to him and praise his holiness."
+        },
+        {
+          "title": "Dem Freudenlicht gerechter Frommen",
+          "form": "Recitativo",
+          "voices": "Baixo e contínuo",
+          "analysis": "O recitativo aplica a promessa do salmo ao casal, associando a união matrimonial à esperança de alegria compartilhada.",
+          "listen": "Observe a passagem da reflexão geral à saudação direta aos noivos.",
+          "de": "Dem Freudenlicht gerechter Frommen\nMuss stets ein neuer Zuwachs kommen,\nDer Wohl und Glück bei ihnen mehrt.\nAuch diesem neuen Paar,\nAn dem man so Gerechtigkeit\nAls Tugend ehrt,\nIst heut ein Freudenlicht bereit,\nDas stellen neues Wohlsein dar.\nO! ein erwünscht Verbinden!\nSo können zwei ihr Glück eins an dem andern finden.",
+          "pt": "A luz da alegria dos justos piedosos\nhá de crescer continuamente,\nque lhes multiplique o bem-estar e a felicidade.\nTambém para este novo casal,\nem quem se honram tanto a justiça\ncomo a virtude,\nestá hoje preparada uma luz de alegria,\nque representa novo bem-estar.\nÓ união desejada!\nAssim podem os dois encontrar a felicidade um no outro.",
+          "en": "To the light of joy of the devout righteous\nnew increase must continually come,\nwhich multiplies their welfare and happiness.\nFor this new couple too,\nin whom righteousness\nand virtue are honoured,\na light of joy is prepared today,\nrepresenting new well-being.\nO desired union!\nThus two may find their happiness in one another."
+        },
+        {
+          "title": "Rühmet Gottes Güt und Treu",
+          "form": "Ária",
+          "voices": "Baixo, dois oboés d'amore, duas flautas transversais, cordas e contínuo",
+          "analysis": "A sonoridade dos sopros e o movimento das cordas dão leveza à exortação de louvar a bondade divina. O texto se dirige a ambos os noivos.",
+          "listen": "Identifique os timbres dos oboés d'amore e das flautas e seu diálogo com a voz grave.",
+          "de": "Rühmet Gottes Güt und Treu,\nRühmet ihn mit reger Freude,\nPreiset Gott, Verlobten beide!\nDenn eu'r heutiges Verbinden\nLäßt euch lauter Segen enden,\nLicht und Freude werden neu.",
+          "pt": "Exaltai a bondade e fidelidade de Deus,\nlouvai-o com viva alegria,\nlouvai a Deus, vós dois, noivos!\nPois vossa união de hoje\nvos conduz a puras bênçãos,\nluz e alegria se renovam.",
+          "en": "Celebrate God's goodness and faithfulness,\ncelebrate him with lively joy,\npraise God, both you betrothed!\nFor your union today\nbrings you blessings in abundance;\nlight and joy are renewed."
+        },
+        {
+          "title": "Wohlan, so knüpfet denn ein Band",
+          "form": "Recitativo acompanhado",
+          "voices": "Soprano, duas flautas transversais, dois oboés d'amore e contínuo",
+          "analysis": "O texto anuncia o gesto litúrgico da bênção matrimonial. A presença dos sopros dá solenidade e delicadeza à declamação.",
+          "listen": "Observe o acompanhamento dos sopros durante a menção à bênção do sacerdote.",
+          "de": "Wohlan, so knüpfet denn ein Band,\nDas so viel Wohlsein prophezeihet.\nDes Priesters Hand\nWird jetzt den Segen\nAuf euren Ehestand,\nAuf eure Scheitel legen.\nUnd wenn des Segens Kraft hinfort an euch gedeihet\nSo rühmt des Höchsten Vaterhand.\nEr knüpfte selbst eu'r Liebesband\nUnd ließ das, was er angefangen,\nAuch ein erwünschtes End erlangen.",
+          "pt": "Pois bem, uni-vos por um laço\nque promete tanto bem-estar.\nA mão do sacerdote\nagora colocará a bênção\nsobre vosso matrimônio,\nsobre vossas cabeças.\nE quando a força da bênção doravante prosperar em vós,\nexaltai a mão paterna do Altíssimo.\nEle próprio atou vosso laço de amor\ne permitiu que aquilo que começou\nalcançasse o desfecho desejado.",
+          "en": "Come then, bind a bond\nthat promises so much well-being.\nThe priest's hand\nwill now lay the blessing\nupon your marriage,\nupon your heads.\nAnd when the power of the blessing henceforth prospers in you,\npraise the fatherly hand of the Most High.\nHe himself tied your bond of love\nand allowed what he began\nto reach its desired fulfilment."
+        },
+        {
+          "title": "Wir kommen, deine Heiligkeit",
+          "form": "Coro",
+          "voices": "SATB, três trompetes, tímpanos, duas flautas transversais, dois oboés, cordas e contínuo",
+          "analysis": "O retorno da formação festiva encerra a primeira parte. A oração da seção intermediária contrasta com a expressão coletiva de júbilo.",
+          "listen": "Compare o caráter das seções externas com a oração central.",
+          "de": "Wir kommen, deine Heiligkeit,\nUnendlich großer Gott, zu preisen.\nDer Anfang rührt von deinen Händen,\nDurch Allmacht kannst du es vollenden\nUnd deinen Segen kräftig weisen.",
+          "pt": "Viemos louvar tua santidade,\nó Deus infinitamente grande.\nO início procede de tuas mãos;\ncom tua onipotência podes levá-lo a termo\ne manifestar poderosamente tua bênção.",
+          "en": "We come to praise your holiness,\ninfinitely great God.\nThe beginning comes from your hands;\nthrough omnipotence you can bring it to completion\nand powerfully demonstrate your blessing."
+        },
+        {
+          "title": "Nun danket all und bringet Ehr",
+          "form": "Coral — segunda parte",
+          "voices": "SATB, duas trompas, tímpanos, flautas transversais, oboés, cordas e contínuo",
+          "analysis": "Depois do matrimônio, a estrofe de Paul Gerhardt encerra a cantata com gratidão coletiva. As trompas substituem os trompetes da primeira parte.",
+          "listen": "Compare a sonoridade das trompas no coral com a dos trompetes nos coros anteriores.",
+          "de": "Nun danket all und bringet Ehr,\nIhr Menschen in der Welt,\nDem, dessen Lob der Engel Heer\nIm Himmel stets vermeldt.",
+          "pt": "Agora agradecei todos e tributai honra,\nó seres humanos do mundo,\naquele cujo louvor o exército dos anjos\nsempre proclama no céu.",
+          "en": "Now all give thanks and bring honour,\nyou people of the world,\nto him whose praise the host of angels\ncontinually proclaims in heaven."
+        }
+      ],
+      "recordings": [
+        {
+          "performer": "J. S. Bach-Stiftung — Rudolf Lutz",
+          "description": "Concerto oficial com inserção moderna de Bist du bei mir entre as duas partes; reprodução incorporada não testada.",
+          "url": "https://bachipedia.org/en/werke/bwv-195-dem-gerechten-muss-das-licht-2/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Walter F. Bischof — libreto histórico",
+          "url": "https://sites.ualberta.ca/~wfb/cantatas/195.html"
+        },
+        {
+          "title": "Bachipedia — concerto e contexto",
+          "url": "https://bachipedia.org/en/werke/bwv-195-dem-gerechten-muss-das-licht-2/"
+        },
+        {
+          "title": "Carus — edição e versões",
+          "url": "https://www.carus-verlag.com/musiknoten-und-aufnahmen/johann-sebastian-bach-dem-gerechten-muss-das-licht-3119500.html"
+        }
+      ]
+    }
+  }
+]
