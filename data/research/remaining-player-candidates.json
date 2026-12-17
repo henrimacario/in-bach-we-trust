@@ -213,5 +213,49 @@
       186,
       193
     ]
+  },
+  "audit_2026_12_17": {
+    "baseline": "5b3f75a96c9536add4e513648e7e00798fa9db45",
+    "embedded_works": 204,
+    "embedded_videos": 211,
+    "remaining": [
+      143,
+      179,
+      186
+    ],
+    "findings": [
+      {
+        "id": 143,
+        "source": "https://bach-cantatas.com/BWV143.htm",
+        "url": "https://www.youtube.com/watch?v=Qle1e05m-MA",
+        "performer": "Salamon Kamp / Lutherania",
+        "date": "2026-01-04",
+        "duration": "14:06",
+        "status": "Referência já existente; discografia confirma execução integral, mas acesso direto não confirmado."
+      },
+      {
+        "id": 179,
+        "source": "https://bach-cantatas.com/BWV179.htm",
+        "performer": "Rodrigo Lluch / Residentie Bachkoor e Bachorkest",
+        "date": "2025-08-31",
+        "duration": "15:20",
+        "status": "Link da discografia retorna identificador de 12 caracteres, incompatível com ID usual de YouTube; não incorporar nem corrigir por hipótese."
+      },
+      {
+        "id": 179,
+        "source": "https://bach-cantatas.com/BWV179.htm",
+        "performer": "Rodrigo del Pozo / Bach Santiago",
+        "date": "2023-08-27",
+        "segment": "17:54–36:11",
+        "status": "Concerto compartilhado com BWV 94; intervalo documentado, URL independente e playback ainda não confirmados."
+      },
+      {
+        "id": 186,
+        "source": "https://www.bach-cantatas.com/Performers/Rademann-Rec3.htm",
+        "performer": "Hans-Christoph Rademann / Gaechinger Cantorey",
+        "status": "Registro discográfico Vision.Bach, concerto 3; ainda sem vídeo integral isolado verificado."
+      }
+    ],
+    "decision": "Manter cobertura 204/207; não promover links sem identificação e teste. Não alterar beta publicada."
   }
 }
