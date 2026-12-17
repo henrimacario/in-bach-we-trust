@@ -66,7 +66,7 @@ jobs:
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/checkout@v4
         with:
-          ref: 57ebe85ba8c0a906a223078697900f2686c4d681
+          ref: 5b3f75a96c9536add4e513648e7e00798fa9db45
           path: beta-src
           persist-credentials: false
       - name: Preparar beta isolada e preservar a raiz estável
@@ -87,7 +87,7 @@ jobs:
           notice = '<div role="note" style="padding:8px 18px;text-align:center;background:#191a18;color:#fff;font:600 12px/1.5 system-ui">BETA EDITORIAL · 207 cantatas · Textos, traduções e gravações em revisão. <a href="../" style="color:inherit">Versão estável</a></div>'
           s = s.replace("<body>", "<body>" + notice, 1)
           p.write_text(s, encoding="utf-8")
-          Path("dist/beta-version.json").write_text(json.dumps({"ref":"57ebe85ba8c0a906a223078697900f2686c4d681","status":"beta_editorial","studies":207,"movements":coverage["movements"],"embedded_works":199,"embedded_videos":206}), encoding="utf-8")
+          Path("dist/beta-version.json").write_text(json.dumps({"ref":"5b3f75a96c9536add4e513648e7e00798fa9db45","status":"beta_editorial","studies":207,"movements":coverage["movements"],"embedded_works":199,"embedded_videos":206}), encoding="utf-8")
           PY
           cd ..
           mkdir -p dist/beta
