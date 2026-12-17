@@ -660,6 +660,17 @@ with sync_playwright() as p:
         expect(locale_page.locator("#catalog")).to_be_hidden()
         expect(locale_page.locator(".navlinks a").first).to_have_text(home)
         expect(locale_page.locator("#localePreview h1")).to_have_text(catalog)
+        # Full title coverage and localized search, preserving original headings.
+        if code in ("en", "es", "ja"):
+            expect(locale_page.locator("#localeResults article")).to_have_count(207)
+            expect(locale_page.locator("#localeResults [data-translated-title]")).to_have_count(207)
+            assert locale_page.evaluate("W.every(w => typeof LOCALE_BATCH_TITLES[w.id]?.[SITE_LOCALE] === 'string' && LOCALE_BATCH_TITLES[w.id][SITE_LOCALE].trim().length > 0)")
+            phrase = {"en": "Treacherous love", "es": "Amor traidor", "ja": "裏切りの愛"}[code]
+            locale_page.locator("#localeSearch").fill(phrase)
+            expect(locale_page.locator("#localeResults article")).to_have_count(1)
+            expect(locale_page.locator("#localeResults h3")).to_have_text("Amore traditore")
+            expect(locale_page.locator("#localeResults h3")).to_have_attribute("lang", "it")
+            expect(locale_page.locator("#localeResults [data-translated-title='203']")).to_have_text(phrase)
         locale_page.locator("#localeSearch").fill("BWV 140")
         expect(locale_page.locator("#localeResults article")).to_have_count(1)
         locale_page.locator("#localeResults a").click()
